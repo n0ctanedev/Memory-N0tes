@@ -1,131 +1,112 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Applications of Derivatives — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of Derivatives — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+This page uses the native Starlight quiz interface. Worked explanations appear after each question is submitted. **JEE Advanced marking is paper- and question-specific**, so native correctness results are shown without inventing a universal partial-credit score.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Applications of Derivatives — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Let f be differentiable on an interval. Select every statement that is always true.",
-    "options": [
-      {
-        "value": "A",
-        "label": "If f′(x) > 0 throughout an interval, f is increasing there."
-      },
-      {
-        "value": "B",
-        "label": "If f has an interior local extremum, then f′ is zero at that point."
-      },
-      {
-        "value": "C",
-        "label": "Every point where f′(x) = 0 is necessarily a local extremum."
-      },
-      {
-        "value": "D",
-        "label": "A change of sign of f′ from positive to negative indicates a local maximum."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "Positive derivative implies increase. Fermat's theorem gives f′(c) = 0 at a differentiable interior extremum. A stationary point need not be an extremum, while + to − sign change gives a local maximum.",
-    "id": "maths-applications-of-derivatives-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "D"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "D"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "D"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "For f(x) = x³ − 3x² + 3x + 1, what is f′(1)?",
-    "options": [
-      {
-        "value": "A",
-        "label": "−3"
-      },
-      {
-        "value": "B",
-        "label": "0"
-      },
-      {
-        "value": "C",
-        "label": "1"
-      },
-      {
-        "value": "D",
-        "label": "3"
-      }
-    ],
-    "answer": "B",
-    "explanation": "f′(x) = 3x² − 6x + 3 = 3(x − 1)². Substituting x = 1 gives f′(1) = 0.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-applications-of-derivatives-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-aod-adv-pyq-2026-p1-01" title="JEE Advanced 2026 · Paper 1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Let P lie on the parabola y=x² with tangent slope 4. Let Q lie in the first quadrant on x²+y²=2 with tangent slope −1. Let R lie in the first quadrant on x²+4y²=8 with tangent slope −1/2. Find the radius of the circle through P, Q and R.
+
+- [x] √10/2
+- [ ] √5
+- [ ] √10
+- [ ] 2√5
+
+---
+
+At P, 2x=4 gives P=(2,4). At Q, −x/y=−1 gives Q=(1,1). At R, −x/(4y)=−1/2 gives x=2y and R=(2,1). The angle at R is 90°, and PQ=√10 is the diameter. Radius = √10/2.
+</Quiz>
+
+<Quiz id="math-aod-adv-pyq-2026-p1-02" title="JEE Advanced 2026 · Paper 1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+
+Consider f:(0,∞)→ℝ defined by f(x)=√x ln x−x+1. Which statement is true?
+
+- [ ] f′ is decreasing on (0,1).
+- [ ] f has a local maximum in (0,∞).
+- [ ] f has a local minimum in (0,∞).
+- [x] f has neither a local maximum nor a local minimum.
+
+---
+
+f′(x)=(ln x)/(2√x)+1/√x−1 and f″(x)=−(ln x)/(4x^(3/2)). Thus f′ increases on (0,1), decreases on (1,∞), and has maximum f′(1)=0. It is non-positive and vanishes only at x=1, so f is strictly decreasing with no local extremum.
+</Quiz>
+
+<Quiz id="math-aod-adv-pyq-2025-p1-03" title="JEE Advanced 2025 · Paper 1 · adapted sub-question">
+**[Verified PYQ · JEE Advanced 2025 · Paper 1 · adapted](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+
+For g(x)=(2n²−13n−15)(x³+3x), x∈ℝ, what is the least natural number n for which g is increasing on ℝ?
+
+[[8]]
+
+---
+
+Since x³+3x is strictly increasing, g is increasing when 2n²−13n−15>0. Factorising gives (2n−15)(n+1)>0, so n>15/2. The least natural number is 8.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-applications-derivatives-adv-prob-1" title="Rectangle optimisation">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+
+A rectangle has perimeter 20 cm. What is its maximum possible area?
+
+- [ ] 20 cm²
+- [ ] 24 cm²
+- [x] 25 cm²
+- [ ] 30 cm²
+
+---
+
+Let the sides be x and 10−x. A=x(10−x)=10x−x². The stationary point x=5 is a maximum, giving area 25 cm².
+</Quiz>
+
+<Quiz id="math-applications-derivatives-adv-prob-2" title="Monotonicity">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+
+For f(x)=x³−3x, on which intervals is f increasing?
+
+- [ ] (−1,1) only
+- [x] (−∞,−1) and (1,∞)
+- [ ] (−∞,1) only
+- [ ] (−∞,−1) and (−1,1)
+
+---
+
+f′(x)=3(x²−1), which is positive for x<−1 and x>1.
+</Quiz>
+
+<Quiz id="math-applications-derivatives-adv-prob-3" title="Local minimum">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+
+Find the minimum value of x²−6x+11 over ℝ.
+
+- [ ] 1
+- [x] 2
+- [ ] 3
+- [ ] 5
+
+---
+
+x²−6x+11=(x−3)²+2, so the minimum is 2.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+The native results show submitted answers and correctness. They are not an official paper total, rank or percentile.
+
+**PYQ source:** [Chapter-wise JEE Advanced archive and worked solutions](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
