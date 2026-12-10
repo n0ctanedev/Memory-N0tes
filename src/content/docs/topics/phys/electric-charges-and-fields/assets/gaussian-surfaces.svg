@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">Gaussian surfaces for common charge symmetries</title>
+<desc id="desc">Cylindrical Gaussian surface around a line charge, pillbox across a plane sheet, and spherical Gaussian surface for spherical symmetry.</desc>
+<defs><style>.s{fill:#1b3552;fill-opacity:.28;stroke:#39c7ed;stroke-width:3;stroke-dasharray:8 6}.c{stroke:#ff8297;stroke-width:5}.a{stroke:#39c7ed;stroke-width:2.4;fill:none}.t{fill:#e5efff;font:600 18px system-ui,sans-serif}.l{fill:#a8b7cf;font:14px system-ui,sans-serif}</style><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#39c7ed"/></marker></defs>
+<rect width="900" height="300" rx="18" fill="#0b1020"/>
+<g transform="translate(150 135)"><path class="c" d="M0 -94V94"/><ellipse class="s" cx="0" cy="0" rx="70" ry="28"/><path class="s" d="M-70 0V-62A70 28 0 0 1 70-62V0M-70 0V62A70 28 0 0 0 70 62V0"/><path class="a" d="M78 0H122" marker-end="url(#a)"/><text class="l" x="0" y="120" text-anchor="middle">Line charge · cylinder</text></g>
+<g transform="translate(450 135)"><path class="c" d="M-105 0H105"/><path class="s" d="M-40 -60A40 16 0 0 1 40-60V60A40 16 0 0 1-40 60Z"/><ellipse class="s" cx="0" cy="-60" rx="40" ry="16"/><ellipse class="s" cx="0" cy="60" rx="40" ry="16"/><path class="a" d="M0 -84V-116M0 84V116" marker-end="url(#a)"/><text class="l" x="0" y="120" text-anchor="middle">Plane sheet · pillbox</text></g>
+<g transform="translate(750 135)"><circle class="c" r="24" fill="none"/><circle class="s" r="78"/><path class="a" d="M0 -28V-70M0 28V70M28 0H70M-28 0H-70" marker-end="url(#a)"/><text class="l" x="0" y="120" text-anchor="middle">Spherical symmetry</text></g>
+<text class="t" x="450" y="27" text-anchor="middle">Choose the Gaussian surface to match the charge symmetry</text>
+</svg>
