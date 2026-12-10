@@ -1,0 +1,37 @@
+---
+title: Class 12
+description: Compact NCERT-based revision notes for Class XII.
+template: splash
+hero:
+  title: Class 12
+  tagline: NCERT · Maths · Physics · Chemistry · Biology
+  actions:
+    - text: Maths
+      link: /topics/maths/
+      variant: primary
+    - text: Physics
+      link: /topics/phys/
+      variant: secondary
+    - text: Chemistry
+      link: /topics/chem/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+  <Card title="Maths" icon="document" href="/topics/maths/">
+    Formulae, identities, theorems, cases, domains, ranges and graphs.
+  </Card>
+  <Card title="Physics" icon="rocket" href="/topics/phys/">
+    Formulae, laws, units, derivations, graphs and diagrams.
+  </Card>
+  <Card title="Chemistry" icon="puzzle" href="/topics/chem/">
+    Equations, reactions, conditions, properties, exceptions and trends.
+  </Card>
+  <Card title="Biology" icon="leaf" href="/topics/biology/">
+    NCERT-based definitions, processes, diagrams and classifications.
+  </Card>
+</CardGrid>
+
+Select a **subject** from the sidebar dropdown. Its chapter folders are collapsed by default; expand a chapter to open its overview, derivations or questions.
