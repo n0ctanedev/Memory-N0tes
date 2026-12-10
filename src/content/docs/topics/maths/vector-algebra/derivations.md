@@ -207,3 +207,183 @@ $
 $
 
 The cross-product magnitude is non-negative and equals zero for parallel side vectors.
+
+
+## How is the scalar triple product expressed as a determinant?
+
+Let $\vec a=(a_1,a_2,a_3)$, $\vec b=(b_1,b_2,b_3)$ and $\vec c=(c_1,c_2,c_3)$.
+
+First:
+
+$
+\vec b\times\vec c=
+(b_2c_3-b_3c_2)\hat i
++(b_3c_1-b_1c_3)\hat j
++(b_1c_2-b_2c_1)\hat k
+$
+
+Dot with $\vec a$:
+
+$
+\begin{aligned}
+[\vec a,\vec b,\vec c]
+&=\vec a\cdot(\vec b\times\vec c)\\
+&=a_1(b_2c_3-b_3c_2)
++a_2(b_3c_1-b_1c_3)\\
+&\quad+a_3(b_1c_2-b_2c_1)
+\end{aligned}
+$
+
+This is the expansion of the determinant along its first row:
+
+$
+\boxed{
+[\vec a,\vec b,\vec c]=
+\begin{vmatrix}
+a_1&a_2&a_3\\
+b_1&b_2&b_3\\
+c_1&c_2&c_3
+\end{vmatrix}
+}
+$
+
+## Why is the scalar triple product cyclically invariant?
+
+Using the determinant form:
+
+$
+[\vec a,\vec b,\vec c]=
+\begin{vmatrix}
+a_1&a_2&a_3\\
+b_1&b_2&b_3\\
+c_1&c_2&c_3
+\end{vmatrix}
+$
+
+A cyclic permutation of three rows is two row interchanges, so its sign is unchanged:
+
+$
+\boxed{
+[\vec a,\vec b,\vec c]
+=[\vec b,\vec c,\vec a]
+=[\vec c,\vec a,\vec b]
+}
+$
+
+Interchanging only two vectors is one row interchange, so the sign reverses:
+
+$
+[\vec a,\vec b,\vec c]=-[\vec b,\vec a,\vec c]
+$
+
+## Why is a zero scalar triple product the coplanarity condition?
+
+The magnitude of $\vec b\times\vec c$ is the area of the parallelogram formed by $\vec b,\vec c$, and its direction is perpendicular to their plane.
+
+The scalar triple product is:
+
+$
+[\vec a,\vec b,\vec c]
+=\vec a\cdot(\vec b\times\vec c)
+$
+
+This dot product is zero exactly when $\vec a$ is perpendicular to the normal $\vec b\times\vec c$, i.e. when $\vec a$ lies parallel to the plane of $\vec b,\vec c$.
+
+Therefore:
+
+$
+\boxed{
+\vec a,\vec b,\vec c\text{ are coplanar}
+\iff
+[\vec a,\vec b,\vec c]=0
+}
+$
+
+If $\vec b,\vec c$ are parallel, their cross product is zero and the triple product is zero as well.
+
+## How are the volumes obtained from the scalar triple product?
+
+Take $\vec b,\vec c$ as the base vectors of a parallelogram. Its area is:
+
+$
+|\vec b\times\vec c|
+$
+
+The height in the direction normal to the base is the absolute value of the projection of $\vec a$ on the unit normal:
+
+$
+h=\frac{|\vec a\cdot(\vec b\times\vec c)|}{|\vec b\times\vec c|}
+$
+
+Thus parallelepiped volume:
+
+$
+\begin{aligned}
+V
+&=|\vec b\times\vec c|\,h\\
+&=|\vec a\cdot(\vec b\times\vec c)|\\
+&=\boxed{|[\vec a,\vec b,\vec c]|}
+\end{aligned}
+$
+
+A tetrahedron occupies one-sixth of the corresponding parallelepiped:
+
+$
+\boxed{V_{\text{tetrahedron}}=\frac16|[\vec a,\vec b,\vec c]|}
+$
+
+## How is the vector triple product identity verified?
+
+Let $\vec a=(a_1,a_2,a_3)$, $\vec b=(b_1,b_2,b_3)$ and $\vec c=(c_1,c_2,c_3)$.
+
+The first component of $\vec a\times(\vec b\times\vec c)$ is:
+
+$
+\begin{aligned}
+& a_2(b_1c_2-b_2c_1)-a_3(b_3c_1-b_1c_3)\\
+&=b_1(a_2c_2+a_3c_3)-c_1(a_2b_2+a_3b_3)
+\end{aligned}
+$
+
+This is the first component of $\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$ after the $a_1b_1c_1$ terms cancel. The other two components follow cyclically.
+
+Hence:
+
+$
+\boxed{
+\vec a\times(\vec b\times\vec c)
+=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
+}
+$
+
+Remember the order: this is not the same as $(\vec a\times\vec b)\times\vec c$.
+
+## How can the midpoint condition prove a quadrilateral is a parallelogram?
+
+Let position vectors of $A,B,C,D$ be $\vec a,\vec b,\vec c,\vec d$.
+
+If diagonals $AC$ and $BD$ bisect each other, their midpoints are equal:
+
+$
+\frac{\vec a+\vec c}{2}
+=
+\frac{\vec b+\vec d}{2}
+$
+
+Therefore:
+
+$
+\vec b-\vec a=\vec c-\vec d
+$
+
+That is $\overrightarrow{AB}=\overrightarrow{DC}$: one pair of opposite sides is equal and parallel. Hence $ABCD$ is a parallelogram.
+
+Conversely, in a parallelogram, opposite sides are equal and parallel; the diagonals have the same midpoint. Thus:
+
+$
+\boxed{
+AC\text{ and }BD\text{ bisect each other}
+\iff
+ABCD\text{ is a parallelogram}
+}
+$
