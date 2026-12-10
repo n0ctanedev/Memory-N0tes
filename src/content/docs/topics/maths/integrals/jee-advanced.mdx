@@ -19,18 +19,18 @@ The available indefinite-integration archive contains five historical paper ques
 
 Evaluate
 \[
-\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx
+\int \frac\{\sec^2 x\}\{(\sec x+\tan x)^\{9/2\}\}\,dx
 \]
 Let \(t=\sec x+\tan x\).
 
-- [ ] \(-t^{-11/2}(1/11-1/(7t^2))+C\)
-- [ ] \(t^{-11/2}(1/11-1/(7t^2))+C\)
-- [x] \(-t^{-11/2}(1/11+t^2/7)+C\)
-- [ ] \(t^{-11/2}(1/11+1/(7t^2))+C\)
+- [ ] \(-t^\{-11/2\}(1/11-1/(7t^2))+C\)
+- [ ] \(t^\{-11/2\}(1/11-1/(7t^2))+C\)
+- [x] \(-t^\{-11/2\}(1/11+t^2/7)+C\)
+- [ ] \(t^\{-11/2\}(1/11+1/(7t^2))+C\)
 
 ---
 
-Since \(dt=\sec x\,t\,dx\) and \(\sec x=(t+t^{-1})/2\), the integral becomes \(\frac12\int(t^{-9/2}+t^{-13/2})dt\). Its antiderivative is \(-t^{-7/2}/7-t^{-11/2}/11+C\), equal to the third option, \(-t^{-11/2}(1/11+t^2/7)+C\).
+Since \(dt=\sec x\,t\,dx\) and \(\sec x=(t+t^\{-1\})/2\), the integral becomes \(\frac12\int(t^\{-9/2\}+t^\{-13/2\})dt\). Its antiderivative is \(-t^\{-7/2\}/7-t^\{-11/2\}/11+C\), equal to the third option, \(-t^\{-11/2\}(1/11+t^2/7)+C\).
 </Quiz>
 
 <Quiz id="math-integrals-adv-pyq-2007-p1" title="IIT-JEE 2007 · Paper 1">
@@ -57,19 +57,19 @@ An antiderivative is \(F(x)=x/2-\sin(2x)/4+C\), so \(F(x+\pi)=F(x)+\pi/2\); I is
 <Quiz id="math-integrals-adv-pyq-2007-p2" title="IIT-JEE 2007 · Paper 2">
 **[Verified PYQ · IIT-JEE 2007 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
 
-For \(n\ge2\), define \(f(x)=x/(1+x^n)^{1/n}\), and let \(g\) be the composition of \(f\) with itself \(n\) times. Evaluate
+For \(n\ge2\), define \(f(x)=x/(1+x^n)^\{1/n\}\), and let \(g\) be the composition of \(f\) with itself \(n\) times. Evaluate
 \[
-\int x^{n-2}g(x)\,dx.
+\int x^\{n-2\}g(x)\,dx.
 \]
 
-- [x] \(\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C\)
-- [ ] \(\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C\)
-- [ ] \(\dfrac{(1+nx^n)^{1+1/n}}{n(n+1)}+C\)
-- [ ] \(\dfrac{(1+nx^n)^{1+1/n}}{n+1}+C\)
+- [x] \(\dfrac\{(1+nx^n)^\{1-1/n\}\}\{n(n-1)\}+C\)
+- [ ] \(\dfrac\{(1+nx^n)^\{1-1/n\}\}\{n-1\}+C\)
+- [ ] \(\dfrac\{(1+nx^n)^\{1+1/n\}\}\{n(n+1)\}+C\)
+- [ ] \(\dfrac\{(1+nx^n)^\{1+1/n\}\}\{n+1\}+C\)
 
 ---
 
-Iteration gives \(g(x)=x/(1+nx^n)^{1/n}\). Hence the integrand is \(x^{n-1}(1+nx^n)^{-1/n}\). Put \(u=1+nx^n\), so \(du=n^2x^{n-1}dx\). The integral is \(\frac1{n^2}\int u^{-1/n}du=\frac{u^{1-1/n}}{n(n-1)}+C\).
+Iteration gives \(g(x)=x/(1+nx^n)^\{1/n\}\). Hence the integrand is \(x^\{n-1\}(1+nx^n)^\{-1/n\}\). Put \(u=1+nx^n\), so \(du=n^2x^\{n-1\}dx\). The integral is \(\frac1\{n^2\}\int u^\{-1/n\}du=\frac\{u^\{1-1/n\}\}\{n(n-1)\}+C\).
 </Quiz>
 
 ## Original probable practice — not PYQs
@@ -77,12 +77,12 @@ Iteration gives \(g(x)=x/(1+nx^n)^{1/n}\). Hence the integrand is \(x^{n-1}(1+nx
 <Quiz id="math-integrals-adv-prob-01" title="Substitution">
 **Original probable practice — not a PYQ.**
 
-Evaluate \(\int \frac{2x}{1+x^2}\,dx\).
+Evaluate \(\int \frac\{2x\}\{1+x^2\}\,dx\).
 
 - [x] \(\ln(1+x^2)+C\)
 - [ ] \(2\ln(1+x^2)+C\)
-- [ ] \(\tan^{-1}(x^2)+C\)
-- [ ] \(\frac{1}{1+x^2}+C\)
+- [ ] \(\tan^\{-1\}(x^2)+C\)
+- [ ] \(\frac\{1\}\{1+x^2\}+C\)
 
 ---
 
@@ -107,11 +107,11 @@ Take \(u=x\), \(dv=\cos x\,dx\). Then \(\int x\cos x\,dx=x\sin x-\int\sin x\,dx=
 <Quiz id="math-integrals-adv-prob-03" title="Partial fractions">
 **Original probable practice — not a PYQ.**
 
-Evaluate \(\int \frac{1}{x^2-1}\,dx\), for \(|x|>1\).
+Evaluate \(\int \frac\{1\}\{x^2-1\}\,dx\), for \(|x|>1\).
 
-- [x] \(\frac12\ln\left|\frac{x-1}{x+1}\right|+C\)
+- [x] \(\frac12\ln\left|\frac\{x-1\}\{x+1\}\right|+C\)
 - [ ] \(\ln|x^2-1|+C\)
-- [ ] \(\tan^{-1}x+C\)
+- [ ] \(\tan^\{-1\}x+C\)
 - [ ] \(\frac12\ln|x^2-1|+C\)
 
 ---
