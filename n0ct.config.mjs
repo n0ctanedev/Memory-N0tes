@@ -1,9 +1,5 @@
 // @ts-check
 
-/**
- * Sidebar topics are NCERT subjects. Each subject displays its own chapter folders.
- * @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig}
- */
 /** @param {string} subject @param {string} slug @param {string} title */
 const chapter = (subject, slug, title) => ({
   label: title,
@@ -36,6 +32,10 @@ const chemistry = [["solutions","Solutions"],["electrochemistry","Electrochemist
 /** @type {Array<[string, string]>} */
 const biology = [];
 
+/**
+ * Sidebar topics are NCERT subjects. Each subject displays its own chapter folders.
+ * @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig}
+ */
 const config = {
   title: 'Memory N0tes',
   description: 'Compact, NCERT-based Class XII revision notes for Maths, Physics, Chemistry and Biology.',
