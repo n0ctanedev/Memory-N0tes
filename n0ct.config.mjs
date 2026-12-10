@@ -1,24 +1,31 @@
 // @ts-check
 
-/** @param {string} subject @param {string} slug @param {string} title */
-const chapter = (subject, slug, title) => ({
-  label: title,
-  collapsed: true,
-  items: [
-    { slug: `topics/${subject}/${slug}`, label: 'Overview' },
-    { slug: `topics/${subject}/${slug}/derivations`, label: 'Derivations' },
-    { slug: `topics/${subject}/${slug}/questions`, label: 'Questions' },
-  ],
-});
+/** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] */
+const chapter = (subject, slug, title, middlePage = 'derivations') => {
+  const middle = middlePage === 'diagrams-and-processes'
+    ? { slug: 'topics/' + subject + '/' + slug + '/diagrams-and-processes', label: 'Diagrams & Processes' }
+    : { slug: 'topics/' + subject + '/' + slug + '/derivations', label: 'Derivations' };
+
+  return {
+    label: title,
+    collapsed: true,
+    items: [
+      { slug: 'topics/' + subject + '/' + slug, label: 'Overview' },
+      { slug: 'topics/' + subject + '/' + slug + '/mcqs', label: 'MCQs' },
+      middle,
+      { slug: 'topics/' + subject + '/' + slug + '/important-questions', label: 'Important Questions' },
+    ],
+  };
+};
 
 /** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters */
 const subjectTopic = (label, id, icon, slug, chapters) => ({
   label,
   id,
   icon,
-  link: `/topics/${slug}/`,
+  link: '/topics/' + slug + '/',
   items: [
-    { slug: `topics/${slug}`, label: 'Overview' },
+    { slug: 'topics/' + slug, label: 'Overview' },
     ...chapters.map(([chapterSlug, title]) => chapter(slug, chapterSlug, title)),
   ],
 });
@@ -32,10 +39,7 @@ const chemistry = [["solutions","Solutions"],["electrochemistry","Electrochemist
 /** @type {Array<[string, string]>} */
 const biology = [];
 
-/**
- * Sidebar topics are NCERT subjects. Each subject displays its own chapter folders.
- * @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig}
- */
+/** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
   title: 'Memory N0tes',
   description: 'Compact, NCERT-based Class XII revision notes for Maths, Physics, Chemistry and Biology.',
@@ -51,8 +55,6 @@ const config = {
     ],
   },
 
-  // Class XII is the only populated class. Do not create a fake archived class.
-  // Enable native versioning when another distinct class archive exists.
   versioning: false,
 
   integrations: {
@@ -66,6 +68,10 @@ const config = {
     linksValidator: {},
     blog: false,
     imageZoom: {},
+    codeblocks: {},
+    katex: { strict: 'warn' },
+    mermaid: { theme: 'default' },
+    quiz: { manifest: true, validate: true },
   },
 
   icons: { iconDir: './src/icons', include: { lucide: ['*'] } },

@@ -1,192 +1,281 @@
-# Memory N0tes — Content & Notes Guideline
+# Memory N0tes — Content & Notes Guidelines
 
-Authoritative specification for all Class XII notes in this repository.
+Authoritative content and presentation specification for all Class XII study notes.
 
-## 1. Subject and class structure
+## 1. Source of truth
 
-- Current class: **Class XII**.
-- Sidebar dropdown topics are **subjects**, not chapters: Maths, Physics, Chemistry, Biology.
-- Selecting a subject switches the sidebar to that subject's chapter groups.
-- Content root: `src/content/docs/topics/`.
-- Subject directory slugs: `maths`, `phys`, `chem`, `biology`.
-- Every subject has an `index.md` overview at its root.
+- Use only the relevant **official NCERT Class XII textbook** as the academic source.
+- NCERT is the authority for definitions, terminology, notation, formulae, assumptions, conditions, examples, diagrams, classifications and syllabus scope.
+- Do not supplement with coaching modules, guidebooks, websites, memory-based facts or unsourced shortcuts.
+- Do not silently repair, extend or reinterpret an NCERT statement. Flag genuine ambiguity for review.
+- Do not add JEE/NEET facts beyond NCERT. An exam-oriented question may test an NCERT idea at a harder level, but its underlying knowledge must remain inside NCERT.
+- Keep the edition and textbook part in the page metadata or opening source note when useful.
 
-## 2. Chapter folder structure
+## 2. Subjects and chapter folders
 
-Every chapter is a collapsible folder in its subject sidebar.
+The sidebar dropdown represents subjects, not chapters: Maths, Physics, Chemistry and Biology. Selecting a subject displays its chapter groups. Every chapter group starts collapsed.
 
-```text
-topics/
-├── maths/
-│   ├── index.md
-│   └── <chapter>/
-│       ├── index.md       # complete compact chapter notes + final summary
-│       ├── derivations.md # important derivations
-│       └── questions.md   # MCQs + written questions
-├── phys/
-│   ├── index.md
-│   └── <chapter>/
-│       ├── index.md
-│       ├── derivations.md
-│       └── questions.md
-├── chem/
-│   ├── index.md
-│   └── <chapter>/
-│       ├── index.md
-│       ├── derivations.md
-│       └── questions.md
-└── biology/
-    ├── index.md
-    └── <chapter>/...
-```
+All content lives under \`src/content/docs/topics/\`.
 
-- `index.md` inside a chapter folder is the **Overview** and contains the complete compact chapter notes.
-- `derivations.md` contains only important derivations.
-- `questions.md` contains the chapter question bank.
-- Do not split the overview notes into multiple files.
-- The final ultra-condensed chapter summary belongs at the very end of the chapter's `index.md`.
-- Add or remove chapter folders and update the matching subject index plus `n0ct.config.mjs` sidebar entries.
+### Mathematics, Physics and Chemistry
 
-## 3. Sidebar behaviour
+Use this four-page chapter structure:
 
-- Use Starlight-N0ct's native subject dropdown: one topic per subject.
-- Each chapter is a native Starlight sidebar group with `collapsed: true`.
-- Child links are ordered: Overview → Derivations → Questions.
-- All chapter groups must be collapsed on the initial page load.
-- Do not make individual chapter pages top-level dropdown topics.
-- Preserve the subject overview link at the top of each subject sidebar.
+~~~text
+<chapter>/
+├── index.md                  # Complete compact notes + chapter map + final recap
+├── mcqs.mdx                  # Interactive Quiz questions in native Starlight Tabs
+├── derivations.md            # Derivations, proofs and standard results
+└── important-questions.md    # Quick index + written questions and answers
+~~~
 
-## 4. Source of truth
+Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
 
-- **Only official NCERT Class XII textbooks** for the relevant subject are authoritative.
-- No coaching modules, websites, unsupported shortcuts, or external facts.
-- Preserve NCERT definitions, terminology, equations, notation, assumptions, conditions, examples and scope.
-- Do not infer missing textbook content. Flag uncertain or absent points instead.
-- JEE relevance tags may only mark NCERT-supported content; they do not permit additions beyond NCERT.
+- \`index.md\` is the complete chapter overview. Do not split its core notes across extra pages.
+- \`mcqs.mdx\` contains the interactive objective question bank.
+- \`derivations.md\` contains only relevant derivations, proofs and standard-result development.
+- \`important-questions.md\` begins with a quick-jump index and then contains the full written answers.
+- Never create or retain the old combined \`questions.md\` page for a migrated chapter.
 
-## 5. Note style — compressed, not explanatory
+### Biology
 
-Prioritise: formulae, equations, laws, rules, properties, standard results, conditions, assumptions, sign conventions, units, constants, exceptions, special cases, graphs, labelled diagrams and NCERT examples/facts.
+Biology must follow a Biology-appropriate structure. Do **not** force a derivations page into chapters where mathematical derivations are not relevant:
 
-- No textbook paragraphs.
-- Definitions only when necessary; write as short clauses, not full explanatory paragraphs.
-- Use compact symbols, equations, arrows, fragments, tables and labelled diagrams.
-- No chapter introductions, storytelling, motivational text, generic advice, repeated explanations or long worked examples.
-- Every line must provide revision value.
-- Compress aggressively while preserving every examinable NCERT point and readability.
-- Use the fewest pages possible; no fixed page count. Dense organic chapters may need more pages.
-- Fill available page area with relevant information. Never add filler or shrink text to illegibility.
+~~~text
+<chapter>/
+├── index.md
+├── mcqs.mdx
+├── diagrams-and-processes.md
+└── important-questions.md
+~~~
 
-## 6. Overview page requirements
+Sidebar order: **Overview → MCQs → Diagrams & Processes → Important Questions**.
 
-The chapter `index.md` must contain:
-- compact concept/definition clauses;
-- all core formulas/equations and standard results;
-- variables, units and validity conditions;
-- laws, rules, properties, trends and exceptions;
-- important graphs, diagrams and their interpretations;
-- essential NCERT facts/examples;
-- a fully condensed summary at the very end.
+The Biology middle page is for NCERT-labelled diagrams, structures, cycles, pathways, processes, sequences, comparisons and their essential explanations. Preserve labels, locations, functions, stages, inputs/outputs and NCERT-specific distinctions. Use Mermaid for process flow and relationships; use a proper labelled figure when the exact biological shape or anatomical arrangement matters. Do not use Mermaid as a substitute for a scientifically accurate anatomical illustration.
 
-Do not duplicate the derivation collection or question bank in the overview.
+## 3. Compression and writing style
 
-## 7. Formula code tabs
+These are memory notes, not rewritten textbook chapters.
 
-Use Starlight-N0ct's Expressive Code tabs for useful variants of the **same formula**: equivalent forms, units, sign conventions, assumptions, conditions or special cases.
+- Prioritise examinable definitions, formulae, laws, properties, assumptions, conditions, units, constants, exceptions, special cases, NCERT examples, graph interpretations and labelled diagrams.
+- Use concise clauses, symbols, arrows, tables, equations and visual relationships.
+- Avoid textbook-style paragraphs, storytelling, filler, generic study advice, repeated explanations and decorative headings.
+- Explain a point only as much as needed to make it unambiguous and memorable.
+- Keep every important NCERT point; compression must not remove a condition, exception, unit, sign convention or logical step.
+- Use the fewest pages that remain readable and complete. There is no fixed page or question count.
+- Prefer a compact diagram or table over a paragraph when it improves recall.
+- Do not shrink content into unreadable density. Readability and correctness outrank page count.
 
-````md
-:::code-tabs{sync="chem-sol-molarity"}
+## 4. Chapter overview and interactive chapter map
 
-```latex label="Molarity"
-M = \frac{n}{V}
-```
+Every chapter \`index.md\` must begin with a **Chapter map** containing active links to the real section headings below it.
 
-```latex label="Mass form"
-M = \frac{w}{M_m V}
-```
+- Make the map manually and deliberately. Every item must link to a heading on that page.
+- Use stable, descriptive heading text and avoid renaming linked headings without updating the map.
+- The map is navigation, not a decorative summary table. It must let the reader jump directly to every major concept group.
+- Group closely related sections when useful, but do not hide a major NCERT section.
+- Use Markdown heading anchors and standard links; do not use non-functional placeholder links.
+- End the page with a condensed final revision table/list containing the chapter's highest-value results.
 
-```text label="Unit"
-mol L^{-1}
-```
+The overview should cover the full NCERT chapter: concepts, formulae, symbol meanings, units, validity conditions, laws, trends, exceptions, graphs, diagrams, examples and key numerical relationships. Do not duplicate entire derivations or the question bank here.
 
-:::
-````
+## 5. Mathematics and chemical notation — KaTeX
 
-Rules:
-- Each tab group needs a unique stable `sync` identifier.
-- Use short descriptive tab labels.
-- Keep only labelled fenced code blocks inside `:::code-tabs`.
-- Prefer `latex` for formulae and `text` for units/conditions where useful.
-- Do not tab a single formula when no useful variant exists.
-- Do not combine unrelated formulas in one tab group.
+Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 
-## 8. Derivations page
+- Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
+- Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
+- A display equation uses a single dollar sign on its own line before and after the expression.
+- Use LaTeX commands supported by KaTeX. Avoid unsupported macros and malformed escaping.
+- Do not write formulae as fenced code, code tabs, screenshots or Unicode-only approximations when KaTeX can render them.
+- Define every non-obvious symbol close to its first important use.
+- Keep units outside or inside math consistently; include dimensions where needed.
+- Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
+- Use \`\\ce{...}\` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
+- Use consistent NCERT symbols and conventions throughout all four pages.
 
-`derivations.md` contains only important NCERT-supported derivations:
-- short title for each derivation;
-- starting law/definition/assumption;
-- essential mathematical steps in correct order;
-- final result/formula;
-- validity conditions and units where needed.
+### KaTeX correctness checklist
 
-Avoid prose explanations between algebraic steps. Do not invent derivations absent from the source.
+- Balance every brace and delimiter.
+- Use \`\\frac{...}{...}\`, \`\\mathrm{...}\`, \`\\text{...}\` and \`\\ce{...}\` only with valid syntax.
+- Do not place raw Markdown table pipes inside math expressions.
+- Keep chemical commands inside math delimiters.
+- Check all equations in the production build; a visually plausible source string is not proof that KaTeX compiled it.
 
-## 9. Questions page — exact format
+## 6. Diagrams and visual explanations — Mermaid
 
-Target **20–30 distinct core MCQs** per chapter, with a meaningful spread of concepts. Do not create near-duplicate questions just to reach the count.
+Mermaid is enabled through Starlight-N0ct v1.2.x.
 
-Each MCQ is one synchronised two-tab block:
-- **Question** tab: question stem + all options (A–D).
-- **Answer** tab: correct option + properly explained reasoning, including why the result follows from NCERT concepts. Explanations should be clear, not just an answer letter.
+- Use a Mermaid diagram when it clarifies classification, decision logic, a process, a cycle, a causal relationship, a sequence or a comparison.
+- Keep labels short, readable and scientifically precise.
+- Prefer top-down flowcharts for classification/processes and left-to-right diagrams for ordered comparisons.
+- Avoid decorative diagrams, unnecessary colour directives and large tangled graphs.
+- Place the diagram beside the related explanation, not in an unrelated appendix.
+- Add a short text interpretation before or after every diagram so the important relationship is still clear to readers using assistive technology or a narrow screen.
+- A Mermaid fence is the **only permitted fenced block in academic notes**, because the Mermaid renderer requires a fenced diagram declaration.
+- Do not put equations, answers, explanations, source text or pseudo-diagrams in fenced code blocks.
+- Do not use ASCII art as a substitute for a graph or process diagram. Use Mermaid for relationships and an actual plotted/labelled graph when axes, gradients, slopes or curve shapes carry meaning.
 
-Example:
+## 7. MCQ bank — \`mcqs.mdx\`
 
-````md
-:::code-tabs{sync="chem-sol-mcq-01"}
+Use the Starlight Quiz integration with native Starlight tabs. Import the components at the top of each MCQ page:
 
-```text label="Question"
-Q1. Which concentration term is independent of temperature?
-A. Molarity
-B. Molality
-C. Volume percentage
-D. Mass by volume percentage
-```
+- \`Quiz\` and \`QuizResults\` from \`starlight-quiz/components\`.
+- \`Tabs\` and \`TabItem\` from \`@astrojs/starlight/components\`.
 
-```text label="Answer"
-B. Molality.
+Every MCQ is its own native \`Tabs\` block:
 
-Explanation: Molality is amount of solute per kilogram of solvent. It depends on masses, which do not change with temperature. Molarity depends on solution volume and can change with temperature.
-```
+- **Question** tab: the question stem, answer choices and a short explanation inside a \`Quiz\` block.
+- **More** tab: optional; use only for a genuinely useful trick, common mistake, deeper reasoning, condition or alternative interpretation.
+- Do not add a More tab just to make all questions look identical.
+- Do not use Expressive CodeTabs or synchronised code tabs.
+- The Quiz answer list uses \`[x]\` for the correct choice and \`[ ]\` for an incorrect choice, as defined by Starlight Quiz.
+- Keep the explanation inside the Quiz and short enough to read immediately after answering. The More tab may hold the additional detail.
+- Prefer one clearly correct answer. Use multiple correct answers only when the question explicitly asks the reader to select all correct statements.
+- Add one \`QuizResults\` component after the question bank for the aggregate result.
+- Do not invent unsupported Quiz props or custom IDs. Use the installed plugin's documented component API.
 
-:::
-````
+### Question coverage and progression
 
-After MCQs, add reasoning questions and 2/3-mark written questions:
-- each question is a Markdown subheading;
-- answer follows in a **normal code block**, not a code-tab group;
-- answer must be properly explained with the key reasoning/steps, not merely a final value;
-- keep written answers focused and exam-appropriate.
+There is **no fixed MCQ target**. Include as many as the chapter genuinely supports without sacrificing uniqueness.
 
-Do not use tabbed blocks for written/reasoning questions. Do not include unsupported facts or out-of-syllabus material.
+1. Start with direct NCERT definitions, terminology and recognition.
+2. Move to relationships, conditions, trends, interpretations and exceptions.
+3. Include distinct applications, graph/diagram reading and conceptual comparisons.
+4. Finish with multi-step reasoning and numerical applications where the chapter supports them.
 
-## 10. Visual and colour system
+Quality rules:
 
-- Site default: dark N0ctane theme.
-- Use compact, high-contrast tables and diagrams.
-- Teal: definitions/laws; blue: formulas/equations; purple: NCERT-supported JEE focus; amber: exceptions/traps/conditions; green: NCERT examples/applications; cyan: graphs/diagrams/relationships.
-- Colour reinforces labels; never rely on colour alone.
-- Prefer useful vector diagrams/graphs over decorative images.
+- No duplicate or near-duplicate questions.
+- Do not reach a target by changing only numbers, names or option order.
+- Each question should test a different concept, inference, condition, misconception, application or calculation pattern.
+- Cover the chapter broadly; do not overproduce easy recall questions while leaving major concepts untested.
+- Distractors must be plausible and diagnose a real misconception, not be absurd filler.
+- Keep options mutually exclusive and grammatically parallel.
+- Numerical questions must have one unambiguous answer, correct units and reasonable precision.
+- Recheck every keyed answer and explanation against NCERT and the displayed formulae.
+- Order questions progressively from foundational to challenging. Use concise concept labels/headings to group sections if they improve navigation.
 
-## 11. Chapter completion checklist
+## 8. Derivations, proofs and standard results
 
-- [ ] Overview is a complete compressed chapter note.
-- [ ] Final summary is at the end of the Overview.
-- [ ] Important NCERT derivations are complete and correct.
-- [ ] 20–30 distinct MCQs use Question/Answer code tabs.
-- [ ] MCQ answers include proper explanations.
-- [ ] Reasoning and 2/3-mark questions use heading + normal code block answers.
-- [ ] All formulas have symbols, units and conditions.
-- [ ] Important graphs, diagrams, exceptions and special cases are present.
-- [ ] No textbook paragraphs, filler or unsupported additions.
-- [ ] Sidebar chapter group is collapsed by default.
-- [ ] All links, headings, code tabs and Markdown render correctly.
+For Mathematics, Physics and Chemistry, \`derivations.md\` must be question-led: each major derivation is a Markdown subheading phrased as a question.
+
+For every entry:
+
+- State the required result in the heading.
+- Begin with the appropriate NCERT law, definition, identity, assumption or diagram.
+- Show the essential algebra/calculus/physical reasoning in a logically ordered sequence.
+- Do not skip a transformation that a student must reproduce.
+- Highlight the final result with KaTeX.
+- State the assumptions, validity range, sign convention, units or domain restrictions that matter.
+- Keep explanatory prose short; never replace the mathematical steps with a paragraph.
+- Do not include derivations that are not supported by the relevant NCERT textbook.
+
+Subject-specific emphasis:
+
+- **Mathematics:** proofs, identity derivations, standard results, method conditions, domains, ranges, principal-value branches and restrictions.
+- **Physics:** derivations from the correct physical law, diagrams where useful, vector/scalar nature, direction, sign conventions, units and limiting cases.
+- **Chemistry:** mathematical development of NCERT relations, concentration/thermodynamic assumptions, particle counting and units. Chemical equations use mhchem.
+
+## 9. Important written questions — \`important-questions.md\`
+
+This page has two mandatory parts.
+
+### A. Quick index at the top
+
+- List every written question covered below.
+- If the question is a derivation/proof already solved on \`derivations.md\`, link directly to that exact heading there.
+- All other questions link to the matching answer heading further down the same page.
+- Keep the index compact, numbered and usable as a quick revision navigator.
+- Verify every anchor before completing the chapter.
+
+### B. Full questions and answers
+
+- Each question is a Markdown subheading.
+- Put the complete answer immediately below it.
+- Use normal Markdown prose, lists, tables and KaTeX; **never use fenced code blocks or CodeTabs for answers**.
+- Keep answers appropriate to the expected mark level: concise 2-mark definitions/distinctions, clear 3-mark explanations and complete steps for numerical problems.
+- For numericals show given values, required quantity, governing relation, substitution, calculation and final answer with units. This is ordinary formatted text and KaTeX, not a code block.
+- Keep diagrams close to the answer they support.
+- Do not copy MCQs here. Written questions should test explanation, comparison, derivation recall, interpretation, application or multi-step calculation.
+
+## 10. Subject-specific standards
+
+### Chemistry
+
+- Preserve chemical formulae, charges, reaction conditions, catalysts, state symbols and equilibrium arrows.
+- Distinguish definitions, assumptions, idealisations, approximations and limiting cases.
+- Include mechanisms, intermolecular interactions, graphs, reaction sequences and structure/property relationships only where NCERT includes them.
+- Use mhchem for all reactions and chemical species.
+- For physical chemistry numericals, show the formula, correct unit conversions, substitution and final unit.
+- For concentration calculations, distinguish solution volume from solvent mass; for gas-law expressions use the correct temperature and pressure units.
+
+### Physics
+
+- Every formula must identify symbols, SI units and the conditions in which it applies.
+- Explicitly preserve scalar/vector distinctions, directions, sign conventions and reference axes.
+- Include important diagrams, circuit/ray/field configurations, graph slopes and areas, limiting cases and dimensional checks.
+- Derivations must start from the appropriate physical law and retain assumptions.
+- MCQs should include conceptual, graph-based, dimensional, diagram-based and numerical reasoning where relevant.
+- Numerical written answers follow: given → required → relation → substitution → result with unit.
+
+### Mathematics
+
+- Prioritise definitions, identities, theorems, formulae, standard results and method-selection cues.
+- Always retain domains, ranges, intervals, principal-value branches, denominator restrictions and determinant/matrix dimension conditions.
+- Use correct mathematical notation and show logically ordered solution steps.
+- Include useful graphs and geometric interpretations where NCERT uses them.
+- MCQs should progress from direct results to application and multi-step reasoning.
+- Written solutions must not skip a domain check, condition or necessary intermediate step.
+
+### Biology
+
+- Prioritise labelled structures, locations, functions, stages, cycles, sequences, inputs/outputs, comparisons and NCERT terminology.
+- Keep every label on a diagram unambiguous; follow the figure's orientation and hierarchy.
+- Convert processes into ordered flow diagrams where that preserves their biology.
+- Use comparison tables for similar structures, stages, groups or processes.
+- Do not invent a mathematical derivation page. Use the Diagrams & Processes page for actual Biology content.
+- MCQs should cover identification, order, function, location, cause/effect, diagram labels and concept application.
+
+## 11. Sidebar, metadata and links
+
+- Every chapter group starts collapsed.
+- Subject dropdown entries remain the four subjects; do not turn chapters into top-level subjects.
+- Use the standard page order defined in Section 2.
+- Every content file has valid frontmatter with a title and description.
+- Use clear page titles and sidebar labels.
+- Update the relevant subject index and \`n0ct.config.mjs\` whenever a chapter is added, renamed or removed.
+- Links in chapter maps and quick indexes must resolve to real headings/pages.
+- Prefer relative links between pages in the same chapter and stable heading anchors.
+
+## 12. Starlight-N0ct v1.2.x implementation contract
+
+The project uses the published \`@n0ctanedev/starlight-n0ct\` v1.2.x API.
+
+- Configure Starlight through \`starlight(n0ctane(n0ctConfig))\`.
+- Register Astro-side features through \`...n0ctaneAstro(n0ctConfig)\` **before** the Starlight integration.
+- Enable \`integrations.katex\`, \`integrations.mermaid\` and \`integrations.quiz\` in \`n0ct.config.mjs\`.
+- Pin KaTeX using npm \`overrides\` and Yarn \`resolutions\` at \`^0.19.1\`.
+- Keep the existing useful N0ct integrations enabled; Blog and announcement remain disabled.
+- Enable Expressive Code word wrapping in \`astro.config.mjs\` through \`expressiveCode.defaultProps.wrap: true\`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
+- Use native Starlight \`Tabs\` / \`TabItem\` for MCQ Question / More navigation.
+- Do not author \`:::code-tabs\`, answer code blocks or code-tab formula groups in study content.
+- Preserve the theme presets, topic dropdown and current GitHub Pages base path.
+
+## 13. Completion checklist
+
+- [ ] Academic statements are traceable to the official NCERT textbook.
+- [ ] Overview covers every required NCERT concept and ends with a condensed recap.
+- [ ] Chapter map links to every major section heading.
+- [ ] All formulae compile with KaTeX; chemical notation uses mhchem correctly.
+- [ ] Mermaid diagrams are meaningful, readable and accompanied by text.
+- [ ] MCQs use one native Starlight Tabs block per question and a Quiz component.
+- [ ] MCQs are distinct, progressively difficult and fully answer-checked.
+- [ ] QuizResults appears after the MCQ bank.
+- [ ] Derivations are question-led and show reproducible steps.
+- [ ] Important Questions begins with complete quick-jump links.
+- [ ] Derivation links point to the correct derivation headings.
+- [ ] Written answers use Markdown and KaTeX, not code blocks.
+- [ ] Sidebar order and collapsed behaviour are correct.
+- [ ] No old combined questions.md or CodeTabs remain in the migrated chapter.
+- [ ] Content validation, Astro checks and production build all pass.
