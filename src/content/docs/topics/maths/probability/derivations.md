@@ -160,7 +160,7 @@ $
 p^r q^{n-r}
 $
 
-The $r$ success positions can be selected in ${}^{n}C_r ways. These disjoint sequences have equal probability. Therefore:
+The $r$ success positions can be selected in ${}^{n}C_r$ ways. These disjoint sequences have equal probability. Therefore:
 
 $
 \boxed{P(X=r)={}^{n}C_rp^rq^{n-r}}
