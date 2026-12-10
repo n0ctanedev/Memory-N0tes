@@ -1,84 +1,76 @@
 # Agent Instructions — Memory N0tes
 
-## Project identity
+## Project
 
-- Repository: `n0ctanedev/Memory-N0tes`.
-- Framework: Astro + Starlight.
-- Theme: `@n0ctanedev/starlight-n0ct`; use its published API/components.
-- Current class: Class XII only.
-- Sidebar topic dropdown = subjects: **Maths, Physics, Chemistry, Biology**.
-- Selecting a subject switches the sidebar to that subject's chapter groups.
-- No blog.
+- Repository: \`n0ctanedev/Memory-N0tes\`.
+- Framework: Astro 7 + Starlight.
+- Theme: published \`@n0ctanedev/starlight-n0ct\` v1.2.x.
+- Academic source: official NCERT Class XII textbooks only.
+- Subject dropdown: Maths, Physics, Chemistry, Biology.
+- No Blog; announcement remains disabled.
+- Follow \`GUIDELINES.md\` as the content-authoring contract.
 
-## Required content tree
+## Content tree
 
-All subject content must live under `src/content/docs/topics/`.
+All study pages live under \`src/content/docs/topics/\`.
 
-```text
-topics/
-├── maths/index.md
-├── phys/index.md
-├── chem/index.md
-└── biology/index.md
-``
+- Maths, Physics and Chemistry chapters: \`index.md\`, \`mcqs.mdx\`, \`derivations.md\`, \`important-questions.md\`.
+- Biology chapters: \`index.md\`, \`mcqs.mdx\`, \`diagrams-and-processes.md\`, \`important-questions.md\`.
+- Subject root indexes remain in \`topics/{maths,phys,chem,biology}/index.md\`.
+- Never create the legacy combined \`questions.md\` for a migrated chapter.
 
-Each subject index is followed by collapsible chapter directories:
+Sidebar order for Maths, Physics and Chemistry: Overview → MCQs → Derivations → Important Questions.
+Biology: Overview → MCQs → Diagrams & Processes → Important Questions.
+All chapter groups use native Starlight \`collapsed: true\`.
 
-```text
-topics/chem/
-├── index.md
-└── solutions/
-    ├── index.md
-    ├── derivations.md
-    └── questions.md
-```
+## Academic authoring rules
 
-Use the same three-file chapter folder pattern for every chapter:
-- `index.md`: complete compact notes, including final condensed summary at bottom.
-- `derivations.md`: important derivations.
-- `questions.md`: MCQs and written/reasoning questions.
+- Read the relevant official NCERT textbook section before writing or rewriting a chapter.
+- Do not use coaching content, websites or memory to fill academic gaps.
+- Preserve NCERT terminology, notation, scope, conditions, examples, figures and assumptions.
+- Write compressed revision notes, not textbook prose.
+- Use KaTeX for mathematical notation and mhchem \`\\ce{...}\` for chemical species/reactions.
+- Use single-dollar delimiters for inline and display KaTeX expressions per the N0ct v1.2 docs.
+- Mermaid fences are the only permitted fenced blocks in study content; use diagrams only when they clarify relationships or processes.
+- Never use Expressive CodeTabs, \`:::code-tabs\`, formula code blocks or answer code blocks.
+- The chapter map on Overview must link to real section headings.
+- MCQs must use \`Quiz\` from \`starlight-quiz/components\` inside native Starlight \`Tabs\` / \`TabItem\` components. Add \`QuizResults\` after the bank.
+- No fixed MCQ count. Maximise distinct core coverage without duplicates or superficial number substitutions. Order from foundational to challenging.
+- Optional More tabs are only for useful extra reasoning, common mistakes or traps.
+- Derivation pages use question subheadings and show the actual steps.
+- Important Questions pages have a quick index at the top; derivation questions link to the exact derivation heading; other answers appear below as Markdown subheadings with normal Markdown/KaTeX answers.
+- Biology uses a Diagrams & Processes page instead of a forced derivations page.
 
-Do not create separate blog routes or split the main chapter overview notes across multiple files.
+## Starlight-N0ct v1.2.x
 
-## Sidebar configuration
+- \`n0ct.config.mjs\` is the public N0ct config.
+- Use \`starlight(n0ctane(n0ctConfig))\`.
+- Use \`n0ctaneAstro(n0ctConfig)\` for KaTeX and Mermaid. It must be spread into Astro's integrations array before Starlight.
+- Keep \`integrations.katex\`, \`integrations.mermaid\`, \`integrations.quiz\` enabled.
+- Keep N0ct's existing useful plugins: basePath, kbd, llmsTxt, scrollToTop, llmActions, sidebarSwipe, linksValidator and imageZoom.
+- Keep blog and announcement disabled.
+- Pin KaTeX using \`overrides.katex\` and \`resolutions.katex\` at \`^0.19.1\`.
+- Ensure \`starlight-quiz\` is a direct project dependency for its MDX component imports.
+- Configure Expressive Code \`defaultProps.wrap: true\` in \`astro.config.mjs\`; do not mistake this fallback for permission to place code blocks in notes.
+- Keep \`SITE_URL=https://n0ctanedev.github.io\` and \`BASE_PATH=/Memory-N0tes\` unless deployment ownership changes.
+- Do not enable versioning until a separate genuine class/archive exists.
 
-- Use `sidebar.topicDisplay: 'dropdown'`.
-- Configure one subject topic per directory: `maths`, `phys`, `chem`, `biology`.
-- Subject topic contains its subject Overview link and chapter groups.
-- Each chapter group uses native Starlight `collapsed: true`.
-- Chapter child order: Overview, Derivations, Questions.
-- All chapter groups must start collapsed.
-- Keep topic IDs stable and equal to subject slugs.
-- When a chapter is added/renamed/removed, update both the subject `index.md` and its entries in `n0ct.config.mjs`.
+## Navigation and validation
 
-## Academic content policy
+- When adding or migrating a chapter, update its subject index and \`n0ct.config.mjs\`.
+- Update \`scripts/check-content.mjs\` when the canonical chapter structure changes.
+- A chapter must have all four canonical pages for its subject type, each with title and description frontmatter.
+- Reject leftover \`questions.md\` files in migrated chapters.
+- Validate MDX imports and page paths; do not accept broken chapter map or quick-index links.
+- Use root-relative internal links (for example `/topics/chem/solutions/derivations/#heading-id`), not relative `./` or `../` page links. The N0ct base-path integration prefixes root-relative links for GitHub Pages; the links validator rejects relative links.
+- Keep placeholders explicit when a chapter has not yet been authored; never imply that placeholder content is complete.
 
-- Follow `GUIDELINES.md` exactly.
-- Official NCERT Class XII textbook is the only content source.
-- Do not infer facts or fill source gaps from memory/web/coaching notes.
-- Use compact clauses, formulas, rules, tables, graphs and diagrams. No textbook paragraphs.
-- Never claim a chapter is complete while any required part is missing.
+## CI and GitHub workflow
 
-## Formula tabs and question banks
-
-- Formula variants use Starlight-N0ct/Expressive Code syntax: `:::code-tabs{sync="..."}`.
-- Formula tabs are only for useful variants/units/conditions of the same formula.
-- MCQs: 20–30 non-redundant questions; Question tab contains stem/options, Answer tab contains correct option and explained reasoning.
-- Written/reasoning/2–3 mark questions: Markdown question subheading followed by a normal fenced answer code block. Never use tabs for these.
-- Use stable unique sync identifiers per MCQ.
-
-## Starlight-N0ct configuration
-
-- Use `starlight(n0ctane(n0ctConfig))`.
-- Keep useful integrations enabled: basePath, kbd, llmsTxt, scrollToTop, llmActions, sidebarSwipe, linksValidator and imageZoom.
-- Keep announcement and blog disabled.
-- Preserve theme-supplied components and theme presets; keep custom CSS minimal.
-- Classes map to Starlight documentation versions, not sidebar topics. Do not enable versioning or fabricate a Class XII archive while only one class exists. Enable native versioning after another distinct class is available.
-
-## CI and workflow
-
-- GitHub Actions must validate pull requests and deploy only from `main`.
-- On `pull_request`, checkout `${{ github.event.pull_request.head.sha }}` explicitly; do not checkout the synthetic merge ref (the current CI failure was caused by GitHub's unavailable PR merge SHA).
-- Do not use npm cache unless a lockfile is committed.
-- Run `npm run check` and `npm run build`; never claim they pass without actual successful output.
-- Keep deployment base path set to `/Memory-N0tes` for GitHub Pages.
+- Validate every pull request with \`npm run check\` and \`npm run build\`.
+- Deploy only from pushes to \`main\`.
+- The repository uses Git SHA-256 object format. Initialise Actions Git with \`git config --global init.defaultObjectFormat sha256\` before checkout.
+- On pull requests, checkout the PR head branch from \`github.event.pull_request.head.repo.full_name\` and \`github.event.pull_request.head.ref\`; do not depend on the synthetic merge ref.
+- Do not enable npm cache without a committed lockfile.
+- Never claim a check passes until its actual Actions result is successful.
+- Do not merge PRs unless the user explicitly asks.
