@@ -1,84 +1,154 @@
 ---
 title: "Solutions — NEET"
-description: "Solutions NEET scored question bank with original exam-style practice and solved explanations"
+description: "NEET Chemistry PYQs and original probable practice in native quizzes"
 sidebar:
   label: "NEET"
   order: 7
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Solutions — NEET
 
-These are original NEET-style Chemistry questions, not PYQs. They follow the currently published NEET UG 2026 Chemistry syllabus; check the next official syllabus before treating this as a 2027 scope list.
+A mix of paper-backed NEET questions and original probable practice. Each worked explanation is hidden until that question is submitted. Marking: **+4 correct · −1 incorrect · 0 unanswered**.
 
-<ExamBank
-  title="Solutions — NEET · Scored practice"
-  schemeLabel="NEET-style single-correct practice marking: +4 correct · −1 incorrect · 0 unanswered. Content mapped to the currently published NEET UG 2026 syllabus; revise when the 2027 syllabus is issued."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "For a dilute solution containing a non-volatile solute and an ideal volatile solvent, the relative lowering of vapour pressure is equal to which quantity?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Mole fraction of the solvent"
-      },
-      {
-        "value": "B",
-        "label": "Mole fraction of the solute"
-      },
-      {
-        "value": "C",
-        "label": "Molality of the solution"
-      },
-      {
-        "value": "D",
-        "label": "Molarity of the solvent"
-      }
-    ],
-    "answer": "B",
-    "explanation": "For a dilute solution, (p° − p)/p° = xsolute. The relative lowering of vapour pressure is a colligative property.",
-    "id": "chem-solutions-neet-01",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "A solution contains 0.10 mol of solute and 0.90 mol of solvent. What is the mole fraction of the solute?",
-    "options": [
-      {
-        "value": "A",
-        "label": "0.01"
-      },
-      {
-        "value": "B",
-        "label": "0.10"
-      },
-      {
-        "value": "C",
-        "label": "0.90"
-      },
-      {
-        "value": "D",
-        "label": "1.00"
-      }
-    ],
-    "answer": "B",
-    "explanation": "Total amount = 0.10 + 0.90 = 1.00 mol. Therefore xsolute = 0.10/1.00 = 0.10.",
-    "id": "chem-solutions-neet-02",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/)
+<Quiz id="chem-solutions-neet-pyq-2026-06-21-q69" title="Verified PYQ · NEET Re-NEET 2026 · Q69">
+**Verified PYQ · NEET Re-NEET 2026 · Question 69**
+
+Consider the statements about solutions formed by mixing two liquids:
+
+A. An ideal solution obeys Raoult's law throughout the composition range.
+
+B. A mixture of chloroform and acetone shows negative deviation from Raoult's law.
+
+C. A mixture of aniline and phenol shows positive deviation from Raoult's law.
+
+Which set is correct?
+
+- [ ] A and C only
+- [x] A and B only
+- [ ] B and C only
+- [ ] A only
+
+---
+
+A is true by the definition of an ideal solution. Chloroform and acetone form stronger intermolecular attractions (including hydrogen bonding) than in the pure liquids, so B is true and the vapour pressure is lower than ideal. Aniline and phenol form strong hydrogen-bonding interactions, causing negative, not positive, deviation; C is false.
+</Quiz>
+
+<Quiz id="chem-solutions-neet-pyq-2025-q52" title="Verified PYQ · NEET 2025 · Q52">
+**Verified PYQ · NEET 2025 · Question 52**
+
+Which aqueous solution exhibits the highest boiling point?
+
+- [x] 0.01 M Na₂SO₄
+- [ ] 0.015 M C₆H₁₂O₆
+- [ ] 0.01 M urea
+- [ ] 0.01 M KNO₃
+
+---
+
+Boiling-point elevation is proportional to the total concentration of dissolved particles. Na₂SO₄ ideally produces three ions per formula unit, so its effective particle concentration is approximately 0.03 mol L⁻¹, greater than the glucose, urea and KNO₃ options. It gives the highest boiling point.
+</Quiz>
+
+<Quiz id="chem-solutions-neet-pyq-2025-q63" title="Verified PYQ · NEET 2025 · Q63">
+**Verified PYQ · NEET 2025 · Question 63**
+
+Match each example to the type of solution:
+
+i. Humidity
+
+ii. Alloys
+
+iii. Amalgams
+
+iv. Smoke
+
+a. Solid in solid
+
+b. Liquid in gas
+
+c. Solid in gas
+
+d. Liquid in solid
+
+- [ ] i–c, ii–a, iii–d, iv–b
+- [ ] i–c, ii–b, iii–a, iv–d
+- [ ] i–b, ii–d, iii–a, iv–c
+- [x] i–b, ii–a, iii–d, iv–c
+
+---
+
+Humidity is liquid water dispersed in gas; alloys are solid in solid; an amalgam is liquid mercury in a solid metal; smoke is solid particles dispersed in gas. Therefore i–b, ii–a, iii–d, iv–c.
+</Quiz>
+
+<Quiz id="chem-solutions-neet-pyq-2024-q83" title="Verified PYQ · NEET 2024 · Q83">
+**Verified PYQ · NEET 2024 · Question 83**
+
+The Henry's law constants of gases A, B and C in water are 145, 2 × 10⁻⁵ and 35 kbar, respectively. Which order gives their solubility in water from highest to lowest?
+
+- [ ] A > C > B
+- [ ] A > B > C
+- [x] B > C > A
+- [ ] B > A > C
+
+---
+
+In the form \(p=K_Hx\), a smaller Henry's law constant corresponds to greater solubility at the same partial pressure. Hence B (smallest \(K_H\)) is most soluble, followed by C, then A.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-solutions-neet-probable-01" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+A non-electrolyte solution has molality 1.00 mol kg⁻¹ in water. Take \(K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}\). Find the depression in freezing point.
+
+- [ ] 0.93 K
+- [x] 1.86 K
+- [ ] 2.79 K
+- [ ] 3.72 K
+
+---
+
+For a non-electrolyte, \(\Delta T_f=K_fm=1.86\times1.00=1.86\) K.
+</Quiz>
+
+<Quiz id="chem-solutions-neet-probable-02" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+A solution contains 0.20 mol of a non-volatile solute and 0.80 mol of solvent. What is the relative lowering of vapour pressure for an ideal dilute solution?
+
+- [ ] 0.20
+- [x] 0.20
+- [ ] 0.40
+- [ ] 0.80
+
+---
+
+For a non-volatile solute, \((p^\circ-p)/p^\circ=x_{solute}=0.20/(0.20+0.80)=0.20\).
+</Quiz>
+
+<Quiz id="chem-solutions-neet-probable-03" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+A 0.10 mol L⁻¹ non-electrolyte solution is at 300 K. Using \(R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}\), calculate its osmotic pressure.
+
+[[2.463]]
+
+---
+
+\(\pi=CRT=0.10\times0.0821\times300=2.463\) atm.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="NEET UG 2026 raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The score is calculated from native quiz results. It is a raw practice score, not a percentile or rank prediction.
+
+**Paper sources:** [NEET 2026 Re-Examination (21 June) · NTA final answer key](https://www.turron.in/neet/pyq/2026-re-exam) · [NEET 2025 · NTA final answer key](https://www.turron.in/neet/pyq/2025) · [NEET 2023 · NTA final answer key](https://www.turron.in/neet/pyq/2023) · [Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/).
+
