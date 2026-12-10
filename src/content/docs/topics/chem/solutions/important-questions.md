@@ -12,13 +12,13 @@ sidebar:
 
 ### Derivations
 
-1. [Derive the total vapour pressure of a binary solution.](./derivations/#derive-the-total-vapour-pressure-of-a-binary-solution-of-two-volatile-liquids)
-2. [Derive relative lowering of vapour pressure.](./derivations/#derive-the-relative-lowering-of-vapour-pressure-for-a-non-volatile-solute)
-3. [Obtain molar mass from relative lowering of vapour pressure.](./derivations/#derive-the-molar-mass-of-a-solute-from-relative-lowering-of-vapour-pressure)
-4. [Obtain molar mass from boiling-point elevation.](./derivations/#derive-the-molar-mass-of-a-solute-from-elevation-of-boiling-point)
-5. [Obtain molar mass from freezing-point depression.](./derivations/#derive-the-molar-mass-of-a-solute-from-depression-of-freezing-point)
-6. [Obtain molar mass from osmotic pressure.](./derivations/#obtain-the-molar-mass-of-a-solute-from-osmotic-pressure)
-7. [Derive the van't Hoff factor for association and dissociation.](./derivations/#derive-the-vant-hoff-factor-for-association-into-a-dimer)
+1. [Derive the total vapour pressure of a binary solution.](../derivations/#derive-the-total-vapour-pressure-of-a-binary-solution-of-two-volatile-liquids)
+2. [Derive relative lowering of vapour pressure.](../derivations/#derive-the-relative-lowering-of-vapour-pressure-for-a-non-volatile-solute)
+3. [Obtain molar mass from relative lowering of vapour pressure.](../derivations/#derive-the-molar-mass-of-a-solute-from-relative-lowering-of-vapour-pressure)
+4. [Obtain molar mass from boiling-point elevation.](../derivations/#derive-the-molar-mass-of-a-solute-from-elevation-of-boiling-point)
+5. [Obtain molar mass from freezing-point depression.](../derivations/#derive-the-molar-mass-of-a-solute-from-depression-of-freezing-point)
+6. [Obtain molar mass from osmotic pressure.](../derivations/#obtain-the-molar-mass-of-a-solute-from-osmotic-pressure)
+7. [Derive the van't Hoff factor for association and dissociation.](../derivations/#derive-the-vant-hoff-factor-for-association-into-a-dimer)
 
 ### Written answers
 
