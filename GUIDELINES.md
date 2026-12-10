@@ -246,7 +246,8 @@ This page has two mandatory parts.
 - Use clear page titles and sidebar labels.
 - Update the relevant subject index and \`n0ct.config.mjs\` whenever a chapter is added, renamed or removed.
 - Links in chapter maps and quick indexes must resolve to real headings/pages.
-- Prefer relative links between pages in the same chapter and stable heading anchors.
+- Use root-relative internal links such as `/topics/chem/solutions/derivations/#heading-id` for cross-page navigation. The N0ct base-path integration adds the GitHub Pages base automatically.
+- Avoid relative cross-page links: the configured Starlight links validator rejects them.
 
 ## 12. Starlight-N0ct v1.2.x implementation contract
 
