@@ -1,19 +1,48 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Main"
-description: "JEE Main questions for Electrostatic Potential and Capacitance"
+description: "JEE Main PYQ and capacitor numerical practice"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Electrostatic Potential and Capacitance — JEE Main
 
-Single-correct MCQs and numerical-value questions. Record the year and session/shift for each verified PYQ.
+The first problem is adapted from the NTA **B.Tech 2 April 2026, Shift 1** paper, Physics Q32. Its diagram shows a dielectric slab of $K=5$ filling half the separation of an initially air-filled parallel-plate capacitor. The practice options are reformatted.
 
-**JEE Main 2027 raw marking:** +4 correct, −1 incorrect, 0 unanswered for MCQs and numerical-value questions. Numerical entry follows the bulletin's integer-entry instruction.
+<ExamBank
+  title="JEE Main · 2026 Shift 1"
+  schemeLabel="Paper 1 raw scheme: +4 correct · −1 incorrect · 0 unanswered"
+  questions={[
+    {
+      id: "epc-main-2026-q32",
+      source: "JEE Main · 2 April 2026 · Shift 1 · Physics Q32",
+      type: "single",
+      prompt: "An air-filled parallel-plate capacitor has capacitance C. A dielectric slab of relative permittivity K = 5 fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?",
+      options: [
+        { value: "A", label: "33.34%" },
+        { value: "B", label: "66.67%" },
+        { value: "C", label: "200%" },
+        { value: "D", label: "400%" }
+      ],
+      answer: "B",
+      marks: { correct: 4, incorrect: -1, unanswered: 0 },
+      explanation: "The air and dielectric layers are in series along the field. C′/C = 2K/(K+1) = 10/6 = 5/3, so the increase is 66.67%."
+    },
+    {
+      id: "epc-main-original-02",
+      source: "Original JEE Main-style numerical practice",
+      type: "numeric",
+      prompt: "A 4 μF capacitor is charged to 100 V and disconnected from the battery. A dielectric of relative permittivity 2 completely fills the gap. What is the new stored energy in mJ?",
+      answer: 10,
+      tolerance: 0.05,
+      answerLabel: "10 mJ",
+      marks: { correct: 4, incorrect: -1, unanswered: 0 },
+      explanation: "Q remains fixed. Initial energy is 1/2 C V² = 20 mJ; after C doubles, U = Q²/(2C) halves to 10 mJ."
+    }
+  ]}
+/>
 
-:::note[Question bank pending]
-No item is labelled a JEE Main PYQ until the paper, session/shift and official final key have been checked. Unverified content is original exam-style practice.
-:::
-
-[Official NTA JEE Main portal](https://jeemain.nta.nic.in/)
+[Official NTA JEE Main question-paper archive](https://jeemain.nta.nic.in/sitemap/)

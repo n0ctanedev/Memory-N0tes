@@ -1,19 +1,43 @@
 ---
 title: "Electric Charges and Fields — NEET"
-description: "NEET questions for Electric Charges and Fields"
+description: "NEET PYQ practice on spherical-shell potential"
 sidebar:
   label: "NEET"
   order: 7
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Electric Charges and Fields — NEET
 
-Four-option, single-correct questions. Record year and paper code/set for every verified PYQ.
+The question below is adapted from **NEET (UG) 2024, booklet T3, Physics Q33**. It is paraphrased for practice; its answer is checked against the worked solution accompanying the paper.
 
-**NEET 2026 raw marking:** +4 correct, −1 incorrect, 0 unanswered for single-correct questions. Check the current bulletin before changing the scheme.
+<ExamBank
+  title="NEET Physics · verified-year question"
+  schemeLabel="NEET single-correct raw scheme: +4 correct · −1 incorrect · 0 unanswered"
+  questions={[
+    {
+      id: "ecf-neet-2024-t3-q33",
+      source: "NEET UG 2024 · 5 May 2024 · Booklet T3 · Physics Q33",
+      type: "single",
+      prompt: "A thin uniformly charged spherical shell has radius 3 cm and charge 1 μC. Find the potential difference between its centre C and a point P on its surface.",
+      options: [
+        { value: "A", label: "3.0 × 10⁵ V" },
+        { value: "B", label: "0 V" },
+        { value: "C", label: "−3.0 × 10⁵ V" },
+        { value: "D", label: "6.0 × 10⁵ V" }
+      ],
+      answer: "B",
+      marks: { correct: 4, incorrect: -1, unanswered: 0 },
+      explanation: "The potential is constant throughout the interior of a thin spherical shell and equals the surface potential. Therefore V_C − V_P = 0."
+    }
+  ]}
+/>
 
-:::note[Question bank pending]
-No item is labelled a NEET PYQ until its year, paper/set and official final key have been checked.
-:::
+## Core NEET traps
 
-[Official NTA NEET portal](https://neet.nta.nic.in/)
+- Field inside a uniformly charged thin spherical shell is zero; potential inside is constant, not zero.
+- Potential contributions add algebraically; field contributions add vectorially.
+- A zero net field does not imply zero potential.
+
+[NEET (UG) official portal](https://neet.nta.nic.in/)

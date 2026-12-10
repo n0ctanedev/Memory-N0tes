@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">Electric field lines for positive charge, negative charge and dipole</title>
+<desc id="desc">Three panels show field lines radiating from a positive charge, pointing inward to a negative charge, and curving from positive to negative charge in a dipole.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26bde8"/></marker><style>.f{fill:none;stroke:#26bde8;stroke-width:2.5;marker-end:url(#a)}.p{stroke:#101827;stroke-width:2}.t{font:600 18px system-ui,sans-serif;fill:#dbeafe}</style></defs>
+<rect width="900" height="330" rx="18" fill="#0b1020"/>
+<g transform="translate(150 155)"><circle r="24" fill="#fa637b" class="p"/><text text-anchor="middle" y="9" font-size="30" fill="#fff">+</text><g class="f"><path d="M0 -36V-119M0 36V119M36 0H119M-36 0H-119M25 -25L90 -90M-25 -25L-90 -90M25 25L90 90M-25 25L-90 90"/></g></g>
+<g transform="translate(450 155)"><circle r="24" fill="#4c9cff" class="p"/><text text-anchor="middle" y="9" font-size="30" fill="#fff">−</text><g class="f"><path d="M0 -119V-36M0 119V36M119 0H36M-119 0H-36M90 -90L25 -25M-90 -90L-25 -25M90 90L25 25M-90 90L-25 25"/></g></g>
+<g transform="translate(750 155)"><g class="f"><path d="M-17 -8C-6 -98 85 -116 120 -42M-17 8C-6 98 85 116 120 42M-17 -16C45 -70 80 -68 120 -18M-17 16C45 70 80 68 120 18M-17 0H120"/></g><circle cx="-35" r="21" fill="#fa637b" class="p"/><text x="-35" y="8" text-anchor="middle" font-size="27" fill="#fff">+</text><circle cx="140" r="21" fill="#4c9cff" class="p"/><text x="140" y="8" text-anchor="middle" font-size="27" fill="#fff">−</text></g>
+<g class="t" text-anchor="middle"><text x="150" y="292">Positive charge</text><text x="450" y="292">Negative charge</text><text x="750" y="292">Electric dipole</text></g>
+</svg>
