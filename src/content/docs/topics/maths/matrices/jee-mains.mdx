@@ -1,19 +1,99 @@
 ---
 title: "Matrices — JEE Main"
-description: "JEE Main questions for Matrices"
+description: "Matrices — JEE Main scored question bank with solved explanations"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Matrices — JEE Main
 
-Single-correct MCQs and numerical-value questions. Record the year and session/shift for each verified PYQ.
+Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
 
-**JEE Main 2027 raw marking:** +4 correct, −1 incorrect, 0 unanswered for MCQs and numerical-value questions. Numerical entry follows the bulletin's integer-entry instruction.
+<ExamBank
+  title="Matrices — JEE Main · Scored practice"
+  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
+  questions={[
+  {
+    "type": "single",
+    "prompt": "If A = [[1, 2], [3, 4]], what is det(A)?",
+    "options": [
+      {
+        "value": "A",
+        "label": "−2"
+      },
+      {
+        "value": "B",
+        "label": "−1"
+      },
+      {
+        "value": "C",
+        "label": "2"
+      },
+      {
+        "value": "D",
+        "label": "10"
+      }
+    ],
+    "answer": "A",
+    "explanation": "For a 2 × 2 matrix, det(A) = ad − bc = (1)(4) − (2)(3) = −2.",
+    "id": "maths-matrices-main-1",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "type": "single",
+    "prompt": "If A is a 2 × 2 matrix with det(A) = 5, what is det(3A)?",
+    "options": [
+      {
+        "value": "A",
+        "label": "15"
+      },
+      {
+        "value": "B",
+        "label": "30"
+      },
+      {
+        "value": "C",
+        "label": "45"
+      },
+      {
+        "value": "D",
+        "label": "135"
+      }
+    ],
+    "answer": "C",
+    "explanation": "For an n × n matrix, det(kA) = kⁿ det(A). Here n = 2, so det(3A) = 3² × 5 = 45.",
+    "id": "maths-matrices-main-2",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "id": "maths-matrices-main-03",
+    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
+    "type": "numeric",
+    "prompt": "For A = [[2, 1], [3, 4]], calculate det(A).",
+    "answer": 5,
+    "answerLabel": "5",
+    "tolerance": 0,
+    "explanation": "For a 2 × 2 matrix, det(A) = ad − bc = (2)(4) − (1)(3) = 8 − 3 = 5.",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  }
+]}
+/>
 
-:::note[Question bank pending]
-No item is labelled a JEE Main PYQ until the paper, session/shift and official final key have been checked. Unverified content is original exam-style practice.
-:::
-
-[Official NTA JEE Main portal](https://jeemain.nta.nic.in/)
+[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)

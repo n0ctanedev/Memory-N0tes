@@ -1,19 +1,99 @@
 ---
 title: "Differential Equations — JEE Main"
-description: "JEE Main questions for Differential Equations"
+description: "Differential Equations — JEE Main scored question bank with solved explanations"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Differential Equations — JEE Main
 
-Single-correct MCQs and numerical-value questions. Record the year and session/shift for each verified PYQ.
+Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
 
-**JEE Main 2027 raw marking:** +4 correct, −1 incorrect, 0 unanswered for MCQs and numerical-value questions. Numerical entry follows the bulletin's integer-entry instruction.
+<ExamBank
+  title="Differential Equations — JEE Main · Scored practice"
+  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
+  questions={[
+  {
+    "type": "single",
+    "prompt": "Solve dy/dx = 3x² with y(0) = 2. What is y(2)?",
+    "options": [
+      {
+        "value": "A",
+        "label": "6"
+      },
+      {
+        "value": "B",
+        "label": "8"
+      },
+      {
+        "value": "C",
+        "label": "10"
+      },
+      {
+        "value": "D",
+        "label": "12"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Integrating gives y = x³ + C. The initial condition y(0) = 2 gives C = 2, so y(2) = 8 + 2 = 10.",
+    "id": "maths-differential-equations-main-1",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "type": "single",
+    "prompt": "What are the order and degree of d²y/dx² + (dy/dx)³ = 0?",
+    "options": [
+      {
+        "value": "A",
+        "label": "Order 1, degree 3"
+      },
+      {
+        "value": "B",
+        "label": "Order 2, degree 1"
+      },
+      {
+        "value": "C",
+        "label": "Order 2, degree 3"
+      },
+      {
+        "value": "D",
+        "label": "Order 3, degree 2"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The highest derivative is d²y/dx², so the order is 2. The equation is polynomial in derivatives and the highest-order derivative has power 1, so degree is 1.",
+    "id": "maths-differential-equations-main-2",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "id": "maths-differential-equations-main-03",
+    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
+    "type": "numeric",
+    "prompt": "Solve dy/dx = 3x² with y(0) = 2. Calculate y(1).",
+    "answer": 3,
+    "answerLabel": "3",
+    "tolerance": 0,
+    "explanation": "Integrating gives y = x³ + C. Since y(0) = 2, C = 2. Thus y(1) = 1 + 2 = 3.",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  }
+]}
+/>
 
-:::note[Question bank pending]
-No item is labelled a JEE Main PYQ until the paper, session/shift and official final key have been checked. Unverified content is original exam-style practice.
-:::
-
-[Official NTA JEE Main portal](https://jeemain.nta.nic.in/)
+[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)

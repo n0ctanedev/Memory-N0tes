@@ -1,19 +1,99 @@
 ---
 title: "Integrals — JEE Main"
-description: "JEE Main questions for Integrals"
+description: "Integrals — JEE Main scored question bank with solved explanations"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Integrals — JEE Main
 
-Single-correct MCQs and numerical-value questions. Record the year and session/shift for each verified PYQ.
+Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
 
-**JEE Main 2027 raw marking:** +4 correct, −1 incorrect, 0 unanswered for MCQs and numerical-value questions. Numerical entry follows the bulletin's integer-entry instruction.
+<ExamBank
+  title="Integrals — JEE Main · Scored practice"
+  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
+  questions={[
+  {
+    "type": "single",
+    "prompt": "Evaluate ∫(3x² + 2x) dx.",
+    "options": [
+      {
+        "value": "A",
+        "label": "x³ + x² + C"
+      },
+      {
+        "value": "B",
+        "label": "3x³ + 2x² + C"
+      },
+      {
+        "value": "C",
+        "label": "x³ + 2x + C"
+      },
+      {
+        "value": "D",
+        "label": "6x + 2 + C"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Integrate termwise: ∫3x² dx = x³ and ∫2x dx = x². Add the constant of integration C.",
+    "id": "maths-integrals-main-1",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "type": "single",
+    "prompt": "Evaluate ∫₀² 3x² dx.",
+    "options": [
+      {
+        "value": "A",
+        "label": "4"
+      },
+      {
+        "value": "B",
+        "label": "6"
+      },
+      {
+        "value": "C",
+        "label": "8"
+      },
+      {
+        "value": "D",
+        "label": "12"
+      }
+    ],
+    "answer": "C",
+    "explanation": "An antiderivative is x³. Therefore the definite integral is [x³]₀² = 8 − 0 = 8.",
+    "id": "maths-integrals-main-2",
+    "source": "Original JEE Main-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  {
+    "id": "maths-integrals-main-03",
+    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
+    "type": "numeric",
+    "prompt": "Evaluate the definite integral ∫₀² 3x² dx.",
+    "answer": 8,
+    "answerLabel": "8",
+    "tolerance": 0,
+    "explanation": "An antiderivative is x³. Evaluating at the limits gives 2³ − 0³ = 8.",
+    "marks": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  }
+]}
+/>
 
-:::note[Question bank pending]
-No item is labelled a JEE Main PYQ until the paper, session/shift and official final key have been checked. Unverified content is original exam-style practice.
-:::
-
-[Official NTA JEE Main portal](https://jeemain.nta.nic.in/)
+[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)

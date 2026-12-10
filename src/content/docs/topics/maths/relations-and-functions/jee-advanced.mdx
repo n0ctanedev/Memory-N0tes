@@ -1,19 +1,131 @@
 ---
 title: "Relations and Functions — JEE Advanced"
-description: "JEE Advanced questions for Relations and Functions"
+description: "Relations and Functions — JEE Advanced scored question bank with solved explanations"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Relations and Functions — JEE Advanced
 
-Use the cited paper's formats: single-correct, multiple-correct, numerical and other year-specific types. Record year, paper and question number.
+Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
 
-**JEE Advanced marking:** not universal. Configure positive, negative and partial marks for each item from the cited paper's instructions.
+For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
 
-:::note[Question bank pending]
-JEE Advanced marking is question-specific. Do not label an item as PYQ or choose its marks until the exact paper and answer key are verified.
-:::
+<ExamBank
+  title="Relations and Functions — JEE Advanced · Scored practice"
+  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
+  questions={[
+  {
+    "type": "multi",
+    "prompt": "Let A be a non-empty set. Select every statement that is always true.",
+    "options": [
+      {
+        "value": "A",
+        "label": "Every equivalence relation is reflexive, symmetric and transitive."
+      },
+      {
+        "value": "B",
+        "label": "Every symmetric relation is transitive."
+      },
+      {
+        "value": "C",
+        "label": "The identity relation on A is an equivalence relation."
+      },
+      {
+        "value": "D",
+        "label": "The inverse of a bijective function is also a bijective function."
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "These are the defining properties of equivalence relations, the identity relation satisfies all three, and a bijection has a well-defined bijective inverse. Symmetry alone does not imply transitivity.",
+    "id": "maths-relations-and-functions-adv-1",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -2,
+      "unanswered": 0
+    },
+    "partialRules": [
+      {
+        "selected": [
+          "A"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "C"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "D"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "A",
+          "C"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "C",
+          "D"
+        ],
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "prompt": "How many binary operations can be defined on a set with exactly two elements?",
+    "options": [
+      {
+        "value": "A",
+        "label": "4"
+      },
+      {
+        "value": "B",
+        "label": "8"
+      },
+      {
+        "value": "C",
+        "label": "16"
+      },
+      {
+        "value": "D",
+        "label": "64"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A binary operation is a function from A × A (four ordered input pairs) to A (two possible outputs). The number of functions is 2⁴ = 16.",
+    "marks": {
+      "correct": 3,
+      "incorrect": -1,
+      "unanswered": 0
+    },
+    "id": "maths-relations-and-functions-adv-2",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ"
+  }
+]}
+/>
 
-[Official JEE Advanced portal](https://jeeadv.ac.in/)
+[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)

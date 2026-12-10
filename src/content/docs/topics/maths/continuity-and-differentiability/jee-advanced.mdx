@@ -1,19 +1,131 @@
 ---
 title: "Continuity and Differentiability — JEE Advanced"
-description: "JEE Advanced questions for Continuity and Differentiability"
+description: "Continuity and Differentiability — JEE Advanced scored question bank with solved explanations"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
+import ExamBank from "../../../../../components/ExamBank.astro";
+
 # Continuity and Differentiability — JEE Advanced
 
-Use the cited paper's formats: single-correct, multiple-correct, numerical and other year-specific types. Record year, paper and question number.
+Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
 
-**JEE Advanced marking:** not universal. Configure positive, negative and partial marks for each item from the cited paper's instructions.
+For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
 
-:::note[Question bank pending]
-JEE Advanced marking is question-specific. Do not label an item as PYQ or choose its marks until the exact paper and answer key are verified.
-:::
+<ExamBank
+  title="Continuity and Differentiability — JEE Advanced · Scored practice"
+  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
+  questions={[
+  {
+    "type": "multi",
+    "prompt": "Select every statement that is true for real-valued functions on an interval.",
+    "options": [
+      {
+        "value": "A",
+        "label": "Differentiability at a point implies continuity at that point."
+      },
+      {
+        "value": "B",
+        "label": "Continuity at a point always implies differentiability there."
+      },
+      {
+        "value": "C",
+        "label": "The function f(x) = |x| is continuous but not differentiable at x = 0."
+      },
+      {
+        "value": "D",
+        "label": "Every polynomial is continuous and differentiable for all real x."
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Differentiability implies continuity. The converse fails at corners such as |x| at zero. Polynomials are continuous and differentiable on ℝ.",
+    "id": "maths-continuity-and-differentiability-adv-1",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -2,
+      "unanswered": 0
+    },
+    "partialRules": [
+      {
+        "selected": [
+          "A"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "C"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "D"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "A",
+          "C"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "C",
+          "D"
+        ],
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "prompt": "For 0 < x < π, what is the derivative of ln(sin x)?",
+    "options": [
+      {
+        "value": "A",
+        "label": "tan x"
+      },
+      {
+        "value": "B",
+        "label": "−cot x"
+      },
+      {
+        "value": "C",
+        "label": "cot x"
+      },
+      {
+        "value": "D",
+        "label": "cosec x"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Using the chain rule, d[ln(sin x)]/dx = (1/sin x)cos x = cot x.",
+    "marks": {
+      "correct": 3,
+      "incorrect": -1,
+      "unanswered": 0
+    },
+    "id": "maths-continuity-and-differentiability-adv-2",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ"
+  }
+]}
+/>
 
-[Official JEE Advanced portal](https://jeeadv.ac.in/)
+[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
