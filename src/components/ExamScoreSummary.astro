@@ -1,0 +1,166 @@
+---
+interface Props {
+  correctMarks?: number;
+  incorrectMarks?: number;
+  schemeLabel?: string;
+}
+
+const {
+  correctMarks = 4,
+  incorrectMarks = -1,
+  schemeLabel = "JEE Main / NEET raw marking",
+} = Astro.props;
+---
+
+<exam-score-summary
+  class="exam-score-summary"
+  data-correct-marks={String(correctMarks)}
+  data-incorrect-marks={String(incorrectMarks)}
+  data-scheme-label={schemeLabel}
+  hidden
+  aria-live="polite"
+>
+  <p class="exam-score-summary__label">{schemeLabel}</p>
+  <p class="exam-score-summary__score">
+    <span data-score-label>Raw score</span>:
+    <strong data-score>0</strong>
+    <span data-maximum></span>
+  </p>
+  <p class="exam-score-summary__counts" data-counts></p>
+</exam-score-summary>
+
+<script>
+  interface QuizProgress {
+    total: number;
+    answered: number;
+    correct: number;
+  }
+
+  class ExamScoreSummary extends HTMLElement {
+    #observer: MutationObserver | null = null;
+
+    #onProgress = (event: Event): void => {
+      const progress = (event as CustomEvent<QuizProgress>).detail;
+      if (progress) this.#render(progress);
+    };
+
+    #onReset = (): void => {
+      this.hidden = true;
+    };
+
+    connectedCallback(): void {
+      window.addEventListener("starlight-quiz:progress", this.#onProgress);
+      window.addEventListener("starlight-quiz:reset-all", this.#onReset);
+
+      // QuizResults is the native source of truth. Reading it also hydrates
+      // this summary when saved quiz attempts were restored before this
+      // component connected and their progress events had already fired.
+      const results = document.querySelector("sl-quiz-results");
+      if (results) {
+        this.#observer = new MutationObserver(() => this.#syncFromResults(results));
+        this.#observer.observe(results, {
+          subtree: true,
+          childList: true,
+          characterData: true,
+          attributes: true,
+          attributeFilter: ["hidden"],
+        });
+        this.#syncFromResults(results);
+      }
+    }
+
+    disconnectedCallback(): void {
+      window.removeEventListener("starlight-quiz:progress", this.#onProgress);
+      window.removeEventListener("starlight-quiz:reset-all", this.#onReset);
+      this.#observer?.disconnect();
+      this.#observer = null;
+    }
+
+    #syncFromResults(results: Element): void {
+      const read = (selector: string): number => {
+        const raw = results.querySelector(selector)?.textContent?.trim() ?? "";
+        const value = Number(raw);
+        return Number.isFinite(value) ? value : 0;
+      };
+
+      this.#render({
+        total: read(".sl-quiz-results-progress .sl-quiz-results-total"),
+        answered: read(".sl-quiz-results-progress .sl-quiz-results-answered"),
+        correct: read(".sl-quiz-results-progress .sl-quiz-results-correct"),
+      });
+    }
+
+    #render(progress: QuizProgress): void {
+      const total = Math.max(0, Math.trunc(progress.total));
+      const answered = Math.max(0, Math.min(total, Math.trunc(progress.answered)));
+      const correct = Math.max(0, Math.min(answered, Math.trunc(progress.correct)));
+      if (total === 0 || answered === 0) {
+        this.hidden = true;
+        return;
+      }
+
+      const incorrect = answered - correct;
+      const unanswered = total - answered;
+      const correctMarks = Number(this.dataset.correctMarks ?? 4);
+      const incorrectMarks = Number(this.dataset.incorrectMarks ?? -1);
+      const score = correct * correctMarks + incorrect * incorrectMarks;
+      const maximum = total * correctMarks;
+      const complete = answered === total;
+
+      const scoreNode = this.querySelector<HTMLElement>("[data-score]");
+      const maximumNode = this.querySelector<HTMLElement>("[data-maximum]");
+      const labelNode = this.querySelector<HTMLElement>("[data-score-label]");
+      const countsNode = this.querySelector<HTMLElement>("[data-counts]");
+
+      if (scoreNode) scoreNode.textContent = String(score);
+      if (maximumNode) maximumNode.textContent = "/ " + maximum;
+      if (labelNode) labelNode.textContent = complete ? "Final raw score" : "Current raw score";
+      if (countsNode) {
+        countsNode.textContent =
+          "Correct: " + correct +
+          " · Incorrect: " + incorrect +
+          " · Unanswered: " + unanswered;
+      }
+      this.dataset.complete = String(complete);
+      this.hidden = false;
+    }
+  }
+
+  if (!customElements.get("exam-score-summary")) {
+    customElements.define("exam-score-summary", ExamScoreSummary);
+  }
+</script>
+
+<style>
+  .exam-score-summary {
+    display: block;
+    margin-block: 1.25rem 2rem;
+    padding-block: 1rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    color: var(--sl-color-text);
+  }
+  .exam-score-summary__label {
+    margin: 0 0 .35rem;
+    color: var(--sl-color-gray);
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+  .exam-score-summary__score {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .exam-score-summary__score strong {
+    color: var(--sl-color-accent);
+    font-size: 1.35rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .exam-score-summary__counts {
+    margin: .35rem 0 0;
+    color: var(--sl-color-gray);
+    font-size: .9rem;
+    font-variant-numeric: tabular-nums;
+  }
+</style>
