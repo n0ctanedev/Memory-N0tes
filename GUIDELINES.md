@@ -317,21 +317,31 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 - [ ] Content validation, Astro checks and production build all pass.
 
 
-## 14. Exam question styles, PYQ verification and scoring
+## 14. JEE / NEET question banks, PYQs and scoring
 
-- General MCQ: normal CHSE board level; use Starlight Quiz. Label Original practice or Verified CHSE PYQ with its year and paper source.
-- Boards Questions: CHSE Odisha 2-mark, 3-mark, long-answer and derivation questions. Actual PYQs must cite the exam year and identifiable paper; otherwise label Original board-style practice.
-- JEE Main: single-correct MCQ and numerical-value questions; record year and session/shift. The 2027 raw scheme is +4 correct, −1 incorrect and 0 unanswered for both types.
-- JEE Advanced: reproduce source-paper formats, including multi-select and numerical input. Marking is question-specific; copy positive, negative and partial-credit rules from that paper.
-- NEET: four-option single-correct questions; record year and paper code/set. The 2026 raw scheme is +4/−1/0.
-- Never invent PYQ years, shifts, papers, questions or answer keys. Unverified questions are Original exam-style practice.
-- Scored pages use ExamBank.astro and ExamQuestion.astro. Results show raw marks and correct/partial/incorrect/unanswered counts. Use per-selection score maps for Advanced partial-credit rules; never claim rank prediction or normalisation.
-- Every exam-applicable chapter must contain a substantive scored bank, not a "question bank pending" placeholder. Aim for at least two self-contained questions per bank page; each question needs a checked answer, worked explanation, source label and explicit marks.
-- Use the current official syllabus for exam scope. Maths has JEE Main and JEE Advanced banks only; do not create NEET Mathematics pages. Chemistry has JEE Main, JEE Advanced and NEET banks. Do not create a bank for a topic excluded from the published exam syllabus; state the scope reason clearly.
-- JEE Main 2027 practice uses +4/−1/0 for single-correct questions and numerical-value questions. NEET practice must identify the latest available syllabus year; do not label it as 2027 while the official 2027 syllabus is unpublished.
-- JEE Advanced marking is question- and paper-specific. If an original practice rubric is used, label it clearly as an illustrative practice scheme and do not present it as the official scheme.
-- Explanations and correct answers must remain hidden in the rendered UI until the learner submits/evaluates the quiz. After submission, show an Explanation review tab with a two-column table headed **Question** and **Explanation**; include the correct answer and a reproducible solution there. Do not reveal answer text beside an unanswered question.
-- Keep original exam-style practice distinct from verified PYQs. A PYQ label requires a verified year, paper/session/shift, question identity and official final key.
+Use the native **Starlight Quiz** integration for every JEE Main, JEE Advanced and NEET question. Do not create a parallel exam-question UI or custom answer controls.
+
+- Import `Quiz` and `QuizResults` from `starlight-quiz/components`. Each question must be its own `<Quiz>` block with a stable unique ID. Put its worked explanation after the answer list, separated by `---`; the plugin reveals it only after that question is submitted.
+- Use the native task-list answer format: `[x]` marks each correct choice and `[ ]` marks each incorrect choice. Use multiple checked answers only when the actual question is multi-select.
+- Numerical-entry questions use the native fill-in-the-blank syntax `[[answer]]`; put the complete numerical question before it and the worked solution after the separator. JEE Main 2027 Section B answers are entered as the nearest integer.
+- Every page has exactly one `<QuizResults />) after the complete set of `<Quiz>` blocks. The native results panel is the main quiz result UI; do not replace it with a custom quiz, result tabs, tables or per-question scoring controls.
+- The site-wide Starlight Quiz defaults enable `autoNumber` and `shuffle`. Do not hard-code a different answer order or rely on answer letters/positions in explanations.
+- JEE Main and NEET UG use the native quiz outcomes to calculate a separate, compact raw-mark summary immediately below `<QuizResults />): +4 correct, −1 incorrect, 0 unanswered. The summary must derive `total`, `answered` and `correct` from the Starlight Quiz progress event/result state, not from a second question model or duplicated answer key.
+- JEE Advanced marking varies by paper, section and question. Keep the native correctness results; do not invent an official raw score or claim that an all-or-nothing plugin result captures partial-credit rules. A question-specific practice rubric may be described in its explanation, but do not generate a misleading paper total.
+- NEET has Physics, Chemistry and Biology, not Mathematics. Do not create NEET Maths pages or banks.
+- Use the latest published official syllabus for the exam and identify its year on every bank page. Never present an unpublished syllabus year as current. JEE Main numerical-entry rules and rounding must follow the current NTA information bulletin.
+
+### PYQs and high-probability practice
+
+Every applicable JEE Main, JEE Advanced and NEET bank must contain a meaningful mixture of **verified Previous Year Questions (PYQs)** and **original high-probability exam-style practice**. Do not ship an all-original bank and call it a PYQ bank; do not satisfy coverage with one or two PYQs followed by filler.
+
+- Target at least **three distinct verified PYQs and three distinct original probable questions per chapter/exam page** where that chapter is in the published syllabus and the available papers support that coverage. Add more when the chapter has a substantial PYQ history. If a chapter has fewer than three eligible questions in the relevant papers, state the limit and link the exact paper archive rather than inventing one.
+- A verified PYQ must identify its exam, year, session/shift or paper, question number where available, and the official final answer-key source. For NEET, include the year and paper code/booklet code. Use the actual question's tested concept and conditions; a faithful, clearly labelled adaptation is acceptable, but do not claim a paraphrased variant is a verbatim transcription.
+- Put a visible source label in the question stem, e.g. **Verified PYQ · JEE Main 2026 · 08 April, Shift 2 · Q…** and link the source label to the paper/question archive. Link the official final key separately when it is available.
+- Original predictions and coaching-style practice must be labelled **Original probable practice — not a PYQ**. Base them on repeated syllabus concepts and observed paper patterns, not on unsourced claims that a question will appear.
+- Never invent a year, session, shift, paper code, question number, exact wording, answer key or source URL. If the original paper or final key cannot be independently verified, classify the item as original exam-style practice instead of a PYQ.
+- Recheck every PYQ's answer and explanation against the official final key and primary textbook. If a third-party archive is used to locate a paper, cite/link it as an archive only; do not imply it is the official key.
+- Preserve source coverage notes and exam-eligibility notices. Linear Programming remains without a scored JEE Main bank when excluded by the published syllabus; a scope notice is better than fabricated questions.
 
 ## 15. Formula sheets and source hierarchy
 
