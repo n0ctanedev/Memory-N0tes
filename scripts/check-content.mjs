@@ -168,17 +168,17 @@ for (const item of calculusCoverage) {
   }
 
   const quizPage = contents["general-mcq.mdx"] ?? "";
-  const quizzes = [...quizPage.matchAll(/<Quiz\\b([^>]*)>([\\s\\S]*?)<\\/Quiz>/g)];
+  const quizzes = [...quizPage.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   if (quizzes.length !== item.quizzes) {
     errors.push(label + "/general-mcq.mdx: expected " + item.quizzes + " native Quiz blocks, found " + quizzes.length);
   }
-  if ([...quizPage.matchAll(/<QuizResults\\b/g)].length !== 1 ||
+  if ([...quizPage.matchAll(/<QuizResults\b/g)].length !== 1 ||
       quizPage.indexOf("<QuizResults") < quizPage.lastIndexOf("</Quiz>")) {
     errors.push(label + "/general-mcq.mdx: expected one QuizResults after the full question set");
   }
 
   const boardPage = contents["boards-questions.md"] ?? "";
-  const questionNumbers = [...boardPage.matchAll(/^### Q(\\d+)\\./gm)].map(match => Number(match[1]));
+  const questionNumbers = [...boardPage.matchAll(/^### Q(\d+)\./gm)].map(match => Number(match[1]));
   const expectedNumbers = Array.from({ length: item.questions }, (_, index) => index + 1);
   if (questionNumbers.length !== item.questions ||
       questionNumbers.some((number, index) => number !== expectedNumbers[index])) {
