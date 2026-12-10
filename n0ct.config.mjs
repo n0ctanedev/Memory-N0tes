@@ -4,6 +4,7 @@
  * Sidebar topics are NCERT subjects. Each subject displays its own chapter folders.
  * @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig}
  */
+/** @param {string} subject @param {string} slug @param {string} title */
 const chapter = (subject, slug, title) => ({
   label: title,
   collapsed: true,
@@ -14,6 +15,7 @@ const chapter = (subject, slug, title) => ({
   ],
 });
 
+/** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters */
 const subjectTopic = (label, id, icon, slug, chapters) => ({
   label,
   id,
@@ -25,9 +27,13 @@ const subjectTopic = (label, id, icon, slug, chapters) => ({
   ],
 });
 
+/** @type {Array<[string, string]>} */
 const maths = [["relations-and-functions","Relations and Functions"],["inverse-trigonometric-functions","Inverse Trigonometric Functions"],["matrices","Matrices"],["determinants","Determinants"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of Integrals"],["differential-equations","Differential Equations"],["vector-algebra","Vector Algebra"],["three-dimensional-geometry","Three Dimensional Geometry"],["linear-programming","Linear Programming"],["probability","Probability"]];
+/** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["current-electricity","Current Electricity"],["moving-charges-and-magnetism","Moving Charges and Magnetism"],["magnetism-and-matter","Magnetism and Matter"],["electromagnetic-induction","Electromagnetic Induction"],["alternating-current","Alternating Current"],["electromagnetic-waves","Electromagnetic Waves"],["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],["wave-optics","Wave Optics"],["dual-nature-of-radiation-and-matter","Dual Nature of Radiation and Matter"],["atoms","Atoms"],["nuclei","Nuclei"],["semiconductor-electronics","Semiconductor Electronics: Materials, Devices and Simple Circuits"]];
+/** @type {Array<[string, string]>} */
 const chemistry = [["solutions","Solutions"],["electrochemistry","Electrochemistry"],["chemical-kinetics","Chemical Kinetics"],["d-and-f-block-elements","The d- and f-Block Elements"],["coordination-compounds","Coordination Compounds"],["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"],["amines","Amines"],["biomolecules","Biomolecules"]];
+/** @type {Array<[string, string]>} */
 const biology = [];
 
 const config = {
