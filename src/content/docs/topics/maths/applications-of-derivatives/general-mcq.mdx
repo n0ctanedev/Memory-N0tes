@@ -1,18 +1,332 @@
 ---
 title: "Applications of Derivatives — General MCQ"
-description: "General MCQ questions for Applications of Derivatives"
+description: "Twenty progressive Class XII Mathematics MCQs covering CHSE core and Elements extensions."
 sidebar:
   label: "General MCQ"
   order: 2
 ---
 
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
 # Applications of Derivatives — General MCQ
 
-Board-level objective questions: definitions, properties, textbook facts, conditions and short applications.
+20 original questions, ordered from core recall to multi-step application. Questions labelled **Elements extension** practise material beyond the current CHSE core list.
 
+## A · Motion and rates
 
-:::note[Question bank pending]
-Questions are pending source-checked authoring. Do not call an item a PYQ unless an identifiable CHSE paper and year are available.
-:::
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q01" autoNumber={true} autoSubmit={true}>
+      If $s(t)$ denotes displacement, which expression gives acceleration?
 
-[CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/)
+      - [ ] $\dfrac{ds}{dt}$
+      - [x] $\dfrac{d^2s}{dt^2}$
+      - [ ] $\dfrac{dt}{ds}$
+      - [ ] $\left(\dfrac{ds}{dt}\right)^2$
+
+      Velocity is $ds/dt$; acceleration is its derivative with respect to time.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q02" autoNumber={true} autoSubmit={true}>
+      A particle has displacement $s=t^3-3t^2+2t$. Its velocity at $t=2$ is:
+
+      - [ ] $-2$
+      - [x] $2$
+      - [ ] $4$
+      - [ ] $6$
+
+      $v=ds/dt=3t^2-6t+2$; hence $v(2)=12-12+2=2$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q03" autoNumber={true} autoSubmit={true}>
+      For the displacement in Q2, the acceleration at $t=2$ is:
+
+      - [ ] $0$
+      - [x] $6$
+      - [ ] $12$
+      - [ ] $18$
+
+      $a=d^2s/dt^2=6t-6$; at $t=2$, $a=6$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q04" autoNumber={true} autoSubmit={true}>
+      The radius of a circle increases at $3$ cm s$^{-1}$. When $r=2$ cm, $dA/dt$ equals:
+
+      - [ ] $3\pi$
+      - [ ] $6\pi$
+      - [x] $12\pi$
+      - [ ] $18\pi$
+
+      $A=\pi r^2$, so $dA/dt=2\pi r(dr/dt)=2\pi(2)(3)=12\pi$ cm$^2$s$^{-1}$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q05" autoNumber={true} autoSubmit={true}>
+      The volume of a sphere is $V=\frac43\pi r^3$. Which is $dV/dt$?
+
+      - [ ] $4\pi r\,dr/dt$
+      - [x] $4\pi r^2\,dr/dt$
+      - [ ] $3\pi r^2\,dr/dt$
+      - [ ] $\frac43\pi r^2\,dr/dt$
+
+      Differentiate with respect to time using the chain rule: $dV/dt=4\pi r^2(dr/dt)$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## B · Tangents, normals and monotonicity
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q06" autoNumber={true} autoSubmit={true}>
+      The slope of the tangent to $y=x^2+3x$ at $x=1$ is:
+
+      - [ ] $2$
+      - [ ] $3$
+      - [x] $5$
+      - [ ] $6$
+
+      $dy/dx=2x+3$; at $x=1$, the slope is $5$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q07" autoNumber={true} autoSubmit={true}>
+      A tangent has slope $-2$. The slope of its normal is:
+
+      - [ ] $2$
+      - [ ] $-2$
+      - [x] $\frac12$
+      - [ ] $-\frac12$
+
+      The normal is perpendicular to the tangent, so $m_nm_t=-1$ and $m_n=1/2$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q08" autoNumber={true} autoSubmit={true}>
+      For the curve $x^2+y^2=25$, the derivative $dy/dx$ is:
+
+      - [ ] $x/y$
+      - [x] $-x/y$
+      - [ ] $-y/x$
+      - [ ] $y/x$
+
+      Implicit differentiation gives $2x+2y(dy/dx)=0$, hence $dy/dx=-x/y$.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    This is an Elements extension pattern. Differentiate both sides with respect to the independent variable; $y$ is a function of $x$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q09" autoNumber={true} autoSubmit={true}>
+      If $f'(x)>0$ throughout an interval, then $f$ is:
+
+      - [ ] Decreasing
+      - [ ] Constant
+      - [x] Increasing
+      - [ ] Necessarily discontinuous
+
+      A positive derivative throughout an interval implies the function is strictly increasing there.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q10" autoNumber={true} autoSubmit={true}>
+      The function $f(x)=x^3-3x$ is decreasing on:
+
+      - [ ] $(-\infty,-1)$
+      - [x] $(-1,1)$
+      - [ ] $(1,\infty)$
+      - [ ] All real numbers
+
+      $f'(x)=3(x-1)(x+1)$ is negative only between $-1$ and $1$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## C · Critical points and extrema
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q11" autoNumber={true} autoSubmit={true}>
+      Which point is a stationary point of $f(x)=x^2-4x+7$?
+
+      - [ ] $x=1$
+      - [x] $x=2$
+      - [ ] $x=3$
+      - [ ] $x=4$
+
+      $f'(x)=2x-4=0$ gives $x=2$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q12" autoNumber={true} autoSubmit={true}>
+      The function $f(x)=x^2-6x+11$ has which minimum value?
+
+      - [ ] $1$
+      - [x] $2$
+      - [ ] $3$
+      - [ ] $5$
+
+      $f(x)=(x-3)^2+2$, whose least value is $2$ at $x=3$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q13" autoNumber={true} autoSubmit={true}>
+      If $f'(c)=0$ and $f''(c)<0$, then $f$ has a local:
+
+      - [x] Maximum
+      - [ ] Minimum
+      - [ ] Point of inflection necessarily
+      - [ ] Discontinuity
+
+      A negative second derivative means the graph is locally concave down at the stationary point.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q14" autoNumber={true} autoSubmit={true}>
+      A rectangle has perimeter $24$ cm. Its maximum possible area is:
+
+      - [ ] $24$ cm$^2$
+      - [ ] $30$ cm$^2$
+      - [x] $36$ cm$^2$
+      - [ ] $48$ cm$^2$
+
+      If sides are $x$ and $12-x$, then $A=12x-x^2$; its maximum occurs at $x=6$, so $A=36$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q15" autoNumber={true} autoSubmit={true}>
+      For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, the allowable range of $a$ is:
+
+      - [ ] $a>3$
+      - [ ] $a<-3$
+      - [x] $-3\le a\le3$
+      - [ ] Every real $a$
+
+      $f'(x)=3x^2+2ax+3$ must be non-negative for all $x$, so its discriminant $4a^2-36$ must be non-positive.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    This parameter question checks a global condition on a quadratic derivative, rather than a single stationary point.
+  </TabItem>
+</Tabs>
+
+## D · Differentials and limits — Elements extension
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q16" autoNumber={true} autoSubmit={true}>
+      If $y=x^3$, then the differential $dy$ is:
+
+      - [ ] $x^2\,dx$
+      - [ ] $2x\,dx$
+      - [x] $3x^2\,dx$
+      - [ ] $3x\,dx$
+
+      $dy=(dy/dx)dx=3x^2dx$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q17" autoNumber={true} autoSubmit={true}>
+      If $y=x^4$, the approximate relative error satisfies:
+
+      - [ ] $dy/y=dx/x$
+      - [ ] $dy/y=2dx/x$
+      - [ ] $dy/y=3dx/x$
+      - [x] $dy/y=4dx/x$
+
+      Since $dy=4x^3dx$ and $y=x^4$, division gives $dy/y=4dx/x$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q18" autoNumber={true} autoSubmit={true}>
+      Evaluate $\lim_{x\to0}\dfrac{\sin 5x}{x}$.
+
+      - [ ] $1/5$
+      - [ ] $1$
+      - [x] $5$
+      - [ ] $0$
+
+      Using $\lim_{u\to0}\sin u/u=1$, the limit is $5$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q19" autoNumber={true} autoSubmit={true}>
+      Evaluate $\lim_{x\to0}\dfrac{e^{3x}-1}{2x}$.
+
+      - [ ] $1/2$
+      - [ ] $1$
+      - [x] $3/2$
+      - [ ] $3$
+
+      This is $0/0$. Differentiating numerator and denominator gives $3e^{3x}/2$, whose limit is $3/2$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-aod-gen-q20" autoNumber={true} autoSubmit={true}>
+      Evaluate $\lim_{x\to\infty}(1+\frac{1}{x})^x$.
+
+      - [ ] $1$
+      - [x] $e$
+      - [ ] $e^2$
+      - [ ] $\infty$
+
+      Taking logarithms gives $\ln L=\lim x\ln(1+1/x)=1$, so $L=e$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Results
+
+<QuizResults />
