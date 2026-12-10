@@ -2,7 +2,7 @@ name: Deploy Memory N0tes
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, feature/question-structure-formula-sheets]
   push:
     branches: [main]
   workflow_dispatch:
