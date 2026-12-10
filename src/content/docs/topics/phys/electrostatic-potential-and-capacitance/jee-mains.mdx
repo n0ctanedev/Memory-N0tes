@@ -6,43 +6,41 @@ sidebar:
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrostatic Potential and Capacitance — JEE Main
 
-The first problem is adapted from the NTA **B.Tech 2 April 2026, Shift 1** paper, Physics Q32. Its diagram shows a dielectric slab of $K=5$ filling half the separation of an initially air-filled parallel-plate capacitor. The practice options are reformatted.
+The first problem is adapted from the NTA **B.Tech 2 April 2026, Shift 1** paper, Physics Q32. Its diagram shows a dielectric slab of \(K=5\) filling half the separation of an initially air-filled parallel-plate capacitor. The practice options are reformatted.
 
-<ExamBank
-  title="JEE Main · 2026 Shift 1"
-  schemeLabel="Paper 1 raw scheme: +4 correct · −1 incorrect · 0 unanswered"
-  questions={[
-    {
-      id: "epc-main-2026-q32",
-      source: "JEE Main · 2 April 2026 · Shift 1 · Physics Q32",
-      type: "single",
-      prompt: "An air-filled parallel-plate capacitor has capacitance C. A dielectric slab of relative permittivity K = 5 fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?",
-      options: [
-        { value: "A", label: "33.34%" },
-        { value: "B", label: "66.67%" },
-        { value: "C", label: "200%" },
-        { value: "D", label: "400%" }
-      ],
-      answer: "B",
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "The air and dielectric layers are in series along the field. C′/C = 2K/(K+1) = 10/6 = 5/3, so the increase is 66.67%."
-    },
-    {
-      id: "epc-main-original-02",
-      source: "Original JEE Main-style numerical practice",
-      type: "numeric",
-      prompt: "A 4 μF capacitor is charged to 100 V and disconnected from the battery. A dielectric of relative permittivity 2 completely fills the gap. What is the new stored energy in mJ?",
-      answer: 10,
-      tolerance: 0.05,
-      answerLabel: "10 mJ",
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "Q remains fixed. Initial energy is 1/2 C V² = 20 mJ; after C doubles, U = Q²/(2C) halves to 10 mJ."
-    }
-  ]}
-/>
+<Quiz id="epc-main-2026-q32" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q32">
+An air-filled parallel-plate capacitor has capacitance C. A dielectric slab of relative permittivity \(K=5\) fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?
+
+- [ ] 33.34%
+- [x] 66.67%
+- [ ] 200%
+- [ ] 400%
+
+---
+
+The air and dielectric layers are in series along the field. \(C'/C=2K/(K+1)=10/6=5/3\), so the increase is \(66.67\%\).
+</Quiz>
+
+<Quiz id="epc-main-original-02" title="Dielectric inserted into an isolated capacitor">
+A \(4\,\mu\mathrm F\) capacitor is charged to 100 V and disconnected from the battery. A dielectric of relative permittivity 2 completely fills the gap. What is the new stored energy in mJ? Enter the value as an integer.
+
+[[10]]
+
+---
+
+The charge remains fixed. Initial energy is \(\frac12 CV^2=20\ \mathrm{mJ}\). After C doubles, \(U=Q^2/(2C)\) halves to \(10\ \mathrm{mJ}\).
+</Quiz>
+
+## Results
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The raw score is derived from native quiz results. It is not a percentile or rank estimate.
 
 [Official NTA JEE Main question-paper archive](https://jeemain.nta.nic.in/sitemap/)
