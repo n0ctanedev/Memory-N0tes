@@ -1,76 +1,47 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Advanced"
-description: "Advanced potential and capacitor multi-select practice with question-specific scoring"
+description: "Advanced potential and capacitor multi-select practice"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — JEE Advanced
 
-The first problem is adapted from **JEE (Advanced) 2026, Paper 2, Q7**. It is paraphrased; the correct option set (A, B, C) follows the official final solution. The second item is original capacitor reasoning practice.
+The first problem is adapted from **JEE (Advanced) 2026, Paper 2, Q7**. It is paraphrased; the correct option set (A, B, C) follows the official final solution. The second item is original capacitor reasoning practice. JEE Advanced marking changes by paper and section, so native results report full-set correctness only, not a generic partial-credit score.
 
-<ExamBank
-  title="JEE Advanced · question-specific evaluation"
-  schemeLabel="Q7 uses 2026 Paper 2 Section 2 scoring: +4 exact set · +2 for exactly two correct options · +1 for exactly one correct option · −1 other attempted sets · 0 unanswered. The 4-correct practice item also awards +3 for any three correct choices."
-  questions={[
-    {
-      id: "epc-adv-2026-p2-q7",
-      source: "JEE (Advanced) 2026 · Paper 2 · Q7 · multiple-select",
-      type: "multi",
-      prompt: "Charges q and mq are at P₁(a,b) and P₂(ma,mb), respectively, with a,b ≠ 0 and m ≠ 0,1. Let V₁ and V₂ be their individual potentials at a point (x,y). Select the statements that correctly describe the locus |V₁| = |V₂| for the stated m values.",
-      options: [
-        { value: "A", label: "For m = −1, the locus is ax + by = 0." },
-        { value: "B", label: "For m = 2, the locus is a circle centred at (2a/3, 2b/3) with radius (2/3)√(a²+b²)." },
-        { value: "C", label: "For m = −2, the locus is a circle centred at (2a, 2b) with radius 2√(a²+b²)." },
-        { value: "D", label: "For m = −3, the locus is 3bx + 3ay = 0." }
-      ],
-      answer: ["A", "B", "C"],
-      partialRules: [
-        { selected: ["A", "B"], marks: 2 },
-        { selected: ["A", "C"], marks: 2 },
-        { selected: ["B", "C"], marks: 2 },
-        { selected: ["A"], marks: 1 },
-        { selected: ["B"], marks: 1 },
-        { selected: ["C"], marks: 1 }
-      ],
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "The equipotential-magnitude condition reduces to a distance-ratio locus. Check each m by squaring the distance equation and completing the square."
-    },
-    {
-      id: "epc-adv-original-multi-02",
-      source: "Original multi-select · scored with a JEE Advanced 2026 Paper 2 Section 2-style rubric",
-      type: "multi",
-      prompt: "A capacitor is initially charged. Select all correct statements for ideal capacitors.",
-      options: [
-        { value: "A", label: "For an isolated capacitor, inserting a dielectric increases C and decreases stored energy." },
-        { value: "B", label: "With the battery connected, inserting a dielectric increases C and increases stored energy." },
-        { value: "C", label: "For an isolated capacitor, charge magnitude remains constant when plate separation changes." },
-        { value: "D", label: "With the battery connected, potential difference remains constant when plate separation changes." }
-      ],
-      answer: ["A", "B", "C", "D"],
-      partialRules: [
-        { selected: ["A", "B", "C"], marks: 3 },
-        { selected: ["A", "B", "D"], marks: 3 },
-        { selected: ["A", "C", "D"], marks: 3 },
-        { selected: ["B", "C", "D"], marks: 3 },
-        { selected: ["A", "B"], marks: 2 },
-        { selected: ["A", "C"], marks: 2 },
-        { selected: ["A", "D"], marks: 2 },
-        { selected: ["B", "C"], marks: 2 },
-        { selected: ["B", "D"], marks: 2 },
-        { selected: ["C", "D"], marks: 2 },
-        { selected: ["A"], marks: 1 },
-        { selected: ["B"], marks: 1 },
-        { selected: ["C"], marks: 1 },
-        { selected: ["D"], marks: 1 }
-      ],
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "Inserting a dielectric raises C. With fixed Q, U = Q²/(2C) falls; with fixed V, U = 1/2 CV² rises. Battery-connected capacitors keep V fixed; isolated capacitors keep Q fixed."
-    }
-  ]}
-/>
+<Quiz id="epc-adv-2026-p2-q7" title="JEE Advanced 2026 · Paper 2 · Q7 · multi-select">
+Charges q and mq are at \(P_1(a,b)\) and \(P_2(ma,mb)\), respectively, with \(a,b\ne0\) and \(m\ne0,1\). Let \(V_1\) and \(V_2\) be their individual potentials at a point \((x,y)\). Select the statements that correctly describe the locus \(|V_1|=|V_2|\) for the stated m values.
+
+- [x] For \(m=-1\), the locus is \(ax+by=0\).
+- [x] For \(m=2\), the locus is a circle centred at \((2a/3,2b/3)\) with radius \((2/3)\sqrt{a^2+b^2}\).
+- [x] For \(m=-2\), the locus is a circle centred at \((2a,2b)\) with radius \(2\sqrt{a^2+b^2}\).
+- [ ] For \(m=-3\), the locus is \(3bx+3ay=0\).
+
+---
+
+The equipotential-magnitude condition reduces to a distance-ratio locus. Check each m by squaring the distance equation and completing the square.
+</Quiz>
+
+<Quiz id="epc-adv-original-multi-02" title="Ideal capacitor behaviour · multi-select">
+A capacitor is initially charged. Select all correct statements for ideal capacitors.
+
+- [x] For an isolated capacitor, inserting a dielectric increases C and decreases stored energy.
+- [x] With the battery connected, inserting a dielectric increases C and increases stored energy.
+- [x] For an isolated capacitor, charge magnitude remains constant when plate separation changes.
+- [x] With the battery connected, potential difference remains constant when plate separation changes.
+
+---
+
+Inserting a dielectric raises C. With fixed Q, \(U=Q^2/(2C)\) falls; with fixed V, \(U=\frac12 CV^2\) rises. Battery-connected capacitors keep V fixed; isolated capacitors keep Q fixed.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+Native results count a multi-select question as correct only when the complete correct set is selected. They do not reproduce JEE Advanced partial-credit rules.
 
 [Official JEE Advanced 2026 archive](https://jeeadv.ac.in/archive.html) · [Official 2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
