@@ -88,7 +88,7 @@ Every chapter `index.md` must begin with a **Chapter map** containing active lin
 - Make the map manually and deliberately. Every item must link to a heading on that page.
 - Use stable, descriptive heading text and avoid renaming linked headings without updating the map.
 - The map is navigation, not a decorative summary table. It must let the reader jump directly to every major concept group.
-- Group closely related sections when useful, but do not hide a major NCERT section.
+- Group closely related sections when useful, but do not hide a major section from the chapter's primary textbook.
 - Use Markdown heading anchors and standard links; do not use non-functional placeholder links.
 - End the page with a condensed final revision table/list containing the chapter's highest-value results.
 
@@ -107,7 +107,7 @@ Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 - Keep units outside or inside math consistently; include dimensions where needed.
 - Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
 - Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
-- Use consistent NCERT symbols and conventions throughout all four pages.
+- Use each subject's primary textbook notation consistently throughout all four pages: Elements for Maths and NCERT for Physics, Chemistry and Biology.
 
 ### KaTeX correctness checklist
 
