@@ -1,24 +1,52 @@
 // @ts-check
+
 /**
- * Subjects are the sidebar topics. Selecting one changes the sidebar to its chapter list.
+ * Sidebar topics are NCERT subjects. Each subject displays its own chapter folders.
  * @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig}
  */
+const chapter = (subject, slug, title) => ({
+  label: title,
+  collapsed: true,
+  items: [
+    { slug: `topics/${subject}/${slug}/index`, label: 'Overview' },
+    { slug: `topics/${subject}/${slug}/derivations`, label: 'Derivations' },
+    { slug: `topics/${subject}/${slug}/questions`, label: 'Questions' },
+  ],
+});
+
+const subjectTopic = (label, id, icon, slug, chapters) => ({
+  label,
+  id,
+  icon,
+  link: `/topics/${slug}/`,
+  items: [
+    { slug: `topics/${slug}/index`, label: 'Overview' },
+    ...chapters.map(([chapterSlug, title]) => chapter(slug, chapterSlug, title)),
+  ],
+});
+
+const maths = [["relations-and-functions","Relations and Functions"],["inverse-trigonometric-functions","Inverse Trigonometric Functions"],["matrices","Matrices"],["determinants","Determinants"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of Integrals"],["differential-equations","Differential Equations"],["vector-algebra","Vector Algebra"],["three-dimensional-geometry","Three Dimensional Geometry"],["linear-programming","Linear Programming"],["probability","Probability"]];
+const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["current-electricity","Current Electricity"],["moving-charges-and-magnetism","Moving Charges and Magnetism"],["magnetism-and-matter","Magnetism and Matter"],["electromagnetic-induction","Electromagnetic Induction"],["alternating-current","Alternating Current"],["electromagnetic-waves","Electromagnetic Waves"],["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],["wave-optics","Wave Optics"],["dual-nature-of-radiation-and-matter","Dual Nature of Radiation and Matter"],["atoms","Atoms"],["nuclei","Nuclei"],["semiconductor-electronics","Semiconductor Electronics: Materials, Devices and Simple Circuits"]];
+const chemistry = [["solutions","Solutions"],["electrochemistry","Electrochemistry"],["chemical-kinetics","Chemical Kinetics"],["d-and-f-block-elements","The d- and f-Block Elements"],["coordination-compounds","Coordination Compounds"],["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"],["amines","Amines"],["biomolecules","Biomolecules"]];
+const biology = [];
+
 const config = {
   title: 'Memory N0tes',
-  description: 'Compact, NCERT-based Class XII revision notes for Physics, Chemistry and Mathematics.',
+  description: 'Compact, NCERT-based Class XII revision notes for Maths, Physics, Chemistry and Biology.',
   favicon: '/favicon.svg',
 
   sidebar: {
     topicDisplay: 'dropdown',
     topics: [
-      { label: 'Physics', id: 'physics', icon: 'lucide:atom', link: '/physics/', directory: 'physics' },
-      { label: 'Chemistry', id: 'chemistry', icon: 'lucide:flask-conical', link: '/chemistry/', directory: 'chemistry' },
-      { label: 'Mathematics', id: 'mathematics', icon: 'lucide:sigma', link: '/mathematics/', directory: 'mathematics' },
+      subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
+      subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
+      subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
+      subjectTopic('Biology', 'biology', 'lucide:leaf', 'biology', biology),
     ],
   },
 
-  // Class XII is the only populated class. Never add a fake archive just to show a selector.
-  // Enable Starlight Versions once another distinct class archive is available.
+  // Class XII is the only populated class. Do not create a fake archived class.
+  // Enable native versioning when another distinct class archive exists.
   versioning: false,
 
   integrations: {
@@ -37,7 +65,7 @@ const config = {
   icons: { iconDir: './src/icons', include: { lucide: ['*'] } },
 
   footer: {
-    text: 'NCERT Class XII • Physics · Chemistry · Mathematics',
+    text: 'NCERT Class XII • Maths · Physics · Chemistry · Biology',
     links: [
       { label: 'NCERT Textbooks', link: 'https://ncert.nic.in/textbook.php', newTab: true },
       { label: 'GitHub', link: 'https://github.com/n0ctanedev/Memory-N0tes', newTab: true },
@@ -95,4 +123,5 @@ const config = {
     customCss: ['./src/styles/custom.css'],
   },
 };
+
 export default config;

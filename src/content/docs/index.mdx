@@ -1,37 +1,40 @@
 ---
-title: Class 12 Memory Notes
+title: Class 12
 description: Compact NCERT-based revision notes for Class XII.
 template: splash
 hero:
   title: Class 12
-  tagline: NCERT-based compact revision • Physics · Chemistry · Mathematics
+  tagline: NCERT · Maths · Physics · Chemistry · Biology
   actions:
-    - text: Physics
-      link: /physics/
-      icon: open-book
+    - text: Maths
+      link: /topics/maths/
+      icon: sigma
       variant: primary
-    - text: Chemistry
-      link: /chemistry/
-      icon: puzzle
+    - text: Physics
+      link: /topics/phys/
+      icon: atom
       variant: secondary
-    - text: Mathematics
-      link: /mathematics/
-      icon: right-arrow
+    - text: Chemistry
+      link: /topics/chem/
+      icon: flask-conical
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 <CardGrid>
-  <Card title="Physics" icon="rocket" href="/physics/">
-    Formulae, laws, graphs, derivations, units and conditions — organised chapter-wise.
+  <Card title="Maths" icon="document" href="/topics/maths/">
+    Formulae, identities, theorems, cases, domains, ranges and graphs.
   </Card>
-  <Card title="Chemistry" icon="puzzle" href="/chemistry/">
-    Equations, reactions, conditions, properties, exceptions, structures and trends.
+  <Card title="Physics" icon="rocket" href="/topics/phys/">
+    Formulae, laws, units, derivations, graphs and diagrams.
   </Card>
-  <Card title="Mathematics" icon="open-book" href="/mathematics/">
-    Results, identities, formulae, domains, ranges, graphs and key cases.
+  <Card title="Chemistry" icon="puzzle" href="/topics/chem/">
+    Equations, reactions, conditions, properties, exceptions and trends.
+  </Card>
+  <Card title="Biology" icon="leaf" href="/topics/biology/">
+    NCERT-based definitions, processes, diagrams and classifications.
   </Card>
 </CardGrid>
 
-Choose a subject from the **sidebar topic dropdown** to open that subject's chapter list. Each chapter is maintained as one complete Markdown note.
+Select a **subject** from the sidebar dropdown. Its chapter folders are collapsed by default; expand a chapter to open its overview, derivations or questions.

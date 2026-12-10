@@ -1,50 +1,107 @@
-# Memory N0tes — Note Authoring Guideline
+# Memory N0tes — Content & Notes Guideline
 
-This is the source of truth for every chapter note in this repository.
+Authoritative specification for all Class XII notes in this repository.
 
-## Scope and source
+## 1. Subject and class structure
 
-- Current collection: **Class XII — Physics, Chemistry and Mathematics**.
-- Primary and exclusive content source: the relevant official **NCERT Class XII textbook**.
-- Do not import coaching-module content, web facts, unsupported shortcuts or unverified examples.
-- Keep NCERT terminology, meanings, symbols, equations, conditions and scope accurate.
-- If a point cannot be verified in the NCERT source, flag it; do not guess.
-- JEE relevance may be marked only for NCERT-supported material.
+- Current class: **Class XII**.
+- Sidebar dropdown topics are **subjects**, not chapters: Maths, Physics, Chemistry, Biology.
+- Selecting a subject switches the sidebar to that subject's chapter groups.
+- Content root: `src/content/docs/topics/`.
+- Subject directory slugs: `maths`, `phys`, `chem`, `biology`.
+- Every subject has an `index.md` overview at its root.
 
-## One chapter = one Markdown file
+## 2. Chapter folder structure
 
-- Each complete chapter lives in exactly one `.md` file under its subject directory.
-- Never split a chapter into multiple pages or a separate summary file.
-- Keep the complete chapter notes and its fully condensed summary in the same file.
-- Subject index pages are navigation pages, not chapter notes.
+Every chapter is a collapsible folder in its subject sidebar.
 
-## Content style
+```text
+topics/
+├── maths/
+│   ├── index.md
+│   └── <chapter>/
+│       ├── index.md       # complete compact chapter notes + final summary
+│       ├── derivations.md # important derivations
+│       └── questions.md   # MCQs + written questions
+├── phys/
+│   ├── index.md
+│   └── <chapter>/
+│       ├── index.md
+│       ├── derivations.md
+│       └── questions.md
+├── chem/
+│   ├── index.md
+│   └── <chapter>/
+│       ├── index.md
+│       ├── derivations.md
+│       └── questions.md
+└── biology/
+    ├── index.md
+    └── <chapter>/...
+```
 
-Prioritise formulas/equations, laws/rules, properties, standard results, conditions, assumptions, sign conventions, units, graphs, diagrams, exceptions, special cases and NCERT facts.
+- `index.md` inside a chapter folder is the **Overview** and contains the complete compact chapter notes.
+- `derivations.md` contains only important derivations.
+- `questions.md` contains the chapter question bank.
+- Do not split the overview notes into multiple files.
+- The final ultra-condensed chapter summary belongs at the very end of the chapter's `index.md`.
+- Add or remove chapter folders and update the matching subject index plus `n0ct.config.mjs` sidebar entries.
 
-**No textbook paragraphs.** Use short clauses, symbols, equations, arrows, compact tables and labelled diagrams. Definitions only when necessary, written as clauses rather than explanatory prose. No introductions, storytelling, generic advice, repeated explanations or long worked solutions. Every line must carry revision value.
+## 3. Sidebar behaviour
 
-## Compression
+- Use Starlight-N0ct's native subject dropdown: one topic per subject.
+- Each chapter is a native Starlight sidebar group with `collapsed: true`.
+- Child links are ordered: Overview → Derivations → Questions.
+- All chapter groups must be collapsed on the initial page load.
+- Do not make individual chapter pages top-level dropdown topics.
+- Preserve the subject overview link at the top of each subject sidebar.
 
-- Aim for the **fewest readable pages possible** in PDF/export form.
-- No fixed page limit. Dense chapters (especially organic chemistry) may need more pages.
-- Use multi-column tables, concise headings, compact diagrams and notation.
-- Avoid blank areas, oversized headings, decorative spacing and filler.
-- Never shrink text to illegibility or omit examinable content to force a lower page count.
-- Target glanceable revision: formulas, rules, conditions and graphs should be findable immediately.
+## 4. Source of truth
 
-## Formula code tabs
+- **Only official NCERT Class XII textbooks** for the relevant subject are authoritative.
+- No coaching modules, websites, unsupported shortcuts, or external facts.
+- Preserve NCERT definitions, terminology, equations, notation, assumptions, conditions, examples and scope.
+- Do not infer missing textbook content. Flag uncertain or absent points instead.
+- JEE relevance tags may only mark NCERT-supported content; they do not permit additions beyond NCERT.
 
-Use Starlight-N0ct's Expressive Code tabs for useful variants of the same formula: equivalent forms, SI/CGS units, sign conventions, assumptions or special cases.
+## 5. Note style — compressed, not explanatory
+
+Prioritise: formulae, equations, laws, rules, properties, standard results, conditions, assumptions, sign conventions, units, constants, exceptions, special cases, graphs, labelled diagrams and NCERT examples/facts.
+
+- No textbook paragraphs.
+- Definitions only when necessary; write as short clauses, not full explanatory paragraphs.
+- Use compact symbols, equations, arrows, fragments, tables and labelled diagrams.
+- No chapter introductions, storytelling, motivational text, generic advice, repeated explanations or long worked examples.
+- Every line must provide revision value.
+- Compress aggressively while preserving every examinable NCERT point and readability.
+- Use the fewest pages possible; no fixed page count. Dense organic chapters may need more pages.
+- Fill available page area with relevant information. Never add filler or shrink text to illegibility.
+
+## 6. Overview page requirements
+
+The chapter `index.md` must contain:
+- compact concept/definition clauses;
+- all core formulas/equations and standard results;
+- variables, units and validity conditions;
+- laws, rules, properties, trends and exceptions;
+- important graphs, diagrams and their interpretations;
+- essential NCERT facts/examples;
+- a fully condensed summary at the very end.
+
+Do not duplicate the derivation collection or question bank in the overview.
+
+## 7. Formula code tabs
+
+Use Starlight-N0ct's Expressive Code tabs for useful variants of the **same formula**: equivalent forms, units, sign conventions, assumptions, conditions or special cases.
 
 ````md
-:::code-tabs{sync="unique-formula-id"}
+:::code-tabs{sync="chem-sol-molarity"}
 
 ```latex label="Molarity"
 M = \frac{n}{V}
 ```
 
-```text label="In terms of mass"
+```latex label="Mass form"
 M = \frac{w}{M_m V}
 ```
 
@@ -55,56 +112,81 @@ mol L^{-1}
 :::
 ````
 
-- Use a unique `sync` key and concise tab labels.
+Rules:
+- Each tab group needs a unique stable `sync` identifier.
+- Use short descriptive tab labels.
 - Keep only labelled fenced code blocks inside `:::code-tabs`.
-- Prefer `latex` for symbolic forms and `text` for units/conditions.
-- Do not group unrelated formulas or create tabs for a single value with no useful variant.
+- Prefer `latex` for formulae and `text` for units/conditions where useful.
+- Do not tab a single formula when no useful variant exists.
+- Do not combine unrelated formulas in one tab group.
 
-## Tables, graphs and diagrams
+## 8. Derivations page
 
-- Prefer tables to prose for comparisons, trends, classifications, properties and cases.
-- Keep labels terse; align symbols and units.
-- Include important NCERT graphs/diagrams required for recall.
-- Label axes, units, curves, intercepts, slopes, asymptotes and trends where relevant.
-- Use compact flowcharts, reaction maps, circuit/ray/field diagrams, particle sketches, geometry figures, sign charts and formula maps.
-- No decorative images; never distort scientific meaning.
+`derivations.md` contains only important NCERT-supported derivations:
+- short title for each derivation;
+- starting law/definition/assumption;
+- essential mathematical steps in correct order;
+- final result/formula;
+- validity conditions and units where needed.
 
-## Subject emphasis
+Avoid prose explanations between algebraic steps. Do not invent derivations absent from the source.
 
-**Physics:** formulae with symbol meanings, SI units and conditions; laws; vector/scalar relations; sign conventions; derivation chains; limiting cases; graphs; circuit, ray, field and device diagrams.
+## 9. Questions page — exact format
 
-**Chemistry:** equations, reactions, reagents/conditions/products, formulae, units, trends, exceptions, structures, named effects and compact property tables. Organic chapters may need additional pages to preserve complete reaction coverage.
+Target **20–30 distinct core MCQs** per chapter, with a meaningful spread of concepts. Do not create near-duplicate questions just to reach the count.
 
-**Mathematics:** identities, formulas, theorems/results, domain/range, conditions, cases, derivatives/integrals, transformations, graphs, sign charts and concise method cues.
+Each MCQ is one synchronised two-tab block:
+- **Question** tab: question stem + all options (A–D).
+- **Answer** tab: correct option + properly explained reasoning, including why the result follows from NCERT concepts. Explanations should be clear, not just an answer letter.
 
-## Colour semantics
+Example:
 
-Use the dark N0ctane palette and these stable semantic meanings in notes/PDF exports:
+```md
+:::code-tabs{sync="chem-sol-mcq-01"}
 
-| Colour | Meaning |
-|---|---|
-| Teal | Definitions, laws and terminology |
-| Blue | Formulae, equations and constants |
-| Purple | NCERT-supported JEE relevance |
-| Amber | Exceptions, traps and conditions |
-| Green | NCERT examples and applications |
-| Cyan | Graphs, diagrams and relationships |
+```text label="Question"
+Q1. Which concentration term is independent of temperature?
+A. Molarity
+B. Molality
+C. Volume percentage
+D. Mass by volume percentage
+```
 
-Use strong contrast. Colour reinforces labels; it never replaces them.
+```text label="Answer"
+B. Molality.
 
-## Chapter summary
+Explanation: Molality is amount of solute per kilogram of solvent. It depends on masses, which do not change with temperature. Molarity depends on solution volume and can change with temperature.
+```
 
-The summary is the **final section of the same chapter file**. Include only the condensed formula bank, laws/rules, conditions, key trends, exceptions, graph cues and essential results/cases. No explanation and no new content.
+:::
+```
 
-## Completion checklist
+After MCQs, add reasoning questions and 2/3-mark written questions:
+- each question is a Markdown subheading;
+- answer follows in a **normal code block**, not a code-tab group;
+- answer must be properly explained with the key reasoning/steps, not merely a final value;
+- keep written answers focused and exam-appropriate.
 
-- [ ] All NCERT chapter topics represented.
-- [ ] Every core formula/result included.
-- [ ] Symbols, units, assumptions and conditions checked.
-- [ ] Exceptions and special cases checked.
-- [ ] Important graphs/diagrams included and labelled.
-- [ ] Chemical equations/products/conditions verified.
-- [ ] No textbook paragraphs, filler or repeated explanations.
-- [ ] Formula tabs useful, labelled and synchronised.
-- [ ] Summary at the end of the same file.
-- [ ] Page builds without warnings or broken links.
+Do not use tabbed blocks for written/reasoning questions. Do not include unsupported facts or out-of-syllabus material.
+
+## 10. Visual and colour system
+
+- Site default: dark N0ctane theme.
+- Use compact, high-contrast tables and diagrams.
+- Teal: definitions/laws; blue: formulas/equations; purple: NCERT-supported JEE focus; amber: exceptions/traps/conditions; green: NCERT examples/applications; cyan: graphs/diagrams/relationships.
+- Colour reinforces labels; never rely on colour alone.
+- Prefer useful vector diagrams/graphs over decorative images.
+
+## 11. Chapter completion checklist
+
+- [ ] Overview is a complete compressed chapter note.
+- [ ] Final summary is at the end of the Overview.
+- [ ] Important NCERT derivations are complete and correct.
+- [ ] 20–30 distinct MCQs use Question/Answer code tabs.
+- [ ] MCQ answers include proper explanations.
+- [ ] Reasoning and 2/3-mark questions use heading + normal code block answers.
+- [ ] All formulas have symbols, units and conditions.
+- [ ] Important graphs, diagrams, exceptions and special cases are present.
+- [ ] No textbook paragraphs, filler or unsupported additions.
+- [ ] Sidebar chapter group is collapsed by default.
+- [ ] All links, headings, code tabs and Markdown render correctly.

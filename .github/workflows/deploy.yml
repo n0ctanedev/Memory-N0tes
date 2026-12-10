@@ -18,13 +18,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout PR head (avoid unavailable synthetic merge ref)
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22.22.0
-          cache: npm
+          node-version: 22.23.4
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Type and content checks
@@ -35,6 +37,7 @@ jobs:
           SITE_URL: https://n0ctanedev.github.io
           BASE_PATH: /Memory-N0tes
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
