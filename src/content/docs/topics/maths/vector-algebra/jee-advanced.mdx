@@ -1,131 +1,135 @@
 ---
 title: "Vector Algebra — JEE Advanced"
-description: "Vector Algebra — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Vector Algebra — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+Verified paper questions include vector geometry, coplanarity and a matching problem. Original probable practice follows separately.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Vector Algebra — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Let a, b and c be vectors. Select every correct statement.",
-    "options": [
-      {
-        "value": "A",
-        "label": "a·b = b·a."
-      },
-      {
-        "value": "B",
-        "label": "a×b = −(b×a)."
-      },
-      {
-        "value": "C",
-        "label": "If a·b = 0 and both vectors are non-zero, they are perpendicular."
-      },
-      {
-        "value": "D",
-        "label": "a×b = b×a for all vectors."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "The scalar product is commutative; the vector product is anti-commutative; a zero dot product of non-zero vectors means perpendicularity. The vector product changes sign on swapping factors.",
-    "id": "maths-vector-algebra-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "C"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "C"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "C"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "For non-coplanar vectors a, b and c, what does the scalar triple product |a·(b×c)| represent geometrically?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Area of the parallelogram formed by a and b"
-      },
-      {
-        "value": "B",
-        "label": "Volume of the parallelepiped formed by the three vectors"
-      },
-      {
-        "value": "C",
-        "label": "Length of a + b + c"
-      },
-      {
-        "value": "D",
-        "label": "Angle between a and b"
-      }
-    ],
-    "answer": "B",
-    "explanation": "The magnitude of the scalar triple product is the volume of the parallelepiped with adjacent edges a, b and c. It is zero precisely when the vectors are coplanar.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-vector-algebra-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-vector-adv-pyq-2026-p2" title="JEE Advanced 2026 · Paper 2">
+**[Verified PYQ · JEE Advanced 2026 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/vector-algebra/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Let a,b be vectors and let P,Q,R have position vectors a,b,a+b. Given \(|a+b|=\sqrt{21}\), \(|a-b|=3\), and \(a\perp(a-b)\), find the area of triangle OPR.
+
+- [ ] 3
+- [ ] \(\sqrt3/2\)
+- [x] \(3\sqrt3/2\)
+- [ ] \(2\sqrt3\)
+
+---
+
+Squaring the two magnitude relations gives \(|a|^2+|b|^2=15\) and \(a\cdot b=3\). Since \(a\cdot(a-b)=0\), \(|a|^2=3\) and \(|b|^2=12\). Thus \(|a\times b|^2=36-9=27\). The triangle area is \(\frac12|a\times(a+b)|=\frac12|a\times b|=3\sqrt3/2\).
+</Quiz>
+
+<Quiz id="math-vector-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
+**[Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/vector-algebra/)**
+
+Let \(x=(1,2,3)\), \(y=(2,3,1)\), \(z=(3,1,2)\). For distinct positive real numbers \(\alpha,\beta\), define
+\[
+X=\alpha x+\beta y-z,\quad
+Y=\alpha y+\beta z-x,\quad
+Z=\alpha z+\beta x-y.
+\]
+If X,Y,Z are coplanar, find \(\alpha+\beta-3\).
+
+[[-2]]
+
+---
+
+The scalar triple product \([XYZ]\) factors as \([xyz]\) times a determinant of the coefficients. Since \([xyz]=-18\ne0\), coplanarity gives
+\[
+\alpha^3+\beta^3+(-1)^3-3\alpha\beta(-1)=0.
+\]
+The factorisation forces \(\alpha+\beta=1\) for distinct positive \(\alpha,\beta\); the remaining case is inadmissible. Hence \(\alpha+\beta-3=-2\).
+</Quiz>
+
+<Quiz id="math-vector-adv-pyq-2025-p1" title="JEE Advanced 2025 · Paper 1">
+**[Verified PYQ · JEE Advanced 2025 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/vector-algebra/)**
+
+Let \(w=(1,1,-2)\), and let u,v satisfy \(u\times v=w\) and \(v\times w=u\). Write \(u=(\alpha,\beta,\gamma)\), with real t, and impose
+\[
+-t\alpha+\beta+\gamma=0,\quad
+\alpha-t\beta+\gamma=0,\quad
+\alpha+\beta-t\gamma=0.
+\]
+Match List I with List II:
+
+P: \(|v|^2\)
+
+Q: \(\gamma^2\) when \(\alpha=\sqrt3\)
+
+R: \((\beta+\gamma)^2\) when \(\alpha=\sqrt3\)
+
+S: \(t+3\) when \(\alpha=\sqrt2\)
+
+List II: (1) 0, (2) 1, (3) 2, (4) 3, (5) 5.
+
+- [x] A: P→2, Q→1, R→4, S→5
+- [ ] B: P→2, Q→4, R→3, S→5
+- [ ] C: P→2, Q→1, R→4, S→3
+- [ ] D: P→5, Q→4, R→1, S→3
+
+---
+
+The cross-product relations imply that u,v,w are mutually perpendicular and \(|v|^2=1\). Solving the given homogeneous system gives \(\gamma^2=0\) when \(\alpha=\sqrt3\), \((\beta+\gamma)^2=3\), and \(t+3=5\) when \(\alpha=\sqrt2\). The matching is option A.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-vector-adv-prob-01" title="Dot product">
+**Original probable practice — not a PYQ.**
+
+Find the dot product of a=(1,2,2) and b=(2,1,0).
+
+- [ ] 2
+- [ ] 3
+- [x] 4
+- [ ] 5
+
+---
+
+\(a\cdot b=1\cdot2+2\cdot1+2\cdot0=4\).
+</Quiz>
+
+<Quiz id="math-vector-adv-prob-02" title="Cross product">
+**Original probable practice — not a PYQ.**
+
+Find \(|(1,0,0)\times(0,2,0)|\).
+
+- [ ] 0
+- [ ] 1
+- [x] 2
+- [ ] 4
+
+---
+
+The vectors are perpendicular, so the cross-product magnitude is \(|a||b|\sin90^\circ=2\).
+</Quiz>
+
+<Quiz id="math-vector-adv-prob-03" title="Scalar triple product">
+**Original probable practice — not a PYQ.**
+
+For a=(1,0,0), b=(0,1,0), c=(0,0,3), find \(|a\cdot(b\times c)|\).
+
+[[3]]
+
+---
+
+\(b\times c=(3,0,0)\), so \(a\cdot(b\times c)=3\).
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking varies by paper and question. Native results show correctness, not official paper marks or partial-credit totals.
+
+**PYQ source:** [Chapter-wise JEE Advanced vector-algebra archive](https://www.molsynapse.com/maths/jee-advanced/vector-algebra/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
