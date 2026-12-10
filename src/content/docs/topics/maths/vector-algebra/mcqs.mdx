@@ -1,11 +1,220 @@
 ---
 title: "Vector Algebra — MCQs"
-description: "Interactive NCERT-based MCQ bank; content to be authored"
+description: "Interactive NCERT-based MCQs for Class XII Vector Algebra"
 sidebar:
   label: "MCQs"
   order: 2
 ---
 
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
 # Vector Algebra — MCQs
 
-<small>Content pending authoring from the official NCERT textbook.</small>
+## Basics and components
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q01" autoNumber={true} autoSubmit={true}>
+    Find the magnitude of $\vec a=2\hat i-3\hat j+6\hat k$.
+
+    - [ ] $5$
+    - [x] $7$
+    - [ ] $9$
+    - [ ] $\sqrt{41}$
+
+    $|\vec a|=\sqrt{2^2+(-3)^2+6^2}=\sqrt{49}=7$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q02" autoNumber={true} autoSubmit={true}>
+    If $l,m,n$ are the direction cosines of a non-zero vector, which relation holds?
+
+    - [ ] $l+m+n=1$
+    - [x] $l^2+m^2+n^2=1$
+    - [ ] $lm+mn+nl=1$
+    - [ ] $lmn=1$
+
+    Each direction cosine is the corresponding component divided by the magnitude.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q03" autoNumber={true} autoSubmit={true}>
+    Which statement about the zero vector is correct?
+
+    - [ ] Its magnitude is $1$.
+    - [ ] It has a uniquely defined direction.
+    - [x] Its magnitude is $0$ and its direction is not defined.
+    - [ ] It is parallel only to $\hat i$.
+
+    The zero vector has zero magnitude; no direction can be assigned to it.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q04" autoNumber={true} autoSubmit={true}>
+    If $\vec a=2\hat i+\hat j$ and $\vec b=-\hat i+3\hat j$, find $\vec a+\vec b$.
+
+    - [ ] $3\hat i+4\hat j$
+    - [x] $\hat i+4\hat j$
+    - [ ] $-\hat i+2\hat j$
+    - [ ] $2\hat i+3\hat j$
+
+    Add corresponding components: $(2-1)\hat i+(1+3)\hat j$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Scalar multiplication and section formula
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q05" autoNumber={true} autoSubmit={true}>
+    For a non-zero vector $\vec a$, what does $-2\vec a$ represent?
+
+    - [ ] Same direction and half the magnitude
+    - [x] Opposite direction and twice the magnitude
+    - [ ] Same direction and twice the magnitude
+    - [ ] Opposite direction and half the magnitude
+
+    $|\lambda\vec a|=|\lambda||\vec a|$; a negative scalar reverses direction.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q06" autoNumber={true} autoSubmit={true}>
+    $P$ divides $AB$ internally in the ratio $AP:PB=2:1$. If the position vectors of $A,B$ are $\vec a,\vec b$, what is the position vector of $P$?
+
+    - [ ] $(2\vec a+\vec b)/3$
+    - [x] $(\vec a+2\vec b)/3$
+    - [ ] $(\vec a+\vec b)/3$
+    - [ ] $2\vec a-\vec b$
+
+    For internal division, $\vec p=(n\vec a+m\vec b)/(m+n)$; here $m=2,n=1$.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    The coefficient of $\vec a$ is the opposite segment ratio $PB$, while the coefficient of $\vec b$ is $AP$.
+  </TabItem>
+</Tabs>
+
+## Scalar product
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q07" autoNumber={true} autoSubmit={true}>
+    The dot product of two vectors $\vec a,\vec b$ with angle $\theta$ between them is:
+
+    - [x] $|\vec a||\vec b|\cos\theta$
+    - [ ] $|\vec a||\vec b|\sin\theta$
+    - [ ] $|\vec a|+|\vec b|$
+    - [ ] $|\vec a||\vec b|\tan\theta$
+
+    The scalar product uses cosine of the angle.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q08" autoNumber={true} autoSubmit={true}>
+    Two non-zero vectors are perpendicular. Their dot product is:
+
+    - [ ] $|\vec a||\vec b|$
+    - [ ] $-|\vec a||\vec b|$
+    - [x] $0$
+    - [ ] $1$
+
+    For $\theta=90^\circ$, $\cos\theta=0$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q09" autoNumber={true} autoSubmit={true}>
+    If $\vec a\cdot\vec b=8$, $|\vec a|=4$ and $|\vec b|=4$, find the angle between them.
+
+    - [ ] $0^\circ$
+    - [ ] $30^\circ$
+    - [x] $60^\circ$
+    - [ ] $90^\circ$
+
+    $\cos\theta=8/(4\cdot4)=1/2$, hence $\theta=60^\circ$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Vector product
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q10" autoNumber={true} autoSubmit={true}>
+    Which relation is correct?
+
+    - [ ] $\vec a\times\vec b=\vec b\times\vec a$
+    - [x] $\vec a\times\vec b=-(\vec b\times\vec a)$
+    - [ ] $\vec a\times\vec b=\vec a\cdot\vec b$
+    - [ ] $\vec a\times\vec b=\vec0$ for all vectors
+
+    Cross product is anti-commutative.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q11" autoNumber={true} autoSubmit={true}>
+    What is $\hat i\times\hat j$?
+
+    - [ ] $\hat i$
+    - [ ] $-\hat k$
+    - [x] $\hat k$
+    - [ ] $\vec0$
+
+    The positive cyclic products are $\hat i\times\hat j=\hat k$, $\hat j\times\hat k=\hat i$, $\hat k\times\hat i=\hat j$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q12" autoNumber={true} autoSubmit={true}>
+    The magnitude $|\vec a\times\vec b|$ represents:
+
+    - [ ] Area of the triangle formed by $\vec a,\vec b$
+    - [x] Area of the parallelogram formed by $\vec a,\vec b$
+    - [ ] Perimeter of the parallelogram
+    - [ ] Volume of a parallelepiped
+
+    $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ is base times perpendicular height.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q13" autoNumber={true} autoSubmit={true}>
+    If $\vec a$ and $\vec b$ are parallel, then:
+
+    - [ ] $\vec a\cdot\vec b=0$
+    - [x] $\vec a\times\vec b=\vec0$
+    - [ ] $\vec a+\vec b=\vec0$ necessarily
+    - [ ] $|\vec a|=|\vec b|$ necessarily
+
+    For parallel vectors the angle is $0$ or $\pi$, so $\sin\theta=0$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<QuizResults />
