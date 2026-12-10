@@ -16,34 +16,34 @@ These are worked practice variants based on **Elements of Mathematics, Chapter 9
 
 | No. | Question type | Method in notes | Exercise pattern to revisit |
 |---:|---|---|---|
-| 1 | Direct antiderivative | [Direct integration](./#direct-integration) | [9(a)](#direct-integration) |
-| 2 | Find curve from derivative | [Direct integration](./#direct-integration) | [9(a)](#direct-integration) |
-| 3 | Substitution | [Substitution](./#substitution) | [9(b)](#substitution) |
-| 4 | Trigonometric substitution | [Substitution](./#substitution) | [9(b)](#substitution) |
-| 5 | Trigonometric identity | [Trigonometric integrals](./#trigonometric-integrals) | [9(c)](#trigonometric-integrals) |
-| 6 | Product-to-sum | [Trigonometric integrals](./#trigonometric-integrals) | [9(c)](#trigonometric-integrals) |
-| 7 | Quadratic standard form | [Standard forms](./#standard-quadratic-forms) | [9(d)](#standard-quadratic-forms) |
-| 8 | Square-root standard form | [Standard forms](./#standard-quadratic-forms) | [9(d)](#standard-quadratic-forms) |
-| 9 | Partial fractions | [Partial fractions](./#partial-fractions) | [9(e)](#partial-fractions) |
-| 10 | Repeated linear factor | [Partial fractions](./#partial-fractions) | [9(e)](#partial-fractions) |
-| 11 | Integration by parts | [Parts](./#integration-by-parts) | [9(f)](#integration-by-parts) |
-| 12 | Logarithmic integral by parts | [Parts](./#integration-by-parts) | [9(f)](#integration-by-parts) |
-| 13 | Definite integral by FTC | [Definite integrals](./#definite-integrals) | [9(h)](#definite-integrals) |
-| 14 | Definite integral by substitution | [Definite integrals](./#definite-integrals) | [9(h)](#definite-integrals) |
-| 15 | Definite integral with an algebraic simplification | [Definite integrals](./#definite-integrals) | [9(h)](#definite-integrals) |
-| 16 | Odd/even property | [Properties](./#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
-| 17 | Reflection property | [Properties](./#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
-| 18 | Split interval | [Properties](./#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
-| 19 | Reduction formula | [Reduction formulae](./#reduction-formulae-elements-extension) | Elements extension |
-| 20 | Definite integral from a reduction relation | [Reduction formulae](./#reduction-formulae-elements-extension) | Elements extension |
-| 21 | General quadratic denominator | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 22 | Linear numerator over a quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 23 | Reciprocal square root of a quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 24 | Linear numerator over a square root | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 25 | Square root of (a^2-x^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 26 | Square root of (x^2+a^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 27 | Square root of (x^2-a^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
-| 28 | Square root of a general quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 1 | Direct antiderivative | [Direct integration](/topics/maths/integrals/#direct-integration) | [9(a)](#direct-integration) |
+| 2 | Find curve from derivative | [Direct integration](/topics/maths/integrals/#direct-integration) | [9(a)](#direct-integration) |
+| 3 | Substitution | [Substitution](/topics/maths/integrals/#substitution) | [9(b)](#substitution) |
+| 4 | Trigonometric substitution | [Substitution](/topics/maths/integrals/#substitution) | [9(b)](#substitution) |
+| 5 | Trigonometric identity | [Trigonometric integrals](/topics/maths/integrals/#trigonometric-integrals) | [9(c)](#trigonometric-integrals) |
+| 6 | Product-to-sum | [Trigonometric integrals](/topics/maths/integrals/#trigonometric-integrals) | [9(c)](#trigonometric-integrals) |
+| 7 | Quadratic standard form | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#standard-quadratic-forms) |
+| 8 | Square-root standard form | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#standard-quadratic-forms) |
+| 9 | Partial fractions | [Partial fractions](/topics/maths/integrals/#partial-fractions) | [9(e)](#partial-fractions) |
+| 10 | Repeated linear factor | [Partial fractions](/topics/maths/integrals/#partial-fractions) | [9(e)](#partial-fractions) |
+| 11 | Integration by parts | [Parts](/topics/maths/integrals/#integration-by-parts) | [9(f)](#integration-by-parts) |
+| 12 | Logarithmic integral by parts | [Parts](/topics/maths/integrals/#integration-by-parts) | [9(f)](#integration-by-parts) |
+| 13 | Definite integral by FTC | [Definite integrals](/topics/maths/integrals/#definite-integrals-and-the-fundamental-theorem) | [9(h)](#definite-integrals) |
+| 14 | Definite integral by substitution | [Definite integrals](/topics/maths/integrals/#definite-integrals-and-the-fundamental-theorem) | [9(h)](#definite-integrals) |
+| 15 | Definite integral with an algebraic simplification | [Definite integrals](/topics/maths/integrals/#definite-integrals-and-the-fundamental-theorem) | [9(h)](#definite-integrals) |
+| 16 | Odd/even property | [Properties](/topics/maths/integrals/#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
+| 17 | Reflection property | [Properties](/topics/maths/integrals/#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
+| 18 | Split interval | [Properties](/topics/maths/integrals/#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
+| 19 | Reduction formula | [Reduction formulae](/topics/maths/integrals/#reduction-formulae-elements-extension) | Elements extension |
+| 20 | Definite integral from a reduction relation | [Reduction formulae](/topics/maths/integrals/#reduction-formulae-elements-extension) | Elements extension |
+| 21 | General quadratic denominator | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 22 | Linear numerator over a quadratic | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 23 | Reciprocal square root of a quadratic | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 24 | Linear numerator over a square root | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 25 | Square root of (a^2-x^2) | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 26 | Square root of (x^2+a^2) | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 27 | Square root of (x^2-a^2) | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 28 | Square root of a general quadratic | [Standard forms](/topics/maths/integrals/#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
 
 ## Direct integration
 
