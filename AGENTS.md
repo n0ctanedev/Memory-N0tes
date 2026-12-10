@@ -2,7 +2,7 @@
 
 ## Project
 
-- Repository: `n0ctanedev/Memory-N0tes`.
+- Repository: `n0ctanedev/memory-n0tes`.
 - Framework: Astro 7 + Starlight.
 - Theme: published `@n0ctanedev/starlight-n0ct` v1.2.x.
 - Academic source: official NCERT Class XII textbooks only.
@@ -56,7 +56,7 @@ All chapter groups use native Starlight `collapsed: true`.
 - Ensure `starlight-quiz` is a direct project dependency for its MDX component imports.
 - Regression check: any MDX file containing Quiz components must have one explicit unique ID per Quiz and exactly one QuizResults after the final Quiz.
 - Configure Expressive Code `defaultProps.wrap: true` in `astro.config.mjs`; do not mistake this fallback for permission to place code blocks in notes.
-- Keep `SITE_URL=https://n0ctanedev.github.io` and `BASE_PATH=/Memory-N0tes` unless deployment ownership changes.
+- Keep `SITE_URL=https://n0ctanedev.github.io` and `BASE_PATH=/memory-n0tes` unless deployment ownership changes.
 - Do not enable versioning until a separate genuine class/archive exists.
 
 ## Navigation and validation

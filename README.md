@@ -6,10 +6,10 @@ NCERT-based interactive revision notes for Class XII Maths, Physics, Chemistry a
 
 Choose a subject from the sidebar topic dropdown to open its chapter list:
 
-- [Mathematics](https://n0ctanedev.github.io/Memory-N0tes/topics/maths/)
-- [Physics](https://n0ctanedev.github.io/Memory-N0tes/topics/phys/)
-- [Chemistry](https://n0ctanedev.github.io/Memory-N0tes/topics/chem/)
-- [Biology](https://n0ctanedev.github.io/Memory-N0tes/topics/biology/)
+- [Mathematics](https://n0ctanedev.github.io/memory-n0tes/topics/maths/)
+- [Physics](https://n0ctanedev.github.io/memory-n0tes/topics/phys/)
+- [Chemistry](https://n0ctanedev.github.io/memory-n0tes/topics/chem/)
+- [Biology](https://n0ctanedev.github.io/memory-n0tes/topics/biology/)
 
 ## Chapter layout
 
