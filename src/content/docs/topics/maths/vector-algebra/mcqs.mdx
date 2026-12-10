@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — MCQs"
-description: "Interactive NCERT-based MCQs for Class XII Vector Algebra"
+description: "Interactive Elements-based MCQs for Class XII Vector Algebra"
 sidebar:
   label: "MCQs"
   order: 2
@@ -213,6 +213,83 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
     - [ ] $|\vec a|=|\vec b|$ necessarily
 
     For parallel vectors the angle is $0$ or $\pi$, so $\sin\theta=0$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Scalar triple product and coplanarity
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q14" autoNumber={true} autoSubmit={true}>
+    Three vectors $\vec a,\vec b,\vec c$ are coplanar if and only if:
+
+    - [ ] $\vec a\cdot\vec b=0$
+    - [ ] $\vec a\times\vec b=\vec c$
+    - [x] $\vec a\cdot(\vec b\times\vec c)=0$
+    - [ ] $|\vec a|=|\vec b|=|\vec c|$
+
+    The scalar triple product is the signed volume of the parallelepiped; it is zero exactly when the three vectors are coplanar.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q15" autoNumber={true} autoSubmit={true}>
+    Find the volume of the parallelepiped formed by $\vec a=\hat i$, $\vec b=2\hat j$ and $\vec c=3\hat k$.
+
+    - [ ] $3$
+    - [ ] $5$
+    - [x] $6$
+    - [ ] $6\sqrt3$
+
+    $V=|[\vec a,\vec b,\vec c]|=|\vec a\cdot(\vec b\times\vec c)|=6$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q16" autoNumber={true} autoSubmit={true}>
+    Which is the correct vector triple product identity?
+
+    - [ ] $\vec a\times(\vec b\times\vec c)=(\vec a\times\vec b)\times\vec c$
+    - [x] $\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$
+    - [ ] $\vec a\times(\vec b\times\vec c)=\vec a(\vec b\cdot\vec c)$
+    - [ ] $\vec a\times(\vec b\times\vec c)=\vec0$
+
+    This is the BAC–CAB identity. The cross product is not associative.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q17" autoNumber={true} autoSubmit={true}>
+    Which equality for the scalar triple product is always true?
+
+    - [ ] $[\vec a,\vec b,\vec c]=-[\vec b,\vec c,\vec a]$
+    - [x] $[\vec a,\vec b,\vec c]=[\vec b,\vec c,\vec a]$
+    - [ ] $[\vec a,\vec b,\vec c]=[\vec a,\vec c,\vec b]$
+    - [ ] $[\vec a,\vec b,\vec c]=|\vec a||\vec b||\vec c|$
+
+    A cyclic permutation is two interchanges, so the determinant sign remains unchanged.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-vector-algebra-q18" autoNumber={true} autoSubmit={true}>
+    The vectors $\vec a=\hat i+2\hat j-\hat k$, $\vec b=2\hat i-\hat j+3\hat k$ and $\vec c=\lambda\hat i+\hat j+2\hat k$ are coplanar. Find $\lambda$.
+
+    - [ ] $-3$
+    - [ ] $1$
+    - [x] $3$
+    - [ ] $5$
+
+    Their scalar triple product is $5\lambda-15$. Set it equal to zero to get $\lambda=3$.
     </Quiz>
   </TabItem>
 </Tabs>
