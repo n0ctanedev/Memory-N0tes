@@ -97,7 +97,7 @@ Related method: [Substitution](/topics/maths/integrals/#substitution).
 
 ### Q4. Integrate a trigonometric composite function
 
-Evaluate $\int \dfrac{\cos x}{\sqrt{1-\sin^2x}}\,dx$ on an interval where $\cos x>0$.
+Evaluate $\int \dfrac{\cos x}{\sqrt{1-\sin^2x}}\,dx$ for $-\pi/2<x<\pi/2$.
 
 **Solution**
 
