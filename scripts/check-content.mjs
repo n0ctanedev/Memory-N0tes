@@ -1,4 +1,5 @@
 import { readdir, readFile, access } from "node:fs/promises";
+
 const root = new URL("../src/content/docs/topics/", import.meta.url);
 const required = {
   maths: ["index.md", "general-mcq.mdx", "derivations.md", "boards-questions.md", "jee-mains.mdx", "jee-advanced.mdx"],
@@ -6,102 +7,153 @@ const required = {
   chem: ["index.md", "general-mcq.mdx", "derivations.md", "boards-questions.md", "jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"],
   biology: ["index.md", "general-mcq.mdx", "diagrams-and-processes.md", "boards-questions.md", "neet.mdx"]
 };
+
 const errors = [];
 let count = 0;
 async function exists(file) { try { await access(file); return true; } catch { return false; } }
+
 function checkQuiz(data, label) {
-  const qs = [...data.matchAll(/<Quiz\b([^>]*)>/g)];
-  if (!qs.length) return;
+  const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   const ids = new Set();
-  for (const [i, q] of qs.entries()) {
-    const id = (q[1] || "").match(/\bid\s*=\s*"([^"]+)"/)?.[1];
-    if (!id) { errors.push(label + ": Quiz " + (i + 1) + " has no ID"); continue; }
-    if (ids.has(id)) errors.push(label + ": duplicate Quiz ID " + id);
-    ids.add(id);
-    if (!/\bautoNumber\s*=\s*\{true\}/.test(q[1])) errors.push(label + ": " + id + " missing autoNumber");
-    if (!/\bautoSubmit\s*=\s*\{true\}/.test(q[1])) errors.push(label + ": " + id + " missing autoSubmit");
+
+  for (const [index, match] of matches.entries()) {
+    const props = match[1] ?? "";
+    const body = match[2] ?? "";
+    const id = props.match(/\bid\s*=\s*"([^"]+)"/)?.[1];
+
+    if (!id) errors.push(label + ": Quiz " + (index + 1) + " has no stable ID");
+    else if (ids.has(id)) errors.push(label + ": duplicate Quiz ID " + id);
+    else ids.add(id);
+
+    if (!/\[x\]|\[X\]|\[\[.+?\]\]/.test(body)) {
+      errors.push(label + ": Quiz " + (index + 1) + " has no keyed answer");
+    }
+    if (!/\n---\s*\n/.test(body)) {
+      errors.push(label + ": Quiz " + (index + 1) + " is missing its hidden post-answer explanation separator");
+    }
   }
-  const results = [...data.matchAll(/<QuizResults\b/g)];
-  if (results.length !== 1) errors.push(label + ": expected exactly one QuizResults");
-  else if (data.indexOf("<QuizResults") < data.lastIndexOf("</Quiz>")) errors.push(label + ": QuizResults appears before the final question");
+  return matches;
 }
-function checkExamBank(data, label, subject, chapter, file) {
+
+function checkExamPage(data, label, subject, chapter, filename) {
   if (subject !== "chem" && subject !== "maths") return;
+
   if (subject === "maths" && chapter === "linear-programming") {
-    const marker = file === "jee-mains.mdx"
+    const marker = filename === "jee-mains.mdx"
       ? "Not in the published JEE Main 2027 Mathematics syllabus."
       : "Awaiting the JEE Advanced 2027 syllabus.";
     if (!data.includes(marker)) errors.push(label + ": missing explicit exam-scope status");
-    if (data.includes("<ExamBank")) errors.push(label + ": out-of-scope chapter should not contain a scored bank");
+    if (/<Quiz\b|<QuizResults\b|<ExamScoreSummary\b|<ExamBank\b/.test(data)) {
+      errors.push(label + ": out-of-scope Linear Programming page must not contain a scored bank");
+    }
     return;
   }
-  if (!data.includes("<ExamBank")) errors.push(label + ": substantive scored ExamBank is missing");
-  if (data.includes("Question bank pending")) errors.push(label + ": pending placeholder remains");
-  const questionCount = [...data.matchAll(/"id"\s*:\s*"/g)].length;
-  const explanationCount = [...data.matchAll(/"explanation"\s*:\s*"/g)].length;
-  const minimumQuestions = file === "jee-mains.mdx" ? 3 : 2;
-  if (questionCount < minimumQuestions) errors.push(label + ": expected at least " + minimumQuestions + " scored questions");
-  if (explanationCount < minimumQuestions) errors.push(label + ": expected a worked explanation for every question");
-  if (file === "jee-mains.mdx") {
-    const bankMatch = data.match(/questions=\{([\s\S]*?)\n\]\}\n\/>/);
-    if (!bankMatch) errors.push(label + ": could not parse the JEE Main question array");
-    else {
-      try {
-        const questions = JSON.parse(bankMatch[1] + "\n]");
-        const numericQuestions = questions.filter(question => question.type === "numeric");
-        if (!numericQuestions.length) errors.push(label + ": missing numerical-value question");
-        for (const question of numericQuestions) {
-          if (!Number.isInteger(question.answer)) errors.push(label + "/" + question.id + ": JEE Main numerical answer must be an integer");
-          if ((question.tolerance ?? 0) !== 0) errors.push(label + "/" + question.id + ": JEE Main numerical answer must use exact integer matching");
-        }
-      } catch {
-        errors.push(label + ": invalid JEE Main question JSON");
-      }
+
+  const quizzes = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
+  const minimum = 6;
+  if (quizzes.length < minimum) {
+    errors.push(label + ": expected at least " + minimum + " native Quiz blocks (3 verified PYQs and 3 original probable questions)");
+  }
+
+  const pyqCount = quizzes.filter(([, , body]) => /Verified PYQ/.test(body ?? "")).length;
+  const probableCount = quizzes.filter(([, , body]) => /Original probable practice — not a PYQ/.test(body ?? "")).length;
+  if (pyqCount < 3) errors.push(label + ": expected at least 3 individually labelled verified PYQs");
+  if (probableCount < 3) errors.push(label + ": expected at least 3 separately labelled original probable questions");
+
+  if (data.includes("<ExamBank") || data.includes("ExamBank.astro")) {
+    errors.push(label + ": legacy custom ExamBank UI must be removed in favour of native Quiz blocks");
+  }
+
+  const results = [...data.matchAll(/<QuizResults\b/g)];
+  if (results.length !== 1) {
+    errors.push(label + ": expected exactly one native QuizResults component");
+  } else {
+    const lastQuizEnd = data.lastIndexOf("</Quiz>");
+    if (data.indexOf("<QuizResults") < lastQuizEnd) {
+      errors.push(label + ": QuizResults must appear after the final Quiz block");
     }
   }
+
+  const usesRawMarks = filename === "jee-mains.mdx" || filename === "neet.mdx";
+  const scoreMatches = [...data.matchAll(/<ExamScoreSummary\b/g)];
+  if (usesRawMarks) {
+    if (scoreMatches.length !== 1) errors.push(label + ": expected one native-quiz-derived JEE Main / NEET raw-score summary");
+    else if (data.indexOf("<ExamScoreSummary") < data.lastIndexOf("<QuizResults")) {
+      errors.push(label + ": raw-score summary must appear below native QuizResults");
+    }
+  } else if (scoreMatches.length) {
+    errors.push(label + ": JEE Advanced must not claim a generic raw score; marking is question/section-specific");
+  }
 }
+
 async function check(file, label, subject, chapter, name) {
   let data;
-  try { data = await readFile(file, "utf8"); } catch { errors.push(label + ": missing"); return; }
+  try { data = await readFile(file, "utf8"); }
+  catch { errors.push(label + ": missing"); return; }
+
   count++;
   if (!data.startsWith("---\n")) errors.push(label + ": missing frontmatter");
   if (!/^title:\s*.+$/m.test(data)) errors.push(label + ": missing title");
   if (!/^description:\s*.+$/m.test(data)) errors.push(label + ": missing description");
-  if (file.pathname.endsWith(".mdx")) checkQuiz(data, label);
-  if ((subject === "chem" && ["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) ||
-      (subject === "maths" && ["jee-mains.mdx", "jee-advanced.mdx"].includes(name))) {
-    checkExamBank(data, label, subject, chapter, name);
+
+  if (file.pathname.endsWith(".mdx")) {
+    checkQuiz(data, label);
+    if ((subject === "chem" && ["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) ||
+        (subject === "maths" && ["jee-mains.mdx", "jee-advanced.mdx"].includes(name))) {
+      checkExamPage(data, label, subject, chapter, name);
+    }
   }
 }
+
 for (const subject of Object.keys(required)) {
   const dir = new URL(subject + "/", root);
-  if (!await exists(new URL("index.md", dir))) { errors.push(subject + ": missing subject index"); continue; }
-  if (subject !== "biology" && !await exists(new URL("formula-sheet.md", dir))) errors.push(subject + ": missing formula sheet");
+  if (!await exists(new URL("index.md", dir))) {
+    errors.push(subject + ": missing subject index");
+    continue;
+  }
+  if (subject !== "biology" && !await exists(new URL("formula-sheet.md", dir))) {
+    errors.push(subject + ": missing formula sheet");
+  }
+
   let entries;
-  try { entries = await readdir(dir, { withFileTypes: true }); } catch { continue; }
+  try { entries = await readdir(dir, { withFileTypes: true }); }
+  catch { continue; }
+
   for (const entry of entries.filter(item => item.isDirectory())) {
     const chapter = new URL(entry.name + "/", dir);
     for (const name of required[subject]) {
-      await check(new URL(name, chapter), subject + "/" + entry.name + "/" + name, subject, entry.name, name);
+      await check(
+        new URL(name, chapter),
+        subject + "/" + entry.name + "/" + name,
+        subject,
+        entry.name,
+        name
+      );
     }
     for (const legacy of ["mcqs.mdx", "important-questions.md", "questions.md"]) {
-      if (await exists(new URL(legacy, chapter))) errors.push(subject + "/" + entry.name + ": legacy file " + legacy + " remains");
+      if (await exists(new URL(legacy, chapter))) {
+        errors.push(subject + "/" + entry.name + ": legacy file " + legacy + " remains");
+      }
     }
   }
 }
-const examComponent = new URL("../src/components/ExamBank.astro", import.meta.url);
+
 try {
-  const component = await readFile(examComponent, "utf8");
-  if (!component.includes("data-bank-review hidden")) errors.push("ExamBank: review panel must start hidden");
-  if (!component.includes('data-review-tab="explanation"')) errors.push("ExamBank: missing post-submit Explanation tab");
-  if (!component.includes('<th scope="col">Question</th><th scope="col">Explanation</th>')) errors.push("ExamBank: missing Question | Explanation table header");
-  if (!component.includes("review.hidden = false")) errors.push("ExamBank: review panel is not revealed after submission");
-  if (!component.includes("<n0ct-exam-bank") || !component.includes('customElements.define("n0ct-exam-bank"')) errors.push("ExamBank: registered custom element must match the rendered root tag");
-} catch { errors.push("ExamBank: component is missing"); }
+  const config = await readFile(new URL("../n0ct.config.mjs", import.meta.url), "utf8");
+  if (!/quizDefaults\s*:\s*\{[^}]*autoNumber\s*:\s*true/.test(config)) {
+    errors.push("Quiz config: site-wide autoNumber must be enabled");
+  }
+  if (!/quizDefaults\s*:\s*\{[^}]*shuffle\s*:\s*true/.test(config)) {
+    errors.push("Quiz config: site-wide answer shuffle must be enabled");
+  }
+} catch {
+  errors.push("Quiz config: unable to read n0ct.config.mjs");
+}
+
 if (errors.length) {
   console.error("Content structure check failed:");
   for (const error of errors) console.error("- " + error);
   process.exitCode = 1;
 } else {
-  console.log("Content structure OK: " + count + " required chapter pages checked, including Chemistry/Maths entrance-exam banks and post-submit explanations.");
+  console.log("Content structure OK: " + count + " required chapter pages checked, including native JEE/NEET Quiz coverage, verified PYQs, probable practice and raw-mark integration.");
 }
