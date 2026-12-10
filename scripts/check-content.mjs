@@ -19,6 +19,38 @@ async function validatePage(path, label) {
   if (!content.startsWith('---\n')) errors.push(label + ': missing frontmatter');
   if (!/^title:\s*.+$/m.test(content)) errors.push(label + ': missing title');
   if (!/^description:\s*.+$/m.test(content)) errors.push(label + ': missing description');
+
+  if (label.endsWith('/mcqs.mdx')) validateQuizMarkup(content, label);
+}
+
+function validateQuizMarkup(content, label) {
+  const quizTags = [...content.matchAll(/<Quiz\b([^>]*)>/g)];
+  if (quizTags.length === 0) return;
+
+  const ids = new Set();
+  for (const [index, match] of quizTags.entries()) {
+    const props = match[1] ?? '';
+    const id = props.match(/\bid\s*=\s*"([^"]+)"/)?.[1];
+    if (!id) {
+      errors.push(label + ': Quiz ' + (index + 1) + ' is missing an explicit stable id');
+      continue;
+    }
+    if (ids.has(id)) errors.push(label + ': duplicate Quiz id "' + id + '"');
+    ids.add(id);
+    if (!/\bautoNumber\s*=\{true\}/.test(props)) {
+      errors.push(label + ': Quiz "' + id + '" must enable autoNumber={true}');
+    }
+    if (!/\bautoSubmit\s*=\{true\}/.test(props)) {
+      errors.push(label + ': Quiz "' + id + '" must enable autoSubmit={true} for per-question saving');
+    }
+  }
+
+  const resultPanels = [...content.matchAll(/<QuizResults\b/g)];
+  if (resultPanels.length !== 1) {
+    errors.push(label + ': expected exactly one QuizResults component; found ' + resultPanels.length);
+  } else if (content.indexOf('<QuizResults') < content.lastIndexOf('</Quiz>')) {
+    errors.push(label + ': QuizResults must appear after the final Quiz component');
+  }
 }
 
 async function exists(path) {
