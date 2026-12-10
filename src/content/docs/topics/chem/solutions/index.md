@@ -84,7 +84,8 @@ Mass to moles: $n=\dfrac{w}{M_m}$.
 
 **Temperature dependence**
 
-- Temperature-independent: mass %, volume % (for a fixed composition), mass/volume % (as defined at preparation temperature), ppm, mole fraction and molality are based on masses/mole ratios.
+- Temperature-independent: mass %, ppm, mole fraction and molality are based on masses/mole ratios.
+- Volume-based concentration expressions can vary with temperature when the measured volume changes.
 - **Molarity is temperature-dependent:** solution volume changes with temperature.
 - Do not interchange denominators: molarity uses L of **solution**; molality uses kg of **solvent**.
 
