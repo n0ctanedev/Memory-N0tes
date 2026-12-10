@@ -28,9 +28,7 @@ function checkQuiz(data, label) {
     if (!/\[x\]|\[X\]|\[\[.+?\]\]/.test(body)) {
       errors.push(label + ": Quiz " + (index + 1) + " has no keyed answer");
     }
-    if (!/\n---\s*\n/.test(body)) {
-      errors.push(label + ": Quiz " + (index + 1) + " is missing its hidden post-answer explanation separator");
-    }
+
   }
   return matches;
 }
@@ -50,6 +48,11 @@ function checkExamPage(data, label, subject, chapter, filename) {
   }
 
   const quizzes = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
+  for (const [index, quiz] of quizzes.entries()) {
+    if (!/\\n---\\s*\\n/.test(quiz[2] ?? "")) {
+      errors.push(label + ": exam Quiz " + (index + 1) + " is missing its hidden post-answer explanation separator");
+    }
+  }
   const minimum = 6;
   if (quizzes.length < minimum) {
     errors.push(label + ": expected at least " + minimum + " native Quiz blocks (3 verified PYQs and 3 original probable questions)");
