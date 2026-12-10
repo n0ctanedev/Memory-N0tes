@@ -16,20 +16,20 @@ These are fully worked practice variants based on the **Elements of Mathematics,
 
 | No. | Question type | Method in notes | Priority exercise pattern |
 |---:|---|---|---|
-| 1 | Position → velocity / acceleration | [Motion](./#velocity-and-acceleration) | [8(b)](#motion-and-rate-of-change) |
-| 2 | Velocity with initial condition | [Motion](./#velocity-and-acceleration) | [8(b)](#motion-and-rate-of-change) |
-| 3 | Rate of change of circle area | [Related rates](./#rate-of-change-of-related-quantities) | [8(b)](#motion-and-rate-of-change) |
-| 4 | Rate of change of sphere volume | [Related rates](./#rate-of-change-of-related-quantities) | [8(b)](#motion-and-rate-of-change) |
-| 5 | Tangent and normal | [Tangents/normals](./#tangents-and-normals) | [8(c)](#tangents-and-normals-elements-extension) |
-| 6 | Increasing/decreasing intervals | [Monotonicity](./#increasing-and-decreasing-functions) | [8(c)](#increasing-and-decreasing-functions) |
-| 7 | Parameter for monotonicity | [Monotonicity](./#increasing-and-decreasing-functions) | [8(c)](#increasing-and-decreasing-functions) |
-| 8 | Stationary points and nature | [Extrema](./#maxima-and-minima) | [8(d)](#maxima-and-minima) |
-| 9 | Absolute extrema on a closed interval | [Extrema](./#maxima-and-minima) | [8(d)](#maxima-and-minima) |
-| 10 | Greatest area with fixed perimeter | [Optimisation](./#maxima-and-minima) | [8(d)](#maxima-and-minima) |
-| 11 | Minimum sum / constrained optimisation | [Optimisation](./#maxima-and-minima) | [8(d)](#maxima-and-minima) |
-| 12 | Open-box volume optimisation | [Optimisation](./#maxima-and-minima) | [8(d)](#maxima-and-minima) |
-| 13 | Approximate area error | [Differentials](./#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
-| 14 | Approximate cube-volume error | [Differentials](./#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
+| 1 | Position → velocity / acceleration | [Motion](/topics/maths/applications-of-derivatives/#velocity-and-acceleration) | [8(b)](#motion-and-rate-of-change) |
+| 2 | Velocity with initial condition | [Motion](/topics/maths/applications-of-derivatives/#velocity-and-acceleration) | [8(b)](#motion-and-rate-of-change) |
+| 3 | Rate of change of circle area | [Related rates](/topics/maths/applications-of-derivatives/#rate-of-change-of-related-quantities) | [8(b)](#motion-and-rate-of-change) |
+| 4 | Rate of change of sphere volume | [Related rates](/topics/maths/applications-of-derivatives/#rate-of-change-of-related-quantities) | [8(b)](#motion-and-rate-of-change) |
+| 5 | Tangent and normal | [Tangents/normals](/topics/maths/applications-of-derivatives/#tangents-and-normals) | [8(c)](#tangents-and-normals-elements-extension) |
+| 6 | Increasing/decreasing intervals | [Monotonicity](/topics/maths/applications-of-derivatives/#increasing-and-decreasing-functions) | [8(c)](#increasing-and-decreasing-functions) |
+| 7 | Parameter for monotonicity | [Monotonicity](/topics/maths/applications-of-derivatives/#increasing-and-decreasing-functions) | [8(c)](#increasing-and-decreasing-functions) |
+| 8 | Stationary points and nature | [Extrema](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
+| 9 | Absolute extrema on a closed interval | [Extrema](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
+| 10 | Greatest area with fixed perimeter | [Optimisation](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
+| 11 | Minimum sum / constrained optimisation | [Optimisation](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
+| 12 | Open-box volume optimisation | [Optimisation](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
+| 13 | Approximate area error | [Differentials](/topics/maths/applications-of-derivatives/#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
+| 14 | Approximate cube-volume error | [Differentials](/topics/maths/applications-of-derivatives/#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
 | 15 | $0/0$ limit | [Indeterminate forms](./#indeterminate-forms) | Elements extension |
 | 16 | $1^\infty$ limit | [Indeterminate forms](./#indeterminate-forms) | Elements extension |
 
