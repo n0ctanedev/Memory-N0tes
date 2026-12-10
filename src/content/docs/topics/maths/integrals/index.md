@@ -147,24 +147,98 @@ $
 
 ## Standard quadratic forms
 
-Complete the square before selecting a standard form. The CHSE syllabus specifically lists integrals involving $x^2\pm a^2$, $a^2-x^2$, $ax^2+bx+c$, and square roots of these expressions.
+Complete the square before selecting a standard form. The current CHSE syllabus lists ten families of simple integrals; the formulas below cover the common standard forms and show how to reduce the general quadratic cases.
+
+### Standard forms
+
+Assume \(a>0\). Work on intervals where each denominator is non-zero and each square root is real.
 
 $
 \begin{aligned}
 \int\frac{dx}{x^2+a^2}
 &=\frac1a\tan^{-1}\frac xa+C,\\
-\int\frac{dx}{a^2-x^2}
-&=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C,\\
 \int\frac{dx}{x^2-a^2}
 &=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C,\\
-\int\frac{dx}{\sqrt{a^2-x^2}}
-&=\sin^{-1}\frac xa+C,\\
+\int\frac{dx}{a^2-x^2}
+&=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C,\\
 \int\frac{dx}{\sqrt{x^2+a^2}}
 &=\ln\left|x+\sqrt{x^2+a^2}\right|+C,\\
 \int\frac{dx}{\sqrt{x^2-a^2}}
-&=\ln\left|x+\sqrt{x^2-a^2}\right|+C.
+&=\ln\left|x+\sqrt{x^2-a^2}\right|+C,\\
+\int\frac{dx}{\sqrt{a^2-x^2}}
+&=\sin^{-1}\frac xa+C.
 \end{aligned}
 $
+
+### General quadratic forms
+
+Let \(Q=ax^2+bx+c\), \(a>0\), and \(D=b^2-4ac\). Complete the square:
+
+$
+Q=\frac{(2ax+b)^2-D}{4a}.
+$
+
+For the rational form:
+
+$
+\int\frac{dx}{Q}=
+\begin{cases}
+\frac{2}{\sqrt{-D}}\tan^{-1}\left(\frac{2ax+b}{\sqrt{-D}}\right)+C,&D<0,\\[4pt]
+\frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C,&D>0,\\[4pt]
+-\frac2{2ax+b}+C,&D=0.
+\end{cases}
+$
+
+For a linear numerator, split it into a multiple of \(Q'\) and a constant:
+
+$
+\begin{aligned}
+\int\frac{px+q}{Q}\,dx
+&=\frac{p}{2a}\ln|Q|
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}.
+\end{aligned}
+$
+
+For the radical forms, put \(Q=ax^2+bx+c\), \(a>0\), and stay on an interval where \(Q>0\):
+
+$
+\begin{aligned}
+\int\frac{dx}{\sqrt Q}
+&=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C,\\
+\int\frac{px+q}{\sqrt Q}\,dx
+&=\frac pa\sqrt Q
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}.
+\end{aligned}
+$
+
+One useful general square-root result is
+
+$
+\boxed{
+\int\sqrt Q\,dx
+=\frac{(2ax+b)\sqrt Q}{4a}
++\frac{4ac-b^2}{8a^{3/2}}
+\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C
+}
+$
+
+### Integrals of square roots
+
+$
+\begin{aligned}
+\int\sqrt{a^2-x^2}\,dx
+&=\frac{x}{2}\sqrt{a^2-x^2}
++\frac{a^2}{2}\sin^{-1}\frac xa+C,\\
+\int\sqrt{x^2+a^2}\,dx
+&=\frac{x}{2}\sqrt{x^2+a^2}
++\frac{a^2}{2}\ln\left|x+\sqrt{x^2+a^2}\right|+C,\\
+\int\sqrt{x^2-a^2}\,dx
+&=\frac{x}{2}\sqrt{x^2-a^2}
+-\frac{a^2}{2}\ln\left|x+\sqrt{x^2-a^2}\right|+C.
+\end{aligned}
+$
+
+These results cover the syllabus forms involving \(1/Q\), \(1/\sqrt Q\), \((px+q)/Q\), \((px+q)/\sqrt Q\) and \(\sqrt Q\), along with the special cases \(x^2\pm a^2\) and \(a^2-x^2\).
 
 **Worked type — complete the square**
 
