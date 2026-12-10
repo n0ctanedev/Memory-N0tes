@@ -30,8 +30,8 @@ These are fully worked practice variants based on the **Elements of Mathematics,
 | 12 | Open-box volume optimisation | [Optimisation](/topics/maths/applications-of-derivatives/#maxima-and-minima) | [8(d)](#maxima-and-minima) |
 | 13 | Approximate area error | [Differentials](/topics/maths/applications-of-derivatives/#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
 | 14 | Approximate cube-volume error | [Differentials](/topics/maths/applications-of-derivatives/#differentials-and-approximate-error) | [8(e)](#differentials-and-error-elements-extension) |
-| 15 | $0/0$ limit | [Indeterminate forms](./#indeterminate-forms) | Elements extension |
-| 16 | $1^\infty$ limit | [Indeterminate forms](./#indeterminate-forms) | Elements extension |
+| 15 | $0/0$ limit | [Indeterminate forms](/topics/maths/applications-of-derivatives/#indeterminate-forms) | Elements extension |
+| 16 | $1^\infty$ limit | [Indeterminate forms](/topics/maths/applications-of-derivatives/#indeterminate-forms) | Elements extension |
 
 ## Motion and rate of change
 
@@ -116,7 +116,7 @@ $
 
 Related method: [Rate of change of related quantities](/topics/maths/applications-of-derivatives/#rate-of-change-of-related-quantities).
 
-## Tangents and normals — Elements extension
+## Tangents and normals (Elements extension)
 
 ### Q5. Find tangent and normal to a parabola
 
@@ -292,7 +292,7 @@ Only $x=(16-2\sqrt{19})/3$ lies in $(0,6)$. The derivative changes from positive
 
 Related method: [Optimisation](/topics/maths/applications-of-derivatives/#maxima-and-minima).
 
-## Differentials and error — Elements extension
+## Differentials and error (Elements extension)
 
 ### Q13. Approximate error in the area of a circle
 
@@ -326,7 +326,7 @@ Thus the maximum percentage error in volume is approximately $3(0.5\%)=\boxed{1.
 
 Related method: [Differentials and approximate error](/topics/maths/applications-of-derivatives/#differentials-and-approximate-error).
 
-## Indeterminate forms — Elements extension
+## Indeterminate forms (Elements extension)
 
 ### Q15. Evaluate a $0/0$ limit
 
