@@ -1,6 +1,6 @@
 ---
 title: "Integrals — General MCQ"
-description: "Twenty progressive Class XII Mathematics MCQs on integration methods and definite integrals."
+description: "Twenty-four progressive Class XII Mathematics MCQs on integration methods, CHSE quadratic forms and definite integrals."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -11,7 +11,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Integrals — General MCQ
 
-20 original questions, progressing from direct antiderivatives to method selection and definite-integral properties.
+24 original questions, progressing from direct antiderivatives to the full CHSE quadratic/radical forms and definite-integral properties.
 
 ## A · Direct integration and substitution
 
@@ -320,6 +320,70 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
       - [ ] $1$
 
       Use $\sin^2x=(1-\cos2x)/2$; the cosine term integrates to zero between these limits.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+
+
+## E · General quadratic and radical forms
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-int-gen-q21" autoNumber={true} autoSubmit={true}>
+      Evaluate \(\int\frac{dx}{2x^2+3x+5}\).
+
+      - [ ] \(\frac{1}{\sqrt{31}}\tan^{-1}\left(\frac{4x+3}{\sqrt{31}}\right)+C\)
+      - [x] \(\frac{2}{\sqrt{31}}\tan^{-1}\left(\frac{4x+3}{\sqrt{31}}\right)+C\)
+      - [ ] \(\frac{2}{\sqrt{31}}\tan^{-1}\left(\frac{2x+3}{\sqrt{31}}\right)+C\)
+      - [ ] \(\ln|2x^2+3x+5|+C\)
+
+      Here \(4ac-b^2=31\); use the inverse-tangent form for a positive completed-square remainder.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-int-gen-q22" autoNumber={true} autoSubmit={true}>
+      In \(\int\frac{3x+5}{x^2+4x+8}\,dx\), the numerator can be written as:
+
+      - [ ] \(3(2x+4)-1\)
+      - [x] \(\frac32(2x+4)-1\)
+      - [ ] \(\frac32(2x+4)+1\)
+      - [ ] \(2x+4+1\)
+
+      Split the numerator into a multiple of the derivative of the denominator and a constant remainder.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-int-gen-q23" autoNumber={true} autoSubmit={true}>
+      Evaluate \(\int\frac{dx}{\sqrt{x^2+2x+5}}\).
+
+      - [x] \(\ln|x+1+\sqrt{x^2+2x+5}|+C\)
+      - [ ] \(\sin^{-1}(x+1)+C\)
+      - [ ] \(\ln|x+1+\sqrt{x^2+2x+4}|+C\)
+      - [ ] \(\tan^{-1}(x+1)+C\)
+
+      Complete the square: \(x^2+2x+5=(x+1)^2+4\).
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="math-int-gen-q24" autoNumber={true} autoSubmit={true}>
+      The standard antiderivative of \(\sqrt{a^2-x^2}\), for \(a>0\), is:
+
+      - [ ] \(\frac{x}{2}\sqrt{a^2-x^2}-\frac{a^2}{2}\sin^{-1}(x/a)+C\)
+      - [x] \(\frac{x}{2}\sqrt{a^2-x^2}+\frac{a^2}{2}\sin^{-1}(x/a)+C\)
+      - [ ] \(\frac{x}{2}\sqrt{a^2-x^2}+\frac{a}{2}\sin^{-1}(x/a)+C\)
+      - [ ] \(x\sqrt{a^2-x^2}+C\)
+
+      Differentiate the result to recover the integrand; the inverse-sine term has a positive sign.
     </Quiz>
   </TabItem>
 </Tabs>
