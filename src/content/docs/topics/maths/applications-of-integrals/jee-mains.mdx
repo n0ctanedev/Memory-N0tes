@@ -1,99 +1,111 @@
 ---
 title: "Applications of Integrals — JEE Main"
-description: "Applications of Integrals — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Applications of Integrals — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+PYQs from the JEE Main area-under-curves bank plus original probable practice. Explanations stay hidden until each question is submitted. **Marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="Applications of Integrals — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Find the area enclosed between y = x and y = x² on 0 ≤ x ≤ 1.",
-    "options": [
-      {
-        "value": "A",
-        "label": "1/3"
-      },
-      {
-        "value": "B",
-        "label": "1/6"
-      },
-      {
-        "value": "C",
-        "label": "1/2"
-      },
-      {
-        "value": "D",
-        "label": "2/3"
-      }
-    ],
-    "answer": "B",
-    "explanation": "On [0,1], x ≥ x². Area = ∫₀¹(x − x²)dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = 1/6.",
-    "id": "maths-applications-of-integrals-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "Find the area under y = 2x and above the x-axis from x = 0 to x = 3.",
-    "options": [
-      {
-        "value": "A",
-        "label": "3 square units"
-      },
-      {
-        "value": "B",
-        "label": "6 square units"
-      },
-      {
-        "value": "C",
-        "label": "9 square units"
-      },
-      {
-        "value": "D",
-        "label": "18 square units"
-      }
-    ],
-    "answer": "C",
-    "explanation": "The region is a triangle with base 3 and height 6, so area = ½ × 3 × 6 = 9. Equivalently, ∫₀³2x dx = 9.",
-    "id": "maths-applications-of-integrals-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-applications-of-integrals-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Find the area under y = 2x and above the x-axis from x = 0 to x = 3.",
-    "answer": 9,
-    "answerLabel": "9",
-    "tolerance": 0,
-    "explanation": "The region is a triangle with base 3 and height 6. Area = ½ × 3 × 6 = 9 square units.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/area-under-curves/)**
+
+Let f(x)=(x+1)/(x−1), for x>1, and define f₁=f, fᵢ₊₁=f∘fᵢ. If g(x)+f₂₆(x)=0, find the area bounded by y=g(x), y=x−3/2, y=0 and x=4.
+
+
+[[1/8 + ln 2]]
+
+---
+
+The iterates repeat with period four: f₂(x)=−1/x and f₄(x)=x, hence f₂₆=f₂ and g(x)=1/x. The line y=x−3/2 meets the x-axis at 3/2 and 1/x at x=2. The required area is ∫(3/2 to 2)(x−3/2)dx + ∫(2 to 4)dx/x = 1/8+ln2.
+</Quiz>
+
+<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/area-under-curves/)**
+
+Find the area of the region bounded by y=x²−8x and y=−x.
+
+
+[[343/6]]
+
+---
+
+The curves meet where x²−8x=−x, so x=0 or x=7. The upper curve is −x. Area=∫₀⁷[−x−(x²−8x)]dx=∫₀⁷(7x−x²)dx=343/2−343/3=343/6.
+</Quiz>
+
+<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 06 Apr · Shift 1">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/area-under-curves/)**
+
+Find the area of the region defined by 0≤y≤6−x, y²≥4x−3 and x≥0.
+
+
+[[9]]
+
+---
+
+For each y≥0, the right boundary is the smaller of x=6−y and x=(y²+3)/4. They meet at y=3. Thus area=∫₀³(y²+3)/4 dy + ∫₃⁶(6−y)dy=9.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-main-probable-04" title="Between curves">
+**Original probable practice — not a PYQ.**
+
+Find the area enclosed between y=x and y=x² on 0≤x≤1.
+
+- [ ] 1/3
+- [x] 1/6
+- [ ] 1/2
+- [ ] 2/3
+
+---
+
+On [0,1], x≥x². Area=∫₀¹(x−x²)dx=1/2−1/3=1/6.
+</Quiz>
+
+<Quiz id="math-main-probable-05" title="Area under a line">
+**Original probable practice — not a PYQ.**
+
+Find the area under y=2x and above the x-axis from x=0 to x=3.
+
+- [ ] 3
+- [ ] 6
+- [x] 9
+- [ ] 18
+
+---
+
+The area is ∫₀³2x dx=[x²]₀³=9 square units.
+</Quiz>
+
+<Quiz id="math-main-probable-06" title="Symmetry">
+**Original probable practice — not a PYQ.**
+
+Find the area enclosed by y=4−x² and the x-axis.
+
+- [ ] 8/3
+- [x] 16/3
+- [ ] 32/3
+- [ ] 4
+
+---
+
+The intercepts are x=±2. Area=∫₋₂²(4−x²)dx=2[4x−x³/3]₀²=32/3.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/area-under-curves/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
