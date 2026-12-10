@@ -90,7 +90,7 @@ $
 \end{aligned}
 $
 
-For \(a>0\) and \(Q>0\):
+For \(a>0\), \(Q>0\) and \(D\ne0\):
 
 $
 \begin{aligned}
