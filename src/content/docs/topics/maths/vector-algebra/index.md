@@ -44,9 +44,11 @@ Any three numbers proportional to $a_1,a_2,a_3$ are direction ratios of the vect
 
 $
 \boxed{
-l=\frac{a}{\sqrt{a^2+b^2+c^2}},\
-m=\frac{b}{\sqrt{a^2+b^2+c^2}},\
-n=\frac{c}{\sqrt{a^2+b^2+c^2}}
+\begin{aligned}
+l&=\frac{a}{\sqrt{a^2+b^2+c^2}},\\
+m&=\frac{b}{\sqrt{a^2+b^2+c^2}},\\
+n&=\frac{c}{\sqrt{a^2+b^2+c^2}}
+\end{aligned}
 }
 $
 
