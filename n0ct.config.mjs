@@ -72,7 +72,15 @@ const config = {
     codeblocks: {},
     katex: { strict: 'warn' },
     mermaid: { theme: 'default' },
-    quiz: { manifest: true, validate: true },
+    quiz: {
+      manifest: true,
+      validate: true,
+      quizDefaults: {
+        autoNumber: true,
+        shuffle: true,
+        confetti: false,
+      },
+    },
     pwa: {},
   },
 
