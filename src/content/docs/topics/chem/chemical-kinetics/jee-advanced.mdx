@@ -1,115 +1,119 @@
 ---
 title: "Chemical Kinetics — JEE Advanced"
-description: "Chemical Kinetics JEE Advanced scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Chemical Kinetics — JEE Advanced
 
-All items are original JEE Advanced-style practice, not PYQs. The displayed rubric is illustrative; official Advanced marking varies by question and paper.
+Native quizzes are used, with worked solutions revealed after submission. Advanced paper marking differs by type and year; the standard quiz result is not an official marks calculator.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Chemical Kinetics — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 for any exact pair of correct choices · +1 for any one correct choice · −2 other attempted sets · 0 unanswered; numerical items +3/−1/0. This is an illustrative practice rubric, not an official paper-specific scheme."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Select every correct statement about reaction order, molecularity and rate-constant units.",
-    "options": [
-      {
-        "value": "A",
-        "label": "The order of a reaction is determined experimentally from its rate law."
-      },
-      {
-        "value": "B",
-        "label": "Molecularity is defined for an elementary step."
-      },
-      {
-        "value": "C",
-        "label": "For a first-order reaction, k has unit s⁻¹."
-      },
-      {
-        "value": "D",
-        "label": "The overall order of a complex reaction must equal its molecularity."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "Order is obtained from the experimental rate law; molecularity applies to an elementary step. A first-order rate constant has unit time⁻¹. A complex reaction's overall order need not equal any single-step molecularity.",
-    "id": "chem-chemical-kinetics-adv-01",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "C"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "C"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "C"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "numeric",
-    "prompt": "For a first-order reaction, k = 2.303 × 10⁻² s⁻¹. Calculate the time required for 90% completion in seconds.",
-    "answer": 100,
-    "answerLabel": "100 s",
-    "tolerance": 0.1,
-    "explanation": "For 90% completion, [A]₀/[A] = 10. The first-order law gives t = (2.303/k)log₁₀10 = 2.303/(2.303 × 10⁻²) = 100 s.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "chem-chemical-kinetics-adv-02",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="chem-kinetics-adv-pyq-2026-p2" title="JEE Advanced 2026 · Paper 2">
+For a first-order reaction \(\mathrm{R\to P}\), which statements are correct?
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+- [x] \([R]\) decreases exponentially with time.
+- [ ] \([P]\) rises linearly with time.
+- [x] \(d[P]/dt\) decreases exponentially with time.
+- [x] The rate constant remains constant at fixed temperature.
+
+---
+
+\([R]=[R]_0e^{-kt}\) and \([P]=[R]_0(1-e^{-kt})\), so the product rises asymptotically, not linearly. Its rate is \(d[P]/dt=k[R]_0e^{-kt}\), and k depends on temperature, not time. [Verified PYQ · JEE Advanced 2026 · Paper 2; text rendering of the graph question](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/).
+</Quiz>
+
+<Quiz id="chem-kinetics-adv-pyq-2026-p1" title="JEE Advanced 2026 · Paper 1">
+A reversible elementary reaction \(\mathrm{R\rightleftharpoons P}\) has first-order forward and backward rate constants \(k_f\) and \(k_b\). Initially \([R]=[R]_0\), \([P]=0\). If \(k_b=4k_f\), what is the equilibrium concentration of P as a fraction of \([R]_0\)?
+
+- [ ] 0.80
+- [x] 0.20
+- [ ] 0.40
+- [ ] 0.50
+
+---
+
+At equilibrium, \(k_f[R]_{eq}=k_b[P]_{eq}\), so \([R]_{eq}=4[P]_{eq}\). Conservation gives \([R]_{eq}+[P]_{eq}=[R]_0\), hence \([P]_{eq}=0.2[R]_0\). [Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/).
+</Quiz>
+
+<Quiz id="chem-kinetics-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
+For \(\mathrm{A+R\to product}\), the rate is \(k[A][R]\). Initially \([R]_0=10[A]_0\). A pseudo-first-order approximation treats [R] as constant. When the reaction is 40% complete, calculate the relative error in the approximate rate in percent to two decimal places.
+
+[[4.17]]
+
+---
+
+At 40% completion, \([A]=0.6[A]_0\), \([R]=9.6[A]_0\). True rate = \(5.76k[A]_0^2\); approximate rate = \(6.00k[A]_0^2\). Relative error = \((6.00-5.76)/5.76\times100=4.17\%\). [Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/).
+</Quiz>
+
+<Quiz id="chem-kinetics-adv-pyq-2024-p1" title="JEE Advanced 2024 · Paper 1">
+A reaction follows the mechanism:
+
+\[
+2\mathrm{NO}\underset{k_{-1}}{\stackrel{k_1}{\rightleftharpoons}}\mathrm{N_2O_2}
+\quad\text{(fast equilibrium)}
+\]
+\[
+\mathrm{N_2O_2+H_2}\xrightarrow{k_2}\mathrm{N_2O+H_2O}
+\quad\text{(slow)}
+\]
+
+The final step is fast. What is the overall reaction order?
+
+[[3]]
+
+---
+
+The slow step gives rate \(=k_2[N_2O_2][H_2]\). From the fast pre-equilibrium, \([N_2O_2]=(k_1/k_{-1})[NO]^2\). Therefore rate \(\propto[NO]^2[H_2]\), total order **3**. [Verified PYQ · JEE Advanced 2024 · Paper 1](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-kinetics-adv-prob-01" title="Order and molecularity">
+Select every correct statement.
+
+- [x] Reaction order is determined experimentally from the rate law.
+- [x] Molecularity is defined for an elementary step.
+- [x] A first-order rate constant has unit s⁻¹.
+- [ ] The overall order of every complex reaction equals its molecularity.
+
+---
+
+Order comes from the experimental rate law. Molecularity applies to an elementary step only; for a first-order process, k has dimension time⁻¹. The overall order of a complex reaction need not match the molecularity of any step.
+</Quiz>
+
+<Quiz id="chem-kinetics-adv-prob-02" title="First-order completion time">
+For a first-order reaction with \(k=2.303\times10^{-2}\ \mathrm{s^{-1}}\), calculate the time for 90% completion in seconds.
+
+[[100]]
+
+---
+
+90% completion means \([A]_0/[A]=10\). Then \(t=(2.303/k)\log_{10}10=2.303/(2.303\times10^{-2})=100\) s.
+</Quiz>
+
+<Quiz id="chem-kinetics-adv-prob-03" title="Arrhenius equation">
+The rate constant doubles when temperature rises from 300 K to 310 K. Assuming the Arrhenius activation energy is constant, what does this imply?
+
+- [ ] The activation energy becomes zero.
+- [x] The fraction of molecules with energy at least equal to the activation energy increases.
+- [ ] The reaction order doubles.
+- [ ] The equilibrium constant must double.
+
+---
+
+Increasing temperature increases the fraction of molecules with energy at least \(E_a\), so the rate constant rises. It does not change reaction order or force the equilibrium constant to double.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking is paper- and question-specific. This page uses native quiz correctness feedback; it does not pretend to calculate an official paper total or partial-credit score.
+
+**Sources:** [JEE Advanced PYQ chapter archive](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/) · [Official JEE Advanced 2026 information bulletin and papers](https://jeeadv.ac.in/).
+
