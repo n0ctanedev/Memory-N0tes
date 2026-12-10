@@ -8,7 +8,7 @@ The primary academic source depends on the subject.
 
 ### Mathematics — Odisha CHSE / Elements first
 
-- Use the **Bureau's Higher Secondary (+2) Elements of Mathematics** published by the Odisha State Bureau of Text Book Preparation and Production as the primary textbook for Class XII Mathematics. Use Part I or Part II according to the chapter.
+- Use the **Bureau's Higher Secondary (+2) Elements of Mathematics** published by the Odisha State Bureau of Text Book Preparation and Production as the primary textbook for Class XII Mathematics. The supplied older consolidated edition is one volume; the current Part I / Part II presentation is a split of that same content, not a revision. Use the consolidated edition as one continuous reference and preserve its original chapter numbers, titles, terminology and exercise patterns. Mention Part I / Part II only as a locating aid when needed.
 - Use the latest applicable **CHSE Odisha Mathematics syllabus and rationalised syllabus** to determine what is core examinable scope. Record the syllabus/reprint used when the scope is ambiguous.
 - NCERT Mathematics is a secondary reference for cross-checking notation, definitions or a proof when useful. It must not silently replace or narrow the Elements chapter coverage.
 - Preserve the Elements textbook's terminology, notation, methods, exercise patterns, assumptions, examples and expected solution depth.

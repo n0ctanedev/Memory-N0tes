@@ -144,6 +144,55 @@ for (const subject of Object.keys(required)) {
   }
 }
 
+const calculusCoverage = [
+  { chapter: "applications-of-derivatives", quizzes: 20, questions: 16 },
+  { chapter: "integrals", quizzes: 24, questions: 28 }
+];
+
+for (const item of calculusCoverage) {
+  const dir = new URL("maths/" + item.chapter + "/", root);
+  const label = "maths/" + item.chapter;
+  const pages = ["index.md", "formula-sheet.md", "general-mcq.mdx", "boards-questions.md", "derivations.md"];
+  const contents = {};
+
+  for (const page of pages) {
+    const file = new URL(page, dir);
+    if (!await exists(file)) {
+      errors.push(label + ": missing calculus page " + page);
+      continue;
+    }
+    contents[page] = await readFile(file, "utf8");
+    if (/Content pending|Add only important/i.test(contents[page])) {
+      errors.push(label + "/" + page + ": unfinished content placeholder remains");
+    }
+  }
+
+  const quizPage = contents["general-mcq.mdx"] ?? "";
+  const quizzes = [...quizPage.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
+  if (quizzes.length !== item.quizzes) {
+    errors.push(label + "/general-mcq.mdx: expected " + item.quizzes + " native Quiz blocks, found " + quizzes.length);
+  }
+  if ([...quizPage.matchAll(/<QuizResults\b/g)].length !== 1 ||
+      quizPage.indexOf("<QuizResults") < quizPage.lastIndexOf("</Quiz>")) {
+    errors.push(label + "/general-mcq.mdx: expected one QuizResults after the full question set");
+  }
+
+  const boardPage = contents["boards-questions.md"] ?? "";
+  const questionNumbers = [...boardPage.matchAll(/^### Q(\d+)\./gm)].map(match => Number(match[1]));
+  const expectedNumbers = Array.from({ length: item.questions }, (_, index) => index + 1);
+  if (questionNumbers.length !== item.questions ||
+      questionNumbers.some((number, index) => number !== expectedNumbers[index])) {
+    errors.push(label + "/boards-questions.md: expected complete sequential solved questions Q1–Q" + item.questions);
+  }
+}
+
+const integralOverview = await readFile(new URL("maths/integrals/index.md", root), "utf8");
+for (const required of ["General rational quadratic forms", "General radical quadratic forms", "For \\(a<0\\)", "D=0"]) {
+  if (!integralOverview.includes(required)) {
+    errors.push("maths/integrals/index.md: missing general integral case " + required);
+  }
+}
+
 try {
   const config = await readFile(new URL("../n0ct.config.mjs", import.meta.url), "utf8");
   if (!/quizDefaults\s*:\s*\{[^}]*autoNumber\s*:\s*true/.test(config)) {
@@ -161,5 +210,5 @@ if (errors.length) {
   for (const error of errors) console.error("- " + error);
   process.exitCode = 1;
 } else {
-  console.log("Content structure OK: " + count + " required chapter pages checked, including native JEE/NEET Quiz coverage, verified PYQs, probable practice and raw-mark integration.");
+  console.log("Content structure OK: " + count + " required chapter pages checked, including native JEE/NEET Quiz coverage, verified PYQs, raw-mark integration and complete CHSE calculus chapter checks.");
 }

@@ -1,7 +1,7 @@
 // @ts-check
 
-/** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] */
-const chapter = (subject, slug, title, middlePage = 'derivations') => {
+/** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] @param {boolean} [chapterFormulaSheet] */
+const chapter = (subject, slug, title, middlePage = 'derivations', chapterFormulaSheet = false) => {
   const middle = middlePage === 'diagrams-and-processes'
     ? { slug: 'topics/' + subject + '/' + slug + '/diagrams-and-processes', label: 'Diagrams & Processes' }
     : { slug: 'topics/' + subject + '/' + slug + '/derivations', label: 'Derivations' };
@@ -16,6 +16,7 @@ const chapter = (subject, slug, title, middlePage = 'derivations') => {
     items: [
       { slug: 'topics/' + subject + '/' + slug, label: 'Overview' },
       { slug: 'topics/' + subject + '/' + slug + '/general-mcq', label: 'General MCQ' },
+      ...(chapterFormulaSheet ? [{ slug: 'topics/' + subject + '/' + slug + '/formula-sheet', label: 'Formula Sheet' }] : []),
       middle, ...exams,
     ],
   };
@@ -27,7 +28,13 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => (
   items: [
     { slug: 'topics/' + slug, label: 'Overview' },
     ...(formulaSheet ? [{ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' }] : []),
-    ...chapters.map(([chapterSlug, title]) => chapter(slug, chapterSlug, title)),
+    ...chapters.map(([chapterSlug, title]) => chapter(
+      slug,
+      chapterSlug,
+      title,
+      'derivations',
+      slug === 'maths' && ['applications-of-derivatives', 'integrals'].includes(chapterSlug),
+    )),
   ],
 });
 
