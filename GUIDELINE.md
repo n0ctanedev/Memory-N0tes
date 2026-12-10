@@ -37,7 +37,7 @@ Prioritise formulas/equations, laws/rules, properties, standard results, conditi
 
 Use Starlight-N0ct's Expressive Code tabs for useful variants of the same formula: equivalent forms, SI/CGS units, sign conventions, assumptions or special cases.
 
-```md
+````md
 :::code-tabs{sync="unique-formula-id"}
 
 ```latex label="Molarity"
@@ -53,7 +53,7 @@ mol L^{-1}
 ```
 
 :::
-```
+````
 
 - Use a unique `sync` key and concise tab labels.
 - Keep only labelled fenced code blocks inside `:::code-tabs`.
