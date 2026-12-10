@@ -36,6 +36,14 @@ These are worked practice variants based on **Elements of Mathematics, Chapter 9
 | 18 | Split interval | [Properties](./#properties-of-definite-integrals) | [9(j)](#properties-of-definite-integrals) |
 | 19 | Reduction formula | [Reduction formulae](./#reduction-formulae-elements-extension) | Elements extension |
 | 20 | Definite integral from a reduction relation | [Reduction formulae](./#reduction-formulae-elements-extension) | Elements extension |
+| 21 | General quadratic denominator | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 22 | Linear numerator over a quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 23 | Reciprocal square root of a quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 24 | Linear numerator over a square root | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 25 | Square root of (a^2-x^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 26 | Square root of (x^2+a^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 27 | Square root of (x^2-a^2) | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
+| 28 | Square root of a general quadratic | [Standard forms](./#standard-quadratic-forms) | [9(d)](#further-chse-quadratic-and-radical-forms) |
 
 ## Direct integration
 
@@ -416,3 +424,149 @@ I_4=\frac34I_2
 $
 
 Related method: [Reduction formulae](/topics/maths/integrals/#reduction-formulae-elements-extension).
+
+## Further CHSE quadratic and radical forms
+
+### Q21. Integrate the reciprocal of a general quadratic
+
+Evaluate \(\int\frac{dx}{2x^2+3x+5}\).
+
+**Solution**
+
+Here \(a=2,b=3,c=5\), so \(4ac-b^2=31>0\).
+
+$
+\begin{aligned}
+\int\frac{dx}{2x^2+3x+5}
+&=\frac{2}{\sqrt{31}}
+\tan^{-1}\left(\frac{4x+3}{\sqrt{31}}\right)+C.
+\end{aligned}
+$
+
+### Q22. Integrate a linear numerator over a quadratic
+
+Evaluate \(\int\frac{3x+5}{x^2+4x+8}\,dx\).
+
+**Solution**
+
+The derivative of the denominator is \(2x+4\), and
+
+$
+3x+5=\frac32(2x+4)-1.
+$
+
+$
+\begin{aligned}
+I&=\frac32\ln(x^2+4x+8)
+-\int\frac{dx}{(x+2)^2+4}\\
+&=\boxed{\frac32\ln(x^2+4x+8)
+-\frac12\tan^{-1}\left(\frac{x+2}{2}\right)+C}.
+\end{aligned}
+$
+
+### Q23. Integrate the reciprocal square root of a quadratic
+
+Evaluate \(\int\frac{dx}{\sqrt{x^2+2x+5}}\).
+
+**Solution**
+
+Complete the square:
+
+$
+x^2+2x+5=(x+1)^2+4.
+$
+
+$
+\boxed{\int\frac{dx}{\sqrt{x^2+2x+5}}
+=\ln\left|x+1+\sqrt{x^2+2x+5}\right|+C}.
+$
+
+### Q24. Integrate a linear numerator over a square root
+
+Evaluate \(\int\frac{2x+5}{\sqrt{x^2+4x+8}}\,dx\).
+
+**Solution**
+
+Write \(2x+5=(2x+4)+1\), where \(2x+4\) is the derivative of the radicand.
+
+$
+\begin{aligned}
+I&=2\sqrt{x^2+4x+8}
++\int\frac{dx}{\sqrt{(x+2)^2+4}}\\
+&=\boxed{2\sqrt{x^2+4x+8}
++\ln\left|x+2+\sqrt{x^2+4x+8}\right|+C}.
+\end{aligned}
+$
+
+### Q25. Integrate the square root of \(a^2-x^2\)
+
+Evaluate \(\int\sqrt{9-x^2}\,dx\).
+
+**Solution**
+
+Use the standard result with \(a=3\):
+
+$
+\boxed{
+\int\sqrt{9-x^2}\,dx
+=\frac{x}{2}\sqrt{9-x^2}
++\frac92\sin^{-1}\left(\frac x3\right)+C
+}.
+$
+
+### Q26. Integrate the square root of \(x^2+a^2\)
+
+Evaluate \(\int\sqrt{x^2+4}\,dx\).
+
+**Solution**
+
+Use the standard result with \(a=2\):
+
+$
+\boxed{
+\int\sqrt{x^2+4}\,dx
+=\frac{x}{2}\sqrt{x^2+4}
++2\ln\left|x+\sqrt{x^2+4}\right|+C
+}.
+$
+
+### Q27. Integrate the square root of \(x^2-a^2\)
+
+Evaluate \(\int\sqrt{x^2-9}\,dx\), for \(x>3\).
+
+**Solution**
+
+Use the standard result with \(a=3\):
+
+$
+\boxed{
+\int\sqrt{x^2-9}\,dx
+=\frac{x}{2}\sqrt{x^2-9}
+-\frac92\ln\left|x+\sqrt{x^2-9}\right|+C
+}.
+$
+
+### Q28. Integrate the square root of a general quadratic
+
+Evaluate \(\int\sqrt{2x^2+4x+5}\,dx\).
+
+**Solution**
+
+Complete the square:
+
+$
+2x^2+4x+5=2(x+1)^2+3.
+$
+
+With \(a=2,b=4,c=5\), the general quadratic formula gives
+
+$
+\boxed{
+\int\sqrt{2x^2+4x+5}\,dx
+=\frac{x+1}{2}\sqrt{2x^2+4x+5}
++\frac{3}{2\sqrt2}
+\ln\left|4x+4+2\sqrt2\sqrt{2x^2+4x+5}\right|+C
+}.
+$
+
+
