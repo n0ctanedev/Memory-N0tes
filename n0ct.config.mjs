@@ -72,6 +72,7 @@ const config = {
     katex: { strict: 'warn' },
     mermaid: { theme: 'default' },
     quiz: { manifest: true, validate: true },
+    pwa: {},
   },
 
   icons: { iconDir: './src/icons', include: { lucide: ['*'] } },
