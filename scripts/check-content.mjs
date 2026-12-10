@@ -78,6 +78,7 @@ try {
   if (!component.includes('data-review-tab="explanation"')) errors.push("ExamBank: missing post-submit Explanation tab");
   if (!component.includes('<th scope="col">Question</th><th scope="col">Explanation</th>')) errors.push("ExamBank: missing Question | Explanation table header");
   if (!component.includes("review.hidden = false")) errors.push("ExamBank: review panel is not revealed after submission");
+  if (!component.includes("<n0ct-exam-bank") || !component.includes('customElements.define("n0ct-exam-bank"')) errors.push("ExamBank: registered custom element must match the rendered root tag");
 } catch { errors.push("ExamBank: component is missing"); }
 if (errors.length) {
   console.error("Content structure check failed:");
