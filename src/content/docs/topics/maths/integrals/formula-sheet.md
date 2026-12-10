@@ -73,7 +73,7 @@ Complete the square in $ax^2+bx+c$ before applying a standard form.
 
 ## General quadratic forms
 
-Let \(Q=ax^2+bx+c\), \(a>0\), \(D=b^2-4ac\), \(Q>0\) where a radical occurs.
+Let \(Q=ax^2+bx+c\), \(a\ne0\), and \(D=b^2-4ac\).
 
 $
 \begin{aligned}
@@ -86,30 +86,57 @@ $
 \end{cases}\\
 \int\frac{px+q}{Q}\,dx
 &=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q},\\
-\int\frac{dx}{\sqrt Q}
-&=\frac1{\sqrt a}\ln|2ax+b+2\sqrt a\sqrt Q|+C,\\
-\int\frac{px+q}{\sqrt Q}\,dx
-&=\frac pa\sqrt Q
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q},\\
-\int\sqrt Q\,dx
-&=\frac{(2ax+b)\sqrt Q}{4a}
-+\frac{4ac-b^2}{8a^{3/2}}
-\ln|2ax+b+2\sqrt a\sqrt Q|+C.
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}.
 \end{aligned}
 $
 
-## Square-root standard forms
+For \(a>0\) and \(Q>0\):
 
 $
 \begin{aligned}
-\int\sqrt{a^2-x^2}\,dx
-&=\frac{x}{2}\sqrt{a^2-x^2}+\frac{a^2}{2}\sin^{-1}\frac xa+C,\\
-\int\sqrt{x^2+a^2}\,dx
-&=\frac{x}{2}\sqrt{x^2+a^2}+\frac{a^2}{2}\ln|x+\sqrt{x^2+a^2}|+C,\\
-\int\sqrt{x^2-a^2}\,dx
-&=\frac{x}{2}\sqrt{x^2-a^2}-\frac{a^2}{2}\ln|x+\sqrt{x^2-a^2}|+C.
+\int\frac{dx}{\sqrt Q}
+&=\frac1{\sqrt a}\ln|2ax+b+2\sqrt a\sqrt Q|+C,\\
+\int\sqrt Q\,dx
+&=\frac{(2ax+b)\sqrt Q}{4a}
++\frac{4ac-b^2}{8a^{3/2}}\ln|2ax+b+2\sqrt a\sqrt Q|+C.
 \end{aligned}
+$
+
+For \(a>0\), \(D=0\), and \(h=-b/(2a)\), so \(Q=a(x-h)^2\):
+
+$
+\begin{aligned}
+\int\frac{dx}{\sqrt Q}
+&=
+\begin{cases}
+\frac1{\sqrt a}\ln|x-h|+C,&x>h,\\
+-\frac1{\sqrt a}\ln|x-h|+C,&x<h,
+\end{cases}\\
+\int\sqrt Q\,dx
+&=\frac{\sqrt a}{2}(x-h)|x-h|+C.
+\end{aligned}
+$
+
+For \(a<0\), put \(A=-a>0\), \(h=-b/(2a)\), \(B=c+b^2/(4A)>0\), and \(Q=B-A(x-h)^2\). On \(|x-h|<\sqrt{B/A}\):
+
+$
+\begin{aligned}
+\int\frac{dx}{\sqrt Q}
+&=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C,\\
+\int\sqrt Q\,dx
+&=\frac{x-h}{2}\sqrt Q
++\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C.
+\end{aligned}
+$
+
+For any \(a\ne0\):
+
+$
+\boxed{
+\int\frac{px+q}{\sqrt Q}\,dx
+=\frac pa\sqrt Q+
+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}
+}
 $
 
 ## Partial fractions
