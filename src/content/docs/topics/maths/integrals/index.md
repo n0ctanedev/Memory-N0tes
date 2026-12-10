@@ -147,9 +147,9 @@ $
 
 ## Standard quadratic forms
 
-Complete the square before selecting a standard form. The current CHSE syllabus lists ten families of simple integrals; the formulas below cover the common standard forms and show how to reduce the general quadratic cases.
+Complete the square before choosing a formula. The current CHSE syllabus lists ten families of simple integrals; the formulas here cover the listed forms and show how to reduce the general quadratic cases.
 
-### Standard forms
+### Familiar standard forms
 
 Assume \(a>0\). Work on intervals where each denominator is non-zero and each square root is real.
 
@@ -170,15 +170,13 @@ $
 \end{aligned}
 $
 
-### General quadratic forms
+### General rational quadratic forms
 
-Let \(Q=ax^2+bx+c\), \(a>0\), and \(D=b^2-4ac\). Complete the square:
+Let \(Q=ax^2+bx+c\), \(a\ne0\), and \(D=b^2-4ac\). Complete the square:
 
 $
 Q=\frac{(2ax+b)^2-D}{4a}.
 $
-
-For the rational form:
 
 $
 \int\frac{dx}{Q}=
@@ -189,72 +187,78 @@ $
 \end{cases}
 $
 
-For a linear numerator, split it into a multiple of \(Q'\) and a constant:
+For a linear numerator, split it into a multiple of \(Q'\) and a constant. This identity holds for any \(a\ne0\):
 
 $
-\begin{aligned}
+\boxed{
 \int\frac{px+q}{Q}\,dx
-&=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}.
-\end{aligned}
+=\frac{p}{2a}\ln|Q|
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}
+}.
 $
 
-For the radical forms, put \(Q=ax^2+bx+c\), \(a>0\), and stay on an interval where \(Q>0\):
+### General radical quadratic forms
+
+Let \(Q=ax^2+bx+c\). For \(a>0\) and \(Q>0\), the standard results are
 
 $
 \begin{aligned}
 \int\frac{dx}{\sqrt Q}
 &=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C,\\
-\int\frac{px+q}{\sqrt Q}\,dx
-&=\frac pa\sqrt Q
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}.
+\int\sqrt Q\,dx
+&=\frac{(2ax+b)\sqrt Q}{4a}
++\frac{4ac-b^2}{8a^{3/2}}
+\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C.
 \end{aligned}
 $
 
-One useful general square-root result is
+For \(a>0\) with \(D=0\), put \(h=-b/(2a)\), so \(Q=a(x-h)^2\). On either side of \(h\):
+
+$
+\begin{aligned}
+\int\frac{dx}{\sqrt Q}
+&=
+\begin{cases}
+\frac1{\sqrt a}\ln|x-h|+C,&x>h,\\
+-\frac1{\sqrt a}\ln|x-h|+C,&x<h,
+\end{cases}\\
+\int\sqrt Q\,dx
+&=\frac{\sqrt a}{2}(x-h)|x-h|+C.
+\end{aligned}
+$
+
+For \(a<0\), write \(A=-a>0\), \(h=-b/(2a)\) and \(B=c+b^2/(4A)\). When \(B>0\),
+
+$
+Q=B-A(x-h)^2,
+\qquad |x-h|<\sqrt{\frac BA}.
+$
+
+The corresponding real radical integrals are
+
+$
+\begin{aligned}
+\int\frac{dx}{\sqrt Q}
+&=\frac1{\sqrt A}
+\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C,\\
+\int\sqrt Q\,dx
+&=\frac{x-h}{2}\sqrt Q
++\frac{B}{2\sqrt A}
+\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C.
+\end{aligned}
+$
+
+For any \(a\ne0\), the linear-numerator form follows from \(Q'=2ax+b\):
 
 $
 \boxed{
-\int\sqrt Q\,dx
-=\frac{(2ax+b)\sqrt Q}{4a}
-+\frac{4ac-b^2}{8a^{3/2}}
-\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C
-}
+\int\frac{px+q}{\sqrt Q}\,dx
+=\frac pa\sqrt Q+
+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}
+}.
 $
 
-### Integrals of square roots
-
-$
-\begin{aligned}
-\int\sqrt{a^2-x^2}\,dx
-&=\frac{x}{2}\sqrt{a^2-x^2}
-+\frac{a^2}{2}\sin^{-1}\frac xa+C,\\
-\int\sqrt{x^2+a^2}\,dx
-&=\frac{x}{2}\sqrt{x^2+a^2}
-+\frac{a^2}{2}\ln\left|x+\sqrt{x^2+a^2}\right|+C,\\
-\int\sqrt{x^2-a^2}\,dx
-&=\frac{x}{2}\sqrt{x^2-a^2}
--\frac{a^2}{2}\ln\left|x+\sqrt{x^2-a^2}\right|+C.
-\end{aligned}
-$
-
-These results cover the syllabus forms involving \(1/Q\), \(1/\sqrt Q\), \((px+q)/Q\), \((px+q)/\sqrt Q\) and \(\sqrt Q\), along with the special cases \(x^2\pm a^2\) and \(a^2-x^2\).
-
-**Worked type — complete the square**
-
-$
-\begin{aligned}
-\int\frac{dx}{x^2+6x+13}
-&=\int\frac{dx}{(x+3)^2+4}\\
-&=\frac12\tan^{-1}\left(\frac{x+3}{2}\right)+C.
-\end{aligned}
-$
-
-**Linear numerator over a quadratic**
-
-For $\int (px+q)/(ax^2+bx+c)\,dx$, write the numerator as $A(2ax+b)+B$. The derivative-multiple part gives a logarithm; the remaining constant-over-quadratic part is handled by completing the square.
-
-[Standard-form practice → Boards Questions Q7–Q8](/topics/maths/integrals/boards-questions/#standard-quadratic-forms) · [General quadratic and radical practice → Q21–Q28](/topics/maths/integrals/boards-questions/#further-chse-quadratic-and-radical-forms)
+These formulas cover the syllabus forms involving \(1/Q\), \(1/\sqrt Q\), \((px+q)/Q\), \((px+q)/\sqrt Q\) and \(\sqrt Q\), including both signs of the leading coefficient wherever the radical is real.
 
 ## Partial fractions
 
