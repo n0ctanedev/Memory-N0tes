@@ -6,47 +6,46 @@ sidebar:
   order: 7
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrostatic Potential and Capacitance — NEET
 
 Both PYQs below are adapted from **NEET (UG) 2024, booklet T3**. Wording and options are compactly paraphrased; question numbers and answer reasoning are retained.
 
-<ExamBank
-  title="NEET Physics · 2024 booklet T3"
-  schemeLabel="NEET single-correct raw scheme: +4 correct · −1 incorrect · 0 unanswered"
-  questions={[
-    {
-      id: "epc-neet-2024-t3-q16",
-      source: "NEET UG 2024 · 5 May 2024 · Booklet T3 · Physics Q16",
-      type: "single",
-      prompt: "A dipole has moment magnitude 4 × 10⁻⁶ C m. At an axial point 2 m from its centre, an assertion states that V = ±9 × 10³ V. The reason states the axial far-field potential formula V = ±2kp/r². Which choice is correct?",
-      options: [
-        { value: "A", label: "Assertion is true; reason is false." },
-        { value: "B", label: "Assertion is false; reason is true." },
-        { value: "C", label: "Both are true, and the reason explains the assertion." },
-        { value: "D", label: "Both are true, but the reason does not explain the assertion." }
-      ],
-      answer: "A",
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "For an axial far-field point, V = ±kp/r², not ±2kp/r². With k = 9 × 10⁹, p = 4 × 10⁻⁶ and r = 2 m, V = ±9 × 10³ V."
-    },
-    {
-      id: "epc-neet-2024-t3-q40",
-      source: "NEET UG 2024 · 5 May 2024 · Booklet T3 · Physics Q40",
-      type: "single",
-      prompt: "A parallel-plate capacitor remains connected to a battery while its plates are moved closer. Which statements are correct? A: stored charge increases. B: stored energy decreases. C: capacitance increases. D: Q/V remains unchanged. E: the product QV increases.",
-      options: [
-        { value: "A", label: "B, D and E only" },
-        { value: "B", label: "A, B and C only" },
-        { value: "C", label: "A, B and E only" },
-        { value: "D", label: "A, C and E only" }
-      ],
-      answer: "D",
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "Battery connection fixes V. Reducing d increases C, so Q = CV and U = 1/2 CV² increase. Since Q/V = C, statement D is not unchanged."
-    }
-  ]}
-/>
+<Quiz id="epc-neet-2024-t3-q16" title="NEET UG 2024 · Booklet T3 · Physics Q16">
+A dipole has moment magnitude \(4\times10^{-6}\ \mathrm{C\,m}\). At an axial point 2 m from its centre, an assertion states that \(V=\pm9\times10^3\ \mathrm V\). The reason states the axial far-field potential formula \(V=\pm2kp/r^2\). Which choice is correct?
+
+- [x] Assertion is true; reason is false.
+- [ ] Assertion is false; reason is true.
+- [ ] Both are true, and the reason explains the assertion.
+- [ ] Both are true, but the reason does not explain the assertion.
+
+---
+
+For an axial far-field point, \(V=\pm kp/r^2\), not \(\pm2kp/r^2\). With \(k=9\times10^9\), \(p=4\times10^{-6}\) and \(r=2\ \mathrm m\), \(V=\pm9\times10^3\ \mathrm V\).
+</Quiz>
+
+<Quiz id="epc-neet-2024-t3-q40" title="NEET UG 2024 · Booklet T3 · Physics Q40">
+A parallel-plate capacitor remains connected to a battery while its plates are moved closer. Which statements are correct?
+
+A: stored charge increases. B: stored energy decreases. C: capacitance increases. D: Q/V remains unchanged. E: the product QV increases.
+
+- [ ] B, D and E only
+- [ ] A, B and C only
+- [ ] A, B and E only
+- [x] A, C and E only
+
+---
+
+Battery connection fixes V. Reducing d increases C, so Q=CV and \(U=\frac12 CV^2\) increase. Since Q/V=C, statement D is not unchanged; statement B is also false.
+</Quiz>
+
+## Results
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="NEET raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The raw score is derived from native quiz results and is not a percentile or rank estimate.
 
 [NEET (UG) official portal](https://neet.nta.nic.in/)
