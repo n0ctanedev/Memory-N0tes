@@ -13,7 +13,7 @@ const { title, schemeLabel, questions } = Astro.props;
 const config = JSON.stringify({ title, schemeLabel, questions }).replace(/</g, "\\u003c");
 ---
 
-<section class="n0ct-exam-bank" data-config={config}>
+<n0ct-exam-bank class="n0ct-exam-bank" data-config={config} role="region" aria-label={title}>
   <header class="bank-header">
     <p class="bank-kicker">Interactive practice · raw-mark evaluation</p>
     <h2>{title}</h2>
@@ -40,7 +40,7 @@ const config = JSON.stringify({ title, schemeLabel, questions }).replace(/</g, "
     </section>
   </div>
   <p class="bank-note">Explanations and correct answers appear only after evaluation. Unanswered questions receive the scheme's stated zero. Scores are raw marks, not a rank or percentile prediction.</p>
-</section>
+</n0ct-exam-bank>
 
 <script>
   type BankOption = { value: string; label: string };
@@ -297,7 +297,7 @@ const config = JSON.stringify({ title, schemeLabel, questions }).replace(/</g, "
 </script>
 
 <style>
-  .n0ct-exam-bank { border: 1px solid var(--sl-color-hairline); border-radius: 1rem; padding: 1rem; margin-block: 1.5rem; }
+  .n0ct-exam-bank { display: block; border: 1px solid var(--sl-color-hairline); border-radius: 1rem; padding: 1rem; margin-block: 1.5rem; }
   .bank-header { margin-bottom: 1rem; }
   .bank-header h2 { margin: .15rem 0 .5rem; }
   .bank-header p:last-child, .bank-note { color: var(--sl-color-gray); font-size: .9rem; }
