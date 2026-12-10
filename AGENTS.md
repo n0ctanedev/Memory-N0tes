@@ -53,7 +53,7 @@ Do not create separate blog routes or split the main chapter overview notes acro
 
 ## Academic content policy
 
-- Follow `GUIDELINE.md` exactly.
+- Follow `GUIDELINES.md` exactly.
 - Official NCERT Class XII textbook is the only content source.
 - Do not infer facts or fill source gaps from memory/web/coaching notes.
 - Use compact clauses, formulas, rules, tables, graphs and diagrams. No textbook paragraphs.
