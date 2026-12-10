@@ -39,8 +39,26 @@ function checkExamBank(data, label, subject, chapter, file) {
   if (data.includes("Question bank pending")) errors.push(label + ": pending placeholder remains");
   const questionCount = [...data.matchAll(/"id"\s*:\s*"/g)].length;
   const explanationCount = [...data.matchAll(/"explanation"\s*:\s*"/g)].length;
-  if (questionCount < 2) errors.push(label + ": expected at least two scored questions");
-  if (explanationCount < 2) errors.push(label + ": expected a worked explanation for each question");
+  const minimumQuestions = file === "jee-mains.mdx" ? 3 : 2;
+  if (questionCount < minimumQuestions) errors.push(label + ": expected at least " + minimumQuestions + " scored questions");
+  if (explanationCount < minimumQuestions) errors.push(label + ": expected a worked explanation for every question");
+  if (file === "jee-mains.mdx") {
+    const bankMatch = data.match(/questions=\{([\s\S]*?)\n\]\}\n\/>/);
+    if (!bankMatch) errors.push(label + ": could not parse the JEE Main question array");
+    else {
+      try {
+        const questions = JSON.parse(bankMatch[1] + "\n]");
+        const numericQuestions = questions.filter(question => question.type === "numeric");
+        if (!numericQuestions.length) errors.push(label + ": missing numerical-value question");
+        for (const question of numericQuestions) {
+          if (!Number.isInteger(question.answer)) errors.push(label + "/" + question.id + ": JEE Main numerical answer must be an integer");
+          if ((question.tolerance ?? 0) !== 0) errors.push(label + "/" + question.id + ": JEE Main numerical answer must use exact integer matching");
+        }
+      } catch {
+        errors.push(label + ": invalid JEE Main question JSON");
+      }
+    }
+  }
 }
 async function check(file, label, subject, chapter, name) {
   let data;
