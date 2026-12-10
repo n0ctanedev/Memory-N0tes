@@ -326,6 +326,12 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 - NEET: four-option single-correct questions; record year and paper code/set. The 2026 raw scheme is +4/−1/0.
 - Never invent PYQ years, shifts, papers, questions or answer keys. Unverified questions are Original exam-style practice.
 - Scored pages use ExamBank.astro and ExamQuestion.astro. Results show raw marks and correct/partial/incorrect/unanswered counts. Use per-selection score maps for Advanced partial-credit rules; never claim rank prediction or normalisation.
+- Every exam-applicable chapter must contain a substantive scored bank, not a "question bank pending" placeholder. Aim for at least two self-contained questions per bank page; each question needs a checked answer, worked explanation, source label and explicit marks.
+- Use the current official syllabus for exam scope. Maths has JEE Main and JEE Advanced banks only; do not create NEET Mathematics pages. Chemistry has JEE Main, JEE Advanced and NEET banks. Do not create a bank for a topic excluded from the published exam syllabus; state the scope reason clearly.
+- JEE Main 2027 practice uses +4/−1/0 for single-correct questions and numerical-value questions. NEET practice must identify the latest available syllabus year; do not label it as 2027 while the official 2027 syllabus is unpublished.
+- JEE Advanced marking is question- and paper-specific. If an original practice rubric is used, label it clearly as an illustrative practice scheme and do not present it as the official scheme.
+- Explanations and correct answers must remain hidden in the rendered UI until the learner submits/evaluates the quiz. After submission, show an Explanation review tab with a two-column table headed **Question** and **Explanation**; include the correct answer and a reproducible solution there. Do not reveal answer text beside an unanswered question.
+- Keep original exam-style practice distinct from verified PYQs. A PYQ label requires a verified year, paper/session/shift, question identity and official final key.
 
 ## 15. Formula sheets and source hierarchy
 
