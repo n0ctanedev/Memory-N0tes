@@ -71,6 +71,47 @@ $
 
 Complete the square in $ax^2+bx+c$ before applying a standard form.
 
+## General quadratic forms
+
+Let \(Q=ax^2+bx+c\), \(a>0\), \(D=b^2-4ac\), \(Q>0\) where a radical occurs.
+
+$
+\begin{aligned}
+\int\frac{dx}{Q}
+&=
+\begin{cases}
+\frac{2}{\sqrt{-D}}\tan^{-1}\frac{2ax+b}{\sqrt{-D}}+C,&D<0,\\
+\frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C,&D>0,\\
+-\frac2{2ax+b}+C,&D=0,
+\end{cases}\\
+\int\frac{px+q}{Q}\,dx
+&=\frac{p}{2a}\ln|Q|
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q},\\
+\int\frac{dx}{\sqrt Q}
+&=\frac1{\sqrt a}\ln|2ax+b+2\sqrt a\sqrt Q|+C,\\
+\int\frac{px+q}{\sqrt Q}\,dx
+&=\frac pa\sqrt Q
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q},\\
+\int\sqrt Q\,dx
+&=\frac{(2ax+b)\sqrt Q}{4a}
++\frac{4ac-b^2}{8a^{3/2}}
+\ln|2ax+b+2\sqrt a\sqrt Q|+C.
+\end{aligned}
+$
+
+## Square-root standard forms
+
+$
+\begin{aligned}
+\int\sqrt{a^2-x^2}\,dx
+&=\frac{x}{2}\sqrt{a^2-x^2}+\frac{a^2}{2}\sin^{-1}\frac xa+C,\\
+\int\sqrt{x^2+a^2}\,dx
+&=\frac{x}{2}\sqrt{x^2+a^2}+\frac{a^2}{2}\ln|x+\sqrt{x^2+a^2}|+C,\\
+\int\sqrt{x^2-a^2}\,dx
+&=\frac{x}{2}\sqrt{x^2-a^2}-\frac{a^2}{2}\ln|x+\sqrt{x^2-a^2}|+C.
+\end{aligned}
+$
+
 ## Partial fractions
 
 - Distinct linear: $\frac{A}{x-a}+\frac{B}{x-b}$.
