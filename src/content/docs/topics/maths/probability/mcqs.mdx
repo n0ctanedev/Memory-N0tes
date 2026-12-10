@@ -1,6 +1,6 @@
 ---
 title: "Probability — MCQs"
-description: "Interactive NCERT-based MCQs for Class XII Probability"
+description: "Interactive Elements-based MCQs for Class XII Probability"
 sidebar:
   label: "MCQs"
   order: 2
@@ -217,6 +217,86 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
     - [ ] $P(E\mid F)=P(F\mid E)$
 
     Independence is characterised by the product of the individual probabilities.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Random variables and binomial trials
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q14" autoNumber={true} autoSubmit={true}>
+    Which condition must a discrete probability distribution satisfy?
+
+    - [ ] Every probability is strictly positive.
+    - [x] Each probability is non-negative and all probabilities sum to $1$.
+    - [ ] All possible values of the random variable are positive.
+    - [ ] All probabilities are equal.
+
+    A valid distribution satisfies $p_i\geq0$ and $\sum_i p_i=1$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q15" autoNumber={true} autoSubmit={true}>
+    A random variable $X$ takes values $0,1,2$ with probabilities $0.2,0.5,0.3$. Find $E(X)$.
+
+    - [ ] $0.5$
+    - [x] $1.1$
+    - [ ] $1.5$
+    - [ ] $2$
+
+    $E(X)=0(0.2)+1(0.5)+2(0.3)=1.1$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q16" autoNumber={true} autoSubmit={true}>
+    A pair of fair dice is thrown four times. What is the probability of getting exactly two doublets?
+
+    - [ ] $5/36$
+    - [x] $25/216$
+    - [ ] $1/6$
+    - [ ] $125/1296$
+
+    A doublet has probability $p=6/36=1/6$. Thus $\binom42(1/6)^2(5/6)^2=25/216$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q17" autoNumber={true} autoSubmit={true}>
+    A coin has $P(H)=2P(T)$. It is tossed independently five times. What is the probability of exactly three heads?
+
+    - [ ] $\binom53(1/2)^5$
+    - [x] $\binom53(2/3)^3(1/3)^2$
+    - [ ] $(2/3)^5$
+    - [ ] $\binom52(2/3)^2(1/3)^3$
+
+    Since $P(H)+P(T)=1$ and $P(H)=2P(T)$, $p=2/3$ and $q=1/3$. Apply the binomial formula.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    First normalise the two probabilities. A ratio of two-to-one is not itself a probability until the total is set to $1$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q18" autoNumber={true} autoSubmit={true}>
+    If $X$ has a binomial distribution with $n=8$ and $p=1/4$, what are its mean and variance?
+
+    - [ ] $8,\ 2$
+    - [ ] $2,\ 2$
+    - [x] $2,\ 3/2$
+    - [ ] $1/4,\ 3/16$
+
+    $E(X)=np=2$ and $\operatorname{Var}(X)=npq=8(1/4)(3/4)=3/2$.
     </Quiz>
   </TabItem>
 </Tabs>

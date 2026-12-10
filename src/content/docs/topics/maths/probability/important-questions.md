@@ -1,6 +1,6 @@
 ---
 title: "Probability — Important Questions"
-description: "Quick-indexed written questions and worked answers for Class XII Probability"
+description: "Board-style worked answers and Elements textbook challenges for Class XII Probability"
 sidebar:
   label: "Important Questions"
   order: 4
@@ -10,138 +10,84 @@ sidebar:
 
 ## Quick index
 
-1. [Calculate a conditional probability](#calculate-a-conditional-probability)
-2. [Prove the multiplication theorem](/topics/maths/probability/derivations/#how-is-the-multiplication-theorem-obtained)
-3. [Solve a without-replacement problem](#solve-a-without-replacement-problem)
-4. [Distinguish independent and mutually exclusive events](#distinguish-independent-and-mutually-exclusive-events)
-5. [Apply the theorem of total probability](/topics/maths/probability/derivations/#how-is-the-theorem-of-total-probability-obtained)
-6. [Calculate a probability from alternatives](#calculate-a-probability-from-alternatives)
-7. [State and prove Bayes' theorem](/topics/maths/probability/derivations/#how-does-bayes-theorem-follow)
-8. [Find the likely source of a defective item](#find-the-likely-source-of-a-defective-item)
-9. [Explain why conditional probabilities are not symmetric](#explain-why-conditional-probabilities-are-not-symmetric)
+1. [Conditional probability from a union](#conditional-probability-from-a-union)
+2. [Successive draws without replacement](#successive-draws-without-replacement)
+3. [Total probability from two machines](#total-probability-from-two-machines)
+4. [Find the source using Bayes' theorem](#find-the-source-using-bayes-theorem)
+5. [Determine a distribution constant, probabilities and moments](#determine-a-distribution-constant-probabilities-and-moments)
+6. [Find a complete binomial distribution](#find-a-complete-binomial-distribution)
+7. [Prove the multiplication theorem](/topics/maths/probability/derivations/#how-is-the-multiplication-theorem-obtained)
+8. [Prove total probability](/topics/maths/probability/derivations/#how-is-the-theorem-of-total-probability-obtained)
+9. [Prove Bayes' theorem](/topics/maths/probability/derivations/#how-does-bayes-theorem-follow)
+10. [Three cards with different suits and denominations](#three-cards-with-different-suits-and-denominations)
+11. [Weighted selection from three bags](#weighted-selection-from-three-bags)
+12. [A cyclic dice game with no fixed final turn](#a-cyclic-dice-game-with-no-fixed-final-turn)
+13. [Compare replacement and non-replacement](#compare-replacement-and-non-replacement)
 
-## Calculate a conditional probability
+## Conditional probability from a union
 
 **Question.** Given $P(E)=0.5$, $P(F)=0.4$ and $P(E\cup F)=0.7$, find $P(E\mid F)$.
 
 **Answer.**
 
-Given:
+Use inclusion–exclusion:
 
 $
-P(E\cap F)=P(E)+P(F)-P(E\cup F)
-=0.5+0.4-0.7=0.2
+\begin{aligned}
+P(E\cap F)
+&=P(E)+P(F)-P(E\cup F)\\
+&=0.5+0.4-0.7\\
+&=0.2
+\end{aligned}
 $
 
-Since $P(F)=0.4>0$,
+Since $P(F)=0.4>0$:
 
 $
-P(E\mid F)=\frac{P(E\cap F)}{P(F)}
-=\frac{0.2}{0.4}=\boxed{0.5}
+\boxed{P(E\mid F)=\frac{0.2}{0.4}=0.5}
 $
 
-## Prove the multiplication theorem
+## Successive draws without replacement
 
-Use the complete proof on the [Derivations page](/topics/maths/probability/derivations/#how-is-the-multiplication-theorem-obtained).
-
-**Result to retain:**
-
-$
-P(E\cap F)=P(E)P(F\mid E)=P(F)P(E\mid F)
-$
-
-State the required non-zero condition for whichever event appears after the conditioning bar.
-
-## Solve a without-replacement problem
-
-**Question.** A bag contains 5 red and 3 blue balls. Two balls are drawn successively without replacement. Find the probability that both are red.
+**Question.** A bag contains 5 white and 7 black balls. Two balls are drawn successively without replacement. Find the probability that both are white.
 
 **Answer.**
 
-Let $R_1$ and $R_2$ denote red on the first and second draw.
+Let $W_1,W_2$ denote white on the first and second draws.
 
 $
-P(R_1)=\frac58,\qquad
-P(R_2\mid R_1)=\frac47
+P(W_1)=\frac5{12},\qquad P(W_2\mid W_1)=\frac4{11}
 $
 
-After a red ball is drawn, 4 red balls remain among 7 balls.
+The first white ball is not returned, so 4 white balls remain among 11:
 
 $
-P(R_1\cap R_2)
-=P(R_1)P(R_2\mid R_1)
-=\frac58\times\frac47
-=\boxed{\frac5{14}}
+\boxed{P(W_1\cap W_2)=\frac5{12}\times\frac4{11}=\frac5{33}}
 $
 
-## Distinguish independent and mutually exclusive events
+## Total probability from two machines
 
-| Independent | Mutually exclusive |
-|---|---|
-| $P(E\cap F)=P(E)P(F)$ | $P(E\cap F)=0$ |
-| One event does not alter the other's probability. | They cannot occur together. |
-| May have a non-zero intersection. | Have an empty intersection. |
-
-If both events have positive probability, mutual exclusivity makes them **dependent**, because $0\ne P(E)P(F)$.
-
-For independent events, the complements also remain independent.
-
-## Apply the theorem of total probability
-
-Use the proof on the [Derivations page](/topics/maths/probability/derivations/#how-is-the-theorem-of-total-probability-obtained).
-
-For a partition $E_1,\ldots,E_n$:
-
-$
-P(A)=\sum_{i=1}^{n}P(E_i)P(A\mid E_i)
-$
-
-The alternatives must be pairwise disjoint, exhaustive, and have non-zero probabilities for the displayed conditional terms.
-
-## Calculate a probability from alternatives
-
-**Question.** A factory uses machine $M_1$ for $60\%$ of its production and $M_2$ for the remaining $40\%$. Their defective-item rates are $2\%$ and $5\%$, respectively. Find the probability that an item selected at random is defective.
+**Question.** Machines $M_1$ and $M_2$ produce $60\%$ and $40\%$ of the items. Their defective rates are $2\%$ and $5\%$. Find the probability that a randomly selected item is defective.
 
 **Answer.**
 
 Let $D$ be the event that an item is defective.
 
 $
-P(M_1)=0.6,\quad P(M_2)=0.4
-$
-
-$
-P(D\mid M_1)=0.02,\quad P(D\mid M_2)=0.05
-$
-
-By total probability:
-
-$
 \begin{aligned}
-P(D)&=P(M_1)P(D\mid M_1)+P(M_2)P(D\mid M_2)\\
+P(D)
+&=P(M_1)P(D\mid M_1)+P(M_2)P(D\mid M_2)\\
 &=0.6(0.02)+0.4(0.05)\\
 &=0.012+0.020\\
 &=\boxed{0.032}
 \end{aligned}
 $
 
-Thus the probability is $3.2\%$.
+Therefore the probability is $3.2\%$.
 
-## State and prove Bayes' theorem
+## Find the source using Bayes' theorem
 
-Use the [Bayes' theorem proof](/topics/maths/probability/derivations/#how-does-bayes-theorem-follow).
-
-$
-P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}
-$
-
-The denominator is found by the theorem of total probability. Bayes' theorem reverses the conditioning: from the likelihood of an observation under a cause to the probability of that cause after the observation.
-
-## Find the likely source of a defective item
-
-**Question.** Use the factory data above. Given that the selected item is defective, find the probability that it came from $M_2$.
+**Question.** Using the machine data above, find the probability that a defective item came from $M_2$.
 
 **Answer.**
 
@@ -152,25 +98,324 @@ $
 P(M_2\mid D)
 &=\frac{P(M_2)P(D\mid M_2)}{P(D)}\\
 &=\frac{0.4(0.05)}{0.032}\\
-&=\frac{0.020}{0.032}\\
 &=\boxed{0.625}
 \end{aligned}
 $
 
 The required probability is $62.5\%$.
 
-## Explain why conditional probabilities are not symmetric
+## Determine a distribution constant, probabilities and moments
 
-**Question.** Given $P(E\cap F)=0.2$, $P(E)=0.4$ and $P(F)=0.5$, calculate both conditional probabilities.
+**Question.** A discrete random variable $X$ has the distribution:
+
+| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+|---|---:|---:|---:|---:|---:|---:|
+| $P(X=x)$ | $0$ | $R$ | $2R$ | $3R$ | $3R$ | $R$ |
+
+Find $R$, $P(X<4)$, $P(X\geq2)$, mean and variance.
 
 **Answer.**
 
+A probability distribution must sum to $1$:
+
 $
-P(E\mid F)=\frac{0.2}{0.5}=0.4
+R+2R+3R+3R+R=1
+\quad\Rightarrow\quad
+10R=1
 $
 
 $
-P(F\mid E)=\frac{0.2}{0.4}=0.5
+\boxed{R=\frac1{10}}
 $
 
-Hence $P(E\mid F)\ne P(F\mid E)$. The event after the conditioning bar determines the denominator and the restricted sample space.
+Now:
+
+$
+P(X<4)=0+R+2R+3R=6R=\boxed{\frac35}
+$
+
+$
+P(X\geq2)=2R+3R+3R+R=9R=\boxed{\frac9{10}}
+$
+
+Mean:
+
+$
+\begin{aligned}
+E(X)
+&=0(0)+1(R)+2(2R)+3(3R)+4(3R)+5(R)\\
+&=31R\\
+&=\boxed{\frac{31}{10}=3.1}
+\end{aligned}
+$
+
+Second moment:
+
+$
+\begin{aligned}
+E(X^2)
+&=1^2(R)+2^2(2R)+3^2(3R)+4^2(3R)+5^2(R)\\
+&=109R\\
+&=10.9
+\end{aligned}
+$
+
+Variance:
+
+$
+\boxed{\operatorname{Var}(X)=10.9-(3.1)^2=1.29}
+$
+
+## Find a complete binomial distribution
+
+**Question.** A pair of fair dice is thrown four times. Let $X$ be the number of doublets. Find the distribution, $P(X=2)$, $P(X\geq1)$, mean and variance.
+
+**Answer.**
+
+A doublet occurs in 6 of the 36 equally likely outcomes:
+
+$
+p=\frac6{36}=\frac16,\qquad q=\frac56
+$
+
+The throws are independent and $p$ is constant. Hence:
+
+$
+X\sim B\left(4,\frac16\right)
+$
+
+$
+P(X=r)={}^{4}C_r\left(\frac16\right)^r\left(\frac56\right)^{4-r}
+$
+
+| $r$ | $P(X=r)$ |
+|---:|---:|
+| $0$ | $625/1296$ |
+| $1$ | $500/1296$ |
+| $2$ | $150/1296$ |
+| $3$ | $20/1296$ |
+| $4$ | $1/1296$ |
+
+Check: $625+500+150+20+1=1296$.
+
+$
+P(X=2)=\frac{150}{1296}=\boxed{\frac{25}{216}}
+$
+
+$
+P(X\geq1)=1-P(X=0)
+=1-\frac{625}{1296}
+=\boxed{\frac{671}{1296}}
+$
+
+$
+E(X)=np=4\left(\frac16\right)=\boxed{\frac23}
+$
+
+$
+\operatorname{Var}(X)=npq
+=4\left(\frac16\right)\left(\frac56\right)
+=\boxed{\frac59}
+$
+
+## Prove the multiplication theorem
+
+See the complete proof on the [Derivations page](/topics/maths/probability/derivations/#how-is-the-multiplication-theorem-obtained).
+
+$
+\boxed{P(E\cap F)=P(E)P(F\mid E)}
+$
+
+## Prove total probability
+
+See the complete proof on the [Derivations page](/topics/maths/probability/derivations/#how-is-the-theorem-of-total-probability-obtained).
+
+$
+\boxed{P(A)=\sum_iP(E_i)P(A\mid E_i)}
+$
+
+## Prove Bayes' theorem
+
+See the complete proof on the [Derivations page](/topics/maths/probability/derivations/#how-does-bayes-theorem-follow).
+
+$
+\boxed{
+P(E_k\mid A)=
+\frac{P(E_k)P(A\mid E_k)}
+{\sum_iP(E_i)P(A\mid E_i)}
+}
+$
+
+---
+
+## Tricky Questions — Elements
+
+<small>Original, fully solved challenge variants based on the reasoning patterns and exercise types in Elements Chapter 6. These are deeper textbook practice, not a claim that every extension is in the current rationalised examination scope.</small>
+
+### Three cards with different suits and denominations
+
+**Question.** Three cards are drawn successively without replacement from a standard 52-card pack. Find the probability that (a) all have different suits and (b) all have different denominations.
+
+**Answer.**
+
+**(a) Different suits**
+
+After any first card, 39 cards belong to the other three suits:
+
+$
+P(\text{second suit differs})=\frac{39}{51}
+$
+
+Once two different suits have appeared, 26 cards belong to the two remaining suits:
+
+$
+P(\text{third suit differs from both})=\frac{26}{50}
+$
+
+Therefore:
+
+$
+P=\frac{39}{51}\times\frac{26}{50}
+=\boxed{\frac{169}{425}}
+$
+
+**(b) Different denominations**
+
+After the first card, 48 cards have a different denomination:
+
+$
+P(\text{second denomination differs})=\frac{48}{51}
+$
+
+After two different denominations, 44 cards belong to the remaining 11 denominations:
+
+$
+P(\text{third denomination differs from both})=\frac{44}{50}
+$
+
+Therefore:
+
+$
+P=\frac{48}{51}\times\frac{44}{50}
+=\boxed{\frac{352}{425}}
+$
+
+**Key distinction:** excluding two suits leaves 26 cards; excluding two denominations leaves 44 cards.
+
+### Weighted selection from three bags
+
+**Question.** Three bags contain $B_1$: 5 white, 3 black; $B_2$: 4 white, 5 black; $B_3$: 3 white, 6 black. The bags are selected in the ratio $4:2:1$. One ball is drawn. Find (a) the probability of black and (b) the probability that the ball came from $B_3$, given that it is black.
+
+**Answer.**
+
+Normalise the bag-selection ratio:
+
+$
+P(B_1)=\frac47,\qquad P(B_2)=\frac27,\qquad P(B_3)=\frac17
+$
+
+Black probabilities:
+
+$
+P(K\mid B_1)=\frac38,\quad
+P(K\mid B_2)=\frac59,\quad
+P(K\mid B_3)=\frac69=\frac23
+$
+
+**(a) Total probability**
+
+$
+\begin{aligned}
+P(K)
+&=\frac47\cdot\frac38+\frac27\cdot\frac59+\frac17\cdot\frac23\\
+&=\frac3{14}+\frac{10}{63}+\frac2{21}\\
+&=\boxed{\frac{59}{126}}
+\end{aligned}
+$
+
+**(b) Bayes' theorem**
+
+$
+\begin{aligned}
+P(B_3\mid K)
+&=\frac{P(B_3)P(K\mid B_3)}{P(K)}\\
+&=\frac{\frac17\cdot\frac23}{59/126}\\
+&=\boxed{\frac{12}{59}}
+\end{aligned}
+$
+
+**Trap:** the bags are not equally likely. The ratio $4:2:1$ must be normalised first.
+
+### A cyclic dice game with no fixed final turn
+
+**Question.** A, B and C throw a pair of fair dice in that order repeatedly. The first player to obtain a sum of 8 wins. A starts. Find each player's probability of winning.
+
+**Answer.**
+
+For one throw:
+
+$
+p=P(\text{sum }8)=\frac5{36},\qquad q=1-p=\frac{31}{36}
+$
+
+A wins on turns 1, 4, 7, ...:
+
+$
+P(A)=p+q^3p+q^6p+\cdots=\frac{p}{1-q^3}
+$
+
+Similarly:
+
+$
+P(B)=qp+q^4p+q^7p+\cdots=\frac{qp}{1-q^3}
+$
+
+$
+P(C)=q^2p+q^5p+q^8p+\cdots=\frac{q^2p}{1-q^3}
+$
+
+Substituting $p=5/36$ and $q=31/36$:
+
+$
+\boxed{
+P(A)=\frac{6480}{16865},\quad
+P(B)=\frac{5580}{16865},\quad
+P(C)=\frac{4805}{16865}
+}
+$
+
+Check:
+
+$
+P(A)+P(B)+P(C)=\frac{16865}{16865}=1
+$
+
+**Trap:** A's probability is not just $5/36$; the game may continue through multiple complete rounds.
+
+### Compare replacement and non-replacement
+
+**Question.** A bag contains 5 white and 7 black balls. Two balls are drawn. Find the probability of two white balls (a) with replacement and (b) without replacement. Explain the difference.
+
+**Answer.**
+
+**(a) With replacement**
+
+The first ball is returned, so the second-draw probability remains $5/12$:
+
+$
+P(WW)=\frac5{12}\times\frac5{12}
+=\boxed{\frac{25}{144}}
+$
+
+**(b) Without replacement**
+
+The first white ball is not returned:
+
+$
+P(WW)=\frac5{12}\times\frac4{11}
+=\boxed{\frac5{33}}
+$
+
+With replacement, the composition remains unchanged and the draws are independent. Without replacement, the second probability changes and the draws are dependent.
+
+<small>Primary source: Bureau's Higher Secondary (+2) Elements of Mathematics, Part II, Chapter 6 — Probability.</small>
