@@ -39,9 +39,11 @@ $
 Then:
 
 $
-l^2+m^2+n^2
-=\frac{a_1^2+a_2^2+a_3^2}{a^2}
-=\frac{a^2}{a^2}=1
+\begin{aligned}
+l^2+m^2+n^2\\
+&=\frac{a_1^2+a_2^2+a_3^2}{a^2}\\
+&=\frac{a^2}{a^2}=1
+\end{aligned}
 $
 
 Hence,
@@ -132,11 +134,7 @@ $
 Substitute the component form:
 
 $
-\boxed{
-\cos\theta=
-\frac{a_1b_1+a_2b_2+a_3b_3}
-{\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}}
-}
+\boxed{ \cos\theta= \frac{a_1b_1+a_2b_2+a_3b_3} {\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}} }
 $
 
 This requires both vectors to be non-zero.
@@ -177,12 +175,7 @@ $
 Collect components:
 
 $
-\boxed{
-\vec a\times\vec b=
-(a_2b_3-a_3b_2)\hat i
--(a_1b_3-a_3b_1)\hat j
-+(a_1b_2-a_2b_1)\hat k
-}
+\boxed{ \vec a\times\vec b= (a_2b_3-a_3b_2)\hat i -(a_1b_3-a_3b_1)\hat j +(a_1b_2-a_2b_1)\hat k }
 $
 
 ## How is the area of a parallelogram obtained from the cross product?
@@ -216,10 +209,12 @@ Let $\vec a=(a_1,a_2,a_3)$, $\vec b=(b_1,b_2,b_3)$ and $\vec c=(c_1,c_2,c_3)$.
 First:
 
 $
-\vec b\times\vec c=
-(b_2c_3-b_3c_2)\hat i
-+(b_3c_1-b_1c_3)\hat j
+\begin{aligned}
+\vec b\times\vec c&=\\
+(b_2c_3-b_3c_2)\hat i\\
++(b_3c_1-b_1c_3)\hat j\\
 +(b_1c_2-b_2c_1)\hat k
+\end{aligned}
 $
 
 Dot with $\vec a$:
@@ -263,11 +258,7 @@ $
 A cyclic permutation of three rows is two row interchanges, so its sign is unchanged:
 
 $
-\boxed{
-[\vec a,\vec b,\vec c]
-=[\vec b,\vec c,\vec a]
-=[\vec c,\vec a,\vec b]
-}
+\boxed{ [\vec a,\vec b,\vec c] =[\vec b,\vec c,\vec a] =[\vec c,\vec a,\vec b] }
 $
 
 Interchanging only two vectors is one row interchange, so the sign reverses:
@@ -283,8 +274,10 @@ The magnitude of $\vec b\times\vec c$ is the area of the parallelogram formed by
 The scalar triple product is:
 
 $
-[\vec a,\vec b,\vec c]
-=\vec a\cdot(\vec b\times\vec c)
+\begin{aligned}
+[\vec a,\vec b,\vec c]\\
+&=\vec a\cdot(\vec b\times\vec c)
+\end{aligned}
 $
 
 This dot product is zero exactly when $\vec a$ is perpendicular to the normal $\vec b\times\vec c$, i.e. when $\vec a$ lies parallel to the plane of $\vec b,\vec c$.
@@ -292,11 +285,7 @@ This dot product is zero exactly when $\vec a$ is perpendicular to the normal $\
 Therefore:
 
 $
-\boxed{
-\vec a,\vec b,\vec c\text{ are coplanar}
-\iff
-[\vec a,\vec b,\vec c]=0
-}
+\boxed{ \vec a,\vec b,\vec c\text{ are coplanar} \iff [\vec a,\vec b,\vec c]=0 }
 $
 
 If $\vec b,\vec c$ are parallel, their cross product is zero and the triple product is zero as well.
@@ -350,10 +339,7 @@ This is the first component of $\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec
 Hence:
 
 $
-\boxed{
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
-}
+\boxed{ \vec a\times(\vec b\times\vec c) =\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b) }
 $
 
 Remember the order: this is not the same as $(\vec a\times\vec b)\times\vec c$.
@@ -365,9 +351,11 @@ Let position vectors of $A,B,C,D$ be $\vec a,\vec b,\vec c,\vec d$.
 If diagonals $AC$ and $BD$ bisect each other, their midpoints are equal:
 
 $
-\frac{\vec a+\vec c}{2}
-=
+\begin{aligned}
+\frac{\vec a+\vec c}{2}\\
+&=\\
 \frac{\vec b+\vec d}{2}
+\end{aligned}
 $
 
 Therefore:
@@ -381,9 +369,5 @@ That is $\overrightarrow{AB}=\overrightarrow{DC}$: one pair of opposite sides is
 Conversely, in a parallelogram, opposite sides are equal and parallel; the diagonals have the same midpoint. Thus:
 
 $
-\boxed{
-AC\text{ and }BD\text{ bisect each other}
-\iff
-ABCD\text{ is a parallelogram}
-}
+\boxed{ AC\text{ and }BD\text{ bisect each other} \iff ABCD\text{ is a parallelogram} }
 $
