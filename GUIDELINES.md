@@ -141,7 +141,7 @@ Each MCQ is one synchronised two-tab block:
 
 Example:
 
-```md
+````md
 :::code-tabs{sync="chem-sol-mcq-01"}
 
 ```text label="Question"
@@ -159,7 +159,7 @@ Explanation: Molality is amount of solute per kilogram of solvent. It depends on
 ```
 
 :::
-```
+````
 
 After MCQs, add reasoning questions and 2/3-mark written questions:
 - each question is a Markdown subheading;
