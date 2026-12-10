@@ -147,7 +147,7 @@ $
 
 ## Standard quadratic forms
 
-Complete the square before choosing a formula. The current CHSE syllabus lists ten families of simple integrals; the formulas here cover the listed forms and show how to reduce the general quadratic cases.
+Complete the square before choosing a formula. The CHSE syllabus currently listed by the Council names ten families of simple integrals; the formulas here cover the listed forms and show how to reduce the general quadratic cases. The linked syllabus PDF is labelled 2023–24, so check the [official CHSE syllabus directory](https://chseodisha.nic.in/syllabus/) for any later amendment.
 
 ### Familiar standard forms
 
