@@ -96,11 +96,25 @@ The overview should cover the full chapter within the applicable scope of its pr
 
 ## 5. Mathematics and chemical notation — KaTeX
 
-Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
+Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 
 - Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
 - Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
 - A display equation uses a single dollar sign on its own line before and after the expression.
+- **Never use a bare source newline as a mathematical line break.** A raw newline or a new line beginning with `=` is not a reliable KaTeX equation row.
+- For every multi-line derivation or chain of equalities, use `\\begin{aligned} ... \\end{aligned}` inside the display delimiters. Start each subsequent row with `\\` and put `&` immediately before the alignment point (normally `=`). Example:
+
+  $
+  \\begin{aligned}
+  P(E\\cap F)
+  &=P(E)+P(F)-P(E\\cup F)\\\\
+  &=0.5+0.4-0.7\\\\
+  &=0.2
+  \\end{aligned}
+  $
+
+- Use `\\begin{gathered} ... \\end{gathered}` for centred rows that do not need alignment. Use matrix/cases environments for their intended structures; do not wrap an existing alignment or matrix in another alignment.
+- Keep a single-line formula on one line. Do not split `\\boxed{...}` across raw Markdown lines; box only the final result of an aligned derivation.
 - Use LaTeX commands supported by KaTeX. Avoid unsupported macros and malformed escaping.
 - Do not write formulae as fenced code, code tabs, screenshots or Unicode-only approximations when KaTeX can render them.
 - Define every non-obvious symbol close to its first important use.
@@ -116,10 +130,142 @@ Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 - Do not place raw Markdown table pipes inside math expressions.
 - Keep chemical commands inside math delimiters.
 - Check all equations in the production build; a visually plausible source string is not proof that KaTeX compiled it.
+- Scan display blocks for bare newlines between equation rows, leading `=`, nested `# Memory N0tes — Content & Notes Guidelines
+
+Authoritative content and presentation specification for all Class XII study notes.
+
+## 1. Source of truth
+
+The primary academic source depends on the subject.
+
+### Mathematics — Odisha CHSE / Elements first
+
+- Use the **Bureau's Higher Secondary (+2) Elements of Mathematics** published by the Odisha State Bureau of Text Book Preparation and Production as the primary textbook for Class XII Mathematics. Use Part I or Part II according to the chapter.
+- Use the latest applicable **CHSE Odisha Mathematics syllabus and rationalised syllabus** to determine what is core examinable scope. Record the syllabus/reprint used when the scope is ambiguous.
+- NCERT Mathematics is a secondary reference for cross-checking notation, definitions or a proof when useful. It must not silently replace or narrow the Elements chapter coverage.
+- Preserve the Elements textbook's terminology, notation, methods, exercise patterns, assumptions, examples and expected solution depth.
+- Use the Elements chapter number and title in the source note; do not use an NCERT chapter number merely because it differs.
+- When Elements contains material omitted from the current rationalised CHSE outline, retain useful material only in a clearly labelled **Elements extension / textbook challenge** section. Do not describe it as compulsory syllabus content.
+- Hard and unusual questions may be adapted from the concepts and exercise patterns in Elements. Write original variants and complete worked solutions; do not copy whole exercise sets or published answer keys.
+
+### Physics, Chemistry and Biology — NCERT
+
+- Use only the relevant **official NCERT Class XII textbook** as the academic source.
+- NCERT is the authority for definitions, terminology, notation, formulae, assumptions, conditions, examples, diagrams, classifications and syllabus scope.
+- Do not supplement these subjects with coaching modules, guidebooks, websites, memory-based facts or unsourced shortcuts.
+- Do not silently repair, extend or reinterpret an NCERT statement. Flag genuine ambiguity for review.
+- Keep the edition and textbook part in the page metadata or opening source note when useful.
+
+### General source discipline
+
+- Do not add JEE/NEET facts beyond the applicable subject's primary textbook and syllabus. An exam-oriented question may test an authorised idea at a harder level, but its underlying knowledge must remain traceable to the source.
+- If the primary textbook, syllabus and a secondary reference appear to conflict, follow the current syllabus for exam-scope labels and the subject's primary textbook for the prescribed treatment. Flag unresolved conflicts instead of guessing.
+## 2. Subjects and chapter folders
+
+The sidebar dropdown represents subjects, not chapters: Maths, Physics, Chemistry and Biology. Selecting a subject displays its chapter groups. Every chapter group starts collapsed.
+
+All content lives under `src/content/docs/topics/`.
+
+### Mathematics, Physics and Chemistry
+
+Use this four-page chapter structure:
+
+The chapter folder contains four pages:
+
+- `index.md` — complete compact notes, chapter map and final recap.
+- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
+- `derivations.md` — derivations, proofs and standard results.
+- `important-questions.md` — quick index and written questions with answers.
+
+Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
+
+- `index.md` is the complete chapter overview. Do not split its core notes across extra pages.
+- `mcqs.mdx` contains the interactive objective question bank.
+- `derivations.md` contains only relevant derivations, proofs and standard-result development.
+- `important-questions.md` begins with a quick-jump index and then contains the full written answers.
+- Never create or retain the old combined `questions.md` page for a migrated chapter.
+
+### Biology
+
+Biology must follow a Biology-appropriate structure. Do **not** force a derivations page into chapters where mathematical derivations are not relevant:
+
+The chapter folder contains four pages:
+
+- `index.md` — complete compact notes, chapter map and final recap.
+- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
+- `diagrams-and-processes.md` — NCERT diagrams, structures, cycles and processes.
+- `important-questions.md` — quick index and written questions with answers.
+
+Sidebar order: **Overview → MCQs → Diagrams & Processes → Important Questions**.
+
+The Biology middle page is for NCERT-labelled diagrams, structures, cycles, pathways, processes, sequences, comparisons and their essential explanations. Preserve labels, locations, functions, stages, inputs/outputs and NCERT-specific distinctions. Use Mermaid for process flow and relationships; use a proper labelled figure when the exact biological shape or anatomical arrangement matters. Do not use Mermaid as a substitute for a scientifically accurate anatomical illustration.
+
+## 3. Compression and writing style
+
+These are memory notes, not rewritten textbook chapters.
+
+- Prioritise examinable definitions, formulae, laws, properties, assumptions, conditions, units, constants, exceptions, special cases, examples from the relevant primary textbook, graph interpretations and labelled diagrams.
+- Use concise clauses, symbols, arrows, tables, equations and visual relationships.
+- Avoid textbook-style paragraphs, storytelling, filler, generic study advice, repeated explanations and decorative headings.
+- Explain a point only as much as needed to make it unambiguous and memorable.
+- Keep every important point from the subject's primary textbook and applicable syllabus; compression must not remove a condition, exception, unit, sign convention or logical step.
+- Use the fewest pages that remain readable and complete. There is no fixed page or question count.
+- Prefer a compact diagram or table over a paragraph when it improves recall.
+- Do not shrink content into unreadable density. Readability and correctness outrank page count.
+
+## 4. Chapter overview and interactive chapter map
+
+Every chapter `index.md` must begin with a **Chapter map** containing active links to the real section headings below it.
+
+- Make the map manually and deliberately. Every item must link to a heading on that page.
+- Use stable, descriptive heading text and avoid renaming linked headings without updating the map.
+- The map is navigation, not a decorative summary table. It must let the reader jump directly to every major concept group.
+- Group closely related sections when useful, but do not hide a major section from the chapter's primary textbook.
+- Use Markdown heading anchors and standard links; do not use non-functional placeholder links.
+- End the page with a condensed final revision table/list containing the chapter's highest-value results.
+
+The overview should cover the full chapter within the applicable scope of its primary textbook: concepts, formulae, symbol meanings, units, validity conditions, laws, trends, exceptions, graphs, diagrams, examples and key numerical relationships. For Maths, use Elements as the principal coverage reference and identify rationalised-syllabus extensions separately. Do not duplicate entire derivations or the question bank here.
+
+## 5. Mathematics and chemical notation — KaTeX
+
+Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
+
+- Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
+- Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
+- A display equation uses a single dollar sign on its own line before and after the expression.
+- **Never use a bare source newline as a mathematical line break.** A raw newline or a new line beginning with `=` is not a reliable KaTeX equation row.
+- For every multi-line derivation or chain of equalities, use `\\begin{aligned} ... \\end{aligned}` inside the display delimiters. Start each subsequent row with `\\` and put `&` immediately before the alignment point (normally `=`). Example:
+
+  $
+  \\begin{aligned}
+  P(E\\cap F)
+  &=P(E)+P(F)-P(E\\cup F)\\\\
+  &=0.5+0.4-0.7\\\\
+  &=0.2
+  \\end{aligned}
+  $
+
+- Use `\\begin{gathered} ... \\end{gathered}` for centred rows that do not need alignment. Use matrix/cases environments for their intended structures; do not wrap an existing alignment or matrix in another alignment.
+- Keep a single-line formula on one line. Do not split `\\boxed{...}` across raw Markdown lines; box only the final result of an aligned derivation.
+- Use LaTeX commands supported by KaTeX. Avoid unsupported macros and malformed escaping.
+- Do not write formulae as fenced code, code tabs, screenshots or Unicode-only approximations when KaTeX can render them.
+- Define every non-obvious symbol close to its first important use.
+- Keep units outside or inside math consistently; include dimensions where needed.
+- Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
+- Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
+- Use each subject's primary textbook notation consistently throughout all four pages: Elements for Maths and NCERT for Physics, Chemistry and Biology.
+
+### KaTeX correctness checklist
+
+- Balance every brace and delimiter.
+- Use `\\frac{...}{...}`, `\\mathrm{...}`, `\\text{...}` and `\\ce{...}` only with valid syntax.
+- Do not place raw Markdown table pipes inside math expressions.
+- Keep chemical commands inside math delimiters.
+ delimiters and incomplete braces. Every multi-line equality chain must use `aligned`.
 
 ## 6. Diagrams and visual explanations — Mermaid
 
-Mermaid is enabled through Starlight-N0ct v1.2.x.
+Mermaid is enabled through Starlight-N0ct v1.3.0.
 
 - Use a Mermaid diagram when it clarifies classification, decision logic, a process, a cycle, a causal relationship, a sequence or a comparison.
 - Keep labels short, readable and scientifically precise.
@@ -288,14 +434,16 @@ For every Maths chapter, add a distinct section titled **Tricky Questions — El
 - Use root-relative internal links such as `/topics/chem/solutions/derivations/#heading-id` for cross-page navigation. The N0ct base-path integration adds the GitHub Pages base automatically.
 - Avoid relative cross-page links: the configured Starlight links validator rejects them.
 
-## 12. Starlight-N0ct v1.2.x implementation contract
+## 12. Starlight-N0ct v1.3.0 implementation contract
 
-The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
+The project uses the published `@n0ctanedev/starlight-n0ct` v1.3.0 API.
 
 - Configure Starlight through `starlight(n0ctane(n0ctConfig))`.
 - Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
 - Enable `integrations.katex`, `integrations.mermaid` and `integrations.quiz` in `n0ct.config.mjs`.
 - Pin KaTeX using npm `overrides` and Yarn `resolutions` at `^0.19.1`.
+- Enable `integrations.pwa: {}`. Keep `manifest.webmanifest`, `pwa-192.png`, `pwa-512.png`, `sw.js` and `offline.html` in `public/`; use relative manifest URLs and a service-worker scope compatible with Astro's configured base path.
+- Keep the N0ctane install button enabled unless there is a deliberate reason to hide it; it must remain browser-event-driven.
 - Keep the existing useful N0ct integrations enabled; Blog and announcement remain disabled.
 - Enable Expressive Code word wrapping in `astro.config.mjs` through `expressiveCode.defaultProps.wrap: true`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
 - Use native Starlight `Tabs` / `TabItem` for MCQ Question / More navigation.
