@@ -1,131 +1,128 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "Integrals — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Integrals — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+The available indefinite-integration archive contains five historical paper questions from 2006–2012. These are actual archived questions; original probable practice is separated below. Native explanations appear only after submission.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Integrals — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Select every statement that holds for integrable functions on the stated intervals.",
-    "options": [
-      {
-        "value": "A",
-        "label": "∫ₐᵇ(f + g) dx = ∫ₐᵇf dx + ∫ₐᵇg dx."
-      },
-      {
-        "value": "B",
-        "label": "∫ₐᵇf dx = −∫ᵦₐf dx."
-      },
-      {
-        "value": "C",
-        "label": "∫ₐᵇf dx = ∫ₐᵇ|f| dx for every real-valued f."
-      },
-      {
-        "value": "D",
-        "label": "∫ₐᵃf dx = 0."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "Definite integration is linear, reversing limits changes the sign, and equal limits give zero. The integral of f need not equal the integral of |f| when f is negative on part of the interval.",
-    "id": "maths-integrals-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "D"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "D"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "D"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "Evaluate ∫₀¹(2x + 1) dx.",
-    "options": [
-      {
-        "value": "A",
-        "label": "1"
-      },
-      {
-        "value": "B",
-        "label": "3/2"
-      },
-      {
-        "value": "C",
-        "label": "2"
-      },
-      {
-        "value": "D",
-        "label": "5/2"
-      }
-    ],
-    "answer": "C",
-    "explanation": "An antiderivative is x² + x. Evaluating from 0 to 1 gives (1 + 1) − 0 = 2.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-integrals-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-integrals-adv-pyq-2012-p1" title="JEE Advanced 2012 · Paper 1">
+**[Verified PYQ · JEE Advanced 2012 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Evaluate
+\[
+\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx
+\]
+Let \(t=\sec x+\tan x\).
+
+- [ ] \(-t^{-11/2}(1/11-1/(7t^2))+C\)
+- [ ] \(t^{-11/2}(1/11-1/(7t^2))+C\)
+- [x] \(-t^{-11/2}(1/11+1/(7t^2))+C\)
+- [ ] \(t^{-11/2}(1/11+1/(7t^2))+C\)
+
+---
+
+Since \(dt=\sec x\,t\,dx\) and \(\sec x=(t+t^{-1})/2\), the integral becomes \(\frac12\int(t^{-9/2}+t^{-13/2})dt\). Its antiderivative is \(-t^{-7/2}/7-t^{-11/2}/11+C\), equal to the third option.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2007-p1" title="IIT-JEE 2007 · Paper 1">
+**[Verified PYQ · IIT-JEE 2007 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+
+Let \(F(x)\) be an indefinite integral of \(\sin^2x\). Consider:
+
+I. \(F(x+\pi)=F(x)\) for all real \(x\).
+
+II. \(\sin^2(x+\pi)=\sin^2x\) for all real \(x\).
+
+Which is correct?
+
+- [ ] Both statements are true, and II explains I.
+- [ ] Both statements are true, but II does not explain I.
+- [ ] I is true and II is false.
+- [x] I is false and II is true.
+
+---
+
+An antiderivative is \(F(x)=x/2-\sin(2x)/4+C\), so \(F(x+\pi)=F(x)+\pi/2\); I is false. The integrand \(\sin^2x\) has period \(\pi\), so II is true.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2007-p2" title="IIT-JEE 2007 · Paper 2">
+**[Verified PYQ · IIT-JEE 2007 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+
+For \(n\ge2\), define \(f(x)=x/(1+x^n)^{1/n}\), and let \(g\) be the composition of \(f\) with itself \(n\) times. Evaluate
+\[
+\int x^{n-2}g(x)\,dx.
+\]
+
+- [x] \(\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C\)
+- [ ] \(\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C\)
+- [ ] \(\dfrac{(1+nx^n)^{1+1/n}}{n(n+1)}+C\)
+- [ ] \(\dfrac{(1+nx^n)^{1+1/n}}{n+1}+C\)
+
+---
+
+Iteration gives \(g(x)=x/(1+nx^n)^{1/n}\). Hence the integrand is \(x^{n-1}(1+nx^n)^{-1/n}\). Put \(u=1+nx^n\), so \(du=n^2x^{n-1}dx\). The integral is \(\frac1{n^2}\int u^{-1/n}du=\frac{u^{1-1/n}}{n(n-1)}+C\).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-integrals-adv-prob-01" title="Substitution">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\int \frac{2x}{1+x^2}\,dx\).
+
+- [x] \(\ln(1+x^2)+C\)
+- [ ] \(2\ln(1+x^2)+C\)
+- [ ] \(\tan^{-1}(x^2)+C\)
+- [ ] \(\frac{1}{1+x^2}+C\)
+
+---
+
+Put \(u=1+x^2\), so \(du=2x\,dx\). The integral is \(\ln|u|+C=\ln(1+x^2)+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-prob-02" title="Integration by parts">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\int x\cos x\,dx\).
+
+- [x] \(x\sin x+\cos x+C\)
+- [ ] \(x\sin x-\cos x+C\)
+- [ ] \(x\cos x+\sin x+C\)
+- [ ] \(-x\sin x+\cos x+C\)
+
+---
+
+Take \(u=x\), \(dv=\cos x\,dx\). Then \(\int x\cos x\,dx=x\sin x-\int\sin x\,dx=x\sin x+\cos x+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-prob-03" title="Partial fractions">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\int \frac{1}{x^2-1}\,dx\), for \(|x|>1\).
+
+- [x] \(\frac12\ln\left|\frac{x-1}{x+1}\right|+C\)
+- [ ] \(\ln|x^2-1|+C\)
+- [ ] \(\tan^{-1}x+C\)
+- [ ] \(\frac12\ln|x^2-1|+C\)
+
+---
+
+Use \(1/(x^2-1)=\frac12[1/(x-1)-1/(x+1)]\). Integrating gives \(\frac12\ln|(x-1)/(x+1)|+C\).
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking varies by paper and question. These native results show correctness, not an official total or a partial-credit estimate.
+
+**PYQ source:** [Chapter-wise indefinite-integration archive](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
