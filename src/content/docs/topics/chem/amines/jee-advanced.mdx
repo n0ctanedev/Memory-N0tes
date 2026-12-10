@@ -1,109 +1,129 @@
----\ntitle: "Amines — JEE Advanced"\ndescription: "Amines — JEE Advanced scored question bank with original exam-style practice and solved explanations"\nsidebar:\n  label: "JEE Advanced"\n  order: 6\n---\n\nimport ExamBank from "../../../../../components/ExamBank.astro";\n\n# Amines — JEE Advanced\n\nOriginal JEE Advanced-style practice, not PYQs. The rubric below is illustrative; official Advanced marking varies by question and paper.\n\n<ExamBank\n  title="Amines — JEE Advanced"\n  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 for an exact pair when 3 answers are correct · +1 for an exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. This is an illustrative practice rubric, not an official paper-specific scheme."\n  questions={[
-    {
-        "id": "chem-amines-adv-01",
-        "source": "Original JEE Advanced-style practice · not a verified PYQ",
-        "type": "multi",
-        "prompt": "Select every correct statement about aromatic amines and diazonium salts.",
-        "options": [
-            [
-                "A",
-                "Aniline is less basic than cyclohexylamine because its nitrogen lone pair is delocalised into the benzene ring."
-            ],
-            [
-                "B",
-                "Primary aromatic amines form diazonium salts with nitrous acid at 273–278 K."
-            ],
-            [
-                "C",
-                "Aryl diazonium salts can be converted into aryl chlorides using CuCl."
-            ],
-            [
-                "D",
-                "Tertiary amines give the carbylamine test."
-            ]
-        ],
-        "answer": [
-            "A",
-            "B",
-            "C"
-        ],
-        "explanation": "Aniline's lone pair is resonance-delocalised; primary aromatic amines undergo cold diazotisation; Sandmeyer replacement with CuCl gives aryl chloride. Carbylamine is specific to primary amines.",
-        "marks": {
-            "correct": 4,
-            "incorrect": -2,
-            "unanswered": 0
-        },
-        "partialRules": [
-            {
-                "selected": [
-                    "A"
-                ],
-                "marks": 1
-            },
-            {
-                "selected": [
-                    "B"
-                ],
-                "marks": 1
-            },
-            {
-                "selected": [
-                    "C"
-                ],
-                "marks": 1
-            },
-            {
-                "selected": [
-                    "A",
-                    "B"
-                ],
-                "marks": 2
-            },
-            {
-                "selected": [
-                    "A",
-                    "C"
-                ],
-                "marks": 2
-            },
-            {
-                "selected": [
-                    "B",
-                    "C"
-                ],
-                "marks": 2
-            }
-        ]
+---
+title: "Amines — JEE Advanced"
+description: "Amines — JEE Advanced scored question bank with original exam-style practice and solved explanations"
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+---
+
+import ExamBank from "../../../../../components/ExamBank.astro";
+
+# Amines — JEE Advanced
+
+Original JEE Advanced-style practice, not PYQs. The rubric is illustrative; official marking varies by question and paper.
+
+<ExamBank
+  title="Amines — JEE Advanced · Scored practice"
+  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
+  questions={[
+  {
+    "type": "multi",
+    "prompt": "Select every correct statement about aromatic amines and diazonium salts.",
+    "options": [
+      {
+        "value": "A",
+        "label": "Aniline is less basic than cyclohexylamine because its nitrogen lone pair is delocalised into the benzene ring."
+      },
+      {
+        "value": "B",
+        "label": "Primary aromatic amines form diazonium salts with nitrous acid at 273–278 K."
+      },
+      {
+        "value": "C",
+        "label": "Aryl diazonium salts can be converted into aryl chlorides using CuCl."
+      },
+      {
+        "value": "D",
+        "label": "Tertiary amines give the carbylamine test."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Aniline's lone pair is resonance-delocalised; primary aromatic amines undergo cold diazotisation; Sandmeyer replacement with CuCl gives aryl chloride. Carbylamine is specific to primary amines.",
+    "id": "chem-amines-adv-1",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ",
+    "marks": {
+      "correct": 4,
+      "incorrect": -2,
+      "unanswered": 0
     },
-    {
-        "id": "chem-amines-adv-02",
-        "source": "Original JEE Advanced-style practice · not a verified PYQ",
-        "type": "single",
-        "prompt": "Which reagent converts a benzenediazonium chloride solution into chlorobenzene in the Sandmeyer reaction?",
-        "options": [
-            [
-                "A",
-                "CuCl"
-            ],
-            [
-                "B",
-                "CuSO₄"
-            ],
-            [
-                "C",
-                "NaOH"
-            ],
-            [
-                "D",
-                "H₂/Ni"
-            ]
+    "partialRules": [
+      {
+        "selected": [
+          "A"
         ],
-        "answer": "A",
-        "explanation": "CuCl provides chloride in the Sandmeyer substitution, replacing the diazonium group with chlorine and releasing nitrogen gas.",
-        "marks": {
-            "correct": 3,
-            "incorrect": -1,
-            "unanswered": 0
-        }
-    }
-]}\n/>\n\n[Official JEE Advanced portal](https://jeeadv.ac.in/)\n
+        "marks": 1
+      },
+      {
+        "selected": [
+          "B"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "C"
+        ],
+        "marks": 1
+      },
+      {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "A",
+          "C"
+        ],
+        "marks": 2
+      },
+      {
+        "selected": [
+          "B",
+          "C"
+        ],
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "prompt": "Which reagent converts benzenediazonium chloride into chlorobenzene in the Sandmeyer reaction?",
+    "options": [
+      {
+        "value": "A",
+        "label": "CuCl"
+      },
+      {
+        "value": "B",
+        "label": "CuSO₄"
+      },
+      {
+        "value": "C",
+        "label": "NaOH"
+      },
+      {
+        "value": "D",
+        "label": "H₂/Ni"
+      }
+    ],
+    "answer": "A",
+    "explanation": "CuCl provides chloride in the Sandmeyer substitution, replacing the diazonium group with chlorine and releasing nitrogen gas.",
+    "marks": {
+      "correct": 3,
+      "incorrect": -1,
+      "unanswered": 0
+    },
+    "id": "chem-amines-adv-2",
+    "source": "Original JEE Advanced-style practice · not a verified PYQ"
+  }
+]}
+/>
+
+[Official JEE Advanced portal](https://jeeadv.ac.in/)
