@@ -101,20 +101,6 @@ Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 - Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
 - Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
 - A display equation uses a single dollar sign on its own line before and after the expression.
-- **Never use a bare source newline as a mathematical line break.** A raw newline or a new line beginning with `=` is not a reliable KaTeX equation row.
-- For every multi-line derivation or chain of equalities, use `\\begin{aligned} ... \\end{aligned}` inside the display delimiters. Start each subsequent row with `\\` and put `&` immediately before the alignment point (normally `=`). Example:
-
-  $
-  \\begin{aligned}
-  P(E\\cap F)
-  &=P(E)+P(F)-P(E\\cup F)\\\\
-  &=0.5+0.4-0.7\\\\
-  &=0.2
-  \\end{aligned}
-  $
-
-- Use `\\begin{gathered} ... \\end{gathered}` for centred rows that do not need alignment. Use matrix/cases environments for their intended structures; do not wrap an existing alignment or matrix in another alignment.
-- Keep a single-line formula on one line. Do not split `\\boxed{...}` across raw Markdown lines; box only the final result of an aligned derivation.
 - Use LaTeX commands supported by KaTeX. Avoid unsupported macros and malformed escaping.
 - Do not write formulae as fenced code, code tabs, screenshots or Unicode-only approximations when KaTeX can render them.
 - Define every non-obvious symbol close to its first important use.
@@ -122,6 +108,21 @@ Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 - Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
 - Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
 - Use each subject's primary textbook notation consistently throughout all four pages: Elements for Maths and NCERT for Physics, Chemistry and Biology.
+
+
+
+**Multiline KaTeX rule (mandatory):** Never use a bare source newline as a mathematical line break, and never put a line-leading `=` in a display expression. Use `\\begin{aligned} ... \\end{aligned}` for multi-line derivations; separate rows with `\\` and align at `&=`. Use `gathered` for centred rows without an alignment point. Keep `\\boxed{...}` on one row and box only the final result. Do not nest existing matrix, cases or alignment environments.
+
+```md
+$
+\\begin{aligned}
+P(E\\cap F)
+&=P(E)+P(F)-P(E\\cup F)\\\\
+&=0.5+0.4-0.7\\\\
+&=0.2
+\\end{aligned}
+$
+```
 
 ### KaTeX correctness checklist
 
@@ -233,20 +234,6 @@ Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 - Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
 - Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
 - A display equation uses a single dollar sign on its own line before and after the expression.
-- **Never use a bare source newline as a mathematical line break.** A raw newline or a new line beginning with `=` is not a reliable KaTeX equation row.
-- For every multi-line derivation or chain of equalities, use `\\begin{aligned} ... \\end{aligned}` inside the display delimiters. Start each subsequent row with `\\` and put `&` immediately before the alignment point (normally `=`). Example:
-
-  $
-  \\begin{aligned}
-  P(E\\cap F)
-  &=P(E)+P(F)-P(E\\cup F)\\\\
-  &=0.5+0.4-0.7\\\\
-  &=0.2
-  \\end{aligned}
-  $
-
-- Use `\\begin{gathered} ... \\end{gathered}` for centred rows that do not need alignment. Use matrix/cases environments for their intended structures; do not wrap an existing alignment or matrix in another alignment.
-- Keep a single-line formula on one line. Do not split `\\boxed{...}` across raw Markdown lines; box only the final result of an aligned derivation.
 - Use LaTeX commands supported by KaTeX. Avoid unsupported macros and malformed escaping.
 - Do not write formulae as fenced code, code tabs, screenshots or Unicode-only approximations when KaTeX can render them.
 - Define every non-obvious symbol close to its first important use.
@@ -254,6 +241,21 @@ Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 - Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
 - Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
 - Use each subject's primary textbook notation consistently throughout all four pages: Elements for Maths and NCERT for Physics, Chemistry and Biology.
+
+
+
+**Multiline KaTeX rule (mandatory):** Never use a bare source newline as a mathematical line break, and never put a line-leading `=` in a display expression. Use `\\begin{aligned} ... \\end{aligned}` for multi-line derivations; separate rows with `\\` and align at `&=`. Use `gathered` for centred rows without an alignment point. Keep `\\boxed{...}` on one row and box only the final result. Do not nest existing matrix, cases or alignment environments.
+
+```md
+$
+\\begin{aligned}
+P(E\\cap F)
+&=P(E)+P(F)-P(E\\cup F)\\\\
+&=0.5+0.4-0.7\\\\
+&=0.2
+\\end{aligned}
+$
+```
 
 ### KaTeX correctness checklist
 
@@ -436,14 +438,14 @@ For every Maths chapter, add a distinct section titled **Tricky Questions — El
 
 ## 12. Starlight-N0ct v1.3.0 implementation contract
 
-The project uses the published `@n0ctanedev/starlight-n0ct` v1.3.0 API.
+The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
 - Configure Starlight through `starlight(n0ctane(n0ctConfig))`.
 - Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
 - Enable `integrations.katex`, `integrations.mermaid` and `integrations.quiz` in `n0ct.config.mjs`.
 - Pin KaTeX using npm `overrides` and Yarn `resolutions` at `^0.19.1`.
 - Enable `integrations.pwa: {}`. Keep `manifest.webmanifest`, `pwa-192.png`, `pwa-512.png`, `sw.js` and `offline.html` in `public/`; use relative manifest URLs and a service-worker scope compatible with Astro's configured base path.
-- Keep the N0ctane install button enabled unless there is a deliberate reason to hide it; it must remain browser-event-driven.
+- Keep the N0ctane install button enabled unless there is a deliberate reason to hide it; it remains browser-event-driven.
 - Keep the existing useful N0ct integrations enabled; Blog and announcement remain disabled.
 - Enable Expressive Code word wrapping in `astro.config.mjs` through `expressiveCode.defaultProps.wrap: true`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
 - Use native Starlight `Tabs` / `TabItem` for MCQ Question / More navigation.
