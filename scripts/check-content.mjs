@@ -37,10 +37,10 @@ function validateQuizMarkup(content, label) {
     }
     if (ids.has(id)) errors.push(label + ': duplicate Quiz id "' + id + '"');
     ids.add(id);
-    if (!/\bautoNumber\s*=\\{true\\}/.test(props)) {
+    if (!/\bautoNumber\s*=\{true\}/.test(props)) {
       errors.push(label + ': Quiz "' + id + '" must enable autoNumber={true}');
     }
-    if (!/\bautoSubmit\s*=\\{true\\}/.test(props)) {
+    if (!/\bautoSubmit\s*=\{true\}/.test(props)) {
       errors.push(label + ': Quiz "' + id + '" must enable autoSubmit={true} for per-question saving');
     }
   }
