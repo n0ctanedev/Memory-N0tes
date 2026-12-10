@@ -159,7 +159,7 @@ A binomial experiment has a fixed number $n$ of trials, two outcomes per trial, 
 If $X$ counts successes, $X=0,1,\ldots,n$ and:
 
 $
-\boxed{P(X=r)={}^{n}C_r\,p^r q^{n-r}
+\boxed{P(X=r)={}^{n}C_r\,p^r q^{n-r}}
 $
 
 $
