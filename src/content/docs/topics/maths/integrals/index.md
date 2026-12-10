@@ -254,7 +254,7 @@ $
 
 For $\int (px+q)/(ax^2+bx+c)\,dx$, write the numerator as $A(2ax+b)+B$. The derivative-multiple part gives a logarithm; the remaining constant-over-quadratic part is handled by completing the square.
 
-[Standard-form practice → Boards Questions Q6–Q8](/topics/maths/integrals/boards-questions/#standard-quadratic-forms)
+[Standard-form practice → Boards Questions Q7–Q8](/topics/maths/integrals/boards-questions/#standard-quadratic-forms) · [General quadratic and radical practice → Q21–Q28](/topics/maths/integrals/boards-questions/#further-chse-quadratic-and-radical-forms)
 
 ## Partial fractions
 
@@ -385,7 +385,7 @@ A reduction formula expresses an integral with index $n$ in terms of one with a 
 
 - [Board-style worked questions](/topics/maths/integrals/boards-questions/) — selected exercise patterns, original variants and full solutions.
 - [Formula sheet](/topics/maths/integrals/formula-sheet/) — standard forms, techniques and definite-integral properties.
-- [General MCQ](/topics/maths/integrals/general-mcq/) — 20 progressive questions.
+- [General MCQ](/topics/maths/integrals/general-mcq/) — 24 progressive questions.
 - [Applications of Integrals](/topics/maths/applications-of-integrals/) — area applications after integration methods.
 
 ## Final revision map
