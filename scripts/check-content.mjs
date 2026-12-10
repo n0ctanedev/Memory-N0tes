@@ -49,7 +49,7 @@ function checkExamPage(data, label, subject, chapter, filename) {
 
   const quizzes = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   for (const [index, quiz] of quizzes.entries()) {
-    if (!/\\n---\\s*\\n/.test(quiz[2] ?? "")) {
+    if (!/\n---\s*\n/.test(quiz[2] ?? "")) {
       errors.push(label + ": exam Quiz " + (index + 1) + " is missing its hidden post-answer explanation separator");
     }
   }
