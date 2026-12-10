@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "description": "NCERT Class XII compact revision notes for Physics, Chemistry and Mathematics.",
+  "description": "NCERT Class XII compact revision notes for Maths, Physics, Chemistry and Biology.",
   "scripts": {
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
