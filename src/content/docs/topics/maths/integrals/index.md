@@ -199,7 +199,7 @@ $
 
 ### General radical quadratic forms
 
-Let \(Q=ax^2+bx+c\). For \(a>0\) and \(Q>0\), the standard results are
+Let \(Q=ax^2+bx+c\). For \(a>0\), \(Q>0\) and \(D\ne0\), the standard results are
 
 $
 \begin{aligned}
