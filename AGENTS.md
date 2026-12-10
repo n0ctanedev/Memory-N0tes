@@ -62,6 +62,7 @@ All chapter groups use native Starlight \`collapsed: true\`.
 - A chapter must have all four canonical pages for its subject type, each with title and description frontmatter.
 - Reject leftover \`questions.md\` files in migrated chapters.
 - Validate MDX imports and page paths; do not accept broken chapter map or quick-index links.
+- Use root-relative internal links (for example `/topics/chem/solutions/derivations/#heading-id`), not relative `./` or `../` page links. The N0ct base-path integration prefixes root-relative links for GitHub Pages; the links validator rejects relative links.
 - Keep placeholders explicit when a chapter has not yet been authored; never imply that placeholder content is complete.
 
 ## CI and GitHub workflow
