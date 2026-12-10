@@ -1,19 +1,93 @@
----
-title: "Solutions — JEE Advanced"
-description: "JEE Advanced questions for Solutions"
-sidebar:
-  label: "JEE Advanced"
-  order: 6
----
-
-# Solutions — JEE Advanced
-
-Use the cited paper's formats: single-correct, multiple-correct, numerical and other year-specific types. Record year, paper and question number.
-
-**JEE Advanced marking:** not universal. Configure positive, negative and partial marks for each item from the cited paper's instructions.
-
-:::note[Question bank pending]
-JEE Advanced marking is question-specific. Do not label an item as PYQ or choose its marks until the exact paper and answer key are verified.
-:::
-
-[Official JEE Advanced portal](https://jeeadv.ac.in/)
+---\ntitle: "Solutions — JEE Advanced"\ndescription: "Solutions JEE Advanced scored question bank with original exam-style practice and solved explanations"\nsidebar:\n  label: "JEE Advanced"\n  order: 6\n---\n\nimport ExamBank from "../../../../../components/ExamBank.astro";\n\n# Solutions — JEE Advanced\n\nAll items are original JEE Advanced-style practice, not PYQs. The displayed rubric is illustrative; official Advanced marking varies by question and paper.\n\n<ExamBank\n  title="Solutions — JEE Advanced · Scored practice"\n  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 for any exact pair of correct choices · +1 for any one correct choice · −2 other attempted sets · 0 unanswered; numerical items +3/−1/0. This is an illustrative practice rubric, not an official paper-specific scheme."\n  questions={[
+    {
+        "type": "multi",
+        "prompt": "For dilute solutions, select every correct statement about colligative properties and the van’t Hoff factor.",
+        "options": [
+            {
+                "value": "A",
+                "label": "For a non-electrolyte that neither associates nor dissociates, i ≈ 1."
+            },
+            {
+                "value": "B",
+                "label": "Dissociation generally makes the observed van’t Hoff factor greater than 1."
+            },
+            {
+                "value": "C",
+                "label": "Association generally makes the observed van’t Hoff factor less than 1."
+            },
+            {
+                "value": "D",
+                "label": "For a fixed solvent, ΔTf is independent of solution molality."
+            }
+        ],
+        "answer": [
+            "A",
+            "B",
+            "C"
+        ],
+        "explanation": "The van’t Hoff factor accounts for the effective number of solute particles: dissociation increases particle count, while association decreases it. For dilute solutions, ΔTf = iKf m, so it depends on molality.",
+        "id": "chem-solutions-adv-01",
+        "source": "Original JEE Advanced-style practice · not a verified PYQ",
+        "marks": {
+            "correct": 4,
+            "incorrect": -2,
+            "unanswered": 0
+        },
+        "partialRules": [
+            {
+                "selected": [
+                    "A"
+                ],
+                "marks": 1
+            },
+            {
+                "selected": [
+                    "B"
+                ],
+                "marks": 1
+            },
+            {
+                "selected": [
+                    "C"
+                ],
+                "marks": 1
+            },
+            {
+                "selected": [
+                    "A",
+                    "B"
+                ],
+                "marks": 2
+            },
+            {
+                "selected": [
+                    "A",
+                    "C"
+                ],
+                "marks": 2
+            },
+            {
+                "selected": [
+                    "B",
+                    "C"
+                ],
+                "marks": 2
+            }
+        ]
+    },
+    {
+        "type": "numeric",
+        "prompt": "A dilute non-electrolyte solution has concentration 0.100 mol L⁻¹ at 300 K. Using R = 0.0821 L atm mol⁻¹ K⁻¹, calculate its osmotic pressure in atm.",
+        "answer": 2.463,
+        "answerLabel": "2.463 atm",
+        "tolerance": 0.01,
+        "explanation": "For a dilute non-electrolyte, π = CRT = 0.100 × 0.0821 × 300 = 2.463 atm.",
+        "marks": {
+            "correct": 3,
+            "incorrect": -1,
+            "unanswered": 0
+        },
+        "id": "chem-solutions-adv-02",
+        "source": "Original JEE Advanced-style practice · not a verified PYQ"
+    }
+]}\n/>\n\n[Official JEE Advanced portal](https://jeeadv.ac.in/)\n
