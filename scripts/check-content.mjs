@@ -71,7 +71,7 @@ for (const subject of Object.keys(required)) {
     }
   }
 }
-const examComponent = new URL("../components/ExamBank.astro", import.meta.url);
+const examComponent = new URL("../src/components/ExamBank.astro", import.meta.url);
 try {
   const component = await readFile(examComponent, "utf8");
   if (!component.includes("data-bank-review hidden")) errors.push("ExamBank: review panel must start hidden");
