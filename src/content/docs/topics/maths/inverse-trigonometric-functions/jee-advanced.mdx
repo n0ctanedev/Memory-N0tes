@@ -1,131 +1,127 @@
 ---
 title: "Inverse Trigonometric Functions — JEE Advanced"
-description: "Inverse Trigonometric Functions — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Inverse Trigonometric Functions — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+Three recent verified paper questions are followed by original probable practice. Principal-value conventions are preserved in the question stems.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Inverse Trigonometric Functions — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Select every statement that correctly gives a principal range.",
-    "options": [
-      {
-        "value": "A",
-        "label": "Range of sin⁻¹x is [−π/2, π/2]."
-      },
-      {
-        "value": "B",
-        "label": "Range of cos⁻¹x is [0, π]."
-      },
-      {
-        "value": "C",
-        "label": "Range of tan⁻¹x is (−π/2, π/2)."
-      },
-      {
-        "value": "D",
-        "label": "Range of cot⁻¹x is (−π/2, π/2) under the standard Class XII convention."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "The standard principal ranges are sin⁻¹: [−π/2, π/2], cos⁻¹: [0,π], tan⁻¹: (−π/2,π/2), and cot⁻¹: (0,π).",
-    "id": "maths-inverse-trigonometric-functions-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "C"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "C"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "C"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "Evaluate cos⁻¹(cos 5π/3) using the principal range of cos⁻¹.",
-    "options": [
-      {
-        "value": "A",
-        "label": "5π/3"
-      },
-      {
-        "value": "B",
-        "label": "π/3"
-      },
-      {
-        "value": "C",
-        "label": "2π/3"
-      },
-      {
-        "value": "D",
-        "label": "−π/3"
-      }
-    ],
-    "answer": "B",
-    "explanation": "cos(5π/3) = 1/2. Since the principal range of cos⁻¹ is [0,π], cos⁻¹(1/2) = π/3.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-inverse-trigonometric-functions-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-inverse-adv-pyq-2026-p1" title="JEE Advanced 2026 · Paper 1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/inverse-trigonometric-functions/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Considering only principal values, evaluate
+\[
+\cot^{-1}(\cot(-11))+10\sin(2\cos^{-1}(1/\sqrt2))+10\sin(2\tan^{-1}2).
+\]
+
+- [ ] \(3\pi+7\)
+- [ ] \(7\)
+- [x] \(4\pi+7\)
+- [ ] \(3\pi-5\)
+
+---
+
+The principal range of \(\cot^{-1}\) is \((0,\pi)\), so \(\cot^{-1}(\cot(-11))=4\pi-11\). The second term is \(10\sin(\pi/2)=10\). The third term is \(10(4/5)=8\). Total \(4\pi-11+10+8=4\pi+7\).
+</Quiz>
+
+<Quiz id="math-inverse-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
+**[Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/inverse-trigonometric-functions/)**
+
+The inverse functions take their principal values. Find the total number of real solutions of
+\[
+\theta=\tan^{-1}(2\tan\theta)-\frac12\sin^{-1}\left(\frac{6\tan\theta}{9+\tan^2\theta}\right).
+\]
+
+- [ ] 1
+- [ ] 2
+- [x] 3
+- [ ] 5
+
+---
+
+Set \(\alpha=\frac12\sin^{-1}\left(\frac{6\tan\theta}{9+\tan^2\theta}\right)\). The double-angle identity gives \(\tan\theta=3\tan\alpha\) or \(\tan\theta=\tan\alpha/3\). Combining this with the equation's tangent relation, the first case gives \(\theta=0,\pm\pi/4\); the second gives no additional solutions in the stated principal ranges. Total: 3.
+</Quiz>
+
+<Quiz id="math-inverse-adv-pyq-2024-p2" title="JEE Advanced 2024 · Paper 2">
+**[Verified PYQ · JEE Advanced 2024 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/inverse-trigonometric-functions/)**
+
+Using principal values, evaluate
+\[
+\tan\left(\sin^{-1}(3/5)-2\cos^{-1}(2/\sqrt5)\right).
+\]
+
+- [ ] \(7/24\)
+- [x] \(-7/24\)
+- [ ] \(-5/24\)
+- [ ] \(5/24\)
+
+---
+
+For \(\alpha=\sin^{-1}(3/5)\), \(\tan\alpha=3/4\). For \(\beta=\cos^{-1}(2/\sqrt5)\), \(\tan\beta=1/2\), hence \(\tan2\beta=4/3\). Then
+\[
+\tan(\alpha-2\beta)=\frac{3/4-4/3}{1+(3/4)(4/3)}=-7/24.
+\]
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-inverse-adv-prob-01" title="Principal value">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\sin^{-1}(\sin(5\pi/6))\).
+
+- [ ] \(5\pi/6\)
+- [x] \(\pi/6\)
+- [ ] \(-\pi/6\)
+- [ ] \(-5\pi/6\)
+
+---
+
+The principal range of \(\sin^{-1}\) is \([-\pi/2,\pi/2]\). Since \(\sin(5\pi/6)=1/2\), the principal value is \(\pi/6\).
+</Quiz>
+
+<Quiz id="math-inverse-adv-prob-02" title="Double-angle identity">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\tan(2\tan^{-1}(1/3))\).
+
+- [x] \(3/4\)
+- [ ] \(4/3\)
+- [ ] \(1/2\)
+- [ ] \(2/3\)
+
+---
+
+Let \(\theta=\tan^{-1}(1/3)\). Then \(\tan2\theta=2\tan\theta/(1-\tan^2\theta)=3/4\).
+</Quiz>
+
+<Quiz id="math-inverse-adv-prob-03" title="Sum of inverse tangents">
+**Original probable practice — not a PYQ.**
+
+For \(x>0\), evaluate \(\tan(\tan^{-1}x+\tan^{-1}(1/x))\).
+
+- [ ] 0
+- [ ] 1
+- [ ] −1
+- [x] Undefined
+
+---
+
+For \(x>0\), the two angles sum to \(\pi/2\). The tangent of \(\pi/2\) is undefined.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking varies by paper and question. These native results show correctness, not official paper marks.
+
+**PYQ source:** [Chapter-wise inverse-trigonometric-functions archive](https://www.molsynapse.com/maths/jee-advanced/inverse-trigonometric-functions/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
