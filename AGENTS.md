@@ -5,7 +5,7 @@
 - Repository: `n0ctanedev/memory-n0tes`.
 - Framework: Astro 7 + Starlight.
 - Theme: published `@n0ctanedev/starlight-n0ct` v1.2.x.
-- Academic source: official NCERT Class XII textbooks only.
+- Academic source: Odisha CHSE syllabus + Bureau's Elements of Mathematics Part I/II for Maths; official NCERT Class XII textbooks for Physics, Chemistry and Biology.
 - Subject dropdown: Maths, Physics, Chemistry, Biology.
 - No Blog; announcement remains disabled.
 - Follow `GUIDELINES.md` as the content-authoring contract.
@@ -25,9 +25,9 @@ All chapter groups use native Starlight `collapsed: true`.
 
 ## Academic authoring rules
 
-- Read the relevant official NCERT textbook section before writing or rewriting a chapter.
-- Do not use coaching content, websites or memory to fill academic gaps.
-- Preserve NCERT terminology, notation, scope, conditions, examples, figures and assumptions.
+- For Maths, read the relevant Elements chapter and latest applicable CHSE/rationalised syllabus first; use NCERT only as a secondary cross-check. For Physics, Chemistry and Biology, read the relevant official NCERT section.
+- Do not use coaching content, answer-key websites or memory to fill academic gaps. Use official syllabus/textbooks as authority.
+- Preserve the primary textbook's terminology, notation, scope, conditions, examples, figures and assumptions.
 - Write compressed revision notes, not textbook prose.
 - Use KaTeX for mathematical notation and mhchem `\\ce{...}` for chemical species/reactions.
 - Use single-dollar delimiters for inline and display KaTeX expressions per the N0ct v1.2 docs.
@@ -41,7 +41,7 @@ All chapter groups use native Starlight `collapsed: true`.
 - No fixed MCQ count. Maximise distinct core coverage without duplicates or superficial number substitutions. Order from foundational to challenging.
 - Optional More tabs are only for useful extra reasoning, common mistakes or traps.
 - Derivation pages use question subheadings and show the actual steps.
-- Important Questions pages have a quick index at the top; derivation questions link to the exact derivation heading; other answers appear below as Markdown subheadings with normal Markdown/KaTeX answers.
+- Important Questions pages have a quick index at the top; derivation questions link to the exact derivation heading; every other question has a complete Markdown/KaTeX answer. Maths also has a distinct, fully solved Tricky Questions — Elements section, with non-core syllabus extensions labelled.
 - Biology uses a Diagrams & Processes page instead of a forced derivations page.
 
 ## Starlight-N0ct v1.2.x
