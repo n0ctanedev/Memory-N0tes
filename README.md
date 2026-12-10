@@ -29,4 +29,4 @@ npm run build
 npm run preview
 ```
 
-See [GUIDELINE.md](./GUIDELINE.md) for content authoring rules and [AGENTS.md](./AGENTS.md) for repository implementation instructions.
+See [GUIDELINES.md](./GUIDELINES.md) for content authoring rules and [AGENTS.md](./AGENTS.md) for repository implementation instructions.
