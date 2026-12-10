@@ -80,9 +80,9 @@ const config = {
     text: 'NCERT Class XII • Maths · Physics · Chemistry · Biology',
     links: [
       { label: 'NCERT Textbooks', link: 'https://ncert.nic.in/textbook.php', newTab: true },
-      { label: 'GitHub', link: 'https://github.com/n0ctanedev/Memory-N0tes', newTab: true },
+      { label: 'GitHub', link: 'https://github.com/n0ctanedev/memory-n0tes', newTab: true },
     ],
-    icons: [{ icon: 'lucide:github', link: 'https://github.com/n0ctanedev/Memory-N0tes', label: 'GitHub', newTab: true }],
+    icons: [{ icon: 'lucide:github', link: 'https://github.com/n0ctanedev/memory-n0tes', label: 'GitHub', newTab: true }],
   },
 
   theme: {
@@ -131,7 +131,7 @@ const config = {
 
   starlight: {
     lastUpdated: true,
-    editLink: { baseUrl: 'https://github.com/n0ctanedev/Memory-N0tes/edit/main/src/content/docs/' },
+    editLink: { baseUrl: 'https://github.com/n0ctanedev/memory-n0tes/edit/main/src/content/docs/' },
     customCss: ['./src/styles/custom.css'],
   },
 };

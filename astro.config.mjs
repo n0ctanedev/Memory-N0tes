@@ -27,7 +27,7 @@ const wrappedStarlightConfig = {
 
 export default defineConfig({
   site: process.env.SITE_URL ?? 'https://n0ctanedev.github.io',
-  base: process.env.BASE_PATH ?? '/Memory-N0tes',
+  base: process.env.BASE_PATH ?? '/memory-n0tes',
   output: 'static',
   integrations: [
     ...n0ctaneAstro(n0ctConfig),
