@@ -98,6 +98,9 @@ async function check(file, label, subject, chapter, name) {
   if (!data.startsWith("---\n")) errors.push(label + ": missing frontmatter");
   if (!/^title:\s*.+$/m.test(data)) errors.push(label + ": missing title");
   if (!/^description:\s*.+$/m.test(data)) errors.push(label + ": missing description");
+  if (data.includes("ExamBank.astro") || /<ExamBank\b/.test(data)) {
+    errors.push(label + ": legacy ExamBank component must be replaced with native Quiz blocks");
+  }
 
   if (file.pathname.endsWith(".mdx")) {
     checkQuiz(data, label);
