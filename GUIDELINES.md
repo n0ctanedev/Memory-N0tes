@@ -21,13 +21,12 @@ All content lives under \`src/content/docs/topics/\`.
 
 Use this four-page chapter structure:
 
-~~~text
-<chapter>/
-├── index.md                  # Complete compact notes + chapter map + final recap
-├── mcqs.mdx                  # Interactive Quiz questions in native Starlight Tabs
-├── derivations.md            # Derivations, proofs and standard results
-└── important-questions.md    # Quick index + written questions and answers
-~~~
+The chapter folder contains four pages:
+
+- `index.md` — complete compact notes, chapter map and final recap.
+- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
+- `derivations.md` — derivations, proofs and standard results.
+- `important-questions.md` — quick index and written questions with answers.
 
 Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
 
@@ -41,13 +40,12 @@ Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
 
 Biology must follow a Biology-appropriate structure. Do **not** force a derivations page into chapters where mathematical derivations are not relevant:
 
-~~~text
-<chapter>/
-├── index.md
-├── mcqs.mdx
-├── diagrams-and-processes.md
-└── important-questions.md
-~~~
+The chapter folder contains four pages:
+
+- `index.md` — complete compact notes, chapter map and final recap.
+- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
+- `diagrams-and-processes.md` — NCERT diagrams, structures, cycles and processes.
+- `important-questions.md` — quick index and written questions with answers.
 
 Sidebar order: **Overview → MCQs → Diagrams & Processes → Important Questions**.
 
