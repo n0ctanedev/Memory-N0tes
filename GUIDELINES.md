@@ -30,43 +30,16 @@ The primary academic source depends on the subject.
 - If the primary textbook, syllabus and a secondary reference appear to conflict, follow the current syllabus for exam-scope labels and the subject's primary textbook for the prescribed treatment. Flag unresolved conflicts instead of guessing.
 ## 2. Subjects and chapter folders
 
-The sidebar dropdown represents subjects, not chapters: Maths, Physics, Chemistry and Biology. Selecting a subject displays its chapter groups. Every chapter group starts collapsed.
+All content lives under src/content/docs/topics/; chapter groups remain collapsed.
 
-All content lives under `src/content/docs/topics/`.
+- Maths: index.md, general-mcq.mdx, derivations.md, boards-questions.md, jee-mains.mdx and jee-advanced.mdx.
+- Physics/Chemistry: the same six pages plus neet.mdx.
+- Biology: index.md, general-mcq.mdx, diagrams-and-processes.md, boards-questions.md and neet.mdx.
+- Maths, Physics and Chemistry each have one subject-level formula-sheet.md.
 
-### Mathematics, Physics and Chemistry
+Sidebar order: Overview → General MCQ → Derivations → Boards Questions → JEE Main → JEE Advanced; Physics/Chemistry add NEET. Biology uses Overview → General MCQ → Diagrams & Processes → Boards Questions → NEET.
 
-Use this four-page chapter structure:
-
-The chapter folder contains four pages:
-
-- `index.md` — complete compact notes, chapter map and final recap.
-- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
-- `derivations.md` — derivations, proofs and standard results.
-- `important-questions.md` — quick index and written questions with answers.
-
-Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
-
-- `index.md` is the complete chapter overview. Do not split its core notes across extra pages.
-- `mcqs.mdx` contains the interactive objective question bank.
-- `derivations.md` contains only relevant derivations, proofs and standard-result development.
-- `important-questions.md` begins with a quick-jump index and then contains the full written answers.
-- Never create or retain the old combined `questions.md` page for a migrated chapter.
-
-### Biology
-
-Biology must follow a Biology-appropriate structure. Do **not** force a derivations page into chapters where mathematical derivations are not relevant:
-
-The chapter folder contains four pages:
-
-- `index.md` — complete compact notes, chapter map and final recap.
-- `mcqs.mdx` — interactive Quiz questions in native Starlight Tabs.
-- `diagrams-and-processes.md` — NCERT diagrams, structures, cycles and processes.
-- `important-questions.md` — quick index and written questions with answers.
-
-Sidebar order: **Overview → MCQs → Diagrams & Processes → Important Questions**.
-
-The Biology middle page is for NCERT-labelled diagrams, structures, cycles, pathways, processes, sequences, comparisons and their essential explanations. Preserve labels, locations, functions, stages, inputs/outputs and NCERT-specific distinctions. Use Mermaid for process flow and relationships; use a proper labelled figure when the exact biological shape or anatomical arrangement matters. Do not use Mermaid as a substitute for a scientifically accurate anatomical illustration.
+Do not retain legacy mcqs.mdx, important-questions.md or combined questions.md pages.
 
 ## 3. Compression and writing style
 
@@ -342,3 +315,35 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 - [ ] Sidebar order and collapsed behaviour are correct.
 - [ ] No old combined questions.md or CodeTabs remain in the migrated chapter.
 - [ ] Content validation, Astro checks and production build all pass.
+
+
+## 14. Exam question styles, PYQ verification and scoring
+
+- General MCQ: normal CHSE board level; use Starlight Quiz. Label Original practice or Verified CHSE PYQ with its year and paper source.
+- Boards Questions: CHSE Odisha 2-mark, 3-mark, long-answer and derivation questions. Actual PYQs must cite the exam year and identifiable paper; otherwise label Original board-style practice.
+- JEE Main: single-correct MCQ and numerical-value questions; record year and session/shift. The 2027 raw scheme is +4 correct, −1 incorrect and 0 unanswered for both types.
+- JEE Advanced: reproduce source-paper formats, including multi-select and numerical input. Marking is question-specific; copy positive, negative and partial-credit rules from that paper.
+- NEET: four-option single-correct questions; record year and paper code/set. The 2026 raw scheme is +4/−1/0.
+- Never invent PYQ years, shifts, papers, questions or answer keys. Unverified questions are Original exam-style practice.
+- Scored pages use ExamBank.astro and ExamQuestion.astro. Results show raw marks and correct/partial/incorrect/unanswered counts. Use per-selection score maps for Advanced partial-credit rules; never claim rank prediction or normalisation.
+
+## 15. Formula sheets and source hierarchy
+
+- Maths follows Odisha Bureau Elements of Mathematics and labels CHSE scope versus textbook extensions.
+- Physics and Chemistry follow NCERT. Chemistry is divided into Physical formulae, Organic IUPAC/reaction rules and Inorganic classifications/rules.
+- Do not add formulae or reactions only because they appear in coaching material.
+
+## 16. Diagrams and chapter assets
+
+- Store assets under src/content/docs/topics/<subject>/<chapter>/assets/.
+- Prefer original SVG for field lines, dipoles, apparatus and graphs. Downloaded assets need an identifiable permitted licence/source and attribution where required.
+- Use descriptive filenames and alt text that states what is depicted and the relevant orientation/relationship.
+- Mermaid is for process/classification flows, not spatial physics diagrams, apparatus, circuits or graphs.
+
+## 17. KaTeX lint
+
+- npm run check:katex scans Markdown/MDX expressions and compiles with the project's pinned KaTeX and mhchem.
+- Skip fenced/inline code; detect unmatched delimiters and report TeX failures with file and line.
+- Multiline displays use aligned or gathered. Alignment markers must be in valid alignment columns and outside subscripts/superscripts. Never use a line-leading equals sign.
+- CI must run npm run check and npm run build. Do not claim success without successful runs.
+

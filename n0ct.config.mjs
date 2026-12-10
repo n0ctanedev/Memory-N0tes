@@ -5,27 +5,28 @@ const chapter = (subject, slug, title, middlePage = 'derivations') => {
   const middle = middlePage === 'diagrams-and-processes'
     ? { slug: 'topics/' + subject + '/' + slug + '/diagrams-and-processes', label: 'Diagrams & Processes' }
     : { slug: 'topics/' + subject + '/' + slug + '/derivations', label: 'Derivations' };
-
+  const exams = [
+    { slug: 'topics/' + subject + '/' + slug + '/boards-questions', label: 'Boards Questions' },
+    { slug: 'topics/' + subject + '/' + slug + '/jee-mains', label: 'JEE Main' },
+    { slug: 'topics/' + subject + '/' + slug + '/jee-advanced', label: 'JEE Advanced' },
+  ];
+  if (subject === 'phys' || subject === 'chem') exams.push({ slug: 'topics/' + subject + '/' + slug + '/neet', label: 'NEET' });
   return {
-    label: title,
-    collapsed: true,
+    label: title, collapsed: true,
     items: [
       { slug: 'topics/' + subject + '/' + slug, label: 'Overview' },
-      { slug: 'topics/' + subject + '/' + slug + '/mcqs', label: 'MCQs' },
-      middle,
-      { slug: 'topics/' + subject + '/' + slug + '/important-questions', label: 'Important Questions' },
+      { slug: 'topics/' + subject + '/' + slug + '/general-mcq', label: 'General MCQ' },
+      middle, ...exams,
     ],
   };
 };
 
-/** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters */
-const subjectTopic = (label, id, icon, slug, chapters) => ({
-  label,
-  id,
-  icon,
-  link: '/topics/' + slug + '/',
+/** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters @param {boolean} [formulaSheet] */
+const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => ({
+  label, id, icon, link: '/topics/' + slug + '/',
   items: [
     { slug: 'topics/' + slug, label: 'Overview' },
+    ...(formulaSheet ? [{ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' }] : []),
     ...chapters.map(([chapterSlug, title]) => chapter(slug, chapterSlug, title)),
   ],
 });
@@ -42,7 +43,7 @@ const biology = [];
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
   title: 'Memory N0tes',
-  description: 'Compact, NCERT-based Class XII revision notes for Maths, Physics, Chemistry and Biology.',
+  description: 'Compact Class XII notes: Odisha Elements Mathematics and NCERT Physics, Chemistry and Biology.',
   favicon: '/favicon.svg',
 
   sidebar: {
@@ -51,7 +52,7 @@ const config = {
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
       subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
-      subjectTopic('Biology', 'biology', 'lucide:leaf', 'biology', biology),
+      subjectTopic('Biology', 'biology', 'lucide:leaf', 'biology', biology, false),
     ],
   },
 
@@ -78,7 +79,7 @@ const config = {
   icons: { iconDir: './src/icons', include: { lucide: ['*'] } },
 
   footer: {
-    text: 'NCERT Class XII • Maths · Physics · Chemistry · Biology',
+    text: 'Odisha Elements Maths • NCERT Physics · Chemistry · Biology',
     links: [
       { label: 'NCERT Textbooks', link: 'https://ncert.nic.in/textbook.php', newTab: true },
       { label: 'GitHub', link: 'https://github.com/n0ctanedev/memory-n0tes', newTab: true },

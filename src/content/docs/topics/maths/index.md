@@ -1,11 +1,13 @@
 ---
 title: Maths
-description: Class XII NCERT Mathematics — chapter index.
+description: Odisha CHSE Class XII Mathematics — Bureau's Elements of Mathematics chapter index.
 ---
 
 # Maths
 
-Class XII · NCERT
+[Mathematics Formula Sheet](/topics/maths/formula-sheet/)
+
+Class XII · Odisha CHSE / Bureau's Elements of Mathematics
 
 1. [Relations and Functions](/topics/maths/relations-and-functions/)
 2. [Inverse Trigonometric Functions](/topics/maths/inverse-trigonometric-functions/)

@@ -1,0 +1,306 @@
+---
+title: "Probability — General MCQ"
+description: "Board-level interactive practice for Probability"
+sidebar:
+  label: "General MCQ"
+  order: 2
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Probability — General MCQ
+
+## Conditional probability
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q01" autoNumber={true} autoSubmit={true}>
+    If $P(E\cap F)=0.18$ and $P(F)=0.6$, find $P(E\mid F)$.
+
+    - [ ] $0.18$
+    - [x] $0.3$
+    - [ ] $0.42$
+    - [ ] $0.6$
+
+    $P(E\mid F)=0.18/0.6=0.3$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q02" autoNumber={true} autoSubmit={true}>
+    Which condition is required for $P(E\mid F)$ to be defined by the conditional-probability formula?
+
+    - [ ] $P(E)=1$
+    - [x] $P(F)>0$
+    - [ ] $P(E\cap F)=0$
+    - [ ] $E$ and $F$ must be independent
+
+    The conditioning event is $F$, so its probability must be non-zero.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q03" autoNumber={true} autoSubmit={true}>
+    If $P(E\mid F)=0.7$, what is $P(E'\mid F)$?
+
+    - [ ] $0.7$
+    - [ ] $0.7P(F)$
+    - [x] $0.3$
+    - [ ] $1.7$
+
+    The conditional complement rule gives $1-0.7=0.3$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Multiplication and independence
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q04" autoNumber={true} autoSubmit={true}>
+    Which expression is the multiplication theorem for two events?
+
+    - [ ] $P(E\cup F)=P(E)P(F)$
+    - [x] $P(E\cap F)=P(E)P(F\mid E)$
+    - [ ] $P(E\mid F)=P(E)P(F)$
+    - [ ] $P(E\cap F)=P(E)+P(F)$
+
+    The joint occurrence is obtained by multiplying the first-event probability by the second-event conditional probability.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q05" autoNumber={true} autoSubmit={true}>
+    Events $E$ and $F$ have $P(E)=0.4$, $P(F)=0.5$ and $P(E\cap F)=0.2$. Which statement is correct?
+
+    - [x] $E$ and $F$ are independent.
+    - [ ] $E$ and $F$ are mutually exclusive.
+    - [ ] $E$ and $F$ are complementary.
+    - [ ] $E$ and $F$ cannot occur together.
+
+    Since $P(E)P(F)=0.4(0.5)=0.2=P(E\cap F)$, they are independent.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    Independence is tested by the product rule, not by whether the events can occur together. Here their intersection has positive probability.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q06" autoNumber={true} autoSubmit={true}>
+    Two events are mutually exclusive and each has positive probability. Which conclusion follows?
+
+    - [ ] They are independent.
+    - [x] They are not independent.
+    - [ ] Their probabilities must be equal.
+    - [ ] Their union is impossible.
+
+    Mutual exclusivity gives $P(E\cap F)=0$, while independence would require $P(E)P(F)>0$.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    Mutually exclusive events cannot occur together. Independent events do not affect one another's probability. These are different ideas.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q07" autoNumber={true} autoSubmit={true}>
+    An urn contains 5 red and 3 blue balls. Two balls are drawn successively without replacement. What is the probability that both are red?
+
+    - [ ] $5/8$
+    - [ ] $1/4$
+    - [x] $5/14$
+    - [ ] $25/64$
+
+    $P(R_1\cap R_2)=\dfrac58\times\dfrac47=\dfrac5{14}$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q08" autoNumber={true} autoSubmit={true}>
+    If $E$ and $F$ are independent and $P(E)=0.3$, what is $P(E\cap F)$ when $P(F)=0.6$?
+
+    - [ ] $0.9$
+    - [x] $0.18$
+    - [ ] $0.3$
+    - [ ] $0.6$
+
+    For independent events, $P(E\cap F)=P(E)P(F)=0.3(0.6)=0.18$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Total probability and Bayes' theorem
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q09" autoNumber={true} autoSubmit={true}>
+    Events $E_1,E_2,E_3$ form a partition of $S$. Which condition must hold?
+
+    - [ ] They are pairwise independent.
+    - [x] They are pairwise disjoint and their union is $S$.
+    - [ ] Their probabilities are equal.
+    - [ ] Each event has probability $1/3$.
+
+    A partition is mutually exclusive and exhaustive; equal probabilities are not required.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q10" autoNumber={true} autoSubmit={true}>
+    Two machines $M_1,M_2$ produce $60\%$ and $40\%$ of a factory's items. Their defect rates are $2\%$ and $5\%$. What is the probability that a randomly selected item is defective?
+
+    - [ ] $0.02$
+    - [ ] $0.05$
+    - [x] $0.032$
+    - [ ] $0.07$
+
+    By total probability, $0.6(0.02)+0.4(0.05)=0.032$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q11" autoNumber={true} autoSubmit={true}>
+    Using the machine data from the previous question, given that an item is defective, what is the probability it came from $M_2$?
+
+    - [ ] $0.375$
+    - [ ] $0.4$
+    - [x] $0.625$
+    - [ ] $0.8$
+
+    By Bayes' theorem, $\dfrac{0.4(0.05)}{0.032}=0.625$.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    The numerator is the probability of “from $M_2$ and defective”; the denominator is the total probability of a defective item from every machine.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q12" autoNumber={true} autoSubmit={true}>
+    If $P(E_1)=0.4$, $P(E_2)=0.6$, $P(A\mid E_1)=0.2$ and $P(A\mid E_2)=0.8$, where $E_1,E_2$ form a partition, find $P(A)$.
+
+    - [ ] $0.2$
+    - [ ] $0.4$
+    - [x] $0.56$
+    - [ ] $0.64$
+
+    $P(A)=0.4(0.2)+0.6(0.8)=0.56$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q13" autoNumber={true} autoSubmit={true}>
+    If $E$ and $F$ are independent, which statement is always true?
+
+    - [ ] $P(E\mid F)=P(F)$
+    - [x] $P(E\cap F)=P(E)P(F)$
+    - [ ] $P(E\cup F)=P(E)P(F)$
+    - [ ] $P(E\mid F)=P(F\mid E)$
+
+    Independence is characterised by the product of the individual probabilities.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+## Random variables and distribution
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q14" autoNumber={true} autoSubmit={true}>
+    Which condition must a discrete probability distribution satisfy?
+
+    - [ ] Every probability is strictly positive.
+    - [x] Each probability is non-negative and all probabilities sum to $1$.
+    - [ ] All possible values of the random variable are positive.
+    - [ ] All probabilities are equal.
+
+    A valid distribution satisfies $p_i\geq0$ and $\sum_i p_i=1$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q15" autoNumber={true} autoSubmit={true}>
+    A random variable $X$ takes values $0,1,2$ with probabilities $0.2,0.5,0.3$. Find $E(X)$.
+
+    - [ ] $0.5$
+    - [x] $1.1$
+    - [ ] $1.5$
+    - [ ] $2$
+
+    $E(X)=0(0.2)+1(0.5)+2(0.3)=1.1$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<small>Elements extension — Bernoulli/binomial distribution; outside current CHSE core scope.</small>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q16" autoNumber={true} autoSubmit={true}>
+    A pair of fair dice is thrown four times. What is the probability of getting exactly two doublets?
+
+    - [ ] $5/36$
+    - [x] $25/216$
+    - [ ] $1/6$
+    - [ ] $125/1296$
+
+    A doublet has probability $p=6/36=1/6$. Thus $\binom42(1/6)^2(5/6)^2=25/216$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q17" autoNumber={true} autoSubmit={true}>
+    A coin has $P(H)=2P(T)$. It is tossed independently five times. What is the probability of exactly three heads?
+
+    - [ ] $\binom53(1/2)^5$
+    - [x] $\binom53(2/3)^3(1/3)^2$
+    - [ ] $(2/3)^5$
+    - [ ] $\binom52(2/3)^2(1/3)^3$
+
+    Since $P(H)+P(T)=1$ and $P(H)=2P(T)$, $p=2/3$ and $q=1/3$. Apply the binomial formula.
+    </Quiz>
+  </TabItem>
+  <TabItem label="More">
+    First normalise the two probabilities. A ratio of two-to-one is not itself a probability until the total is set to $1$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="Question">
+    <Quiz id="maths-probability-q18" autoNumber={true} autoSubmit={true}>
+    If $X$ has a binomial distribution with $n=8$ and $p=1/4$, what are its mean and variance?
+
+    - [ ] $8,\ 2$
+    - [ ] $2,\ 2$
+    - [x] $2,\ 3/2$
+    - [ ] $1/4,\ 3/16$
+
+    $E(X)=np=2$ and $\operatorname{Var}(X)=npq=8(1/4)(3/4)=3/2$.
+    </Quiz>
+  </TabItem>
+</Tabs>
+
+<QuizResults />

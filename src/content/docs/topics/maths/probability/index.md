@@ -89,7 +89,7 @@ A partition $E_1,\ldots,E_n$ is pairwise disjoint and exhaustive:
 $
 \begin{aligned}
 E_i\cap E_j&=\varnothing\ (i\ne j),\qquad\\
-\bigcup_{i&=1}^{n}E_i=S
+\bigcup_{i=1}^{n}E_i&=S
 \end{aligned}
 $
 
