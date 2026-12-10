@@ -41,11 +41,11 @@ Use Starlight-N0ct's Expressive Code tabs for useful variants of the same formul
 :::code-tabs{sync="unique-formula-id"}
 
 ```latex label="Molarity"
-M = \\frac{n}{V}
+M = \frac{n}{V}
 ```
 
 ```text label="In terms of mass"
-M = \\frac{w}{M_m V}
+M = \frac{w}{M_m V}
 ```
 
 ```text label="Unit"
