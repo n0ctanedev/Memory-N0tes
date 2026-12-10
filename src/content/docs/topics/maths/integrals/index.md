@@ -379,7 +379,7 @@ For $I=\int_0^a f(x)\,dx$, substituting $x\mapsto a-x$ gives $I=\int_0^a f(a-x)\
 
 [Definite-integral properties → Boards Questions Q16–Q18](/topics/maths/integrals/boards-questions/#properties-of-definite-integrals)
 
-## Reduction formulae — Elements extension
+## Reduction formulae (Elements extension)
 
 A reduction formula expresses an integral with index $n$ in terms of one with a smaller index. Use integration by parts and the trigonometric identity needed to simplify the residual integral. These are included for the broader Elements chapter; do not treat them as a separate item in the published CHSE core list unless a current syllabus update explicitly adds them.
 
