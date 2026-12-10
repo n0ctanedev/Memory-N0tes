@@ -6,92 +6,83 @@ sidebar:
   order: 2
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electric Charges and Fields — General MCQ
 
-Normal CHSE-board level: definitions, basic properties, direct substitutions and single-step reasoning. No negative marking in this practice set.
+Normal CHSE-board level: definitions, basic properties, direct substitutions and single-step reasoning. Each item carries one practice mark; there is no negative marking.
 
 <small>Question-bank attribution: selected concepts are represented in the CHSE Odisha official Physics Question Bank (2023 upload), Unit I Electrostatics. That document is a question bank, **not** an identified past examination paper; none of its items are mislabelled as a dated Board PYQ.</small>
 
-<ExamBank
-  title="Board-level MCQ practice"
-  schemeLabel="Practice scoring: +1 correct · 0 incorrect · 0 unanswered"
-  questions={[
-    {
-      id: "ecf-gen-01",
-      source: "CHSE Physics Question Bank (2023 upload), Electrostatics fill-in Q1 — adapted",
-      type: "single",
-      prompt: "One coulomb of charge is approximately equal in magnitude to the charge of how many elementary charges?",
-      options: [
-        { value: "A", label: "6.25 × 10¹⁸" },
-        { value: "B", label: "6.25 × 10¹⁶" },
-        { value: "C", label: "1.60 × 10⁻¹⁹" },
-        { value: "D", label: "9.00 × 10⁹" }
-      ],
-      answer: "A",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "N = 1 C/e ≈ 6.24 × 10¹⁸."
-    },
-    {
-      id: "ecf-gen-02",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "A body has a charge of −4.8 × 10⁻¹⁹ C. How many excess electrons does it carry?",
-      options: [
-        { value: "A", label: "1" },
-        { value: "B", label: "2" },
-        { value: "C", label: "3" },
-        { value: "D", label: "4" }
-      ],
-      answer: "C",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "The magnitude is 3e; the negative sign means excess electrons."
-    },
-    {
-      id: "ecf-gen-03",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "If the distance between two point charges is doubled while the charges remain unchanged, the magnitude of their Coulomb force becomes:",
-      options: [
-        { value: "A", label: "Twice" },
-        { value: "B", label: "Half" },
-        { value: "C", label: "One-fourth" },
-        { value: "D", label: "Four times" }
-      ],
-      answer: "C",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "The force varies inversely as the square of separation."
-    },
-    {
-      id: "ecf-gen-04",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "The direction of the electric field at a point is the direction of force on a:",
-      options: [
-        { value: "A", label: "Negative test charge" },
-        { value: "B", label: "Positive test charge" },
-        { value: "C", label: "Neutral test body" },
-        { value: "D", label: "Magnetic pole" }
-      ],
-      answer: "B",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "Electric-field direction is defined using a positive test charge."
-    },
-    {
-      id: "ecf-gen-05",
-      source: "CHSE Physics Question Bank (2023 upload), MCQ Q1 — adapted",
-      type: "single",
-      prompt: "What is the SI unit of electric-field intensity?",
-      options: [
-        { value: "A", label: "N C⁻¹" },
-        { value: "B", label: "C" },
-        { value: "C", label: "N" },
-        { value: "D", label: "J" }
-      ],
-      answer: "A",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "E = F/q, so its SI unit is newton per coulomb."
-    }
-  ]}
-/>
+<Quiz id="ecf-gen-01" title="Charge quantisation">
+One coulomb of charge is approximately equal in magnitude to the charge of how many elementary charges?
+
+- [x] 6.25 × 10¹⁸
+- [ ] 6.25 × 10¹⁶
+- [ ] 1.60 × 10⁻¹⁹
+- [ ] 9.00 × 10⁹
+
+---
+
+\(N = \frac{Q}{e} = \frac{1}{1.60\times10^{-19}} \approx 6.25\times10^{18}\).
+</Quiz>
+
+<Quiz id="ecf-gen-02" title="Quantisation of charge">
+A body has a charge of −4.8 × 10⁻¹⁹ C. How many excess electrons does it carry?
+
+- [ ] 1
+- [ ] 2
+- [x] 3
+- [ ] 4
+
+---
+
+The magnitude is \(3e\), because \(4.8\times10^{-19}=3\times1.6\times10^{-19}\). The negative sign means the body has excess electrons.
+</Quiz>
+
+<Quiz id="ecf-gen-03" title="Coulomb's inverse-square law">
+If the distance between two point charges is doubled while the charges remain unchanged, the magnitude of their Coulomb force becomes:
+
+- [ ] Twice
+- [ ] Half
+- [x] One-fourth
+- [ ] Four times
+
+---
+
+Coulomb's law gives \(F\propto\frac{1}{r^2}\). Doubling the separation changes the force to \(F/2^2=F/4\).
+</Quiz>
+
+<Quiz id="ecf-gen-04" title="Direction of electric field">
+The direction of the electric field at a point is the direction of force on a:
+
+- [ ] Negative test charge
+- [x] Positive test charge
+- [ ] Neutral test body
+- [ ] Magnetic pole
+
+---
+
+The electric-field direction is defined as the direction of force on a small positive test charge.
+</Quiz>
+
+<Quiz id="ecf-gen-05" title="SI unit of electric field">
+What is the SI unit of electric-field intensity?
+
+- [x] N C⁻¹
+- [ ] C
+- [ ] N
+- [ ] J
+
+---
+
+\(E=\frac{F}{q}\), so its SI unit is newton per coulomb, written \(\mathrm{N\,C^{-1}}\).
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+Native quiz results show the number of correct answers. Each question is worth one practice mark, and explanations appear only after that question is submitted.
+
+**Source note:** Selected concepts are adapted from the CHSE Odisha Physics Question Bank (2023 upload), Unit I Electrostatics; other questions are original CHSE-level practice.
