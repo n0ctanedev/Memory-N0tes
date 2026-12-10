@@ -1,99 +1,110 @@
 ---
 title: "Amines — JEE Main"
-description: "Amines — JEE Main scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Main PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Amines — JEE Main
 
-Original JEE Main-style practice aligned to the published 2027 syllabus; no item is presented as a PYQ.
+Three verified 2026 paper questions and three original probable questions. The explanation is hidden until each quiz is submitted. **JEE Main marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="Amines — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Which type of amine gives the carbylamine test?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Primary amines"
-      },
-      {
-        "value": "B",
-        "label": "Secondary amines"
-      },
-      {
-        "value": "C",
-        "label": "Tertiary amines"
-      },
-      {
-        "value": "D",
-        "label": "Quaternary ammonium salts"
-      }
-    ],
-    "answer": "A",
-    "explanation": "Primary aliphatic and aromatic amines react with chloroform and alcoholic KOH to form foul-smelling isocyanides; secondary and tertiary amines do not give this test.",
-    "id": "chem-amines-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "At which temperature range is benzenediazonium chloride normally prepared and maintained?",
-    "options": [
-      {
-        "value": "A",
-        "label": "0–5 °C"
-      },
-      {
-        "value": "B",
-        "label": "25–30 °C"
-      },
-      {
-        "value": "C",
-        "label": "50–60 °C"
-      },
-      {
-        "value": "D",
-        "label": "Above 100 °C"
-      }
-    ],
-    "answer": "A",
-    "explanation": "Diazotisation of aniline is carried out with nitrous acid generated in situ at 273–278 K (0–5 °C), because the diazonium salt is stable only at low temperature in aqueous solution.",
-    "id": "chem-amines-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "chem-amines-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "How many moles of HCl are required to neutralise 1.0 mol of methylamine completely?",
-    "answer": 1,
-    "answerLabel": "1 mol",
-    "tolerance": 0,
-    "explanation": "Methylamine is a monobasic amine. One mole of CH₃NH₂ accepts one mole of HCl to form CH₃NH₃Cl.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="chem-amines-main-pyq-2026-04-08-s2" title="JEE Main 2026 · 08 April · Shift 2">
+Which statements about Hofmann bromamide degradation are true?
+
+A. Four moles of NaOH and two moles of \(\mathrm{Br_2}\) are consumed per mole of amide.
+
+B. Alkyl amides do not undergo this reaction.
+
+C. Primary amines can be prepared by this reaction.
+
+D. A secondary amide gives a secondary amine with \(\mathrm{Br_2/NaOH}\).
+
+E. The by-products include \(\mathrm{Na_2CO_3}\), \(\mathrm{NaBr}\) and water.
+
+- [ ] A, C and E only
+- [ ] B, C and D only
+- [x] C and E only
+- [ ] C, D and E only
+
+---
+
+The overall reaction consumes one mole of \(\mathrm{Br_2}\), not two, and alkyl amides do react. The reaction gives a primary amine from a primary amide; secondary amides do not undergo the rearrangement. The listed by-products are formed. Thus C and E only are correct. [Question record](https://www.molsynapse.com/pyq/jee-main/amines/).
+</Quiz>
+
+<Quiz id="chem-amines-main-pyq-2026-04-06-s2" title="JEE Main 2026 · 06 April · Shift 2">
+A reaction sequence begins with propanoic acid. It is converted to the amide using ammonia and heat, undergoes Hofmann degradation with \(\mathrm{Br_2/NaOH}\), then reacts with nitrous acid at 0 °C. The resulting product reduces benzenediazonium chloride in ethanol. What is the final product?
+
+- [x] Benzene
+- [ ] Phenol
+- [ ] Propanol
+- [ ] Chlorobenzene
+
+---
+
+Propanoic acid gives propanamide; Hofmann degradation removes one carbon to give ethylamine. Nitrous acid converts the primary aliphatic amine to ethanol. Ethanol reduces benzenediazonium chloride to **benzene**. [Question record](https://www.molsynapse.com/pyq/jee-main/amines/).
+</Quiz>
+
+<Quiz id="chem-amines-main-pyq-2026-04-06-s2-b" title="JEE Main 2026 · 06 April · Shift 2">
+A set of amides is treated with alcoholic \(\mathrm{Br_2/KOH}\); the primary amines formed are then checked for whether they can also be prepared by Gabriel phthalimide synthesis. How many products satisfy both routes?
+
+[[3]]
+
+---
+
+Only primary amides undergo Hofmann degradation. The products considered are aniline, benzylamine, methylamine and cyclohexylamine. Gabriel synthesis can form the three aliphatic amines, but not aniline, so the count is **3**. [Question record](https://www.molsynapse.com/pyq/jee-main/amines/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-amines-main-probable-01" title="Carbylamine test">
+Which type of amine gives the carbylamine test?
+
+- [x] Primary amines
+- [ ] Secondary amines
+- [ ] Tertiary amines
+- [ ] Quaternary ammonium salts
+
+---
+
+Primary aliphatic and aromatic amines react with chloroform and alcoholic alkali to form foul-smelling isocyanides. Secondary and tertiary amines do not give this test.
+</Quiz>
+
+<Quiz id="chem-amines-main-probable-02" title="Diazotisation temperature">
+At which temperature range is benzenediazonium chloride normally prepared and maintained?
+
+- [x] 0–5 °C
+- [ ] 25–30 °C
+- [ ] 50–60 °C
+- [ ] Above 100 °C
+
+---
+
+Diazotisation of aniline is carried out at 273–278 K because the diazonium salt is stable only at low temperature in aqueous solution.
+</Quiz>
+
+<Quiz id="chem-amines-main-probable-03" title="Neutralisation stoichiometry">
+How many moles of HCl are required to neutralise 1.0 mol of methylamine completely? Enter the integer.
+
+[[1]]
+
+---
+
+Methylamine is monobasic; one mole of \(\mathrm{CH_3NH_2}\) accepts one mole of HCl to form \(\mathrm{CH_3NH_3Cl}\).
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The raw score is derived from native Quiz results; it is not a percentile or rank estimate.
+
+**Sources:** [JEE Main 2026 Session-II final answer keys — NTA](https://jeemain.nta.nic.in/document-category/2026-public-notices/) · [Chapter-wise PYQ archive](amines) · [JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+
