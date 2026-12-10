@@ -119,9 +119,11 @@ Find $R$, $P(X<4)$, $P(X\geq2)$, mean and variance.
 A probability distribution must sum to $1$:
 
 $
-R+2R+3R+3R+R=1
-\quad\Rightarrow\quad
-10R=1
+\begin{aligned}
+R+2R+3R+3R+R&=1\\
+\quad\Rightarrow\quad\\
+10R&=1
+\end{aligned}
 $
 
 $
@@ -203,9 +205,7 @@ P(X=2)=\frac{150}{1296}=\boxed{\frac{25}{216}}
 $
 
 $
-P(X\geq1)=1-P(X=0)
-=1-\frac{625}{1296}
-=\boxed{\frac{671}{1296}}
+P(X\geq1)=1-P(X=0) =1-\frac{625}{1296} =\boxed{\frac{671}{1296}}
 $
 
 $
@@ -213,9 +213,7 @@ E(X)=np=4\left(\frac16\right)=\boxed{\frac23}
 $
 
 $
-\operatorname{Var}(X)=npq
-=4\left(\frac16\right)\left(\frac56\right)
-=\boxed{\frac59}
+\operatorname{Var}(X)=npq =4\left(\frac16\right)\left(\frac56\right) =\boxed{\frac59}
 $
 
 ## Prove the multiplication theorem
@@ -239,11 +237,7 @@ $
 See the complete proof on the [Derivations page](/topics/maths/probability/derivations/#how-does-bayes-theorem-follow).
 
 $
-\boxed{
-P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\sum_iP(E_i)P(A\mid E_i)}
-}
+\boxed{ P(E_k\mid A)= \frac{P(E_k)P(A\mid E_k)} {\sum_iP(E_i)P(A\mid E_i)} }
 $
 
 ---
@@ -275,8 +269,7 @@ $
 Therefore:
 
 $
-P=\frac{39}{51}\times\frac{26}{50}
-=\boxed{\frac{169}{425}}
+P=\frac{39}{51}\times\frac{26}{50} =\boxed{\frac{169}{425}}
 $
 
 **(b) Different denominations**
@@ -296,8 +289,7 @@ $
 Therefore:
 
 $
-P=\frac{48}{51}\times\frac{44}{50}
-=\boxed{\frac{352}{425}}
+P=\frac{48}{51}\times\frac{44}{50} =\boxed{\frac{352}{425}}
 $
 
 **Key distinction:** excluding two suits leaves 26 cards; excluding two denominations leaves 44 cards.
@@ -317,9 +309,11 @@ $
 Black probabilities:
 
 $
-P(K\mid B_1)=\frac38,\quad
-P(K\mid B_2)=\frac59,\quad
-P(K\mid B_3)=\frac69=\frac23
+\begin{aligned}
+P(K\mid B_1)&=\frac38,\quad\\
+P(K\mid B_2)&=\frac59,\quad\\
+P(K\mid B_3)&=\frac69=\frac23
+\end{aligned}
 $
 
 **(a) Total probability**
@@ -377,11 +371,7 @@ $
 Substituting $p=5/36$ and $q=31/36$:
 
 $
-\boxed{
-P(A)=\frac{6480}{16865},\quad
-P(B)=\frac{5580}{16865},\quad
-P(C)=\frac{4805}{16865}
-}
+\boxed{ P(A)=\frac{6480}{16865},\quad P(B)=\frac{5580}{16865},\quad P(C)=\frac{4805}{16865} }
 $
 
 Check:
@@ -403,8 +393,7 @@ $
 The first ball is returned, so the second-draw probability remains $5/12$:
 
 $
-P(WW)=\frac5{12}\times\frac5{12}
-=\boxed{\frac{25}{144}}
+P(WW)=\frac5{12}\times\frac5{12} =\boxed{\frac{25}{144}}
 $
 
 **(b) Without replacement**
@@ -412,8 +401,7 @@ $
 The first white ball is not returned:
 
 $
-P(WW)=\frac5{12}\times\frac4{11}
-=\boxed{\frac5{33}}
+P(WW)=\frac5{12}\times\frac4{11} =\boxed{\frac5{33}}
 $
 
 With replacement, the composition remains unchanged and the draws are independent. Without replacement, the second probability changes and the draws are dependent.
