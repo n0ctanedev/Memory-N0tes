@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "description": "NCERT Class XII compact revision notes for Maths, Physics, Chemistry and Biology.",
+  "description": "Odisha Elements Class XII Maths and NCERT Class XII Physics, Chemistry and Biology compact revision notes.",
   "scripts": {
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
@@ -21,7 +21,7 @@
     "@astrojs/check": "^0.9.4",
     "@astrojs/starlight": "^0.43.1",
     "@iconify-json/lucide": "^1.2.155",
-    "@n0ctanedev/starlight-n0ct": "^1.2.0",
+    "@n0ctanedev/starlight-n0ct": "^1.3.0",
     "starlight-quiz": "^1.0.3",
     "starlight-sidebar-topics": "^0.9.0",
     "starlight-versions": "^0.10.2",
