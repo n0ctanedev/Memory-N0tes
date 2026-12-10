@@ -18,6 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Configure Git SHA-256 object format
+        run: git config --global init.defaultObjectFormat sha256
       - name: Checkout PR head branch (avoid unavailable synthetic merge ref)
         uses: actions/checkout@v4
         with:
