@@ -1,99 +1,111 @@
 ---
 title: "Differential Equations — JEE Main"
-description: "Differential Equations — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Differential Equations — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+Verified JEE Main differential-equation PYQs plus original exam-style practice. Explanations appear only after submission. **Marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="Differential Equations — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Solve dy/dx = 3x² with y(0) = 2. What is y(2)?",
-    "options": [
-      {
-        "value": "A",
-        "label": "6"
-      },
-      {
-        "value": "B",
-        "label": "8"
-      },
-      {
-        "value": "C",
-        "label": "10"
-      },
-      {
-        "value": "D",
-        "label": "12"
-      }
-    ],
-    "answer": "C",
-    "explanation": "Integrating gives y = x³ + C. The initial condition y(0) = 2 gives C = 2, so y(2) = 8 + 2 = 10.",
-    "id": "maths-differential-equations-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "What are the order and degree of d²y/dx² + (dy/dx)³ = 0?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Order 1, degree 3"
-      },
-      {
-        "value": "B",
-        "label": "Order 2, degree 1"
-      },
-      {
-        "value": "C",
-        "label": "Order 2, degree 3"
-      },
-      {
-        "value": "D",
-        "label": "Order 3, degree 2"
-      }
-    ],
-    "answer": "B",
-    "explanation": "The highest derivative is d²y/dx², so the order is 2. The equation is polynomial in derivatives and the highest-order derivative has power 1, so degree is 1.",
-    "id": "maths-differential-equations-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-differential-equations-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Solve dy/dx = 3x² with y(0) = 2. Calculate y(1).",
-    "answer": 3,
-    "answerLabel": "3",
-    "tolerance": 0,
-    "explanation": "Integrating gives y = x³ + C. Since y(0) = 2, C = 2. Thus y(1) = 1 + 2 = 3.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/differential-equations/)**
+
+Solve the differential equation x√(1−x²)dy+[y√(1−x²)−x cos⁻¹x]dx=0 on (0,1), given lim(x→1⁻)y(x)=1. Find y(1/2).
+
+- [x] 3−π/√3
+- [ ] 3−π/(2√3)
+- [ ] 3−2π/√3
+- [ ] 3+π/√3
+
+---
+
+Rearrange to d(xy)/dx=x cos⁻¹x/√(1−x²). Integrating gives xy=−√(1−x²)cos⁻¹x−x+C. The boundary condition gives C=2. At x=1/2, y=3−π/√3.
+</Quiz>
+
+<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 1">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/differential-equations/)**
+
+A solution of (x²−x√(x²−1))dy+[y(x−√(x²−1))−x]dx=0, x≥1, satisfies y(1)=1. Find the greatest integer less than y(√5).
+
+
+[[3]]
+
+---
+
+After division and rationalisation, the equation becomes d(xy)=x/√(x²−1) dx. Integrating and using y(1)=1 gives xy=(x²−1)^(3/2)/3+x³/3+2/3. At x=√5, y≈3.16, so the greatest integer less than it is 3.
+</Quiz>
+
+<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 05 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 05 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/differential-equations/)**
+
+A solution satisfies x(dy/dx)−y=x²cot x on (0,π), with y(π/2)=π/2. Find 6y(π/6)−8y(π/4).
+
+
+[[−π]]
+
+---
+
+Divide by x²: d(y/x)/dx=cot x. Hence y/x=ln(sin x)+C. Since y(π/2)=π/2, C=1 and y=x[1+ln(sin x)]. Therefore 6y(π/6)−8y(π/4)=π(1−ln2)−(2π−πln2)=−π.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-main-probable-04" title="Initial-value problem">
+**Original probable practice — not a PYQ.**
+
+Solve dy/dx=3x² with y(0)=2. Find y(2).
+
+- [ ] 6
+- [ ] 8
+- [x] 10
+- [ ] 12
+
+---
+
+Integrating gives y=x³+C. The initial condition gives C=2; hence y(2)=10.
+</Quiz>
+
+<Quiz id="math-main-probable-05" title="Order and degree">
+**Original probable practice — not a PYQ.**
+
+What are the order and degree of d²y/dx²+(dy/dx)³=0?
+
+- [ ] Order 1, degree 3
+- [x] Order 2, degree 1
+- [ ] Order 2, degree 3
+- [ ] Order 3, degree 2
+
+---
+
+The highest derivative is second order and appears to the first power. Order 2, degree 1.
+</Quiz>
+
+<Quiz id="math-main-probable-06" title="Variable separable">
+**Original probable practice — not a PYQ.**
+
+For dy/dx=2xy with y(0)=3, find y(1).
+
+
+[[3e]]
+
+---
+
+Separate: dy/y=2x dx. Integrating gives ln y=x²+C, so y=3e^(x²). At x=1, y=3e.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/differential-equations/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

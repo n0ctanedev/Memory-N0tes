@@ -1,99 +1,120 @@
 ---
 title: "Chemical Kinetics — JEE Main"
-description: "Chemical Kinetics JEE Main scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Main PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Chemical Kinetics — JEE Main
 
-All items are original JEE Main-style questions aligned to the published 2027 syllabus; none is presented as a previous-year question.
+The bank combines verified questions from published papers with original high-probability practice. Every answer explanation stays hidden until you submit that question. The page uses the JEE Main raw scheme: **+4 correct · −1 incorrect · 0 unanswered**.
 
-<ExamBank
-  title="Chemical Kinetics — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered (MCQ and numerical entry)."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "For a first-order reaction, which expression gives the half-life?",
-    "options": [
-      {
-        "value": "A",
-        "label": "t₁/₂ = [A]₀/k"
-      },
-      {
-        "value": "B",
-        "label": "t₁/₂ = 0.693/k"
-      },
-      {
-        "value": "C",
-        "label": "t₁/₂ = k/0.693"
-      },
-      {
-        "value": "D",
-        "label": "t₁/₂ = 1/(k[A]₀)"
-      }
-    ],
-    "answer": "B",
-    "explanation": "For a first-order reaction, t₁/₂ = ln 2/k = 0.693/k. It is independent of the initial concentration.",
-    "id": "chem-chemical-kinetics-main-01",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "numeric",
-    "prompt": "A first-order reaction has rate constant k = 0.0693 min⁻¹. Calculate its half-life in minutes.",
-    "answer": 10,
-    "answerLabel": "10 min",
-    "tolerance": 0,
-    "explanation": "t₁/₂ = 0.693/k = 0.693/0.0693 = 10 min.",
-    "id": "chem-chemical-kinetics-main-02",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "At a fixed temperature, how does a catalyst increase the rate of a reaction?",
-    "options": [
-      {
-        "value": "A",
-        "label": "By increasing the enthalpy change of the reaction"
-      },
-      {
-        "value": "B",
-        "label": "By increasing the equilibrium constant"
-      },
-      {
-        "value": "C",
-        "label": "By providing an alternative pathway with lower activation energy"
-      },
-      {
-        "value": "D",
-        "label": "By increasing the activation energy of the forward reaction"
-      }
-    ],
-    "answer": "C",
-    "explanation": "A catalyst provides an alternative pathway with lower activation energy, increasing the rate constant at the same temperature. It does not change the reaction's thermodynamic equilibrium constant or overall enthalpy change.",
-    "id": "chem-chemical-kinetics-main-03",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="chem-kinetics-main-pyq-2026-04-08-s2" title="JEE Main 2026 · 08 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+Given R = 8.314 J K⁻¹ mol⁻¹ and 1 cal = 4.2 J, consider the statements:
+
+I. If Eₐ = 12.6 kcal mol⁻¹, raising the temperature from 298 K to 308 K doubles the rate constant.
+
+II. For a first-order reaction, the half-life is directly proportional to the initial concentration.
+
+Which option is correct?
+
+- [ ] Both statements are true.
+- [ ] Both statements are false.
+- [x] Statement I is true and Statement II is false.
+- [ ] Statement I is false and Statement II is true.
+
+---
+
+**Answer: Statement I is true; Statement II is false.** The Arrhenius equation gives \(\ln(k_2/k_1)=E_a(T_2-T_1)/(RT_1T_2)\), which is approximately \(\ln 2\) for the given data. For a first-order reaction, \(t_\{1/2\}=0.693/k\), independent of initial concentration. [Chapter-wise paper and worked-solution record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-06-s2" title="JEE Main 2026 · 06 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+A hydrocarbon decomposition follows
+
+\[
+k=(5.5\times10^\{11\}\ \mathrm\{s^\{-1\}\})e^\{-28000\,\mathrm K/T\}.
+\]
+
+Find the activation energy in \(\mathrm\{kJ\,mol^\{-1\}\}\). Use \(R=8.3\ \mathrm\{J\,K^\{-1\}\,mol^\{-1\}\}\) and enter the nearest integer.
+
+[[232]]
+
+---
+
+Comparing with \(k=Ae^\{-E_a/(RT)\}\), we have \(E_a/R=28000\ \mathrm K\). Thus \(E_a=28000\times8.3=232400\ \mathrm\{J\,mol^\{-1\}\}=232.4\ \mathrm\{kJ\,mol^\{-1\}\}\), which rounds to **232**. [Chapter-wise paper and worked-solution record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-06-s1" title="JEE Main 2026 · 06 April · Shift 1">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+Sucrose hydrolyses in acidic medium by a first-order reaction. Its half-life is 3 hours. What percentage of the original sucrose remains after 6 hours? Enter the nearest integer.
+
+[[25]]
+
+---
+
+Six hours correspond to two half-lives. The remaining fraction is \((1/2)^2=1/4\), so **25%** remains. [Chapter-wise paper and worked-solution record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-kinetics-main-probable-01" title="Order and half-life">
+
+**Original probable practice — not a PYQ.**
+For a first-order reaction, which expression gives the half-life?
+
+- [ ] \(t_\{1/2\}=[A]_0/k\)
+- [x] \(t_\{1/2\}=0.693/k\)
+- [ ] \(t_\{1/2\}=k/0.693\)
+- [ ] \(t_\{1/2\}=1/(k[A]_0)\)
+
+---
+
+For a first-order reaction, \(t_\{1/2\}=\ln2/k=0.693/k\). The half-life is independent of the initial concentration.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-probable-02" title="Numerical application of first-order kinetics">
+
+**Original probable practice — not a PYQ.**
+A first-order reaction has rate constant \(k=0.0693\ \mathrm\{min^\{-1\}\}\). Calculate its half-life in minutes. Enter the nearest integer.
+
+[[10]]
+
+---
+
+\(t_\{1/2\}=0.693/k=0.693/0.0693=10\ \mathrm\{min\}\). The numerical answer is **10**.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-probable-03" title="Catalysis and activation energy">
+
+**Original probable practice — not a PYQ.**
+At a fixed temperature, how does a catalyst increase the rate of a reaction?
+
+- [ ] By increasing the reaction enthalpy change.
+- [ ] By increasing the equilibrium constant.
+- [x] By providing an alternative pathway with lower activation energy.
+- [ ] By increasing the activation energy of the forward reaction.
+
+---
+
+A catalyst provides an alternative pathway with lower activation energy, increasing the rate constant at the same temperature. It does not change the reaction's overall enthalpy change or thermodynamic equilibrium constant.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The raw score is derived from the native quiz results. It is not a percentile, rank or normalisation estimate.
+
+**Sources:** [JEE Main 2026 Session-II final answer keys — NTA](https://jeemain.nta.nic.in/document-category/2026-public-notices/) · [Chemical Kinetics PYQ archive](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/) · [JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

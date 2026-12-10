@@ -1,99 +1,122 @@
 ---
 title: "Solutions — JEE Main"
-description: "Solutions JEE Main scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Main PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Solutions — JEE Main
 
-All items are original JEE Main-style questions aligned to the published 2027 syllabus; none is presented as a previous-year question.
+Verified previous-year questions and clearly labelled original probable practice. Explanations appear only after each question is submitted. **JEE Main raw marking: +4 correct · −1 incorrect · 0 unanswered.**
 
-<ExamBank
-  title="Solutions — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered (MCQ and numerical entry)."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "For an ideal binary solution that obeys Raoult’s law over the entire composition range, which statement must hold?",
-    "options": [
-      {
-        "value": "A",
-        "label": "ΔHmix is positive and ΔVmix is zero"
-      },
-      {
-        "value": "B",
-        "label": "A–B attractions are much stronger than A–A and B–B"
-      },
-      {
-        "value": "C",
-        "label": "ΔHmix = 0 and ΔVmix = 0"
-      },
-      {
-        "value": "D",
-        "label": "Only the more volatile component obeys Raoult’s law"
-      }
-    ],
-    "answer": "C",
-    "explanation": "An ideal solution has nearly equal A–A, B–B and A–B interactions. Mixing produces no enthalpy or volume change, so ΔHmix = 0 and ΔVmix = 0.",
-    "id": "chem-solutions-main-01",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "numeric",
-    "prompt": "A non-electrolyte solution has molality 1.00 mol kg⁻¹ in water. Taking Kf = 1.86 K kg mol⁻¹, calculate ΔTf in kelvin. Enter the nearest integer.",
-    "answer": 2,
-    "answerLabel": "2 K",
-    "tolerance": 0,
-    "explanation": "For a non-electrolyte, ΔTf = Kf m = 1.86 × 1.00 = 1.86 K. JEE Main Section B numerical responses are rounded to the nearest integer, giving 2.",
-    "id": "chem-solutions-main-02",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "At the same temperature, two dilute solutions have equal molar concentrations of different non-electrolytes in the same solvent. Under ideal dilute-solution conditions, how do their osmotic pressures compare?",
-    "options": [
-      {
-        "value": "A",
-        "label": "The solution with the higher solute molar mass has the higher osmotic pressure"
-      },
-      {
-        "value": "B",
-        "label": "The solution with the lower solute molar mass has the higher osmotic pressure"
-      },
-      {
-        "value": "C",
-        "label": "Their osmotic pressures are equal"
-      },
-      {
-        "value": "D",
-        "label": "Both osmotic pressures are zero"
-      }
-    ],
-    "answer": "C",
-    "explanation": "For a dilute non-electrolyte solution, osmotic pressure is π = CRT. At equal molar concentration C and temperature T, both solutions have the same osmotic pressure; the solute molar mass does not appear in this relation.",
-    "id": "chem-solutions-main-03",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="chem-solutions-main-pyq-2026-04-08-s2-a" title="JEE Main 2026 · 08 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+Given: molar masses \(M(\mathrm\{CH_3OH\})=32\) and \(M(\mathrm\{CCl_4\})=154\ \mathrm\{g\,mol^\{-1\}\}\). In a 30% (w/w) solution of methanol in carbon tetrachloride, what is the mole fraction of \(\mathrm\{CCl_4\}\), and what deviation from Raoult's law is shown by the mixture?
+
+- [x] Mole fraction \(\approx0.33\); positive deviation.
+- [ ] Mole fraction \(\approx0.33\); negative deviation.
+- [ ] Mole fraction \(\approx0.67\); positive deviation.
+- [ ] Mole fraction \(\approx0.67\); negative deviation.
+
+---
+
+In 100 g of solution, methanol = 30/32 = 0.9375 mol and carbon tetrachloride = 70/154 = 0.4545 mol. Thus \(x_\{\mathrm\{CCl_4\}\}=0.4545/(0.9375+0.4545)\approx0.327\). Methanol–carbon tetrachloride interactions are weaker than the strong methanol–methanol hydrogen bonding, giving positive deviation. [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/solutions/).
+</Quiz>
+
+<Quiz id="chem-solutions-main-pyq-2026-04-08-s2-b" title="JEE Main 2026 · 08 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+Which of the following statements are **not correct**?
+
+A. For water, \(K_b\) is greater than \(K_f\).
+
+B. For equal molality, the elevation in boiling point is greater than the depression in freezing point.
+
+C. Osmotic pressure is useful for determining molar masses of proteins and polymers.
+
+D. Benzoic acid forms an open-chain dimer with only one hydrogen bond in benzene.
+
+- [x] A, B and D
+- [ ] A and C
+- [ ] B and C
+- [ ] C and D
+
+---
+
+For water, \(K_b=0.52\) and \(K_f=1.86\ \mathrm\{K\,kg\,mol^\{-1\}\}\), so A is false. At equal molality, \(\Delta T_b=K_bm\) is smaller than \(\Delta T_f=K_fm\), so B is false. Osmotic pressure is suitable for macromolecules, making C true. Benzoic acid forms a cyclic dimer with two hydrogen bonds, so D is false. [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/solutions/).
+</Quiz>
+
+<Quiz id="chem-solutions-main-pyq-2026-04-06-s1" title="JEE Main 2026 · 06 April · Shift 1">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+A solution contains 0.25 mol of a non-volatile, non-ionising solute dissolved in 1.00 mol of solvent. What percentage of the pure solvent's vapour pressure is the vapour pressure of the solution?
+
+- [ ] 50%
+- [ ] 60%
+- [ ] 70%
+- [x] 80%
+
+---
+
+By Raoult's law, \(p/p^\circ=x_\{\mathrm\{solvent\}\}=1/(1+0.25)=0.80\). Therefore the vapour pressure is **80%** of the pure solvent's vapour pressure. [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/solutions/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-solutions-main-probable-01" title="Ideal solutions">
+
+**Original probable practice — not a PYQ.**
+For an ideal binary solution that obeys Raoult's law over the entire composition range, which statement must hold?
+
+- [ ] \(\Delta H_\{\mathrm\{mix\}\}>0\) and \(\Delta V_\{\mathrm\{mix\}\}=0\)
+- [ ] A–B attractions are much stronger than A–A and B–B attractions.
+- [x] \(\Delta H_\{\mathrm\{mix\}\}=0\) and \(\Delta V_\{\mathrm\{mix\}\}=0\)
+- [ ] Only the more volatile component obeys Raoult's law.
+
+---
+
+An ideal solution has nearly equal A–A, B–B and A–B interactions. Mixing produces no enthalpy or volume change.
+</Quiz>
+
+<Quiz id="chem-solutions-main-probable-02" title="Depression in freezing point">
+
+**Original probable practice — not a PYQ.**
+A non-electrolyte solution has molality 1.00 mol kg⁻¹ in water. Take \(K_f=1.86\ \mathrm\{K\,kg\,mol^\{-1\}\}\). Calculate \(\Delta T_f\) in kelvin and enter the nearest integer.
+
+[[2]]
+
+---
+
+For a non-electrolyte, \(\Delta T_f=K_fm=1.86\times1.00=1.86\ \mathrm K\). The nearest integer is **2**.
+</Quiz>
+
+<Quiz id="chem-solutions-main-probable-03" title="Osmotic pressure">
+
+**Original probable practice — not a PYQ.**
+At the same temperature, two dilute solutions contain different non-electrolytes at equal molar concentrations in the same solvent. Under ideal dilute-solution conditions, how do their osmotic pressures compare?
+
+- [ ] The higher-molar-mass solute gives higher osmotic pressure.
+- [ ] The lower-molar-mass solute gives higher osmotic pressure.
+- [x] Their osmotic pressures are equal.
+- [ ] Both osmotic pressures are zero.
+
+---
+
+For a dilute non-electrolyte solution, \(\pi=CRT\). At equal molar concentration and temperature, the osmotic pressures are equal; solute molar mass does not appear in the relation.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Quiz results; they are not a percentile or rank estimate.
+
+**Sources:** [JEE Main 2026 Session-II final answer keys — NTA](https://jeemain.nta.nic.in/document-category/2026-public-notices/) · [Solutions PYQ archive](https://www.molsynapse.com/pyq/jee-main/solutions/) · [JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

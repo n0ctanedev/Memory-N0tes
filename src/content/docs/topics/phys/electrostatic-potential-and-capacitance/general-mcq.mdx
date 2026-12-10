@@ -6,92 +6,83 @@ sidebar:
   order: 2
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — General MCQ
 
-Normal CHSE-board level: potential, conductor properties, capacitance and series/parallel combinations.
+Normal CHSE-board level: potential, conductor properties, capacitance and series/parallel combinations. Each item carries one practice mark; there is no negative marking.
 
 <small>Source attribution: selected items are adapted from the CHSE Odisha official Physics Question Bank (2023 upload), Chapter 2. This is a question bank, not a verified annual Board examination paper.</small>
 
-<ExamBank
-  title="Board-level MCQ practice"
-  schemeLabel="Practice scoring: +1 correct · 0 incorrect · 0 unanswered"
-  questions={[
-    {
-      id: "epc-gen-01",
-      source: "CHSE Physics Question Bank (2023 upload), Chapter 2 fill-in Q16 — adapted",
-      type: "single",
-      prompt: "Three identical capacitors, each of capacitance 2 μF, are connected in series. What is their equivalent capacitance?",
-      options: [
-        { value: "A", label: "6 μF" },
-        { value: "B", label: "2 μF" },
-        { value: "C", label: "2/3 μF" },
-        { value: "D", label: "1/3 μF" }
-      ],
-      answer: "C",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "For n identical capacitors in series, C_eq = C/n = 2/3 μF."
-    },
-    {
-      id: "epc-gen-02",
-      source: "CHSE Physics Question Bank (2023 upload), Chapter 2 fill-in Q4 — adapted",
-      type: "single",
-      prompt: "The work done in moving a charge of 4 C through a potential difference of 5 V is:",
-      options: [
-        { value: "A", label: "0.8 J" },
-        { value: "B", label: "9 J" },
-        { value: "C", label: "20 J" },
-        { value: "D", label: "25 J" }
-      ],
-      answer: "C",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "W = qΔV = 4 × 5 = 20 J."
-    },
-    {
-      id: "epc-gen-03",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "The electric field inside the material of a conductor in electrostatic equilibrium is:",
-      options: [
-        { value: "A", label: "Maximum" },
-        { value: "B", label: "Zero" },
-        { value: "C", label: "Infinite" },
-        { value: "D", label: "Equal to the surface charge density" }
-      ],
-      answer: "B",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "Free charges redistribute until the internal electrostatic field vanishes."
-    },
-    {
-      id: "epc-gen-04",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "The SI unit of capacitance is:",
-      options: [
-        { value: "A", label: "Volt" },
-        { value: "B", label: "Coulomb" },
-        { value: "C", label: "Farad" },
-        { value: "D", label: "Joule" }
-      ],
-      answer: "C",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "C = Q/V, so the SI unit is coulomb per volt, called the farad."
-    },
-    {
-      id: "epc-gen-05",
-      source: "Original CHSE-level practice",
-      type: "single",
-      prompt: "Two capacitors are connected in parallel. Which quantity is the same across both?",
-      options: [
-        { value: "A", label: "Charge" },
-        { value: "B", label: "Potential difference" },
-        { value: "C", label: "Energy stored" },
-        { value: "D", label: "Capacitance" }
-      ],
-      answer: "B",
-      marks: { correct: 1, incorrect: 0, unanswered: 0 },
-      explanation: "Parallel components share the same pair of nodes and hence the same potential difference."
-    }
-  ]}
-/>
+<Quiz id="epc-gen-01" title="Capacitors in series">
+Three identical capacitors, each of capacitance 2 μF, are connected in series. What is their equivalent capacitance?
+
+- [ ] 6 μF
+- [ ] 2 μF
+- [x] 2/3 μF
+- [ ] 1/3 μF
+
+---
+
+For \(n\) identical capacitors in series, \(C_\{\mathrm\{eq\}\}=\frac\{C\}\{n\}\). Here \(C_\{\mathrm\{eq\}\}=\frac\{2\}\{3\}\,\mu\mathrm F\).
+</Quiz>
+
+<Quiz id="epc-gen-02" title="Work and potential difference">
+The work done in moving a charge of 4 C through a potential difference of 5 V is:
+
+- [ ] 0.8 J
+- [ ] 9 J
+- [x] 20 J
+- [ ] 25 J
+
+---
+
+\(W=q\Delta V=4\times5=20\ \mathrm J\).
+</Quiz>
+
+<Quiz id="epc-gen-03" title="Electric field inside a conductor">
+The electric field inside the material of a conductor in electrostatic equilibrium is:
+
+- [ ] Maximum
+- [x] Zero
+- [ ] Infinite
+- [ ] Equal to the surface charge density
+
+---
+
+Free charges redistribute until the internal electrostatic field vanishes in electrostatic equilibrium.
+</Quiz>
+
+<Quiz id="epc-gen-04" title="SI unit of capacitance">
+The SI unit of capacitance is:
+
+- [ ] Volt
+- [ ] Coulomb
+- [x] Farad
+- [ ] Joule
+
+---
+
+\(C=\frac\{Q\}\{V\}\), so the SI unit is coulomb per volt, called the farad.
+</Quiz>
+
+<Quiz id="epc-gen-05" title="Capacitors in parallel">
+Two capacitors are connected in parallel. Which quantity is the same across both?
+
+- [ ] Charge
+- [x] Potential difference
+- [ ] Energy stored
+- [ ] Capacitance
+
+---
+
+Parallel components share the same pair of nodes and hence have the same potential difference.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+Native quiz results show the number of correct answers. Each question is worth one practice mark, and explanations appear only after that question is submitted.
+
+**Source note:** Selected concepts are adapted from the CHSE Odisha Physics Question Bank (2023 upload), Chapter 2; other questions are original CHSE-level practice.

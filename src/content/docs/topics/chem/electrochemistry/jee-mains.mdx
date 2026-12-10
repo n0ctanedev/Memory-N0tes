@@ -1,99 +1,114 @@
 ---
 title: "Electrochemistry — JEE Main"
-description: "Electrochemistry JEE Main scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Main PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrochemistry — JEE Main
 
-All items are original JEE Main-style questions aligned to the published 2027 syllabus; none is presented as a previous-year question.
+Verified previous-year questions and original probable practice. Each explanation is hidden until its question is submitted. **JEE Main raw marking: +4 correct · −1 incorrect · 0 unanswered.**
 
-<ExamBank
-  title="Electrochemistry — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered (MCQ and numerical entry)."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "For the standard Daniell cell Zn | Zn²⁺ || Cu²⁺ | Cu, E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. What is E°cell?",
-    "options": [
-      {
-        "value": "A",
-        "label": "−1.10 V"
-      },
-      {
-        "value": "B",
-        "label": "−0.42 V"
-      },
-      {
-        "value": "C",
-        "label": "+1.10 V"
-      },
-      {
-        "value": "D",
-        "label": "+0.42 V"
-      }
-    ],
-    "answer": "C",
-    "explanation": "Copper is the cathode and zinc is the anode. E°cell = E°cathode − E°anode = 0.34 − (−0.76) = +1.10 V.",
-    "id": "chem-electrochemistry-main-01",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "numeric",
-    "prompt": "For a cell reaction with n = 2 and E°cell = 1.10 V, calculate ΔG° in kJ mol⁻¹. Use F = 96 500 C mol⁻¹ and enter the nearest integer.",
-    "answer": -212,
-    "answerLabel": "−212 kJ mol⁻¹",
-    "tolerance": 0,
-    "explanation": "ΔG° = −nFE°cell = −2 × 96 500 × 1.10 J mol⁻¹ = −212.3 kJ mol⁻¹. Rounded to the nearest integer, the entry is −212.",
-    "id": "chem-electrochemistry-main-02",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "At 298 K, a cell reaction has reaction quotient Q greater than 1. According to the Nernst equation, how does its cell potential E compare with its standard cell potential E°?",
-    "options": [
-      {
-        "value": "A",
-        "label": "E is greater than E°"
-      },
-      {
-        "value": "B",
-        "label": "E is equal to E°"
-      },
-      {
-        "value": "C",
-        "label": "E is less than E°"
-      },
-      {
-        "value": "D",
-        "label": "E is always zero"
-      }
-    ],
-    "answer": "C",
-    "explanation": "For a cell reaction, E = E° − (0.0591/n) log₁₀Q at 298 K. Since Q > 1, log₁₀Q is positive, so the subtracted term is positive and E < E°.",
-    "id": "chem-electrochemistry-main-03",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="chem-electrochem-main-pyq-2026-04-08-s2" title="JEE Main 2026 · 08 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+At 298 K, \(E^\circ_\{\mathrm\{Fe^\{2+\}/Fe\}\}=X\) V and \(E^\circ_\{\mathrm\{Fe^\{3+\}/Fe\}\}=Y\) V. What is \(E^\circ_\{\mathrm\{Fe^\{3+\}/Fe^\{2+\}\}\}\)?
+
+- [ ] \(2X-3Y\)
+- [x] \(3Y-2X\)
+- [ ] \(3Y+2X\)
+- [ ] \(X+Y\)
+
+---
+
+Potentials are not additive, but Gibbs energies are. Combining the \(\mathrm\{Fe^\{3+\}/Fe\}\) and \(\mathrm\{Fe^\{2+\}/Fe\}\) half-reactions gives \(\Delta G^\circ=-3FY+2FX=-FE^\circ_\{\mathrm\{Fe^\{3+\}/Fe^\{2+\}\}\}\). Therefore the required potential is \(3Y-2X\). [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/electrochemistry/).
+</Quiz>
+
+<Quiz id="chem-electrochem-main-pyq-2026-04-06-s2" title="JEE Main 2026 · 06 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+For a general reversible redox cell, which statement is incorrect?
+
+- [ ] The oxidation and reduction half-reactions combine after balancing the electrons.
+- [ ] Electrons do not appear in the overall cell reaction.
+- [ ] \(n\) denotes the number of electrons transferred.
+- [x] Reversible electrical work is equal to charge divided by potential difference.
+
+---
+
+Electrical work is \(w=q\Delta V\), the product of charge and potential difference, not their ratio. The other statements describe the balancing and electron transfer in a redox cell. [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/electrochemistry/).
+</Quiz>
+
+<Quiz id="chem-electrochem-main-pyq-2026-04-05-s2" title="JEE Main 2026 · 05 April · Shift 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+A zinc–silver cell has \(E^\circ_\{\mathrm\{Zn^\{2+\}/Zn\}\}=-0.76\) V and \(E^\circ_\{\mathrm\{Ag^+/Ag\}\}=+0.80\) V. At 298 K the measured cell potential is 1.60 V, and \(F^\{-1\}(2.303RT)=0.059\) V. For the reaction \(\mathrm\{Zn+2Ag^+\rightarrow Zn^\{2+\}+2Ag\}\), what is \(\log_\{10\}[\mathrm\{Ag^+\}]\)?
+
+- [ ] \(3/2.9\)
+- [x] \(4/5.9\)
+- [ ] \(2/2.9\)
+- [ ] \(5/4.9\)
+
+---
+
+\(E^\circ_\{\mathrm\{cell\}\}=0.80-(-0.76)=1.56\) V. From the Nernst equation, \(1.60=1.56-(0.059/2)\log(1/[\mathrm\{Ag^+\}]^2)=1.56+0.059\log[\mathrm\{Ag^+\}]\). Hence \(\log[\mathrm\{Ag^+\}]=0.04/0.059=4/5.9\). [Chapter-wise question and solution](https://www.molsynapse.com/pyq/jee-main/electrochemistry/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-electrochem-main-probable-01" title="Daniell cell EMF">
+
+**Original probable practice — not a PYQ.**
+For the standard Daniell cell \(\mathrm\{Zn|Zn^\{2+\}||Cu^\{2+\}|Cu\}\), given \(E^\circ(\mathrm\{Cu^\{2+\}/Cu\})=+0.34\) V and \(E^\circ(\mathrm\{Zn^\{2+\}/Zn\})=-0.76\) V, calculate \(E^\circ_\{\mathrm\{cell\}\}\).
+
+- [ ] −1.10 V
+- [ ] −0.42 V
+- [x] +1.10 V
+- [ ] +0.42 V
+
+---
+
+Copper is the cathode and zinc is the anode. \(E^\circ_\{\mathrm\{cell\}\}=E^\circ_\{\mathrm\{cathode\}\}-E^\circ_\{\mathrm\{anode\}\}=0.34-(-0.76)=1.10\) V.
+</Quiz>
+
+<Quiz id="chem-electrochem-main-probable-02" title="Gibbs energy and cell potential">
+
+**Original probable practice — not a PYQ.**
+For a cell reaction with \(n=2\) and \(E^\circ_\{\mathrm\{cell\}\}=1.10\) V, calculate \(\Delta G^\circ\) in \(\mathrm\{kJ\,mol^\{-1\}\}\). Use \(F=96500\ \mathrm\{C\,mol^\{-1\}\}\) and enter the nearest integer.
+
+[[-212]]
+
+---
+
+\(\Delta G^\circ=-nFE^\circ_\{\mathrm\{cell\}\}=-2\times96500\times1.10\ \mathrm\{J\,mol^\{-1\}\}=-212.3\ \mathrm\{kJ\,mol^\{-1\}\}\). The nearest integer is **−212**.
+</Quiz>
+
+<Quiz id="chem-electrochem-main-probable-03" title="Nernst equation">
+
+**Original probable practice — not a PYQ.**
+At 298 K, a cell reaction has reaction quotient \(Q>1\). According to the Nernst equation, how does its cell potential \(E\) compare with \(E^\circ\)?
+
+- [ ] \(E>E^\circ\)
+- [ ] \(E=E^\circ\)
+- [x] \(E\lt E^\circ\)
+- [ ] \(E=0\) always
+
+---
+
+\(E=E^\circ-(0.0591/n)\log_\{10\}Q\). For \(Q>1\), the logarithm is positive; therefore \(E\lt E^\circ\).
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native quiz results; they are not a percentile or rank estimate.
+
+**Sources:** [JEE Main 2026 Session-II final answer keys — NTA](https://jeemain.nta.nic.in/document-category/2026-public-notices/) · [Electrochemistry PYQ archive](https://www.molsynapse.com/pyq/jee-main/electrochemistry/) · [JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

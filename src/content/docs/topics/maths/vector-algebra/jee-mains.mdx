@@ -1,99 +1,111 @@
 ---
 title: "Vector Algebra — JEE Main"
-description: "Vector Algebra — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Vector Algebra — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+Verified JEE Main vector PYQs and original probable practice. Native quizzes reveal worked explanations only after submission. **Marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="Vector Algebra — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Find the dot product of a = (1, 2, 2) and b = (2, 1, 0).",
-    "options": [
-      {
-        "value": "A",
-        "label": "2"
-      },
-      {
-        "value": "B",
-        "label": "3"
-      },
-      {
-        "value": "C",
-        "label": "4"
-      },
-      {
-        "value": "D",
-        "label": "5"
-      }
-    ],
-    "answer": "C",
-    "explanation": "a·b = (1)(2) + (2)(1) + (2)(0) = 2 + 2 + 0 = 4.",
-    "id": "maths-vector-algebra-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "What is the magnitude of (1, 0, 0) × (0, 2, 0)?",
-    "options": [
-      {
-        "value": "A",
-        "label": "0"
-      },
-      {
-        "value": "B",
-        "label": "1"
-      },
-      {
-        "value": "C",
-        "label": "2"
-      },
-      {
-        "value": "D",
-        "label": "4"
-      }
-    ],
-    "answer": "C",
-    "explanation": "The vectors are perpendicular, so |a×b| = |a||b|sin90° = 1 × 2 × 1 = 2.",
-    "id": "maths-vector-algebra-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-vector-algebra-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Find the dot product of a = (1, 2, 2) and b = (2, 1, 0).",
-    "answer": 4,
-    "answerLabel": "4",
-    "tolerance": 0,
-    "explanation": "a·b = (1)(2) + (2)(1) + (2)(0) = 2 + 2 + 0 = 4.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-vector-algebra-main-pyq-1" title="2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
+
+Let a=4i−j+3k, b=10i+2j−k and c satisfy 2(a×b)+3(b×c)=0 and a·c=15. Find c·(i+j−3k).
+
+- [ ] −6
+- [x] −5
+- [ ] −4
+- [ ] −3
+
+---
+
+The cross-product equation gives (2a−3c)×b=0, so 3c=2a−λb. Dotting with a and using a·c=15 gives λ=1/5. For v=i+j−3k, a·v=−6 and b·v=15, so 3c·v=−12−3=−15. Thus c·v=−5.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-pyq-2" title="2026 · 06 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
+
+For a=2i+3j+3k and b=6i+3j+3k, find the square of the area of the triangle whose adjacent side vectors are 2a+3b and a−b.
+
+- [ ] 450
+- [ ] 900
+- [x] 1800
+- [ ] 2400
+
+---
+
+(2a+3b)×(a−b)=−5(a×b). Here a×b=12j−12k, so |a×b|²=288. The triangle area is (5/2)|a×b| and its square is (25/4)×288=1800.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-pyq-3" title="2026 · 06 Apr · Shift 1">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
+
+If a=i+j+k, b=j−k and c satisfy a×c=b and a·c=3, find c·(a−2b).
+
+[[3]]
+
+---
+
+Since b=a×c, b is perpendicular to c, hence b·c=0. Therefore c·(a−2b)=a·c−2b·c=3.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-vector-algebra-main-prob-1" title="Dot product">
+**Original probable practice — not a PYQ.**
+
+Find the dot product of a=(1,2,2) and b=(2,1,0).
+
+- [ ] 2
+- [ ] 3
+- [x] 4
+- [ ] 5
+
+---
+
+a·b=1·2+2·1+2·0=4.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-prob-2" title="Cross product">
+**Original probable practice — not a PYQ.**
+
+Find |(1,0,0)×(0,2,0)|.
+
+- [ ] 0
+- [ ] 1
+- [x] 2
+- [ ] 4
+
+---
+
+The vectors are perpendicular. The cross-product magnitude is |a||b|sin90°=1·2=2.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-prob-3" title="Scalar triple product">
+**Original probable practice — not a PYQ.**
+
+For a=(1,0,0), b=(0,1,0), c=(0,0,3), find |a·(b×c)|.
+
+[[3]]
+
+---
+
+b×c=(3,0,0), so a·(b×c)=3 and its absolute value is 3.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/vector-algebra/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

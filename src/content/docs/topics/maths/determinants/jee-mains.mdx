@@ -1,99 +1,115 @@
 ---
 title: "Determinants — JEE Main"
-description: "Determinants — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Determinants — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+Real JEE Main determinant PYQs followed by original probable questions. Solutions remain hidden until submission. **Raw marking: +4 correct · −1 incorrect · 0 unanswered.**
 
-<ExamBank
-  title="Determinants — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Evaluate the determinant |2  1; 5  3|.",
-    "options": [
-      {
-        "value": "A",
-        "label": "−1"
-      },
-      {
-        "value": "B",
-        "label": "1"
-      },
-      {
-        "value": "C",
-        "label": "6"
-      },
-      {
-        "value": "D",
-        "label": "11"
-      }
-    ],
-    "answer": "B",
-    "explanation": "The determinant is (2)(3) − (1)(5) = 6 − 5 = 1.",
-    "id": "maths-determinants-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "If two rows of a square determinant are interchanged, the value of the determinant:",
-    "options": [
-      {
-        "value": "A",
-        "label": "Remains unchanged"
-      },
-      {
-        "value": "B",
-        "label": "Changes sign"
-      },
-      {
-        "value": "C",
-        "label": "Becomes zero in every case"
-      },
-      {
-        "value": "D",
-        "label": "Is squared"
-      }
-    ],
-    "answer": "B",
-    "explanation": "Interchanging any two rows (or columns) multiplies the determinant by −1.",
-    "id": "maths-determinants-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-determinants-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Find the determinant of the upper-triangular matrix [[2, 1, 0], [0, 3, 2], [0, 0, 4]].",
-    "answer": 24,
-    "answerLabel": "24",
-    "tolerance": 0,
-    "explanation": "The determinant of a triangular matrix is the product of its diagonal entries: 2 × 3 × 4 = 24.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/determinants/)**
+
+The system x+y+z=6, x+2y+5z=10 and 2x+3y+λz=μ has infinitely many solutions. Find λ+μ.
+
+- [ ] 12
+- [ ] 16
+- [x] 22
+- [ ] 28
+
+---
+
+Adding the first two equations gives 2x+3y+6z=16. For infinitely many solutions the third equation must be identical, so λ=6 and μ=16. Therefore λ+μ=22.
+</Quiz>
+
+<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/determinants/)**
+
+For A=[[α,2,0],[1,3,4],[2,0,5]] and B=[[1,0,0],[0,−5α,4α],[0,0,−2α]]+adj(A), det(B)=66. Find det(adj(A)).
+
+- [ ] 289
+- [ ] 361
+- [x] 441
+- [ ] 529
+
+---
+
+Using the adjugate, B simplifies to a triangular-like matrix whose determinant gives 30α+36=66, so α=1. Then det(A)=21. For a 3×3 matrix, det(adj(A))=det(A)²=441.
+</Quiz>
+
+<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 06 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/determinants/)**
+
+For the homogeneous system x cos(3θ)−8y−12z=0, x cos(2θ)+3y+3z=0 and x+y+3z=0, a non-trivial solution exists for certain θ∈[0,2π]. Find the sum of all such θ values.
+
+- [ ] π
+- [ ] 2π
+- [ ] 3π
+- [x] 4π
+
+---
+
+A non-trivial solution exists exactly when the coefficient determinant is zero. Expanding and simplifying gives the admissible angles in [0,2π]; their sum is 4π.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-main-probable-04" title="2×2 determinant">
+**Original probable practice — not a PYQ.**
+
+Evaluate |2 1; 5 3|.
+
+- [ ] −1
+- [x] 1
+- [ ] 6
+- [ ] 11
+
+---
+
+The determinant is 2·3−1·5=1.
+</Quiz>
+
+<Quiz id="math-main-probable-05" title="Row operation">
+**Original probable practice — not a PYQ.**
+
+If two rows of a determinant are interchanged, what happens to its value?
+
+- [ ] It remains unchanged.
+- [x] Its sign changes.
+- [ ] It becomes zero in every case.
+- [ ] It is squared.
+
+---
+
+Interchanging two rows multiplies a determinant by −1.
+</Quiz>
+
+<Quiz id="math-main-probable-06" title="Triangular matrix">
+**Original probable practice — not a PYQ.**
+
+Find det([[2,1,0],[0,3,2],[0,0,4]]).
+
+
+[[24]]
+
+---
+
+For a triangular matrix, the determinant is the product of diagonal entries: 2·3·4=24.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/determinants/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

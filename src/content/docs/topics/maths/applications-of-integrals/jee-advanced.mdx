@@ -1,131 +1,106 @@
 ---
 title: "Applications of Integrals — JEE Advanced"
-description: "Applications of Integrals — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of Integrals — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+This page uses the native Starlight quiz interface. Worked explanations appear after each question is submitted. **JEE Advanced marking is paper- and question-specific**, so native correctness results are shown without inventing a universal partial-credit score.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Applications of Integrals — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Select every correct statement about areas between curves.",
-    "options": [
-      {
-        "value": "A",
-        "label": "If y = f(x) is above y = g(x) throughout [a,b], area between them is ∫ₐᵇ(f − g)dx."
-      },
-      {
-        "value": "B",
-        "label": "If two curves cross inside the interval, the interval may need to be split to identify the upper curve."
-      },
-      {
-        "value": "C",
-        "label": "A geometrical area is non-negative."
-      },
-      {
-        "value": "D",
-        "label": "The signed integral ∫ₐᵇf(x)dx is always the geometrical area between the curve and the x-axis."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "Area between curves uses upper minus lower; crossing points may require splitting the interval. Geometrical area is non-negative. A signed integral can be negative or include cancellation below the x-axis.",
-    "id": "maths-applications-of-integrals-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "C"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "C"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "C"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "Find the area enclosed by y = 4 and y = x² between their intersection points.",
-    "options": [
-      {
-        "value": "A",
-        "label": "16/3"
-      },
-      {
-        "value": "B",
-        "label": "8"
-      },
-      {
-        "value": "C",
-        "label": "32/3"
-      },
-      {
-        "value": "D",
-        "label": "16"
-      }
-    ],
-    "answer": "C",
-    "explanation": "Intersections are x = ±2. Area = ∫₋₂²(4 − x²)dx = [4x − x³/3]₋₂² = 16 − 16/3 = 32/3.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-applications-of-integrals-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-area-adv-pyq-2026-p2-01" title="JEE Advanced 2026 · Paper 2 · ellipse passage">
+**[Verified PYQ · JEE Advanced 2026 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Let α be the area of the region common to the ellipses x²+4y²=1 and 4x²+y²=1. Find cot α.
+
+[[0.75]]
+
+---
+
+By symmetry, the common region is eight times the sector in 0≤θ≤π/4. In polar form its boundary is r²=1/(4cos²θ+sin²θ). Integrating gives α=2 tan⁻¹(1/2), so cot α=3/4=0.75.
+</Quiz>
+
+<Quiz id="math-area-adv-pyq-2026-p2-02" title="JEE Advanced 2026 · Paper 2 · exponential curves">
+**[Verified PYQ · JEE Advanced 2026 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
+
+Consider C₁:y=e^(−x) and C₂:y=e^(−x)(sin x+cos x) on [0,10π]. Let \(\alpha_1 \lt \alpha_2 \lt \cdots\) be their intersection abscissae. If β is the area enclosed by the curves and x=α₁, x=α₄, find −(1/π)ln(β−2e^(−π/2)).
+
+[[2.5]]
+
+---
+
+Intersections occur when sin x+cos x=1, at 0, π/2, 2π, 5π/2, … . An antiderivative of e^(−x)(sin x+cos x−1) is e^(−x)(1−cos x). Taking the signed pieces gives β=2e^(−π/2)+e^(−5π/2). Hence the requested value is 5/2.
+</Quiz>
+
+<Quiz id="math-area-adv-pyq-2025-p2-03" title="JEE Advanced 2025 · Paper 2 · region by inequalities">
+**[Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
+
+Find the area of the region defined by \(x\gt0,\ y\gt1/x,\ 5x-4y-1\gt0,\ 4x+4y-17\lt0\). Enter the numerical value to three decimal places.
+
+[[2.739]]
+
+---
+
+The boundaries y=1/x, y=(5x−1)/4 and y=(17−4x)/4 meet at (1,1), (2,9/4) and (4,1). Integrating the vertical gap gives ∫₁²[(5x−1)/4−1/x]dx+∫₂⁴[(17−4x)/4−1/x]dx=33/8−ln4.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-applications-integrals-adv-prob-1" title="Area between curves">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
+
+Find the area enclosed by y=x and y=x² on 0≤x≤1.
+
+- [ ] 1/3
+- [x] 1/6
+- [ ] 1/2
+- [ ] 2/3
+
+---
+
+On [0,1], x≥x². The area is ∫₀¹(x−x²)dx=1/2−1/3=1/6.
+</Quiz>
+
+<Quiz id="math-applications-integrals-adv-prob-2" title="Area under a line">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
+
+Find the area under y=2x and above the x-axis from x=0 to x=3.
+
+- [ ] 3
+- [ ] 6
+- [x] 9
+- [ ] 18
+
+---
+
+The area is ∫₀³2x dx=[x²]₀³=9.
+</Quiz>
+
+<Quiz id="math-applications-integrals-adv-prob-3" title="Symmetric area">
+**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/)**
+
+Find the area enclosed by y=4−x² and the x-axis.
+
+- [ ] 8/3
+- [ ] 16/3
+- [x] 32/3
+- [ ] 4
+
+---
+
+The intercepts are −2 and 2. The area is ∫₋₂²(4−x²)dx=32/3.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+The native results show submitted answers and correctness. They are not an official paper total, rank or percentile.
+
+**PYQ source:** [Chapter-wise JEE Advanced archive and worked solutions](https://www.molsynapse.com/maths/jee-advanced/area-under-curves/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).

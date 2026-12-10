@@ -1,131 +1,127 @@
 ---
 title: "Matrices — JEE Advanced"
-description: "Matrices — JEE Advanced scored question bank with solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Matrices — JEE Advanced
 
-Original JEE Advanced-style Mathematics practice, not PYQs. The multi-select rubric is illustrative, not a claim about any specific paper's marking.
+These questions include a multi-select question and a matching question from official-paper archives. Worked explanations appear after submission; no universal partial-credit total is displayed.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Matrices — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Let A and B be square matrices of the same order n. Select every statement that is always true.",
-    "options": [
-      {
-        "value": "A",
-        "label": "det(AB) = det(A)det(B)."
-      },
-      {
-        "value": "B",
-        "label": "det(Aᵀ) = det(A)."
-      },
-      {
-        "value": "C",
-        "label": "If det(A) = 0, then A is invertible."
-      },
-      {
-        "value": "D",
-        "label": "det(kA) = kⁿ det(A)."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "The determinant is multiplicative, unchanged by transpose, and scales by kⁿ for an n × n matrix. A matrix with zero determinant is singular and has no inverse.",
-    "id": "maths-matrices-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "D"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "D"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "D"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "If A is a 3 × 3 matrix and det(A) = −2, find det(adj A).",
-    "options": [
-      {
-        "value": "A",
-        "label": "−8"
-      },
-      {
-        "value": "B",
-        "label": "−4"
-      },
-      {
-        "value": "C",
-        "label": "4"
-      },
-      {
-        "value": "D",
-        "label": "8"
-      }
-    ],
-    "answer": "C",
-    "explanation": "For an n × n matrix, det(adj A) = (det A)ⁿ⁻¹. Thus det(adj A) = (−2)² = 4. Therefore the correct choice is 4.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "maths-matrices-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="math-matrices-adv-pyq-2026-p2" title="JEE Advanced 2026 · Paper 2">
+**[Verified PYQ · JEE Advanced 2026 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/matrices/)**
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+Let
+\[
+S=\begin\{pmatrix\}0&1\\-1&0\end\{pmatrix\},\qquad
+T=\begin\{pmatrix\}1&0\\1&1\end\{pmatrix\},\qquad
+ST=\begin\{pmatrix\}a&c\\b&d\end\{pmatrix\}.
+\]
+Let \(H=\{x+iy:x,y\in\mathbb R,\ y>0\}\). Which statements are true?
+
+- [ ] \((d+ic)/(b+ia)=i\)
+- [x] If \(\omega=(-1+i\sqrt3)/2\), then \(\dfrac\{c\bar\omega+d\}\{a\bar\omega+b\}=\omega\).
+- [ ] If \(m>2\) and \((ST)^2=(ST)^m\), then m is a multiple of 8.
+- [x] For every \(z\in H\), \(\dfrac\{az+b\}\{cz+d\}\in H\).
+
+---
+
+Multiplication gives \(ST=\begin\{pmatrix\}0&1\\-1&1\end\{pmatrix\}\), so \(a=0,b=-1,c=1,d=1\). The second expression is \(-(\bar\omega+1)=\omega\), using \(\bar\omega=\omega^2\) and \(1+\omega+\omega^2=0\). Also the imaginary part of \(-1/(z+1)\) is \(\operatorname\{Im\}(z)/|z+1|^2>0\), proving the last statement. The matrix satisfies \((ST)^2-ST+I=0\), so its sixth power is I; the multiple-of-8 claim is false.
+</Quiz>
+
+<Quiz id="math-matrices-adv-pyq-2026-p1-match" title="JEE Advanced 2026 · Paper 1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/matrices/)**
+
+An orthogonal matrix \(M\) has orthonormal columns \(u,v,w\). The problem defines List I:
+- P: \(\gamma^2+\delta^2\)
+- Q: the coefficient x when \(xu+yv+zw=\hat\{\jmath\}\)
+- R: \(|u\cdot(v\times w)|\)
+- S: \(|u\times(v\times w)|\)
+
+Match with List II: (1) 0, (2) 1, (3) 1/2, (4) 1/3, (5) 5/6.
+
+- [x] A: P→5, Q→4, R→2, S→1
+- [ ] B: P→4, Q→5, R→1, S→2
+- [ ] C: P→5, Q→3, R→2, S→1
+- [ ] D: P→5, Q→4, R→1, S→2
+
+---
+
+Since the columns are orthonormal, \(|u|=|v|=|w|=1\). The source matrix's third row gives \(\gamma^2+\delta^2=5/6\); dotting the vector equation with u gives \(x=1/3\). Also \(|u\cdot(v\times w)|=|\det M|=1\) and \(u\times(v\times w)=0\). Hence option A.
+</Quiz>
+
+<Quiz id="math-matrices-adv-pyq-2026-p1-rowops" title="JEE Advanced 2026 · Paper 1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/matrices/)**
+
+Which matrix can be obtained by performing elementary row transformations on the \(3\times3\) identity matrix?
+
+- [ ] \(\begin\{pmatrix\}1&1&1\\1&1&1\\1&1&1\end\{pmatrix\}\)
+- [x] \(\begin\{pmatrix\}1&2&1\\1&3&2\\1&4&1\end\{pmatrix\}\)
+- [ ] \(\begin\{pmatrix\}1&2&2\\1&3&5\\1&4&8\end\{pmatrix\}\)
+- [ ] \(\begin\{pmatrix\}1&-1&0\\1&1&2\\1&2&3\end\{pmatrix\}\)
+
+---
+
+A matrix obtained from the identity by elementary row operations must be invertible. The determinants of the four choices are 0, −2, 0 and 0 respectively; only the second matrix is invertible.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-matrices-adv-prob-01" title="Two-by-two determinant">
+**Original probable practice — not a PYQ.**
+
+Evaluate \(\det\begin\{pmatrix\}2&1\\5&3\end\{pmatrix\}\).
+
+- [ ] −1
+- [x] 1
+- [ ] 6
+- [ ] 11
+
+---
+
+The determinant is \(2\cdot3-1\cdot5=1\).
+</Quiz>
+
+<Quiz id="math-matrices-adv-prob-02" title="Inverse determinant">
+**Original probable practice — not a PYQ.**
+
+If A is an invertible \(3\times3\) matrix and \(\det(A)=2\), find \(\det(\operatorname\{adj\}A)\).
+
+- [ ] 2
+- [x] 4
+- [ ] 6
+- [ ] 8
+
+---
+
+For an \(n\times n\) matrix, \(\det(\operatorname\{adj\}A)=(\det A)^\{n-1\}\). Here \(n=3\), so the value is \(2^2=4\).
+</Quiz>
+
+<Quiz id="math-matrices-adv-prob-03" title="Matrix inverse">
+**Original probable practice — not a PYQ.**
+
+If A and B are invertible square matrices of the same order, which identity is correct?
+
+- [ ] \((AB)^\{-1\}=A^\{-1\}B^\{-1\}\)
+- [x] \((AB)^\{-1\}=B^\{-1\}A^\{-1\}\)
+- [ ] \((AB)^\{-1\}=AB\)
+- [ ] \((AB)^\{-1\}=A+B\)
+
+---
+
+The inverse reverses the order: \((AB)(B^\{-1\}A^\{-1\})=A(BB^\{-1\})A^\{-1\}=I\).
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking varies by paper and question type. Native results show correctness, not official paper marks or partial credit.
+
+**PYQ source:** [Chapter-wise JEE Advanced matrices archive](https://www.molsynapse.com/maths/jee-advanced/matrices/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).

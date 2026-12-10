@@ -1,99 +1,115 @@
 ---
 title: "Probability — JEE Main"
-description: "Probability — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Probability — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+PYQs from recent JEE Main papers and original probable practice. The native QuizResults panel is followed by the +4/−1/0 raw score. Explanations remain hidden until submission.
 
-<ExamBank
-  title="Probability — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Two fair dice are thrown together. What is the probability that their sum is 7?",
-    "options": [
-      {
-        "value": "A",
-        "label": "1/12"
-      },
-      {
-        "value": "B",
-        "label": "1/9"
-      },
-      {
-        "value": "C",
-        "label": "1/6"
-      },
-      {
-        "value": "D",
-        "label": "1/3"
-      }
-    ],
-    "answer": "C",
-    "explanation": "There are 36 equally likely ordered outcomes. Sum 7 occurs in six: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Probability = 6/36 = 1/6.",
-    "id": "maths-probability-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "Events A and B are independent, with P(A) = 1/2 and P(B) = 1/3. Find P(A ∩ B).",
-    "options": [
-      {
-        "value": "A",
-        "label": "1/12"
-      },
-      {
-        "value": "B",
-        "label": "1/6"
-      },
-      {
-        "value": "C",
-        "label": "1/3"
-      },
-      {
-        "value": "D",
-        "label": "5/6"
-      }
-    ],
-    "answer": "B",
-    "explanation": "For independent events, P(A ∩ B) = P(A)P(B) = (1/2)(1/3) = 1/6.",
-    "id": "maths-probability-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-probability-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Two fair dice are thrown. How many ordered outcomes give a sum of 8?",
-    "answer": 5,
-    "answerLabel": "5",
-    "tolerance": 0,
-    "explanation": "The ordered pairs are (2,6), (3,5), (4,4), (5,3) and (6,2). There are 5 outcomes.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/probability/)**
+
+A candidate travels by exactly one of bus, scooter or car with probabilities 2/5, 1/5 and 2/5. Their respective probabilities of arriving late are 1/5, 1/3 and 1/4. Given that the candidate arrived late, find the probability that they travelled by bus.
+
+- [x] 12/37
+- [ ] 8/25
+- [ ] 3/10
+- [ ] 2/7
+
+---
+
+By Bayes' theorem, P(bus|late)=(2/5·1/5)/[(2/5·1/5)+(1/5·1/3)+(2/5·1/4)]=(2/25)/(2/25+1/15+1/10)=12/37.
+</Quiz>
+
+<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/probability/)**
+
+A bag contains 6 blue and 6 green balls. Balls are drawn in pairs without replacement until the bag is empty. Find the probability that every pair contains one blue and one green ball.
+
+
+[[16/231]]
+
+---
+
+When k balls of each colour remain, the probability that the next pair is mixed is k/(2k−1). Multiplying for k=6,5,4,3,2,1 gives (6/11)(5/9)(4/7)(3/5)(2/3)(1)=16/231.
+</Quiz>
+
+<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 06 Apr · Shift 1">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/probability/)**
+
+A box contains N fair coins and one double-headed coin. A coin is selected uniformly and tossed. If P(head)=9/16, find N.
+
+- [ ] 5
+- [x] 7
+- [ ] 8
+- [ ] 9
+
+---
+
+P(H)=N/(N+1)·1/2+1/(N+1)= (N+2)/(2N+2). Equating to 9/16 gives 16N+32=18N+18, so N=7.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-main-probable-04" title="Two dice">
+**Original probable practice — not a PYQ.**
+
+Two fair dice are thrown together. Find the probability that their sum is 7.
+
+- [ ] 1/12
+- [ ] 1/9
+- [x] 1/6
+- [ ] 1/3
+
+---
+
+There are 36 equally likely outcomes and six give a sum of 7. The probability is 6/36=1/6.
+</Quiz>
+
+<Quiz id="math-main-probable-05" title="Independent events">
+**Original probable practice — not a PYQ.**
+
+Events A and B are independent with P(A)=1/2 and P(B)=1/3. Find P(A∩B).
+
+- [ ] 1/12
+- [x] 1/6
+- [ ] 1/3
+- [ ] 5/6
+
+---
+
+For independent events, P(A∩B)=P(A)P(B)=1/6.
+</Quiz>
+
+<Quiz id="math-main-probable-06" title="Conditional probability">
+**Original probable practice — not a PYQ.**
+
+A card is drawn from a standard 52-card deck. Given that it is a face card, what is the probability that it is a king?
+
+- [x] 1/3
+- [ ] 1/4
+- [ ] 1/2
+- [ ] 1/13
+
+---
+
+There are 12 face cards and 4 kings. P(king|face)=4/12=1/3.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/probability/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

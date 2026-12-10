@@ -1,99 +1,117 @@
 ---
 title: "Inverse Trigonometric Functions — JEE Main"
-description: "Inverse Trigonometric Functions — JEE Main scored question bank with solved explanations"
+description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Inverse Trigonometric Functions — JEE Main
 
-Original JEE Main-style questions aligned to the published 2027 Mathematics syllabus; none is presented as a PYQ.
+Verified JEE Main inverse-trigonometry PYQs with original probable questions. Answer explanations are revealed only after submission. **Marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="Inverse Trigonometric Functions — JEE Main · Scored practice"
-  schemeLabel="JEE Main 2027 practice marking: +4 correct · −1 incorrect · 0 unanswered."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Evaluate sin⁻¹(sin 5π/6), using the principal range of sin⁻¹.",
-    "options": [
-      {
-        "value": "A",
-        "label": "5π/6"
-      },
-      {
-        "value": "B",
-        "label": "π/6"
-      },
-      {
-        "value": "C",
-        "label": "−π/6"
-      },
-      {
-        "value": "D",
-        "label": "−5π/6"
-      }
-    ],
-    "answer": "B",
-    "explanation": "The principal range of sin⁻¹ is [−π/2, π/2]. Since sin(5π/6) = 1/2, the principal inverse value is sin⁻¹(1/2) = π/6.",
-    "id": "maths-inverse-trigonometric-functions-main-1",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "Evaluate tan(2 tan⁻¹(1/3)).",
-    "options": [
-      {
-        "value": "A",
-        "label": "3/4"
-      },
-      {
-        "value": "B",
-        "label": "4/3"
-      },
-      {
-        "value": "C",
-        "label": "1/2"
-      },
-      {
-        "value": "D",
-        "label": "2/3"
-      }
-    ],
-    "answer": "A",
-    "explanation": "Let θ = tan⁻¹(1/3), so tan θ = 1/3. Then tan 2θ = 2 tanθ/(1 − tan²θ) = (2/3)/(8/9) = 3/4.",
-    "id": "maths-inverse-trigonometric-functions-main-2",
-    "source": "Original JEE Main-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "maths-inverse-trigonometric-functions-main-03",
-    "source": "Original JEE Main-style numerical practice · not a verified PYQ",
-    "type": "numeric",
-    "prompt": "Evaluate sin⁻¹(1/2) in degrees.",
-    "answer": 30,
-    "answerLabel": "30",
-    "tolerance": 0,
-    "explanation": "The principal value of sin⁻¹(1/2) is π/6 radians, which equals 30°.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/)
+<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/inverse-trigonometric-functions/)**
+
+Let α=3sin⁻¹(6/11) and β=3cos⁻¹(4/9), using principal values. Decide: I. cos(α+β) is positive. II. cosα is negative.
+
+- [x] Both statements are true.
+- [ ] Both statements are false.
+- [ ] I true, II false.
+- [ ] I false, II true.
+
+---
+
+The principal-value bounds place α in quadrant II, so cosα is negative. They place β so that α+β lies in a region where cosine is positive. Both statements are true.
+</Quiz>
+
+<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 2">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/inverse-trigonometric-functions/)**
+
+For x∈(0,1), sin(tan⁻¹(x√2))=cot(sin⁻¹√(1−x²)). Find x.
+
+- [x] 1/2
+- [ ] 1/3
+- [ ] 2/3
+- [ ] 5/8
+
+---
+
+The left side is x√2/√(1+2x²). If β=sin⁻¹√(1−x²), then cosβ=x and cotβ=√(1−x²)/x. Equating and squaring gives x²=1/4. Since x is between 0 and 1, x=1/2.
+</Quiz>
+
+<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 06 Apr · Shift 1">
+**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/inverse-trigonometric-functions/)**
+
+If α=π/4+Σₚ₌₁¹¹ tan⁻¹(2ᵖ⁻¹/(1+2²ᵖ⁻¹)), find tanα.
+
+- [ ] 2
+- [x] 5
+- [ ] 10
+- [ ] 13
+
+---
+
+Use tan⁻¹u−tan⁻¹v=tan⁻¹((u−v)/(1+uv)). Each summand is tan⁻¹(2ᵖ)−tan⁻¹(2ᵖ⁻¹), so the sum telescopes to tan⁻¹(2¹¹)−π/4. Therefore α=tan⁻¹(2048) and tanα=2048.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="math-main-probable-04" title="Principal value">
+**Original probable practice — not a PYQ.**
+
+Evaluate sin⁻¹(sin(5π/6)).
+
+- [ ] 5π/6
+- [x] π/6
+- [ ] −π/6
+- [ ] −5π/6
+
+---
+
+The principal range of sin⁻¹ is [−π/2,π/2]. Since sin(5π/6)=1/2, the principal value is π/6.
+</Quiz>
+
+<Quiz id="math-main-probable-05" title="Double-angle identity">
+**Original probable practice — not a PYQ.**
+
+Evaluate tan(2tan⁻¹(1/3)).
+
+- [x] 3/4
+- [ ] 4/3
+- [ ] 1/2
+- [ ] 2/3
+
+---
+
+Let θ=tan⁻¹(1/3). Then tan2θ=2tanθ/(1−tan²θ)=(2/3)/(8/9)=3/4.
+</Quiz>
+
+<Quiz id="math-main-probable-06" title="Principal value in degrees">
+**Original probable practice — not a PYQ.**
+
+Evaluate sin⁻¹(1/2) in degrees.
+
+- [ ] 15°
+- [x] 30°
+- [ ] 45°
+- [ ] 60°
+
+---
+
+The principal value is π/6, which equals 30°.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+
+**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/inverse-trigonometric-functions/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).

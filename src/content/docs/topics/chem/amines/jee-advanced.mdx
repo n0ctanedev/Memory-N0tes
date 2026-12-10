@@ -1,131 +1,128 @@
 ---
 title: "Amines — JEE Advanced"
-description: "Amines — JEE Advanced scored question bank with original exam-style practice and solved explanations"
+description: "Verified JEE Advanced PYQs and original probable practice in native quizzes"
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Amines — JEE Advanced
 
-Original JEE Advanced-style practice, not PYQs. The rubric is illustrative; official marking varies by question and paper.
+Each question uses the native Starlight quiz component. Explanations appear after submission. Advanced marking is specific to the question and paper, so no generic raw score is added.
 
-For syllabus scope, this practice follows the latest published JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus page still says “Coming soon”, so verify the 2027 syllabus when it is published.
+## Verified previous-year questions
 
-<ExamBank
-  title="Amines — JEE Advanced · Scored practice"
-  schemeLabel="Original JEE Advanced-style practice rubric: multi-select +4 exact set · +2 exact pair when 3 answers are correct · +1 exact single · −2 other attempted sets · 0 unanswered; single-correct +3/−1/0. Illustrative only; official marking varies by paper and question."
-  questions={[
-  {
-    "type": "multi",
-    "prompt": "Select every correct statement about aromatic amines and diazonium salts.",
-    "options": [
-      {
-        "value": "A",
-        "label": "Aniline is less basic than cyclohexylamine because its nitrogen lone pair is delocalised into the benzene ring."
-      },
-      {
-        "value": "B",
-        "label": "Primary aromatic amines form diazonium salts with nitrous acid at 273–278 K."
-      },
-      {
-        "value": "C",
-        "label": "Aryl diazonium salts can be converted into aryl chlorides using CuCl."
-      },
-      {
-        "value": "D",
-        "label": "Tertiary amines give the carbylamine test."
-      }
-    ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "Aniline's lone pair is resonance-delocalised; primary aromatic amines undergo cold diazotisation; Sandmeyer replacement with CuCl gives aryl chloride. Carbylamine is specific to primary amines.",
-    "id": "chem-amines-adv-1",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -2,
-      "unanswered": 0
-    },
-    "partialRules": [
-      {
-        "selected": [
-          "A"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "B"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "C"
-        ],
-        "marks": 1
-      },
-      {
-        "selected": [
-          "A",
-          "B"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "A",
-          "C"
-        ],
-        "marks": 2
-      },
-      {
-        "selected": [
-          "B",
-          "C"
-        ],
-        "marks": 2
-      }
-    ]
-  },
-  {
-    "type": "single",
-    "prompt": "Which reagent converts benzenediazonium chloride into chlorobenzene in the Sandmeyer reaction?",
-    "options": [
-      {
-        "value": "A",
-        "label": "CuCl"
-      },
-      {
-        "value": "B",
-        "label": "CuSO₄"
-      },
-      {
-        "value": "C",
-        "label": "NaOH"
-      },
-      {
-        "value": "D",
-        "label": "H₂/Ni"
-      }
-    ],
-    "answer": "A",
-    "explanation": "CuCl provides chloride in the Sandmeyer substitution, replacing the diazonium group with chlorine and releasing nitrogen gas.",
-    "marks": {
-      "correct": 3,
-      "incorrect": -1,
-      "unanswered": 0
-    },
-    "id": "chem-amines-adv-2",
-    "source": "Original JEE Advanced-style practice · not a verified PYQ"
-  }
-]}
-/>
+<Quiz id="chem-amines-adv-pyq-2026-p2-01" title="JEE Advanced 2026 · Paper 2">
 
-[Latest published JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) · [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+A compound L has molar mass 286 g mol⁻¹ and contains one primary amine nitrogen and one nitro nitrogen. A 5.72 g sample is analysed by Kjeldahl's method; only the amine nitrogen is converted to ammonia. What volume of 1.0 M \(\mathrm\{H_2SO_4\}\) is required to neutralise the ammonia completely?
+
+[[10]]
+
+---
+
+Moles of L = \(5.72/286=0.0200\) mol, so ammonia = 0.0200 mol. Two moles NH₃ react with one mole H₂SO₄; required acid = 0.0100 mol. At 1.0 M, volume = **10 mL**. [Verified PYQ · JEE Advanced 2026 · Paper 2; text adaptation with the source-derived compound formula](https://www.molsynapse.com/pyq/jee-advanced/amines/).
+</Quiz>
+
+<Quiz id="chem-amines-adv-pyq-2026-p2-02" title="JEE Advanced 2026 · Paper 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+In a reaction sequence, P is p-nitroacetanilide. Hydrolysis and diazotisation give p-nitrobenzenediazonium chloride Q. Cumene conversion and Kolbe–Schmitt carboxylation give salicylic acid S; coupling Q with S in aqueous NaOH gives coloured azo dye T. Which statements are correct?
+
+- [ ] Q reacts with ethanol to give an aromatic aldehyde.
+- [x] S gives a positive phthalein-dye test.
+- [ ] P is a dinitro compound.
+- [x] T is coloured.
+
+---
+
+P has one nitro group only. Ethanol reduces the diazonium salt to nitrobenzene and is oxidised to acetaldehyde, not an aromatic aldehyde. Salicylic acid has a phenolic OH with a free para position and gives the phthalein test; coupling produces a conjugated coloured azo dye. [Verified PYQ · JEE Advanced 2026 · Paper 2; text adaptation of the reaction sequence](https://www.molsynapse.com/pyq/jee-advanced/amines/).
+</Quiz>
+
+<Quiz id="chem-amines-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+In a Gabriel synthesis sequence, tetralin is oxidised to phthalic acid, converted to phthalamide and then phthalimide. Potassium phthalimide reacts with R–Br to give N-alkylphthalimide Y; hydrolysis gives a primary aliphatic amine Z. Which statements are correct?
+
+- [x] Both X (phthalimide precursor) and Y contain oxygen.
+- [ ] Y gives a carbylamine test with \(\mathrm\{CHCl_3/KOH\}\).
+- [x] Z reacts with Hinsberg's reagent.
+- [ ] Z is an aromatic primary amine.
+
+---
+
+X and Y retain the imide oxygen atoms. Y has no free –NH₂ group, so it does not give the carbylamine test. Hydrolysis releases a primary aliphatic amine, which reacts with Hinsberg's reagent but is not aromatic. [Verified PYQ · JEE Advanced 2025 · Paper 2; text adaptation of the reaction sequence](https://www.molsynapse.com/pyq/jee-advanced/amines/).
+</Quiz>
+
+<Quiz id="chem-amines-adv-pyq-2025-p1" title="JEE Advanced 2025 · Paper 1">
+
+**Verified PYQ · source and paper details are provided in the worked explanation.**
+A compound P gives a purple ninhydrin test and violet colour with neutral ferric chloride. What structural features are indicated?
+
+- [x] A free alpha-amino group and a phenolic hydroxyl group
+- [ ] A tertiary amine and an aliphatic alcohol
+- [ ] A nitrile and a carboxylic acid
+- [ ] A secondary amide and a phenyl ether
+
+---
+
+Ninhydrin gives purple colour with a free alpha-amino group, while neutral ferric chloride gives violet colour with phenolic OH. [Verified PYQ · JEE Advanced 2025 · Paper 1; one item from the compound-test matching question](https://www.molsynapse.com/pyq/jee-advanced/amines/).
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-amines-adv-prob-01" title="Basicity of amines">
+
+**Original probable practice — not a PYQ.**
+In aqueous solution, which is generally the strongest base among the following?
+
+- [ ] Aniline
+- [x] Ethylamine
+- [ ] Acetamide
+- [ ] Nitrobenzene
+
+---
+
+Ethylamine has an available lone pair on nitrogen and an electron-releasing alkyl group. The lone pair in aniline is delocalised into the aromatic ring; amide and nitro compounds are much weaker bases.
+</Quiz>
+
+<Quiz id="chem-amines-adv-prob-02" title="Hofmann bromamide degradation">
+
+**Original probable practice — not a PYQ.**
+A primary amide \(\mathrm\{RCONH_2\}\) undergoes Hofmann bromamide degradation. The primary amine product has how many carbon atoms compared with the starting amide?
+
+- [x] One fewer carbon atom
+- [ ] The same number of carbon atoms
+- [ ] One more carbon atom
+- [ ] Two fewer carbon atoms
+
+---
+
+The carbonyl carbon is lost as carbonate/carbon dioxide during rearrangement, so the primary amine has one fewer carbon atom.
+</Quiz>
+
+<Quiz id="chem-amines-adv-prob-03" title="Diazotisation">
+
+**Original probable practice — not a PYQ.**
+Aniline is diazotised using nitrous acid generated in situ. Which temperature range is normally used to stabilise benzenediazonium chloride in aqueous solution?
+
+- [x] 0–5 °C
+- [ ] 25–30 °C
+- [ ] 50–60 °C
+- [ ] Above 100 °C
+
+---
+
+Aqueous benzenediazonium chloride is maintained at 273–278 K because it is unstable at higher temperatures.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+JEE Advanced marking varies by paper and question type. These results show the native quiz's correctness feedback, not official paper marks or a rank estimate.
+
+**Sources:** [JEE Advanced PYQ chapter archive](https://www.molsynapse.com/pyq/jee-advanced/amines/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
+

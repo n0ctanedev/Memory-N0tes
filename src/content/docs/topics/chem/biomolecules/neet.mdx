@@ -1,84 +1,146 @@
 ---
 title: "Biomolecules — NEET"
-description: "Biomolecules — NEET scored question bank with original exam-style practice and solved explanations"
+description: "Verified NEET Chemistry PYQs and original probable practice in native quizzes"
 sidebar:
   label: "NEET"
   order: 7
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Biomolecules — NEET
 
-Original NEET-style Chemistry practice, not PYQs. Mapped to the currently published NEET UG 2026 Chemistry syllabus; check the next official syllabus before treating it as a 2027 scope list.
+A collection of past-paper questions and original probable practice. Explanations are hidden until submission. **NEET marking: +4 correct · −1 incorrect · 0 unanswered.**
 
-<ExamBank
-  title="Biomolecules — NEET · Scored practice"
-  schemeLabel="NEET-style single-correct practice marking: +4 correct · −1 incorrect · 0 unanswered. Mapped to the currently published NEET UG 2026 Chemistry syllabus; not a claimed 2027 syllabus."
-  questions={[
-  {
-    "type": "single",
-    "prompt": "Which carbohydrate is a non-reducing disaccharide?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Maltose"
-      },
-      {
-        "value": "B",
-        "label": "Lactose"
-      },
-      {
-        "value": "C",
-        "label": "Sucrose"
-      },
-      {
-        "value": "D",
-        "label": "Cellobiose"
-      }
-    ],
-    "answer": "C",
-    "explanation": "In sucrose both anomeric carbon atoms are involved in the glycosidic bond, leaving no free reducing end.",
-    "id": "chem-biomolecules-neet-1",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "type": "single",
-    "prompt": "Which nitrogenous base is present in RNA but normally absent from DNA?",
-    "options": [
-      {
-        "value": "A",
-        "label": "Thymine"
-      },
-      {
-        "value": "B",
-        "label": "Uracil"
-      },
-      {
-        "value": "C",
-        "label": "Guanine"
-      },
-      {
-        "value": "D",
-        "label": "Cytosine"
-      }
-    ],
-    "answer": "B",
-    "explanation": "RNA normally contains uracil in place of thymine. Adenine, guanine and cytosine occur in both.",
-    "id": "chem-biomolecules-neet-2",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/)
+<Quiz id="chem-biomolecules-neet-pyq-2026-q56" title="Verified PYQ · NEET Re-NEET 2026 · Q56">
+**Verified PYQ · NEET Re-NEET 2026 · Question 56**
+
+Which statement about peptides and proteins is correct?
+
+- [ ] In an alpha helix, the polypeptide chain is a left-handed helix held by intramolecular hydrogen bonds.
+- [ ] The tertiary structure of a protein necessarily has two or more polypeptide subunits.
+- [ ] Only proteins with quaternary structure are biologically active.
+- [x] In beta-pleated sheets, peptide chains are held together by intermolecular hydrogen bonds.
+
+---
+
+The common alpha helix is right-handed and stabilised by intrachain hydrogen bonds. Tertiary structure describes the folding of one polypeptide chain; quaternary structure refers to multiple subunits. Beta sheets are stabilised by hydrogen bonds between adjacent strands.
+</Quiz>
+
+<Quiz id="chem-biomolecules-neet-pyq-2025-q78" title="Verified PYQ · NEET 2025 · Q78">
+**Verified PYQ · NEET 2025 · Question 78**
+
+Match the vitamin with its deficiency disease:
+
+i. Vitamin B₁₂
+
+ii. Vitamin D
+
+iii. Vitamin B₂
+
+iv. Vitamin B₆
+
+a. Cheilosis
+
+b. Convulsions
+
+c. Rickets
+
+d. Pernicious anaemia
+
+- [ ] i–b, ii–c, iii–a, iv–d
+- [x] i–d, ii–c, iii–a, iv–b
+- [ ] i–a, ii–c, iii–b, iv–d
+- [ ] i–d, ii–c, iii–b, iv–a
+
+---
+
+B₁₂ deficiency causes pernicious anaemia; vitamin D deficiency causes rickets; B₂ deficiency causes cheilosis; B₆ deficiency can cause convulsions.
+</Quiz>
+
+<Quiz id="chem-biomolecules-neet-pyq-2025-q92" title="Verified PYQ · NEET 2025 · Q92">
+**Verified PYQ · NEET 2025 · Question 92**
+
+The protein portion of an enzyme is called:
+
+- [x] Apoenzyme
+- [ ] Prosthetic group
+- [ ] Cofactor
+- [ ] Coenzyme
+
+---
+
+The apoenzyme is the protein component of a conjugated enzyme. The cofactor is the non-protein component; a coenzyme is an organic cofactor.
+</Quiz>
+
+<Quiz id="chem-biomolecules-neet-pyq-2023-q150" title="Verified PYQ · NEET 2023 · Q150">
+**Verified PYQ · NEET 2023 · Question 150**
+
+Malonate inhibits the growth of pathogenic bacteria by inhibiting the activity of:
+
+- [ ] Amylase
+- [ ] Lipase
+- [ ] Dinitrogenase
+- [x] Succinic dehydrogenase
+
+---
+
+Malonate is a structural analogue of succinate and acts as a competitive inhibitor of succinate dehydrogenase in the Krebs cycle.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-biomolecules-neet-probable-01" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+Which disaccharide is non-reducing?
+
+- [ ] Maltose
+- [x] Sucrose
+- [ ] Lactose
+- [ ] Cellobiose
+
+---
+
+Both anomeric carbons are involved in the glycosidic linkage of sucrose, so no free reducing end remains.
+</Quiz>
+
+<Quiz id="chem-biomolecules-neet-probable-02" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+What is the linkage between two amino-acid residues in a polypeptide?
+
+- [ ] Glycosidic linkage
+- [x] Peptide (amide) linkage
+- [ ] Phosphodiester linkage
+- [ ] Disulphide linkage
+
+---
+
+The carboxyl group of one amino acid condenses with the amino group of another to form the –CO–NH– peptide bond.
+</Quiz>
+
+<Quiz id="chem-biomolecules-neet-probable-03" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+A DNA segment has 4 A–T pairs and 3 G–C pairs. How many hydrogen bonds connect the base pairs in total?
+
+[[17]]
+
+---
+
+Each A–T pair has two hydrogen bonds and each G–C pair has three. Total = \(4(2)+3(3)=17\).
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="NEET UG 2026 raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+Raw practice marks are derived from native Quiz outcomes. They are not a percentile, rank or normalisation estimate.
+
+**Paper sources:** [NEET 2026 Re-Examination (21 June) · NTA final answer key](https://www.turron.in/neet/pyq/2026-re-exam) · [NEET 2025 · NTA final answer key](https://www.turron.in/neet/pyq/2025) · [NEET 2024 paper](https://www.turron.in/neet/pyq/2024) · [NEET 2023 · NTA final answer key](https://www.turron.in/neet/pyq/2023) · [Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/).
+

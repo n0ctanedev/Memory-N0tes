@@ -1,84 +1,149 @@
 ---
-title: "The d- and f-Block Elements — NEET"
-description: "The d- and f-Block Elements — NEET scored question bank with original exam-style practice and solved explanations"
+title: "d- and f-Block Elements — NEET"
+description: "NEET Chemistry PYQs and original probable practice in native quizzes"
 sidebar:
   label: "NEET"
   order: 7
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
-# The d- and f-Block Elements — NEET
+# d- and f-Block Elements — NEET
 
-Original NEET-style Chemistry practice, not PYQs. This set follows the currently published NEET UG 2026 Chemistry syllabus; check the next official syllabus before treating it as a 2027 scope list.
+Verified questions from official NEET papers, followed by original probable practice. Explanations stay hidden until submission. **Raw marking: +4 / −1 / 0.**
 
-<ExamBank
-  title="The d- and f-Block Elements — NEET · Scored practice"
-  schemeLabel="NEET-style single-correct practice marking: +4 correct · −1 incorrect · 0 unanswered. Content mapped to the currently published NEET UG 2026 syllabus; revise when the 2027 syllabus is issued."
-  questions={[
-  {
-    "id": "chem-d-and-f-block-elements-neet-01",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "type": "single",
-    "prompt": "The main cause of lanthanoid contraction is:",
-    "options": [
-      {
-        "value": "A",
-        "label": "Increasing shielding by 4f electrons"
-      },
-      {
-        "value": "B",
-        "label": "Poor shielding by 4f electrons as nuclear charge increases"
-      },
-      {
-        "value": "C",
-        "label": "A sudden decrease in nuclear charge"
-      },
-      {
-        "value": "D",
-        "label": "Increasing size of the 6s orbital"
-      }
-    ],
-    "answer": "B",
-    "explanation": "Across the lanthanoid series nuclear charge increases, while 4f electrons shield it poorly. The effective nuclear attraction therefore increases and ionic/atomic radii contract.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  },
-  {
-    "id": "chem-d-and-f-block-elements-neet-02",
-    "source": "Original NEET-style practice · not a verified PYQ",
-    "type": "single",
-    "prompt": "Which ion is responsible for the characteristic purple colour of a dilute aqueous potassium permanganate solution?",
-    "options": [
-      {
-        "value": "A",
-        "label": "K⁺"
-      },
-      {
-        "value": "B",
-        "label": "Mn²⁺"
-      },
-      {
-        "value": "C",
-        "label": "MnO₄⁻"
-      },
-      {
-        "value": "D",
-        "label": "O²⁻"
-      }
-    ],
-    "answer": "C",
-    "explanation": "The permanganate ion, MnO₄⁻, has an intense purple colour due to electronic charge-transfer absorption; K⁺ is colourless.",
-    "marks": {
-      "correct": 4,
-      "incorrect": -1,
-      "unanswered": 0
-    }
-  }
-]}
-/>
+## Verified previous-year questions
 
-[Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/)
+<Quiz id="chem-df-neet-pyq-2026-q48" title="Verified PYQ · NEET Re-NEET 2026 · Q48">
+**Verified PYQ · NEET Re-NEET 2026 · Question 48**
+
+Which lanthanide ion has four unpaired electrons? Atomic numbers: Ce = 58, Nd = 60, Tb = 65, Ho = 67.
+
+- [x] Ho³⁺
+- [ ] Nd³⁺
+- [ ] Ce³⁺
+- [ ] Tb³⁺
+
+---
+
+Ho³⁺ has configuration \([Xe]4f^\{10\}\), leaving four unpaired electrons by Hund's rule. Nd³⁺ is 4f³ (three unpaired), Ce³⁺ is 4f¹ (one), and Tb³⁺ is 4f⁸ (six).
+</Quiz>
+
+<Quiz id="chem-df-neet-pyq-2026-q50" title="Verified PYQ · NEET Re-NEET 2026 · Q50">
+**Verified PYQ · NEET Re-NEET 2026 · Question 50**
+
+The green paramagnetic species formed by heating KMnO₄ at 513 K is:
+
+- [ ] KO₂
+- [x] K₂MnO₄
+- [ ] Mn₃O₄
+- [ ] MnO
+
+---
+
+On heating, potassium permanganate decomposes to potassium manganate, manganese dioxide and oxygen: \(2KMnO_4\to K_2MnO_4+MnO_2+O_2\). K₂MnO₄ is green and paramagnetic.
+</Quiz>
+
+<Quiz id="chem-df-neet-pyq-2025-q55" title="Verified PYQ · NEET 2025 · Q55">
+**Verified PYQ · NEET 2025 · Question 55**
+
+Match each industrial/catalytic process with its catalyst:
+
+i. Haber process
+
+ii. Wacker oxidation
+
+iii. Wilkinson catalyst
+
+iv. Ziegler catalyst
+
+a. Fe catalyst
+
+b. PdCl₂
+
+c. \([RhCl(PPh_3)_3]\)
+
+d. TiCl₄ with Al(CH₃)₃
+
+- [x] i–a, ii–b, iii–c, iv–d
+- [ ] i–a, ii–d, iii–c, iv–b
+- [ ] i–a, ii–b, iii–d, iv–c
+- [ ] i–b, ii–c, iii–a, iv–d
+
+---
+
+The Haber process uses iron; Wacker oxidation uses PdCl₂/CuCl₂; Wilkinson's catalyst is \([RhCl(PPh_3)_3]\); Ziegler–Natta catalysts include TiCl₄ with an organoaluminium co-catalyst.
+</Quiz>
+
+<Quiz id="chem-df-neet-pyq-2023-q79" title="Verified PYQ · NEET 2023 · Q79">
+**Verified PYQ · NEET 2023 · Question 79**
+
+The greater stability of Cu²⁺ salts than Cu⁺ salts in aqueous solution is mainly due to:
+
+- [ ] Enthalpy of atomisation
+- [x] Hydration energy
+- [ ] Second ionisation enthalpy
+- [ ] First ionisation enthalpy
+
+---
+
+The much more negative hydration enthalpy of Cu²⁺ stabilises it in aqueous solution enough to offset the additional energy required to form it.
+</Quiz>
+
+## Original probable practice — not PYQs
+
+<Quiz id="chem-df-neet-probable-01" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+Which ion is colourless because it has a completely filled d-subshell?
+
+- [ ] Ti³⁺
+- [ ] Cu²⁺
+- [x] Zn²⁺
+- [ ] V³⁺
+
+---
+
+Zn²⁺ has configuration \([Ar]3d^\{10\}\), so no d–d transition is possible within the d-subshell.
+</Quiz>
+
+<Quiz id="chem-df-neet-probable-02" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+What is the oxidation state of Mn in KMnO₄?
+
+- [ ] +2
+- [ ] +4
+- [x] +7
+- [ ] +6
+
+---
+
+\(+1+x+4(-2)=0\), so \(x=+7\).
+</Quiz>
+
+<Quiz id="chem-df-neet-probable-03" title="Original probable practice — not a PYQ">
+**Original probable practice — not a PYQ.**
+
+The spin-only magnetic moment of a high-spin d⁵ ion (five unpaired electrons) is approximately:
+
+- [ ] 1.73 BM
+- [ ] 3.87 BM
+- [x] 5.92 BM
+- [ ] 4.90 BM
+
+---
+
+\(\mu=\sqrt\{n(n+2)\}=\sqrt\{5(7)\}=\sqrt\{35\}=5.92\) BM.
+</Quiz>
+
+## Results and marking
+
+<QuizResults />
+<ExamScoreSummary schemeLabel="NEET UG 2026 raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The score is calculated from native quiz results. It is a raw practice score, not a percentile or rank prediction.
+
+**Paper sources:** [NEET 2026 Re-Examination (21 June) · NTA final answer key](https://www.turron.in/neet/pyq/2026-re-exam) · [NEET 2025 · NTA final answer key](https://www.turron.in/neet/pyq/2025) · [NEET 2023 · NTA final answer key](https://www.turron.in/neet/pyq/2023) · [Official NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/).
+
