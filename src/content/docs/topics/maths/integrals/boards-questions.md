@@ -375,7 +375,7 @@ $
 
 Related method: [Properties of definite integrals](/topics/maths/integrals/#properties-of-definite-integrals).
 
-## Reduction formulae — Elements extension
+## Reduction formulae (Elements extension)
 
 ### Q19. Establish a reduction relation for powers of sine
 
