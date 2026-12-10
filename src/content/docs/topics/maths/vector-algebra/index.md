@@ -69,17 +69,11 @@ $
 For $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$:
 
 $
-\begin{aligned}
-\overrightarrow{AB}\\
-&=(x_2-x_1)\hat i+(y_2-y_1)\hat j+(z_2-z_1)\hat k
-\end{aligned}
+\boxed{\overrightarrow{AB}=(x_2-x_1)\hat i+(y_2-y_1)\hat j+(z_2-z_1)\hat k}
 $
 
 $
-\begin{aligned}
-|AB|&=\\
-\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
-\end{aligned}
+\boxed{|AB|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}}
 $
 
 ## Types and operations
@@ -292,4 +286,4 @@ The current CHSE rationalised outline centres on direction cosines/ratios, vecto
 | Parallelepiped volume | $|[\vec a,\vec b,\vec c]|$ |
 | Tetrahedron volume | $|[\vec a,\vec b,\vec c]|/6$ |
 
-<small>Primary source: Bureau's Higher Secondary (+2) Elements of Mathematics, Part II, Chapter 12 — Vector Algebra. Syllabus reference: <a href="https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf">CHSE Odisha rationalised Mathematics syllabus</a>.</small>
+<small>Primary source: Bureau's Higher Secondary (+2) Elements of Mathematics, Part II, Chapter 12 — Vector Algebra. Syllabus reference: <a href="https://chseodisha.nic.in/syllabus/">CHSE Odisha syllabus portal</a>.</small>
