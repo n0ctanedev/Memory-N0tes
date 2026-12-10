@@ -5,7 +5,7 @@ const chapter = (subject, slug, title) => ({
   label: title,
   collapsed: true,
   items: [
-    { slug: `topics/${subject}/${slug}/index`, label: 'Overview' },
+    { slug: `topics/${subject}/${slug}`, label: 'Overview' },
     { slug: `topics/${subject}/${slug}/derivations`, label: 'Derivations' },
     { slug: `topics/${subject}/${slug}/questions`, label: 'Questions' },
   ],
@@ -18,7 +18,7 @@ const subjectTopic = (label, id, icon, slug, chapters) => ({
   icon,
   link: `/topics/${slug}/`,
   items: [
-    { slug: `topics/${slug}/index`, label: 'Overview' },
+    { slug: `topics/${slug}`, label: 'Overview' },
     ...chapters.map(([chapterSlug, title]) => chapter(slug, chapterSlug, title)),
   ],
 });
