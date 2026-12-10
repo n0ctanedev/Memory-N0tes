@@ -69,13 +69,17 @@ $
 For $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$:
 
 $
-\overrightarrow{AB}
-=(x_2-x_1)\hat i+(y_2-y_1)\hat j+(z_2-z_1)\hat k
+\begin{aligned}
+\overrightarrow{AB}\\
+&=(x_2-x_1)\hat i+(y_2-y_1)\hat j+(z_2-z_1)\hat k
+\end{aligned}
 $
 
 $
-|AB|=
+\begin{aligned}
+|AB|&=\\
 \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+\end{aligned}
 $
 
 ## Types and operations
@@ -100,8 +104,10 @@ $
 Vector addition is commutative and associative:
 
 $
-\vec a+\vec b=\vec b+\vec a,\qquad
-(\vec a+\vec b)+\vec c=\vec a+(\vec b+\vec c)
+\begin{aligned}
+\vec a+\vec b&=\vec b+\vec a,\qquad\\
+(\vec a+\vec b)+\vec c&=\vec a+(\vec b+\vec c)
+\end{aligned}
 $
 
 For scalar $\lambda$:
@@ -197,9 +203,11 @@ $
 Cyclic basis products:
 
 $
-\hat i\times\hat j=\hat k,\quad
-\hat j\times\hat k=\hat i,\quad
-\hat k\times\hat i=\hat j
+\begin{aligned}
+\hat i\times\hat j&=\hat k,\quad\\
+\hat j\times\hat k&=\hat i,\quad\\
+\hat k\times\hat i&=\hat j
+\end{aligned}
 $
 
 Reverse order changes sign: $\vec a\times\vec b=-(\vec b\times\vec a)$.
@@ -257,10 +265,7 @@ $
 The vector triple product is not associative. Use the BAC–CAB identity:
 
 $
-\boxed{
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
-}
+\boxed{ \vec a\times(\vec b\times\vec c) =\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b) }
 $
 
 The result lies in the plane of $\vec b$ and $\vec c$.

@@ -96,7 +96,7 @@ The overview should cover the full chapter within the applicable scope of its pr
 
 ## 5. Mathematics and chemical notation — KaTeX
 
-Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
+Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 
 - Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
 - Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
@@ -109,6 +109,21 @@ Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 - Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
 - Use each subject's primary textbook notation consistently throughout all four pages: Elements for Maths and NCERT for Physics, Chemistry and Biology.
 
+
+
+**Multiline KaTeX rule (mandatory):** Never use a bare source newline as a mathematical line break, and never put a line-leading `=` in a display expression. Use `\\begin{aligned} ... \\end{aligned}` for multi-line derivations; separate rows with `\\` and align at `&=`. Use `gathered` for centred rows without an alignment point. Keep `\\boxed{...}` on one row and box only the final result. Do not nest existing matrix, cases or alignment environments.
+
+```md
+$
+\\begin{aligned}
+P(E\\cap F)
+&=P(E)+P(F)-P(E\\cup F)\\\\
+&=0.5+0.4-0.7\\\\
+&=0.2
+\\end{aligned}
+$
+```
+
 ### KaTeX correctness checklist
 
 - Balance every brace and delimiter.
@@ -116,10 +131,11 @@ Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 - Do not place raw Markdown table pipes inside math expressions.
 - Keep chemical commands inside math delimiters.
 - Check all equations in the production build; a visually plausible source string is not proof that KaTeX compiled it.
+- Scan display blocks for bare newlines between equation rows, leading `=`, nested dollar delimiters and incomplete braces. Every multi-line equality chain must use `aligned`.
 
 ## 6. Diagrams and visual explanations — Mermaid
 
-Mermaid is enabled through Starlight-N0ct v1.2.x.
+Mermaid is enabled through Starlight-N0ct v1.3.0.
 
 - Use a Mermaid diagram when it clarifies classification, decision logic, a process, a cycle, a causal relationship, a sequence or a comparison.
 - Keep labels short, readable and scientifically precise.
@@ -288,7 +304,7 @@ For every Maths chapter, add a distinct section titled **Tricky Questions — El
 - Use root-relative internal links such as `/topics/chem/solutions/derivations/#heading-id` for cross-page navigation. The N0ct base-path integration adds the GitHub Pages base automatically.
 - Avoid relative cross-page links: the configured Starlight links validator rejects them.
 
-## 12. Starlight-N0ct v1.2.x implementation contract
+## 12. Starlight-N0ct v1.3.0 implementation contract
 
 The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
@@ -296,6 +312,8 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 - Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
 - Enable `integrations.katex`, `integrations.mermaid` and `integrations.quiz` in `n0ct.config.mjs`.
 - Pin KaTeX using npm `overrides` and Yarn `resolutions` at `^0.19.1`.
+- Enable `integrations.pwa: {}`. Keep `manifest.webmanifest`, `pwa-192.png`, `pwa-512.png`, `sw.js` and `offline.html` in `public/`; use relative manifest URLs and a service-worker scope compatible with Astro's configured base path.
+- Keep the N0ctane install button enabled unless there is a deliberate reason to hide it; it remains browser-event-driven.
 - Keep the existing useful N0ct integrations enabled; Blog and announcement remain disabled.
 - Enable Expressive Code word wrapping in `astro.config.mjs` through `expressiveCode.defaultProps.wrap: true`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
 - Use native Starlight `Tabs` / `TabItem` for MCQ Question / More navigation.

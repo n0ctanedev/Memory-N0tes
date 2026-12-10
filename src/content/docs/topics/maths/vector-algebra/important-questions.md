@@ -48,8 +48,10 @@ $
 Check:
 
 $
-l^2+m^2+n^2
-=\frac4{49}+\frac9{49}+\frac{36}{49}=1
+\begin{aligned}
+l^2+m^2+n^2\\
+&=\frac4{49}+\frac9{49}+\frac{36}{49}=1
+\end{aligned}
 $
 
 ## Find a displacement vector
@@ -144,10 +146,7 @@ $
 Vector projection:
 
 $
-\boxed{
-\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b
-=\frac89(\hat i+2\hat j+2\hat k)
-}
+\boxed{ \frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b =\frac89(\hat i+2\hat j+2\hat k) }
 $
 
 ## Calculate a cross product
@@ -183,8 +182,10 @@ $
 **Answer.**
 
 $
-\overrightarrow{AB}=2\hat i,\qquad
-\overrightarrow{AC}=\hat i+3\hat j
+\begin{aligned}
+\overrightarrow{AB}&=2\hat i,\qquad\\
+\overrightarrow{AC}&=\hat i+3\hat j
+\end{aligned}
 $
 
 $
@@ -260,10 +261,7 @@ $
 See the component verification on the [Derivations page](/topics/maths/vector-algebra/derivations/#how-is-the-vector-triple-product-identity-verified).
 
 $
-\boxed{
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
-}
+\boxed{ \vec a\times(\vec b\times\vec c) =\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b) }
 $
 
 ---
@@ -313,23 +311,29 @@ $
 Let:
 
 $
-\vec a=\hat i+\hat j,\quad
-\vec b=-\hat i+2\hat k,\quad
-\vec c=\hat j+\hat k
+\begin{aligned}
+\vec a&=\hat i+\hat j,\quad\\
+\vec b&=-\hat i+2\hat k,\quad\\
+\vec c&=\hat j+\hat k
+\end{aligned}
 $
 
 Use BAC–CAB:
 
 $
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
+\begin{aligned}
+\vec a\times(\vec b\times\vec c)\\
+&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
+\end{aligned}
 $
 
 Now:
 
 $
-\vec a\cdot\vec c=1,\qquad
-\vec a\cdot\vec b=-1
+\begin{aligned}
+\vec a\cdot\vec c&=1,\qquad\\
+\vec a\cdot\vec b&=-1
+\end{aligned}
 $
 
 Therefore:
@@ -354,8 +358,10 @@ Let the position vectors of $A,B,C,D$ be $\vec a,\vec b,\vec c,\vec d$.
 If diagonals $AC$ and $BD$ bisect each other, their midpoints are equal:
 
 $
-\frac{\vec a+\vec c}{2}
-=\frac{\vec b+\vec d}{2}
+\begin{aligned}
+\frac{\vec a+\vec c}{2}\\
+&=\frac{\vec b+\vec d}{2}
+\end{aligned}
 $
 
 Rearrange:
@@ -369,10 +375,7 @@ Thus $\overrightarrow{AB}=\overrightarrow{DC}$: one pair of opposite sides is eq
 Conversely, in a parallelogram, diagonals have the same midpoint. Therefore:
 
 $
-\boxed{
-AC\text{ and }BD\text{ bisect each other}
-\iff ABCD\text{ is a parallelogram}
-}
+\boxed{ AC\text{ and }BD\text{ bisect each other} \iff ABCD\text{ is a parallelogram} }
 $
 
 ### Prove a triangle midpoint-vector identity
@@ -386,9 +389,11 @@ Let the position vectors of $A,B,C$ be $\vec a,\vec b,\vec c$.
 Midpoint position vectors:
 
 $
-\vec d=\frac{\vec b+\vec c}{2},\quad
-\vec e=\frac{\vec c+\vec a}{2},\quad
-\vec f=\frac{\vec a+\vec b}{2}
+\begin{aligned}
+\vec d&=\frac{\vec b+\vec c}{2},\quad\\
+\vec e&=\frac{\vec c+\vec a}{2},\quad\\
+\vec f&=\frac{\vec a+\vec b}{2}
+\end{aligned}
 $
 
 Then:
@@ -407,8 +412,10 @@ $
 **Question.** Prove that:
 
 $
-[\vec a+\vec b,\vec b+\vec c,\vec c+\vec a]
-=2[\vec a,\vec b,\vec c]
+\begin{aligned}
+[\vec a+\vec b,\vec b+\vec c,\vec c+\vec a]\\
+&=2[\vec a,\vec b,\vec c]
+\end{aligned}
 $
 
 **Answer.**
@@ -434,9 +441,6 @@ $
 Therefore:
 
 $
-\boxed{
-[\vec a+\vec b,\vec b+\vec c,\vec c+\vec a]
-=2[\vec a,\vec b,\vec c]
-}
+\boxed{ [\vec a+\vec b,\vec b+\vec c,\vec c+\vec a] =2[\vec a,\vec b,\vec c] }
 $
 

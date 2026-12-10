@@ -4,7 +4,7 @@
 
 - Repository: `n0ctanedev/memory-n0tes`.
 - Framework: Astro 7 + Starlight.
-- Theme: published `@n0ctanedev/starlight-n0ct` v1.2.x.
+- Theme: published `@n0ctanedev/starlight-n0ct` v1.3.0.
 - Academic source: Odisha CHSE syllabus + Bureau's Elements of Mathematics Part I/II for Maths; official NCERT Class XII textbooks for Physics, Chemistry and Biology.
 - Subject dropdown: Maths, Physics, Chemistry, Biology.
 - No Blog; announcement remains disabled.
@@ -30,7 +30,8 @@ All chapter groups use native Starlight `collapsed: true`.
 - Preserve the primary textbook's terminology, notation, scope, conditions, examples, figures and assumptions.
 - Write compressed revision notes, not textbook prose.
 - Use KaTeX for mathematical notation and mhchem `\\ce{...}` for chemical species/reactions.
-- Use single-dollar delimiters for inline and display KaTeX expressions per the N0ct v1.2 docs.
+- Use single-dollar delimiters for inline and display KaTeX expressions per the N0ct v1.3.0 docs.
+- For multiline display maths, never rely on raw newlines or a line beginning with `=`. Use `\\begin{aligned}` with `\\` row separators and `&=` alignment; use `gathered` for centred rows. Do not split `\\boxed{...}` across raw lines.
 - Use Mermaid diagrams selectively and choose compact layouts: `flowchart TB` for short hierarchies, `flowchart LR` for long sequences, and `mindmap` for broad classifications with many branches. Split or simplify diagrams that become tiny at article width.
 - Mermaid fences are allowed. A short `text` fence is also allowed only for a single high-value memory cue; Expressive Code wrapping is enabled globally. Never use code fences for formulae, written answers or paragraphs.
 - Never use Expressive CodeTabs or `:::code-tabs`.
@@ -44,12 +45,13 @@ All chapter groups use native Starlight `collapsed: true`.
 - Important Questions pages have a quick index at the top; derivation questions link to the exact derivation heading; every other question has a complete Markdown/KaTeX answer. Maths also has a distinct, fully solved Tricky Questions — Elements section, with non-core syllabus extensions labelled.
 - Biology uses a Diagrams & Processes page instead of a forced derivations page.
 
-## Starlight-N0ct v1.2.x
+## Starlight-N0ct v1.3.0
 
 - `n0ct.config.mjs` is the public N0ct config.
 - Use `starlight(n0ctane(n0ctConfig))`.
 - Use `n0ctaneAstro(n0ctConfig)` for KaTeX and Mermaid. It must be spread into Astro's integrations array before Starlight.
 - Keep `integrations.katex`, `integrations.mermaid`, `integrations.quiz` enabled.
+- Enable `integrations.pwa: {}`. Commit the base-path-relative manifest, 192px/512px PNG icons, scoped service worker and offline fallback under `public/`. The install button appears only after the browser dispatches `beforeinstallprompt`.
 - Keep N0ct's existing useful plugins: basePath, kbd, llmsTxt, scrollToTop, llmActions, sidebarSwipe, linksValidator and imageZoom.
 - Keep blog and announcement disabled.
 - Pin KaTeX using `overrides.katex` and `resolutions.katex` at `^0.19.1`.

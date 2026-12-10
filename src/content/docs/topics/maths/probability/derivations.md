@@ -39,8 +39,10 @@ $
 Let $E_1,\ldots,E_n$ form a partition of $S$. For any event $A$:
 
 $
-A=A\cap S
-=\bigcup_{i=1}^{n}(A\cap E_i)
+\begin{aligned}
+A&=A\cap S\\
+&=\bigcup_{i=1}^{n}(A\cap E_i)
+\end{aligned}
 $
 
 The intersections are pairwise disjoint. Therefore:
@@ -84,11 +86,7 @@ $
 Substituting:
 
 $
-\boxed{
-P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}
-}
+\boxed{ P(E_k\mid A)= \frac{P(E_k)P(A\mid E_k)} {\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)} }
 $
 
 The denominator includes every alternative in the partition.
@@ -165,7 +163,7 @@ $
 The $r$ success positions can be selected in ${}^{n}C_r ways. These disjoint sequences have equal probability. Therefore:
 
 $
-\boxed{P(X=r)=${}^{n}C_rp^rq^{n-r}}
+\boxed{P(X=r)={}^{n}C_rp^rq^{n-r}}
 $
 
 ## Why are the mean and variance of a binomial variable $np$ and $npq$?

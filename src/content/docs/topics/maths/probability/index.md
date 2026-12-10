@@ -87,8 +87,10 @@ $
 A partition $E_1,\ldots,E_n$ is pairwise disjoint and exhaustive:
 
 $
-E_i\cap E_j=\varnothing\ (i\ne j),\qquad
-\bigcup_{i=1}^{n}E_i=S
+\begin{aligned}
+E_i\cap E_j&=\varnothing\ (i\ne j),\qquad\\
+\bigcup_{i&=1}^{n}E_i=S
+\end{aligned}
 $
 
 Theorem of total probability:
@@ -100,11 +102,7 @@ $
 Bayes' theorem, for $P(A)>0$:
 
 $
-\boxed{
-P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}
-}
+\boxed{ P(E_k\mid A)= \frac{P(E_k)P(A\mid E_k)} {\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)} }
 $
 
 - $P(E_k)$: prior probability of the alternative.
@@ -161,7 +159,7 @@ A binomial experiment has a fixed number $n$ of trials, two outcomes per trial, 
 If $X$ counts successes, $X=0,1,\ldots,n$ and:
 
 $
-\boxed{P(X=r)={}^{n}C_r\,p^r q^{n-r}
+\boxed{P(X=r)={}^{n}C_r\,p^r q^{n-r}}
 $
 
 $
