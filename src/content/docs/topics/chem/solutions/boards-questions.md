@@ -1,12 +1,14 @@
 ---
-title: "Solutions — Important Questions"
-description: "Indexed NCERT reasoning, short-answer and numerical questions for Class XII Chemistry Solutions"
+title: "Solutions — Boards Questions"
+description: "CHSE Odisha board-style written questions and worked answers for Solutions"
 sidebar:
-  label: "Important Questions"
+  label: "Boards Questions"
   order: 4
 ---
 
-# Solutions · Important Questions
+# Solutions — Boards Questions
+
+<small>Existing questions are original board-style practice unless labelled with a verified CHSE year and official paper source.</small>
 
 ## Quick index
 

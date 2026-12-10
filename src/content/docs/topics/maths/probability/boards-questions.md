@@ -1,12 +1,14 @@
 ---
-title: "Probability — Important Questions"
-description: "Board-style worked answers and Elements textbook challenges for Class XII Probability"
+title: "Probability — Boards Questions"
+description: "CHSE Odisha board-style written questions and worked answers for Probability"
 sidebar:
-  label: "Important Questions"
+  label: "Boards Questions"
   order: 4
 ---
 
-# Probability — Important Questions
+# Probability — Boards Questions
+
+<small>Existing questions are original board-style practice unless labelled with a verified CHSE year and official paper source.</small>
 
 ## Quick index
 

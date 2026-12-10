@@ -1,12 +1,14 @@
 ---
-title: "Vector Algebra — Important Questions"
-description: "Board-style worked solutions and Elements textbook challenges for Class XII Vector Algebra"
+title: "Vector Algebra — Boards Questions"
+description: "CHSE Odisha board-style written questions and worked answers for Vector Algebra"
 sidebar:
-  label: "Important Questions"
+  label: "Boards Questions"
   order: 4
 ---
 
-# Vector Algebra — Important Questions
+# Vector Algebra — Boards Questions
+
+<small>Existing questions are original board-style practice unless labelled with a verified CHSE year and official paper source.</small>
 
 ## Quick index
 
