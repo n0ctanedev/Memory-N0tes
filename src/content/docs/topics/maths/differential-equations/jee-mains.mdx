@@ -20,14 +20,14 @@ Verified JEE Main differential-equation PYQs plus original exam-style practice. 
 
 Solve the differential equation x√(1−x²)dy+[y√(1−x²)−x cos⁻¹x]dx=0 on (0,1), given lim(x→1⁻)y(x)=1. Find y(1/2).
 
-- [x] 3−π/(3√3)
-- [ ] 4−π/3
-- [ ] 4−2π/(3√3)
-- [ ] 3−2π/(3√3)
+- [x] 3−π/√3
+- [ ] 3−π/(2√3)
+- [ ] 3−2π/√3
+- [ ] 3+π/√3
 
 ---
 
-Divide by 1−x² and recognise d(xy)=x cos⁻¹x/√(1−x²) dx. Integrating by parts gives xy=−√(1−x²)cos⁻¹x−x+C. The boundary condition at x→1⁻ gives C=2. Substitution x=1/2 gives the first option.
+Rearrange to d(xy)/dx=x cos⁻¹x/√(1−x²). Integrating gives xy=−√(1−x²)cos⁻¹x−x+C. The boundary condition gives C=2. At x=1/2, y=3−π/√3.
 </Quiz>
 
 <Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 1">
@@ -49,11 +49,11 @@ After division and rationalisation, the equation becomes d(xy)=x/√(x²−1) dx
 A solution satisfies x(dy/dx)−y=x²cot x on (0,π), with y(π/2)=π/2. Find 6y(π/6)−8y(π/4).
 
 
-[[48]]
+[[−π]]
 
 ---
 
-Rearrange to x dy+y dx = x cos⁻¹x/√(1−x²) dx, so d(xy)=x cos⁻¹x/√(1−x²) dx. Integration by parts gives xy=−√(1−x²)cos⁻¹x−x+C. The limit y→1 as x→1⁻ gives C=2. At x=1/2, y=3−π/√3.
+Divide by x²: d(y/x)/dx=cot x. Hence y/x=ln(sin x)+C. Since y(π/2)=π/2, C=1 and y=x[1+ln(sin x)]. Therefore 6y(π/6)−8y(π/4)=π(1−ln2)−(2π−πln2)=−π.
 </Quiz>
 
 ## Original probable practice — not PYQs
