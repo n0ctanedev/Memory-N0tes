@@ -4,13 +4,30 @@ Authoritative content and presentation specification for all Class XII study not
 
 ## 1. Source of truth
 
+The primary academic source depends on the subject.
+
+### Mathematics — Odisha CHSE / Elements first
+
+- Use the **Bureau's Higher Secondary (+2) Elements of Mathematics** published by the Odisha State Bureau of Text Book Preparation and Production as the primary textbook for Class XII Mathematics. Use Part I or Part II according to the chapter.
+- Use the latest applicable **CHSE Odisha Mathematics syllabus and rationalised syllabus** to determine what is core examinable scope. Record the syllabus/reprint used when the scope is ambiguous.
+- NCERT Mathematics is a secondary reference for cross-checking notation, definitions or a proof when useful. It must not silently replace or narrow the Elements chapter coverage.
+- Preserve the Elements textbook's terminology, notation, methods, exercise patterns, assumptions, examples and expected solution depth.
+- Use the Elements chapter number and title in the source note; do not use an NCERT chapter number merely because it differs.
+- When Elements contains material omitted from the current rationalised CHSE outline, retain useful material only in a clearly labelled **Elements extension / textbook challenge** section. Do not describe it as compulsory syllabus content.
+- Hard and unusual questions may be adapted from the concepts and exercise patterns in Elements. Write original variants and complete worked solutions; do not copy whole exercise sets or published answer keys.
+
+### Physics, Chemistry and Biology — NCERT
+
 - Use only the relevant **official NCERT Class XII textbook** as the academic source.
 - NCERT is the authority for definitions, terminology, notation, formulae, assumptions, conditions, examples, diagrams, classifications and syllabus scope.
-- Do not supplement with coaching modules, guidebooks, websites, memory-based facts or unsourced shortcuts.
+- Do not supplement these subjects with coaching modules, guidebooks, websites, memory-based facts or unsourced shortcuts.
 - Do not silently repair, extend or reinterpret an NCERT statement. Flag genuine ambiguity for review.
-- Do not add JEE/NEET facts beyond NCERT. An exam-oriented question may test an NCERT idea at a harder level, but its underlying knowledge must remain inside NCERT.
 - Keep the edition and textbook part in the page metadata or opening source note when useful.
 
+### General source discipline
+
+- Do not add JEE/NEET facts beyond the applicable subject's primary textbook and syllabus. An exam-oriented question may test an authorised idea at a harder level, but its underlying knowledge must remain traceable to the source.
+- If the primary textbook, syllabus and a secondary reference appear to conflict, follow the current syllabus for exam-scope labels and the subject's primary textbook for the prescribed treatment. Flag unresolved conflicts instead of guessing.
 ## 2. Subjects and chapter folders
 
 The sidebar dropdown represents subjects, not chapters: Maths, Physics, Chemistry and Biology. Selecting a subject displays its chapter groups. Every chapter group starts collapsed.
@@ -55,11 +72,11 @@ The Biology middle page is for NCERT-labelled diagrams, structures, cycles, path
 
 These are memory notes, not rewritten textbook chapters.
 
-- Prioritise examinable definitions, formulae, laws, properties, assumptions, conditions, units, constants, exceptions, special cases, NCERT examples, graph interpretations and labelled diagrams.
+- Prioritise examinable definitions, formulae, laws, properties, assumptions, conditions, units, constants, exceptions, special cases, examples from the relevant primary textbook, graph interpretations and labelled diagrams.
 - Use concise clauses, symbols, arrows, tables, equations and visual relationships.
 - Avoid textbook-style paragraphs, storytelling, filler, generic study advice, repeated explanations and decorative headings.
 - Explain a point only as much as needed to make it unambiguous and memorable.
-- Keep every important NCERT point; compression must not remove a condition, exception, unit, sign convention or logical step.
+- Keep every important point from the subject's primary textbook and applicable syllabus; compression must not remove a condition, exception, unit, sign convention or logical step.
 - Use the fewest pages that remain readable and complete. There is no fixed page or question count.
 - Prefer a compact diagram or table over a paragraph when it improves recall.
 - Do not shrink content into unreadable density. Readability and correctness outrank page count.
@@ -75,7 +92,7 @@ Every chapter `index.md` must begin with a **Chapter map** containing active lin
 - Use Markdown heading anchors and standard links; do not use non-functional placeholder links.
 - End the page with a condensed final revision table/list containing the chapter's highest-value results.
 
-The overview should cover the full NCERT chapter: concepts, formulae, symbol meanings, units, validity conditions, laws, trends, exceptions, graphs, diagrams, examples and key numerical relationships. Do not duplicate entire derivations or the question bank here.
+The overview should cover the full chapter within the applicable scope of its primary textbook: concepts, formulae, symbol meanings, units, validity conditions, laws, trends, exceptions, graphs, diagrams, examples and key numerical relationships. For Maths, use Elements as the principal coverage reference and identify rationalised-syllabus extensions separately. Do not duplicate entire derivations or the question bank here.
 
 ## 5. Mathematics and chemical notation — KaTeX
 
@@ -147,7 +164,7 @@ Every MCQ is its own native `Tabs` block:
 
 There is **no fixed MCQ target**. Include as many as the chapter genuinely supports without sacrificing uniqueness.
 
-1. Start with direct NCERT definitions, terminology and recognition.
+1. Start with direct definitions, terminology and recognition from the subject's primary textbook.
 2. Move to relationships, conditions, trends, interpretations and exceptions.
 3. Include distinct applications, graph/diagram reading and conceptual comparisons.
 4. Finish with multi-step reasoning and numerical applications where the chapter supports them.
@@ -161,7 +178,7 @@ Quality rules:
 - Distractors must be plausible and diagnose a real misconception, not be absurd filler.
 - Keep options mutually exclusive and grammatically parallel.
 - Numerical questions must have one unambiguous answer, correct units and reasonable precision.
-- Recheck every keyed answer and explanation against NCERT and the displayed formulae.
+- Recheck every keyed answer and explanation against the subject's primary textbook, the applicable syllabus and the displayed formulae.
 - Order questions progressively from foundational to challenging. Use concise concept labels/headings to group sections if they improve navigation.
 
 ## 8. Derivations, proofs and standard results
@@ -171,13 +188,13 @@ For Mathematics, Physics and Chemistry, `derivations.md` must be question-led: e
 For every entry:
 
 - State the required result in the heading.
-- Begin with the appropriate NCERT law, definition, identity, assumption or diagram.
+- Begin with the appropriate primary-textbook law, definition, identity, assumption or diagram.
 - Show the essential algebra/calculus/physical reasoning in a logically ordered sequence.
 - Do not skip a transformation that a student must reproduce.
 - Highlight the final result with KaTeX.
 - State the assumptions, validity range, sign convention, units or domain restrictions that matter.
 - Keep explanatory prose short; never replace the mathematical steps with a paragraph.
-- Do not include derivations that are not supported by the relevant NCERT textbook.
+- Do not include derivations that are not supported by the subject's primary textbook or the clearly labelled extension scope.
 
 Subject-specific emphasis:
 
@@ -206,6 +223,20 @@ This page has two mandatory parts.
 - For numericals show given values, required quantity, governing relation, substitution, calculation and final answer with units. This is ordinary formatted text and KaTeX, not a code block.
 - Keep diagrams close to the answer they support.
 - Do not copy MCQs here. Written questions should test explanation, comparison, derivation recall, interpretation, application or multi-step calculation.
+- Include a deliberate mix of short answers and board-style long answers. Long answers must have enough working to be reproducible in an examination; never leave a question stem, numerical or proof without its answer.
+- Prefer conceptually demanding and multi-step questions over repetitive direct substitutions. Include parameter-finding, converse/error-checking, case distinctions, linked conditions and proof/application combinations where the source supports them.
+
+### C. Elements textbook challenges — Mathematics only
+
+For every Maths chapter, add a distinct section titled **Tricky Questions — Elements** when the Elements textbook contains suitable challenge problems.
+
+- Use problems adapted from the Odisha Bureau's Elements chapter and its exercise patterns, including difficult, non-routine and easily misapplied results. Do not pass off a newly invented question as a verbatim textbook question.
+- Keep this section separate from ordinary important questions so readers can distinguish standard board preparation from deeper textbook practice.
+- Give each tricky question a complete worked answer immediately below it. Show the key insight, all algebra/vector/probability steps, relevant conditions and a clearly marked final result.
+- Include proof-based, parameter-based, reverse-reasoning, multi-stage numerical and common-trap problems where the chapter supports them.
+- Add a quick-index entry for every tricky question. Never use an index link that points to a missing or unanswered heading.
+- Tag or state when a problem uses Elements material beyond the current rationalised CHSE syllabus. Do not label that extension as compulsory exam scope.
+- Challenge means deeper reasoning, not facts outside the allowed textbook. Keep notation and methods consistent with Elements.
 
 ## 10. Subject-specific standards
 
@@ -229,13 +260,13 @@ This page has two mandatory parts.
 
 ### Mathematics
 
-- Prioritise definitions, identities, theorems, formulae, standard results and method-selection cues.
-- Always retain domains, ranges, intervals, principal-value branches, denominator restrictions and determinant/matrix dimension conditions.
-- Use correct mathematical notation and show logically ordered solution steps.
-- Include useful graphs and geometric interpretations where NCERT uses them.
-- MCQs should progress from direct results to application and multi-step reasoning.
-- Written solutions must not skip a domain check, condition or necessary intermediate step.
-
+- Treat Odisha CHSE Class XII Mathematics and the Bureau's Elements of Mathematics Part I/II as the primary syllabus and textbook references; use NCERT only as a secondary cross-check.
+- Preserve Elements notation, chapter ordering, exercise methods, proof conventions, domains, ranges, intervals, principal-value branches, denominator restrictions and determinant/matrix dimension conditions.
+- Include the full Elements chapter concepts, identities, theorems, formulae, standard results and geometric interpretations. Separate material not in the current rationalised CHSE scope under an explicit **Elements extension / textbook challenge** label.
+- Use correct mathematical notation and show logically ordered solution steps. Never skip a domain check, condition, sign, direction or necessary intermediate step.
+- MCQs should progress from direct Elements results to application, error analysis and multi-step reasoning.
+- Important Questions must contain complete answers to every listed question. Add a separate **Tricky Questions — Elements** section with harder, fundamentally challenging, fully solved textbook-style problems.
+- Use KaTeX for all notation. Verify every calculation independently; do not trust a secondary solution page as the answer key.
 ### Biology
 
 - Prioritise labelled structures, locations, functions, stages, cycles, sequences, inputs/outputs, comparisons and NCERT terminology.
@@ -273,8 +304,8 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
 ## 13. Completion checklist
 
-- [ ] Academic statements are traceable to the official NCERT textbook.
-- [ ] Overview covers every required NCERT concept and ends with a condensed recap.
+- [ ] Academic statements are traceable to the correct primary textbook (Elements + current CHSE syllabus for Maths; NCERT for other subjects).
+- [ ] Overview covers every required primary-textbook concept in the applicable scope and ends with a condensed recap.
 - [ ] Chapter map links to every major section heading.
 - [ ] All formulae compile with KaTeX; chemical notation uses mhchem correctly.
 - [ ] Mermaid diagrams are meaningful, readable and accompanied by text.
@@ -288,6 +319,8 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 - [ ] Important Questions begins with complete quick-jump links.
 - [ ] Derivation links point to the correct derivation headings.
 - [ ] Written answers use Markdown and KaTeX, not code blocks.
+- [ ] Every long-answer question has a complete, reproducible worked answer.
+- [ ] Maths includes a distinct, indexed Tricky Questions — Elements section where suitable, with all solutions and syllabus extensions labelled.
 - [ ] Sidebar order and collapsed behaviour are correct.
 - [ ] No old combined questions.md or CodeTabs remain in the migrated chapter.
 - [ ] Content validation, Astro checks and production build all pass.
