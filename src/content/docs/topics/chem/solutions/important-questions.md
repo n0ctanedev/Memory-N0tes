@@ -18,7 +18,7 @@ sidebar:
 4. [Obtain molar mass from boiling-point elevation.](./derivations/#derive-the-molar-mass-of-a-solute-from-elevation-of-boiling-point)
 5. [Obtain molar mass from freezing-point depression.](./derivations/#derive-the-molar-mass-of-a-solute-from-depression-of-freezing-point)
 6. [Obtain molar mass from osmotic pressure.](./derivations/#obtain-the-molar-mass-of-a-solute-from-osmotic-pressure)
-7. [Derive the van't Hoff factor for association and dissociation.](./derivations/#derive-the-van-t-hoff-factor-for-association-into-a-dimer)
+7. [Derive the van't Hoff factor for association and dissociation.](./derivations/#derive-the-vant-hoff-factor-for-association-into-a-dimer)
 
 ### Written answers
 
