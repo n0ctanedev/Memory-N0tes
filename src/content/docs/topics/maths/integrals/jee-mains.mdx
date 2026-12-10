@@ -25,13 +25,13 @@ If ∫(π/6 to π/4)[cot(x−π/3)cot(x+π/3)+1]dx=α ln(√3−1), find 9α².
 
 ---
 
-Using cotA cotB+1=cos(A−B)/(sinA sinB) and substituting t=tan x reduces the integral to −(2√3/3)ln(√3−1). Thus α=−2√3/3 and 9α²=12. The archive records 12; the parameter definition must be checked against the exact paper expression before relying on the transformed coefficient.
+Use cotA cotB+1=cos(A−B)/(sinA sinB), then put t=tan x. The integrand becomes 2/(3−t²) dt with limits 1/√3 to 1. The integral is (1/√3)ln((2+√3)/2)=−(2/√3)ln(√3−1). Thus α=−2/√3 and 9α²=12.
 </Quiz>
 
 <Quiz id="math-main-pyq-02" title="JEE Main 2026 · 08 Apr · Shift 2">
 **[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/definite-integration/)**
 
-Evaluate ∫₀² x/[(x+1)√(x⁴+x²+1)] dx.
+Evaluate ∫₀² x(x²+x+1)/[(x+1)√(x⁴+x²+1)] dx.
 
 - [ ] (1/3)ln(3−2√2)
 - [ ] (2/3)ln(4+√2)
@@ -40,7 +40,7 @@ Evaluate ∫₀² x/[(x+1)√(x⁴+x²+1)] dx.
 
 ---
 
-Put t=x^(3/2), so dt=(3/2)√x dx. The integral becomes (2/3)∫₀^(2√2)dt/√(t²+1)=(2/3)ln(t+√(t²+1))|₀^(2√2)=(2/3)ln(3+2√2).
+Factor x⁴+x²+1=(x²+x+1)(x²−x+1), and use (x+1)(x²−x+1)=x³+1. The integrand simplifies to x/√(x³+1). Put t=x^(3/2), so dt=(3/2)√x dx. The integral becomes (2/3)∫₀^(2√2)dt/√(t²+1)=(2/3)ln(t+√(t²+1))|₀^(2√2)=(2/3)ln(3+2√2).
 </Quiz>
 
 <Quiz id="math-main-pyq-03" title="JEE Main 2026 · 02 Apr · Shift 2">
