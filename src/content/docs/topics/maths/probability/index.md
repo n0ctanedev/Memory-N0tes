@@ -9,7 +9,7 @@ sidebar:
 # Chapter map
 
 - [Conditional probability](#conditional-probability)
-- [Multiplication theorem and independence](#multiplication-theorem-and-independence)
+- [Multiplication theorem and independence](#multiplication-theorem-and-independent-events)
 - [Total probability and Bayes' theorem](#total-probability-and-bayes-theorem)
 - [Random variables and distributions](#random-variables-and-distributions)
 - [Bernoulli trials and binomial distribution](#bernoulli-trials-and-binomial-distribution)
