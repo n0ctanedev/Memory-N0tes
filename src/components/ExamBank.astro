@@ -264,7 +264,7 @@ const config = JSON.stringify({ title, schemeLabel, questions }).replace(/</g, "
 
           const row = make("tr");
           const questionCell = make("th");
-          questionCell.scope = "row";
+          questionCell.setAttribute("scope", "row");
           questionCell.append(make("span", "bank-review-question", "Q" + (index + 1) + ". " + question.prompt));
           if (question.source) questionCell.append(make("small", "bank-review-source", question.source));
           const explanationCell = make("td");
