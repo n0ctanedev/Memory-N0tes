@@ -15,7 +15,7 @@ Authoritative content and presentation specification for all Class XII study not
 
 The sidebar dropdown represents subjects, not chapters: Maths, Physics, Chemistry and Biology. Selecting a subject displays its chapter groups. Every chapter group starts collapsed.
 
-All content lives under \`src/content/docs/topics/\`.
+All content lives under `src/content/docs/topics/`.
 
 ### Mathematics, Physics and Chemistry
 
@@ -30,11 +30,11 @@ The chapter folder contains four pages:
 
 Sidebar order: **Overview → MCQs → Derivations → Important Questions**.
 
-- \`index.md\` is the complete chapter overview. Do not split its core notes across extra pages.
-- \`mcqs.mdx\` contains the interactive objective question bank.
-- \`derivations.md\` contains only relevant derivations, proofs and standard-result development.
-- \`important-questions.md\` begins with a quick-jump index and then contains the full written answers.
-- Never create or retain the old combined \`questions.md\` page for a migrated chapter.
+- `index.md` is the complete chapter overview. Do not split its core notes across extra pages.
+- `mcqs.mdx` contains the interactive objective question bank.
+- `derivations.md` contains only relevant derivations, proofs and standard-result development.
+- `important-questions.md` begins with a quick-jump index and then contains the full written answers.
+- Never create or retain the old combined `questions.md` page for a migrated chapter.
 
 ### Biology
 
@@ -66,7 +66,7 @@ These are memory notes, not rewritten textbook chapters.
 
 ## 4. Chapter overview and interactive chapter map
 
-Every chapter \`index.md\` must begin with a **Chapter map** containing active links to the real section headings below it.
+Every chapter `index.md` must begin with a **Chapter map** containing active links to the real section headings below it.
 
 - Make the map manually and deliberately. Every item must link to a heading on that page.
 - Use stable, descriptive heading text and avoid renaming linked headings without updating the map.
@@ -89,13 +89,13 @@ Starlight-N0ct v1.2.x KaTeX is enabled project-wide.
 - Define every non-obvious symbol close to its first important use.
 - Keep units outside or inside math consistently; include dimensions where needed.
 - Chemical species, ionic charges, reaction arrows, equilibrium arrows, states and reaction conditions use the mhchem command, for example $\ce{2H2 + O2 -> 2H2O}$.
-- Use \`\\ce{...}\` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
+- Use `\\ce{...}` for chemical notation; do not manually fake subscripts or superscripts when mhchem can express the chemistry accurately.
 - Use consistent NCERT symbols and conventions throughout all four pages.
 
 ### KaTeX correctness checklist
 
 - Balance every brace and delimiter.
-- Use \`\\frac{...}{...}\`, \`\\mathrm{...}\`, \`\\text{...}\` and \`\\ce{...}\` only with valid syntax.
+- Use `\\frac{...}{...}`, `\\mathrm{...}`, `\\text{...}` and `\\ce{...}` only with valid syntax.
 - Do not place raw Markdown table pipes inside math expressions.
 - Keep chemical commands inside math delimiters.
 - Check all equations in the production build; a visually plausible source string is not proof that KaTeX compiled it.
@@ -106,31 +106,41 @@ Mermaid is enabled through Starlight-N0ct v1.2.x.
 
 - Use a Mermaid diagram when it clarifies classification, decision logic, a process, a cycle, a causal relationship, a sequence or a comparison.
 - Keep labels short, readable and scientifically precise.
-- Prefer top-down flowcharts for classification/processes and left-to-right diagrams for ordered comparisons.
-- Avoid decorative diagrams, unnecessary colour directives and large tangled graphs.
-- Place the diagram beside the related explanation, not in an unrelated appendix.
+- Choose the diagram layout by its shape, not by habit:
+  - Use `flowchart TB` for short hierarchies and compact process sequences.
+  - Use `flowchart LR` for a long sequence that would otherwise become excessively tall.
+  - Use `mindmap` for broad classifications and trees with many sibling branches; it is often more legible than a wide top-down flowchart.
+- Keep diagrams compact enough to read at the normal article-column width. Shorten labels, split unrelated branches or use a mindmap before allowing a large diagram to shrink into tiny text.
+- Avoid decorative diagrams, unnecessary colour directives, long sentence-shaped nodes and tangled crossing edges.
+- Place each diagram beside the related explanation, not in an unrelated appendix.
 - Add a short text interpretation before or after every diagram so the important relationship is still clear to readers using assistive technology or a narrow screen.
-- A Mermaid fence is the **only permitted fenced block in academic notes**, because the Mermaid renderer requires a fenced diagram declaration.
-- Do not put equations, answers, explanations, source text or pseudo-diagrams in fenced code blocks.
+- Mermaid fences are permitted for diagrams. A short `text` code fence is also allowed **only** for a high-value one-line memory cue or contrast.
+- Keep these text callouts to one concise line; use them sparingly. Do not put paragraphs, question answers or ordinary formulae in code fences. Formulae belong in KaTeX.
+- Expressive Code wrapping is enabled project-wide, so long one-line callouts wrap rather than forcing horizontal scrolling.
 - Do not use ASCII art as a substitute for a graph or process diagram. Use Mermaid for relationships and an actual plotted/labelled graph when axes, gradients, slopes or curve shapes carry meaning.
 
-## 7. MCQ bank — \`mcqs.mdx\`
+## 7. MCQ bank — `mcqs.mdx`
 
 Use the Starlight Quiz integration with native Starlight tabs. Import the components at the top of each MCQ page:
 
-- \`Quiz\` and \`QuizResults\` from \`starlight-quiz/components\`.
-- \`Tabs\` and \`TabItem\` from \`@astrojs/starlight/components\`.
+- `Quiz` and `QuizResults` from `starlight-quiz/components`.
+- `Tabs` and `TabItem` from `@astrojs/starlight/components`.
 
-Every MCQ is its own native \`Tabs\` block:
+Every MCQ is its own native `Tabs` block:
 
-- **Question** tab: the question stem, answer choices and a short explanation inside a \`Quiz\` block.
+- **Question** tab: the question stem, answer choices and a short explanation inside a `Quiz` block.
 - **More** tab: optional; use only for a genuinely useful trick, common mistake, deeper reasoning, condition or alternative interpretation.
 - Do not add a More tab just to make all questions look identical.
 - Do not use Expressive CodeTabs or synchronised code tabs.
-- The Quiz answer list uses \`[x]\` for the correct choice and \`[ ]\` for an incorrect choice, as defined by Starlight Quiz.
-- Keep the explanation inside the Quiz and short enough to read immediately after answering. The More tab may hold the additional detail.
+- Use **one `Quiz` component per question**. The answer list uses `[x]` for each correct choice and `[ ]` for each incorrect choice.
+- Give every `Quiz` an explicit, stable, unique `id`. Use a page prefix plus a zero-padded question number, such as `chem-solutions-q01`. Never omit IDs on a page containing multiple quizzes: an untitled quiz falls back to the same ID for every instance, which collapses the progress counter and overwrites saved answers.
+- Set `autoNumber={true}` so displayed numbering follows the order of questions. Keep each question's ID stable when wording or ordering changes; do not reuse an ID for a different question.
+- Keep the explanation inside the Quiz and short enough to read immediately after answering. The More tab may hold additional detail.
 - Prefer one clearly correct answer. Use multiple correct answers only when the question explicitly asks the reader to select all correct statements.
-- Add one \`QuizResults\` component after the question bank for the aggregate result.
+- Add exactly one `QuizResults` component after the complete question bank, outside individual tab groups.
+- Starlight Quiz tracks each question independently by its ID. Its single-choice default `autoSubmit` behaviour records the answer when selected; retain it for immediate per-question saving.
+- **Partial attempts are supported:** readers may answer any subset and leave the rest blank. `QuizResults` reports answered questions out of the total, not just a final all-or-nothing submission.
+- Starlight Quiz persists submitted answers in the browser's `localStorage`, scoped to the page path and quiz ID. Returning to the same page in the same browser restores saved answers. Unique stable IDs are mandatory for this to work reliably.
 - Do not invent unsupported Quiz props or custom IDs. Use the installed plugin's documented component API.
 
 ### Question coverage and progression
@@ -156,7 +166,7 @@ Quality rules:
 
 ## 8. Derivations, proofs and standard results
 
-For Mathematics, Physics and Chemistry, \`derivations.md\` must be question-led: each major derivation is a Markdown subheading phrased as a question.
+For Mathematics, Physics and Chemistry, `derivations.md` must be question-led: each major derivation is a Markdown subheading phrased as a question.
 
 For every entry:
 
@@ -175,14 +185,14 @@ Subject-specific emphasis:
 - **Physics:** derivations from the correct physical law, diagrams where useful, vector/scalar nature, direction, sign conventions, units and limiting cases.
 - **Chemistry:** mathematical development of NCERT relations, concentration/thermodynamic assumptions, particle counting and units. Chemical equations use mhchem.
 
-## 9. Important written questions — \`important-questions.md\`
+## 9. Important written questions — `important-questions.md`
 
 This page has two mandatory parts.
 
 ### A. Quick index at the top
 
 - List every written question covered below.
-- If the question is a derivation/proof already solved on \`derivations.md\`, link directly to that exact heading there.
+- If the question is a derivation/proof already solved on `derivations.md`, link directly to that exact heading there.
 - All other questions link to the matching answer heading further down the same page.
 - Keep the index compact, numbered and usable as a quick revision navigator.
 - Verify every anchor before completing the chapter.
@@ -242,23 +252,23 @@ This page has two mandatory parts.
 - Use the standard page order defined in Section 2.
 - Every content file has valid frontmatter with a title and description.
 - Use clear page titles and sidebar labels.
-- Update the relevant subject index and \`n0ct.config.mjs\` whenever a chapter is added, renamed or removed.
+- Update the relevant subject index and `n0ct.config.mjs` whenever a chapter is added, renamed or removed.
 - Links in chapter maps and quick indexes must resolve to real headings/pages.
 - Use root-relative internal links such as `/topics/chem/solutions/derivations/#heading-id` for cross-page navigation. The N0ct base-path integration adds the GitHub Pages base automatically.
 - Avoid relative cross-page links: the configured Starlight links validator rejects them.
 
 ## 12. Starlight-N0ct v1.2.x implementation contract
 
-The project uses the published \`@n0ctanedev/starlight-n0ct\` v1.2.x API.
+The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
-- Configure Starlight through \`starlight(n0ctane(n0ctConfig))\`.
-- Register Astro-side features through \`...n0ctaneAstro(n0ctConfig)\` **before** the Starlight integration.
-- Enable \`integrations.katex\`, \`integrations.mermaid\` and \`integrations.quiz\` in \`n0ct.config.mjs\`.
-- Pin KaTeX using npm \`overrides\` and Yarn \`resolutions\` at \`^0.19.1\`.
+- Configure Starlight through `starlight(n0ctane(n0ctConfig))`.
+- Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
+- Enable `integrations.katex`, `integrations.mermaid` and `integrations.quiz` in `n0ct.config.mjs`.
+- Pin KaTeX using npm `overrides` and Yarn `resolutions` at `^0.19.1`.
 - Keep the existing useful N0ct integrations enabled; Blog and announcement remain disabled.
-- Enable Expressive Code word wrapping in \`astro.config.mjs\` through \`expressiveCode.defaultProps.wrap: true\`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
-- Use native Starlight \`Tabs\` / \`TabItem\` for MCQ Question / More navigation.
-- Do not author \`:::code-tabs\`, answer code blocks or code-tab formula groups in study content.
+- Enable Expressive Code word wrapping in `astro.config.mjs` through `expressiveCode.defaultProps.wrap: true`. This is a fallback for any necessary code display, not permission to use code blocks for study notes.
+- Use native Starlight `Tabs` / `TabItem` for MCQ Question / More navigation.
+- Do not author `:::code-tabs`, answer code blocks or code-tab formula groups in study content.
 - Preserve the theme presets, topic dropdown and current GitHub Pages base path.
 
 ## 13. Completion checklist
@@ -268,9 +278,12 @@ The project uses the published \`@n0ctanedev/starlight-n0ct\` v1.2.x API.
 - [ ] Chapter map links to every major section heading.
 - [ ] All formulae compile with KaTeX; chemical notation uses mhchem correctly.
 - [ ] Mermaid diagrams are meaningful, readable and accompanied by text.
-- [ ] MCQs use one native Starlight Tabs block per question and a Quiz component.
+- [ ] MCQs use one native Starlight Tabs block per question and one Quiz component per question.
+- [ ] Every Quiz has a stable, unique ID and automatic display numbering.
+- [ ] A page with multiple Quiz components produces the expected aggregate question count.
+- [ ] Partial attempts work; submitted answers restore from localStorage.
 - [ ] MCQs are distinct, progressively difficult and fully answer-checked.
-- [ ] QuizResults appears after the MCQ bank.
+- [ ] Exactly one QuizResults appears after the MCQ bank.
 - [ ] Derivations are question-led and show reproducible steps.
 - [ ] Important Questions begins with complete quick-jump links.
 - [ ] Derivation links point to the correct derivation headings.
