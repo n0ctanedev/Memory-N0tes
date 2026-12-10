@@ -6,47 +6,29 @@ sidebar:
   order: 6
 ---
 
-import ExamBank from "../../../../../components/ExamBank.astro";
+import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electric Charges and Fields — JEE Advanced
 
-This is an original advanced-level problem, not attributed as a PYQ. Its multiple-select evaluation uses the **JEE Advanced 2026 Paper 2, Section 2** partial-credit structure as a clearly labelled practice rubric. JEE Advanced marking changes by section and paper; do not apply this rubric to every Advanced question.
+This is an original advanced-level problem, not a PYQ. JEE Advanced marking changes by paper and section; the native quiz reports full-set correctness only and does not attempt a generic partial-credit score.
 
-<ExamBank
-  title="JEE Advanced-style multi-select"
-  schemeLabel="Practice rubric: +4 exact set · +2 for exactly two correct choices when 3+ are correct · +1 for exactly one correct choice when 2+ are correct · −1 other attempted sets · 0 unanswered"
-  questions={[
-    {
-      id: "ecf-adv-multi-01",
-      source: "Original multi-select · scoring modelled on JEE Advanced 2026 Paper 2 Section 2",
-      type: "multi",
-      prompt: "Two identical positive point charges +q are fixed at x = −a and x = +a. Consider the origin O and a point P on the perpendicular bisector at distance y from O. Select every correct statement.",
-      options: [
-        { value: "A", label: "The net electric field at O is zero." },
-        { value: "B", label: "The electric potential at O is 2kq/a." },
-        { value: "C", label: "The potential at P is 2kq/√(a² + y²)." },
-        { value: "D", label: "The net electric field at P is zero for every y > 0." }
-      ],
-      answer: ["A", "B", "C"],
-      partialRules: [
-        { selected: ["A", "B"], marks: 2 },
-        { selected: ["A", "C"], marks: 2 },
-        { selected: ["B", "C"], marks: 2 },
-        { selected: ["A"], marks: 1 },
-        { selected: ["B"], marks: 1 },
-        { selected: ["C"], marks: 1 }
-      ],
-      marks: { correct: 4, incorrect: -1, unanswered: 0 },
-      explanation: "At O the fields cancel while potentials add. At P both distances are √(a²+y²), so potentials add. The field at P is generally non-zero."
-    }
-  ]}
-/>
+<Quiz id="ecf-adv-multi-01" title="Symmetric point charges · multi-select">
+Two identical positive point charges \(+q\) are fixed at \(x=-a\) and \(x=+a\). Consider the origin O and a point P on the perpendicular bisector at distance \(y\) from O. Select every correct statement.
 
-## Exam strategy
+- [x] The net electric field at O is zero.
+- [x] The electric potential at O is \(2kq/a\).
+- [x] The potential at P is \(2kq/\sqrt{a^2+y^2}\).
+- [ ] The net electric field at P is zero for every \(y>0\).
 
-- Draw the geometry before resolving field components.
-- Potential is a scalar; electric field is a vector.
-- For symmetric source charges, test cancellation of field components separately from addition of potential.
-- Always check whether a dipole formula is exact or uses the far-field condition $r\gg a$.
+---
+
+At O, the fields cancel while potentials add. At P, both distances are \(\sqrt{a^2+y^2}\), so the potentials add. The vertical field components at P point in the same direction, so the net field is generally non-zero.
+</Quiz>
+
+## Results
+
+<QuizResults />
+
+Native results count a multi-select question as correct only when the complete correct set is selected. They do not reproduce JEE Advanced partial-credit rules.
 
 [Official JEE Advanced 2026 archive](https://jeeadv.ac.in/archive.html)
