@@ -1,3 +1,4 @@
+importScripts('./n0ctane-notifications-sw.js');
 const CACHE_NAME = 'memory-n0tes-pwa-v1';
 const APP_ROOT = new URL('./', self.registration.scope).href;
 const OFFLINE_URL = new URL('offline.html', self.registration.scope).href;

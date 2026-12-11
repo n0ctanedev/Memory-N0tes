@@ -1,0 +1,43 @@
+---
+title: Memory N0tes is getting event-driven PWA notifications
+description: How new Memory N0tes blog posts can reach installed devices through Web Push, GitHub deployment events and Cloudflare Workers.
+date: 2026-12-11
+authors: [n0ctanedev]
+tags: [memory-n0tes, pwa, web-push, updates]
+excerpt: "A look at the new push notification pipeline: no polling, just deployment-triggered updates."
+---
+
+Memory N0tes is being wired for **server-originated Web Push notifications**. The goal is simple: when a new study update is published, an installed copy of the site can notify you even when the app is closed.
+
+## What is being added
+
+- **A Blog channel** for new Memory N0tes posts.
+- **A service-worker push handler** so notifications can be displayed outside an open page.
+- **A Cloudflare Worker** to receive GitHub deployment events, track subscriptions and send encrypted Web Push messages.
+- **A GitHub webhook** that triggers a feed scan after the site deployment succeeds.
+
+This is event-driven. The browser does not poll the site on a timer, and there is no configurable polling interval.
+
+## How delivery works
+
+1. Install Memory N0tes as a PWA and grant notification permission.
+2. The app registers its service worker and subscribes this device to the selected channel.
+3. A successful GitHub Pages deployment sends a `workflow_run` webhook to the Cloudflare Worker.
+4. The Worker checks the published Blog RSS feed for entries it has not seen before.
+5. New entries are sent through the browser vendor's Web Push service.
+
+The notification opens the matching post, including the site's `/memory-n0tes/` base path.
+
+## Setup status
+
+The project-side integration is being added now. The Cloudflare Worker still needs to be provisioned for this repository, its GitHub webhook registered, and the repository's Cloudflare deployment secrets configured before notifications can be delivered.
+
+The first successful Worker scan establishes a baseline rather than sending notifications for every existing post. Publish a later post to test a fresh notification.
+
+## Why Web Push?
+
+A static GitHub Pages site cannot send notifications by itself. Cloudflare provides the small server-side component, while GitHub deployment events provide the trigger. This keeps the site static and avoids background polling.
+
+---
+
+*Built for focused revision, without another polling loop running in the background.*

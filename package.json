@@ -8,7 +8,7 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "preview": "astro preview --host 0.0.0.0",
-    "check": "astro check && node scripts/check-content.mjs && node scripts/check-katex.mjs",
+    "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/check-content.mjs && node scripts/check-katex.mjs",
     "check:content": "node scripts/check-content.mjs",
     "check:katex": "node scripts/check-katex.mjs"
   },
@@ -22,19 +22,26 @@
     "@astrojs/check": "^0.9.4",
     "@astrojs/starlight": "^0.43.1",
     "@iconify-json/lucide": "^1.2.155",
-    "@n0ctanedev/starlight-n0ct": "^1.3.0",
+    "@n0ctanedev/starlight-n0ct": "1.5.1",
     "starlight-quiz": "^1.0.3",
     "starlight-sidebar-topics": "^0.9.0",
     "starlight-versions": "^0.10.2",
     "astro": "^7.4.12",
     "typescript": "^5.9.0",
     "vite": "^8.3.6",
-    "katex": "^0.19.1"
+    "katex": "^0.19.1",
+    "starlight-blog": "^0.30.2"
   },
   "overrides": {
     "katex": "^0.19.1"
   },
   "resolutions": {
     "katex": "^0.19.1"
-  }
+  },
+  "author": "N0ctane._.Dev <n0ctaneDev@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n0ctanedev/memory-n0tes.git"
+  },
+  "homepage": "https://n0ctanedev.github.io/memory-n0tes/"
 }
