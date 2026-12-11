@@ -41,4 +41,13 @@ Add these repository Actions secrets to enable automatic future Worker deploymen
 - `CLOUDFLARE_API_TOKEN`: token with Workers Scripts Edit, Workers KV Storage Edit, and Queues Edit permissions.
 - `CLOUDFLARE_ACCOUNT_ID`: your Cloudflare account ID.
 
-The first successful Worker scan records the existing Blog feed as a baseline. To test delivery, install/open the PWA, grant notification permission, then publish a **new** Blog post after the baseline has been recorded. Existing posts are not sent retroactively.
+## Notification channels and publishing
+
+Memory N0tes keeps Blog posts and chapter updates in separate channels:
+
+- **Blog Updates** comes from the Blog RSS feed and is for blog posts and other non-chapter news.
+- **Chapter Updates** comes from the Starlight Announcement list in `n0ct.config.mjs`. Add one announcement whenever a new chapter or substantial chapter update is published. The announcement banner uses the rotating display mode; the same item is included in the push manifest.
+
+Web Push is opt-in. Readers must install or open the PWA, grant browser notification permission, and enable the channel(s) they want in **Notification preferences**. Existing subscribers may need to enable the newly added Chapter Updates toggle once. A visible banner does not require push permission.
+
+The Worker runs after a successful deployment workflow. The first scan of a channel establishes its baseline; only announcements or Blog entries added after that baseline are sent, so historical content is not pushed as a backlog.

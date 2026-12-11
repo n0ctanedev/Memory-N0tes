@@ -61,6 +61,6 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 - Include a real progression in difficulty and a variety of formats actually supported by the exam and Quiz component.
 - Do not invent question provenance, fabricate PYQs, repeat questions or add out-of-syllabus filler to reach the count.
 
-## 8. Final audit and PR
+## 8. Final audit, publication and PR
 
-Check source alignment, coverage matrix, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the minimum counts mechanically and by manual review. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, verification gaps and actual check results. Never merge unless the maintainer asks.
+Check source alignment, coverage matrix, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the minimum counts mechanically and by manual review. Before publishing a new chapter or a substantial chapter update, add its chapter-only announcement and verify the PWA notification manifest according to [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels). Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, notification changes, verification gaps and actual check results. Never merge unless the maintainer asks.

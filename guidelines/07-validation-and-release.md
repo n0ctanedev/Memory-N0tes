@@ -30,6 +30,17 @@ The minimums apply to every newly authored or refactored question bank. Existing
 
 The validator enforces the minimums for every chapter outside that explicit legacy set. It also continues to validate IDs, keyed answers, QuizResults, Boards navigation and worked-answer presence on legacy pages.
 
+## Publication and notification channels
+
+Keep the two public notification channels separate:
+
+- **Chapter announcements:** Every newly published chapter and every substantial chapter update/refactor must add a corresponding entry to `integrations.announcement.announcements` in `n0ct.config.mjs` as part of the same publication change. Use a stable, unique ID, a concise subject-and-update message, and a link to the chapter. Remove or expire entries when they are no longer timely.
+- Keep the Starlight Announcement integration enabled with `displayMode: 'rotate'`. When multiple chapter announcements are active, the banner cycles through them; retain the rotate indicator so readers can navigate the active updates.
+- **PWA Chapter Updates:** Keep `pwa.notifications.announcements` enabled and give the channel a clear sender label. The build-generated `n0ct-notifications.json` must contain the active chapter announcements and their chapter links. The Cloudflare Worker sends newly added entries to devices that have subscribed and enabled the Chapter Updates channel.
+- **Blog:** Keep `pwa.notifications.blog` connected to the Blog RSS feed. Blog posts and other non-chapter news belong in the Blog channel; do not add blog posts, release notes or general project news to the chapter-announcement list.
+- A visible announcement banner is public site content. A push notification is opt-in: the reader must have granted browser notification permission, subscribed to Web Push and enabled the relevant channel in PWA notification preferences. Never claim that every site visitor will receive a push.
+- Before publication, verify the announcement ID is new, its URL resolves under the configured site base path, its visibility dates are intentional, and both notification channels are represented correctly in the generated manifest. Confirm that the successful deployment workflow triggers the Worker.
+
 ## Automated checks
 
 Run:

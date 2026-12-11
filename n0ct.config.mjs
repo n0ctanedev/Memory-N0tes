@@ -109,7 +109,26 @@ const config = {
 
   integrations: {
     basePath: {},
-    announcement: false,
+    announcement: {
+      enabled: true,
+      displayMode: 'rotate',
+      rotateInterval: 5000,
+      showRotateIndicator: true,
+      announcements: [
+        {
+          id: 'chapter-maths-aod-2026-12-12',
+          content: 'Maths - A.O.D. have been added... Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/applications-of-derivatives/',
+          },
+          startDate: '2026-12-12',
+          endDate: '2027-01-11',
+        },
+      ],
+    },
     kbd: {},
     llmsTxt: {},
     scrollToTop: { smoothScroll: true },
@@ -145,10 +164,9 @@ const config = {
     pwa: {
       appleTouchIcon: 'favicon.svg',
       notifications: {
-        blog: { enabled: true, sender: 'Memory N0tes' },
-        announcements: false,
-      
-        push: { endpoint: "https://memory-n0tes-push.n0ctanedev.workers.dev" }
+        blog: { enabled: true, sender: 'Blog Updates' },
+        announcements: { enabled: true, sender: 'Chapter Updates' },
+        push: { endpoint: 'https://memory-n0tes-push.n0ctanedev.workers.dev' },
       },
     },
   },
