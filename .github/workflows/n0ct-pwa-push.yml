@@ -6,6 +6,11 @@ on:
     paths:
       - 'cloudflare/pwa-push/**'
       - '.github/workflows/n0ct-pwa-push.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'cloudflare/pwa-push/**'
+      - '.github/workflows/n0ct-pwa-push.yml'
 
 permissions:
   contents: read
@@ -32,11 +37,11 @@ jobs:
         working-directory: cloudflare/pwa-push
         run: npm run typecheck
       - name: Skip deployment until Cloudflare credentials are configured
-        if: ${{ env.CF_API_TOKEN == '' || env.CF_ACCOUNT_ID == '' }}
+        if: ${{ github.event_name != 'push' || env.CF_API_TOKEN == '' || env.CF_ACCOUNT_ID == '' }}
         run: echo "Cloudflare Worker typecheck passed. Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID to enable automatic deployment."
 
       - name: Deploy Cloudflare Worker
-        if: ${{ env.CF_API_TOKEN != '' && env.CF_ACCOUNT_ID != '' }}
+        if: ${{ github.event_name == 'push' && env.CF_API_TOKEN != '' && env.CF_ACCOUNT_ID != '' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ env.CF_API_TOKEN }}
