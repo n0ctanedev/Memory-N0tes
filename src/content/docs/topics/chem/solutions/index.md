@@ -60,6 +60,8 @@ mindmap
       Solid in solid
 ~~~
 
+<a id="expressing-concentration-of-solutions"></a>
+
 ## Expressing concentration of solutions
 
 Let component 1 = solvent and component 2 = solute. Use $w$ for mass, $n$ for amount (mol), $V$ for volume and $M_m$ for molar mass.
@@ -77,9 +79,11 @@ Let component 1 = solvent and component 2 = solute. Use $w$ for mass, $n$ for am
 For a binary solution:
 
 $
-x_1=\frac{n_1}{n_1+n_2},\qquad
-x_2=\frac{n_2}{n_1+n_2},\qquad
+\begin{gathered}
+x_1=\frac{n_1}{n_1+n_2},\qquad \\
+x_2=\frac{n_2}{n_1+n_2},\qquad \\
 \boxed{x_1+x_2=1}
+\end{gathered}
 $
 
 Mass to moles: $n=\dfrac{w}{M_m}$.
@@ -180,9 +184,11 @@ For an ideal binary solution, total vapour pressure varies linearly with liquid-
 **Vapour composition**
 
 $
-p_i=y_iP
-\qquad\Longrightarrow\qquad
+\begin{gathered}
+p_i=y_iP \\
+\qquad\Longrightarrow\qquad \\
 \boxed{y_i=\frac{p_i}{P}}
+\end{gathered}
 $
 
 - $y_i$: mole fraction of component $i$ in vapour.
@@ -213,15 +219,18 @@ $
 **Relative lowering of vapour pressure (RLVP)**
 
 $
-\boxed{\frac{p_1^0-p_1}{p_1^0}=x_2
-=\frac{n_2}{n_1+n_2}}
+\begin{gathered}
+\boxed{\frac{p_1^0-p_1}{p_1^0}=x_2 = \frac{n_2}{n_1+n_2}}
+\end{gathered}
 $
 
 For a dilute solution, $n_2\ll n_1$:
 
 $
-\frac{\Delta p_1}{p_1^0}\approx\frac{n_2}{n_1}
-=\frac{w_2M_1}{M_2w_1}
+\begin{aligned}
+\frac{\Delta p_1}{p_1^0}\approx\frac{n_2}{n_1} \\
+&=\frac{w_2M_1}{M_2w_1}
+\end{aligned}
 $
 
 RLVP depends on the number of solute particles, not their chemical identity.
@@ -256,7 +265,6 @@ Does not obey Raoult's law over the entire composition range.
 ~~~text
 Positive: weaker A–B → higher vapour pressure  |  Negative: stronger A–B → lower vapour pressure
 ~~~
-
 ~~~mermaid
 mindmap
   root((Non-ideal solution))
@@ -300,8 +308,10 @@ $
 For dilute solution:
 
 $
-\frac{p_1^0-p_1}{p_1^0}\approx\frac{n_2}{n_1}
-=\frac{w_2M_1}{M_2w_1}
+\begin{aligned}
+\frac{p_1^0-p_1}{p_1^0}\approx\frac{n_2}{n_1} \\
+&=\frac{w_2M_1}{M_2w_1}
+\end{aligned}
 $
 
 ### Elevation of boiling point — ebullioscopy
@@ -325,9 +335,11 @@ $
 For $w_2$ g solute in $w_1$ g solvent:
 
 $
-m=\frac{1000w_2}{M_2w_1}
-\qquad\Longrightarrow\qquad
+\begin{gathered}
+m=\frac{1000w_2}{M_2w_1} \\
+\qquad\Longrightarrow\qquad \\
 \boxed{M_2=\frac{1000K_bw_2}{\Delta T_bw_1}}
+\end{gathered}
 $
 
 ### Depression of freezing point — cryoscopy
@@ -354,9 +366,11 @@ $
 ### Relations for the constants
 
 $
-\boxed{K_f=\frac{R M_1T_f^2}{1000\,\Delta_{\mathrm{fus}}H}}
-\qquad
+\begin{gathered}
+\boxed{K_f=\frac{R M_1T_f^2}{1000\,\Delta_{\mathrm{fus}}H}} \\
+\qquad \\
 \boxed{K_b=\frac{R M_1T_b^2}{1000\,\Delta_{\mathrm{vap}}H}}
+\end{gathered}
 $
 
 $M_1$ = molar mass of solvent; $T_f,T_b$ = freezing/boiling temperatures of pure solvent in K; $\Delta_{\mathrm{fus}}H,\Delta_{\mathrm{vap}}H$ = molar enthalpies of fusion/vaporisation. Use mutually consistent units.
@@ -393,9 +407,11 @@ $
 For $w_2$ g solute of molar mass $M_2$:
 
 $
-\Pi=\frac{w_2RT}{M_2V}
-\qquad\Longrightarrow\qquad
+\begin{gathered}
+\Pi=\frac{w_2RT}{M_2V} \\
+\qquad\Longrightarrow\qquad \\
 \boxed{M_2=\frac{w_2RT}{\Pi V}}
+\end{gathered}
 $
 
 Use $T$ in K and choose $R$, pressure and volume units consistently.
@@ -425,6 +441,8 @@ flowchart TB
 - Appreciable even for very dilute solutions.
 - Avoids high temperatures that may affect proteins/polymers.
 
+<a id="abnormal-molar-masses"></a>
+
 ## Abnormal molar masses
 
 Observed colligative properties differ from values calculated using the normal formula when solute particles **associate** or **dissociate**.
@@ -437,10 +455,9 @@ Observed colligative properties differ from values calculated using the normal f
 **van't Hoff factor $i$**
 
 $
-\boxed{
-i=\frac{\text{observed colligative property}}{\text{calculated colligative property}}
-=\frac{\text{normal molar mass}}{\text{observed molar mass}}
-}
+\begin{gathered}
+\boxed{i=\frac{\text{observed colligative property}}{\text{calculated colligative property}} = \frac{\text{normal molar mass}}{\text{observed molar mass}}}
+\end{gathered}
 $
 
 Also, $i$ is the ratio of actual moles of particles in solution to moles expected before association/dissociation.
@@ -457,9 +474,11 @@ $
 $
 
 $
-\Delta T_b=iK_bm
-\qquad
+\begin{gathered}
+\Delta T_b=iK_bm \\
+\qquad \\
 \Delta T_f=iK_fm
+\end{gathered}
 $
 
 $
@@ -473,17 +492,21 @@ $
 - Total particles: $1-\alpha+\alpha/2=1-\alpha/2$ mol.
 
 $
-\boxed{i=1-\frac{\alpha}{2}}
-\qquad
+\begin{gathered}
+\boxed{i=1-\frac{\alpha}{2}} \\
+\qquad \\
 \boxed{\alpha=2(1-i)}
+\end{gathered}
 $
 
 **Dissociation into $\nu$ particles:** for one formula unit producing $\nu$ particles, degree of dissociation $\alpha$:
 
 $
-\boxed{i=1+(\nu-1)\alpha}
-\qquad
+\begin{gathered}
+\boxed{i=1+(\nu-1)\alpha} \\
+\qquad \\
 \boxed{\alpha=\frac{i-1}{\nu-1}}
+\end{gathered}
 $
 
 For $\ce{AB <=> A+ + B-}$, $\nu=2$: $i=1+\alpha$.
@@ -498,6 +521,8 @@ For $\ce{AB <=> A+ + B-}$, $\nu=2$: $i=1+\alpha$.
 | K₂SO₄ | 2.32 | 2.70 | 2.84 | 3 |
 
 For these electrolytes, $i$ approaches the complete-dissociation value as the solution becomes more dilute.
+
+<a id="final-revision-map"></a>
 
 ## Final revision map
 

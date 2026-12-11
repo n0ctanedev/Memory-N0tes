@@ -46,8 +46,10 @@ A derivative-based question usually asks for one of four things: a rate, a direc
 For rectilinear motion with displacement $s=f(t)$:
 
 $
-v=\frac{ds}{dt}=f'(t),\qquad
+\begin{gathered}
+v=\frac{ds}{dt}=f'(t),\qquad \\
 a=\frac{dv}{dt}=\frac{d^2s}{dt^2}=f''(t)
+\end{gathered}
 $
 
 - $v>0$: motion in the chosen positive direction; $v<0$: motion in the negative direction.
@@ -68,7 +70,7 @@ $
 
 At $t=2$: $v(2)=12-24+9=-3\ \mathrm{m\,s^{-1}}$ and $a(2)=0\ \mathrm{m\,s^{-2}}$. The negative velocity means the particle is moving in the negative direction at that instant.
 
-[More motion questions → Boards Questions: Q1–Q2](/topics/maths/applications-of-derivatives/boards-questions/#motion-and-rate-of-change)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Rate of change of related quantities
 
@@ -91,9 +93,11 @@ $
 The radius of a circle increases at $2\ \mathrm{cm\,s^{-1}}$. Find the rate at which its area increases when $r=3$ cm.
 
 $
-A=\pi r^2
-\quad\Longrightarrow\quad
+\begin{gathered}
+A=\pi r^2 \\
+\quad\Longrightarrow\quad \\
 \frac{dA}{dt}=2\pi r\frac{dr}{dt}
+\end{gathered}
 $
 
 At $r=3$ and $dr/dt=2$:
@@ -104,7 +108,7 @@ $
 
 The rate depends on the current radius; it is not constant while the circle grows.
 
-[Related solved patterns → Boards Questions: Q2–Q4](/topics/maths/applications-of-derivatives/boards-questions/#motion-and-rate-of-change)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Tangents and normals
 
@@ -138,7 +142,7 @@ $
 \end{aligned}
 $
 
-[Further tangent/normal practice → Boards Questions Q5](/topics/maths/applications-of-derivatives/boards-questions/#tangents-and-normals-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Increasing and decreasing functions
 
@@ -172,7 +176,7 @@ Critical numbers are $-1$ and $1$.
 | $(-1,1)$ | $-$ | Decreasing |
 | $(1,\infty)$ | $+$ | Increasing |
 
-[Monotonicity practice → Boards Questions Q6–Q8](/topics/maths/applications-of-derivatives/boards-questions/#increasing-and-decreasing-functions)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Maxima and minima
 
@@ -214,7 +218,7 @@ Check endpoints and critical points:
 
 Thus the absolute maximum is $2$ at $x=-1,2$ and the absolute minimum is $-2$ at $x=-2,1$.
 
-[Extrema practice → Boards Questions Q9–Q12](/topics/maths/applications-of-derivatives/boards-questions/#maxima-and-minima)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Differentials and approximate error
 
@@ -240,32 +244,38 @@ $
 A radius is measured as $10.0\pm0.1$ cm. Estimate the maximum percentage error in the calculated area $A=\pi r^2$.
 
 $
-\frac{dA}{A}=2\frac{dr}{r}
-\quad\Longrightarrow\quad
-\frac{|dA|}{A}\times100\%
+\begin{gathered}
+\frac{dA}{A}=2\frac{dr}{r} \\
+\quad\Longrightarrow\quad \\
+\frac{|dA|}{A}\times100\% \\
 \approx2\frac{0.1}{10}\times100\%=2\%
+\end{gathered}
 $
 
 This is a first-order estimate; the exact change can differ slightly because the approximation omits higher-order terms.
 
-[Error-estimation practice → Boards Questions Q13–Q14](/topics/maths/applications-of-derivatives/boards-questions/#differentials-and-error-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Indeterminate forms
 
 A limit is not automatically evaluated by substituting when it produces an indeterminate form. Common forms are
 
 $
-\frac00,\quad \frac{\infty}{\infty},\quad
-0\cdot\infty,\quad \infty-\infty,\quad
+\begin{gathered}
+\frac00,\quad \frac{\infty}{\infty},\quad \\
+0\cdot\infty,\quad \infty-\infty,\quad \\
 0^0,\quad 1^\infty,\quad \infty^0
+\end{gathered}
 $
 
 **L'Hôpital's rule** applies directly to a quotient of differentiable functions when the limit is of the form $0/0$ or $\infty/\infty$ and the derivative quotient limit exists (or diverges in the permitted extended sense):
 
 $
-\lim_{x\to a}\frac{f(x)}{g(x)}
-=
+\begin{aligned}
+\lim_{x\to a}\frac{f(x)}{g(x)} \\
+&= \\
 \lim_{x\to a}\frac{f'(x)}{g'(x)}
+\end{aligned}
 $
 
 provided the theorem's hypotheses hold. It is not a licence to differentiate numerator and denominator in every limit.
@@ -282,7 +292,7 @@ $
 
 For $0\cdot\infty$ or $\infty-\infty$, first rewrite the expression as a quotient if possible. For indeterminate powers, take logarithms and evaluate the resulting limit.
 
-[Indeterminate-form practice → Boards Questions Q15](/topics/maths/applications-of-derivatives/boards-questions/#indeterminate-forms-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Connected practice
 

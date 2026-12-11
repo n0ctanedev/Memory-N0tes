@@ -41,8 +41,10 @@ $
 - Integration is linear:
 
 $
-\int(af(x)+bg(x))\,dx
-=a\int f(x)\,dx+b\int g(x)\,dx
+\begin{aligned}
+\int(af(x)+bg(x))\,dx \\
+&=a\int f(x)\,dx+b\int g(x)\,dx
+\end{aligned}
 $
 
 There is no general product rule or quotient rule for integration. Use a suitable method instead.
@@ -86,7 +88,7 @@ $
 
 Differentiate the result as a quick check.
 
-[Direct integration practice → Boards Questions Q1](/topics/maths/integrals/boards-questions/#direct-integration)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Substitution
 
@@ -113,7 +115,7 @@ $
 
 For a definite integral, either substitute back before applying the original limits, or transform both limits to the new variable. Do not mix the two approaches.
 
-[Substitution practice → Boards Questions Q2–Q3](/topics/maths/integrals/boards-questions/#substitution)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Trigonometric integrals
 
@@ -143,7 +145,7 @@ $
 \end{aligned}
 $
 
-[Trigonometric practice → Boards Questions Q4–Q5](/topics/maths/integrals/boards-questions/#trigonometric-integrals)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Standard quadratic forms
 
@@ -151,7 +153,7 @@ Complete the square before choosing a formula. The CHSE syllabus currently liste
 
 ### Familiar standard forms
 
-Assume \(a>0\). Work on intervals where each denominator is non-zero and each square root is real.
+Assume $a>0$. Work on intervals where each denominator is non-zero and each square root is real.
 
 $
 \begin{aligned}
@@ -172,7 +174,7 @@ $
 
 ### General rational quadratic forms
 
-Let \(Q=ax^2+bx+c\), \(a\ne0\), and \(D=b^2-4ac\). Complete the square:
+Let $Q=ax^2+bx+c$, $a\ne0$, and $D=b^2-4ac$. Complete the square:
 
 $
 Q=\frac{(2ax+b)^2-D}{4a}.
@@ -187,19 +189,17 @@ $
 \end{cases}
 $
 
-For a linear numerator, split it into a multiple of \(Q'\) and a constant. This identity holds for any \(a\ne0\):
+For a linear numerator, split it into a multiple of $Q'$ and a constant. This identity holds for any $a\ne0$:
 
 $
-\boxed{
-\int\frac{px+q}{Q}\,dx
-=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}
-}.
+\begin{gathered}
+\boxed{\int\frac{px+q}{Q}\,dx = \frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}.
+\end{gathered}
 $
 
 ### General radical quadratic forms
 
-Let \(Q=ax^2+bx+c\). For \(a>0\), \(Q>0\) and \(D\ne0\), the standard results are
+Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$, the standard results are
 
 $
 \begin{aligned}
@@ -212,7 +212,7 @@ $
 \end{aligned}
 $
 
-For \(a>0\) with \(D=0\), put \(h=-b/(2a)\), so \(Q=a(x-h)^2\). On either side of \(h\):
+For $a>0$ with $D=0$, put $h=-b/(2a)$, so $Q=a(x-h)^2$. On either side of $h$:
 
 $
 \begin{aligned}
@@ -227,11 +227,13 @@ $
 \end{aligned}
 $
 
-For \(a<0\), write \(A=-a>0\), \(h=-b/(2a)\) and \(B=c+b^2/(4A)\). When \(B>0\),
+For $a<0$, write $A=-a>0$, $h=-b/(2a)$ and $B=c+b^2/(4A)$. When $B>0$,
 
 $
-Q=B-A(x-h)^2,
+\begin{gathered}
+Q=B-A(x-h)^2, \\
 \qquad |x-h|<\sqrt{\frac BA}.
+\end{gathered}
 $
 
 The corresponding real radical integrals are
@@ -248,17 +250,15 @@ $
 \end{aligned}
 $
 
-For any \(a\ne0\), the linear-numerator form follows from \(Q'=2ax+b\):
+For any $a\ne0$, the linear-numerator form follows from $Q'=2ax+b$:
 
 $
-\boxed{
-\int\frac{px+q}{\sqrt Q}\,dx
-=\frac pa\sqrt Q+
-\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}
-}.
+\begin{gathered}
+\boxed{\int\frac{px+q}{\sqrt Q}\,dx = \frac pa\sqrt Q+ \left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}.
+\end{gathered}
 $
 
-These formulas cover the syllabus forms involving \(1/Q\), \(1/\sqrt Q\), \((px+q)/Q\), \((px+q)/\sqrt Q\) and \(\sqrt Q\), including both signs of the leading coefficient wherever the radical is real.
+These formulas cover the syllabus forms involving $1/Q$, $1/\sqrt Q$, $(px+q)/Q$, $(px+q)/\sqrt Q$ and $\sqrt Q$, including both signs of the leading coefficient wherever the radical is real.
 
 ## Partial fractions
 
@@ -293,7 +293,7 @@ $
 \end{aligned}
 $
 
-[Partial-fraction practice → Boards Questions Q9–Q10](/topics/maths/integrals/boards-questions/#partial-fractions)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Integration by parts
 
@@ -322,7 +322,7 @@ $
 \int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C
 $
 
-[Parts practice → Boards Questions Q11–Q12](/topics/maths/integrals/boards-questions/#integration-by-parts)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Definite integrals and the Fundamental Theorem
 
@@ -348,7 +348,7 @@ $
 \end{aligned}
 $
 
-[Definite-integral practice → Boards Questions Q13–Q15](/topics/maths/integrals/boards-questions/#definite-integrals)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Properties of definite integrals
 
@@ -377,17 +377,17 @@ because $x^3$ is odd, $\cos x$ is even and their product is odd.
 
 For $I=\int_0^a f(x)\,dx$, substituting $x\mapsto a-x$ gives $I=\int_0^a f(a-x)\,dx$. Add the two expressions if their integrands simplify.
 
-[Definite-integral properties → Boards Questions Q16–Q18](/topics/maths/integrals/boards-questions/#properties-of-definite-integrals)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Reduction formulae (Elements extension)
 
 A reduction formula expresses an integral with index $n$ in terms of one with a smaller index. Use integration by parts and the trigonometric identity needed to simplify the residual integral. These are included for the broader Elements chapter; do not treat them as a separate item in the published CHSE core list unless a current syllabus update explicitly adds them.
 
-[Reduction-formula practice → Boards Questions Q19–Q20](/topics/maths/integrals/boards-questions/#reduction-formulae-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Connected practice
 
-- [Board-style worked questions](/topics/maths/integrals/boards-questions/) — selected exercise patterns, original variants and full solutions.
+- [Textbook exercise questions](/topics/maths/integrals/boards-questions/) — source-verified Elements questions only, with original exercise numbering and worked solutions; extraction is pending wherever the printed source cannot yet be verified.
 - [Formula sheet](/topics/maths/integrals/formula-sheet/) — standard forms, techniques and definite-integral properties.
 - [General MCQ](/topics/maths/integrals/general-mcq/) — 24 progressive questions.
 - [Applications of Integrals](/topics/maths/applications-of-integrals/) — area applications after integration methods.

@@ -1,6 +1,6 @@
 ---
 title: "Linear Programming — Boards Questions"
-description: "Boards Questions questions for Linear Programming"
+description: "Direct Elements textbook questions and verified worked solutions for Linear Programming."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -8,11 +8,16 @@ sidebar:
 
 # Linear Programming — Boards Questions
 
-CHSE Odisha: 2-mark definitions/reasons, 3-mark explanations/numericals, long answers and prescribed derivations.
+**Primary source:** Odisha State Bureau, *Higher Secondary (+2) Elements of Mathematics* (Class XII). Use the consolidated edition as the continuous reference; Part I / Part II are locating aids.
 
+## Source rule
 
-:::note[Question bank pending]
-This page is reserved for CHSE Odisha questions. Add PYQ year only after checking an identifiable examination paper or official model paper.
-:::
+This page contains **only direct questions printed in Elements**: in-text examples/questions and end-of-exercise questions. It is not a CHSE PYQ collection or a board-style practice bank.
 
-[CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/)
+Every item must identify the original Elements chapter number and title, exercise/section and printed question number. Preserve the question's exact mathematical data, notation, conditions, diagrams and subparts. Give a complete, independently checked worked solution immediately below it. Add page numbers only when verified against the edition used.
+
+Do not include CHSE PYQs, original CHSE-pattern practice, adapted/reworded questions, coaching questions, number-swapped variants or questions merely inspired by an Elements exercise. Do not infer source locators. If the printed question cannot be verified, leave it out and mark extraction as pending.
+
+## Elements textbook questions
+
+<small>Extraction pending — publish an item only after its exact Elements chapter, exercise/section and printed question number have been checked against the textbook.</small>

@@ -105,7 +105,7 @@ Expand using distributivity:
 $
 \begin{aligned}
 \vec a\cdot\vec b
-={}&a_1b_1(\hat i\cdot\hat i)
+&={}&a_1b_1(\hat i\cdot\hat i)
 +a_1b_2(\hat i\cdot\hat j)
 +a_1b_3(\hat i\cdot\hat k)\\
 &+a_2b_1(\hat j\cdot\hat i)
@@ -146,7 +146,7 @@ Expand:
 $
 \begin{aligned}
 \vec a\times\vec b
-={}&a_1b_1(\hat i\times\hat i)
+&={}&a_1b_1(\hat i\times\hat i)
 +a_1b_2(\hat i\times\hat j)
 +a_1b_3(\hat i\times\hat k)\\
 &+a_2b_1(\hat j\times\hat i)

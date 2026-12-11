@@ -37,9 +37,11 @@ Direction is along the dipole moment on the positive axial side.
 At an equatorial point, horizontal components of the two charge fields add while vertical components cancel. The distance from either charge is $\sqrt{r^2+a^2}$.
 
 $
-E_{\mathrm{equatorial}}
-=2\left(k\frac{q}{r^2+a^2}\right)\frac{a}{\sqrt{r^2+a^2}}
-=\frac{2kqa}{(r^2+a^2)^{3/2}}
+\begin{aligned}
+E_{\mathrm{equatorial}} \\
+&=2\left(k\frac{q}{r^2+a^2}\right)\frac{a}{\sqrt{r^2+a^2}} \\
+&=\frac{2kqa}{(r^2+a^2)^{3/2}}
+\end{aligned}
 $
 
 Since $p=2qa$:

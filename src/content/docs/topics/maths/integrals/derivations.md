@@ -12,26 +12,30 @@ These results follow **Elements of Mathematics, Class XII, Chapter 9**. The list
 
 ## How is integration by substitution obtained from the chain rule?
 
-Let \(t=g(x)\), and let \(F'(t)=f(t)\). By the chain rule,
+Let $t=g(x)$, and let $F'(t)=f(t)$. By the chain rule,
 
 $
-\frac{d}{dx}F(g(x))
-=F'(g(x))g'(x)
-=f(g(x))g'(x).
+\begin{aligned}
+\frac{d}{dx}F(g(x)) \\
+&=F'(g(x))g'(x) \\
+&=f(g(x))g'(x).
+\end{aligned}
 $
 
 Therefore an antiderivative is
 
 $
-\boxed{\int f(g(x))g'(x)\,dx
-=\int f(t)\,dt,\qquad t=g(x)}.
+\begin{gathered}
+\boxed{\int f(g(x))g'(x)\,dx = \int f(t)\,dt,\qquad t=g(x)}.
+\end{gathered}
 $
 
 For a definite integral, transform both limits with the same substitution:
 
 $
-\boxed{\int_a^b f(g(x))g'(x)\,dx
-=\int_{g(a)}^{g(b)}f(t)\,dt}.
+\begin{gathered}
+\boxed{\int_a^b f(g(x))g'(x)\,dx = \int_{g(a)}^{g(b)}f(t)\,dt}.
+\end{gathered}
 $
 
 ## How is the integration-by-parts formula obtained?
@@ -48,62 +52,68 @@ $
 \boxed{\int u\,dv=uv-\int v\,du}.
 $
 
-Choose \(u\) so that \(du\) is simpler than the original factor. The result should reduce the difficulty of the integral.
+Choose $u$ so that $du$ is simpler than the original factor. The result should reduce the difficulty of the integral.
 
 ## How are the inverse-tangent and inverse-sine standard integrals verified?
 
-For \(a>0\):
+For $a>0$:
 
 $
-\frac{d}{dx}\left[\frac1a\tan^{-1}\left(\frac xa\right)\right]
-=\frac1{x^2+a^2}.
+\begin{aligned}
+\frac{d}{dx}\left[\frac1a\tan^{-1}\left(\frac xa\right)\right] \\
+&=\frac1{x^2+a^2}.
+\end{aligned}
 $
 
 Hence
 
 $
-\boxed{\int\frac{dx}{x^2+a^2}
-=\frac1a\tan^{-1}\left(\frac xa\right)+C}.
+\begin{gathered}
+\boxed{\int\frac{dx}{x^2+a^2} = \frac1a\tan^{-1}\left(\frac xa\right)+C}.
+\end{gathered}
 $
 
 Also,
 
 $
-\frac{d}{dx}\left[\sin^{-1}\left(\frac xa\right)\right]
-=\frac1{\sqrt{a^2-x^2}}
+\begin{aligned}
+\frac{d}{dx}\left[\sin^{-1}\left(\frac xa\right)\right] \\
+&=\frac1{\sqrt{a^2-x^2}}
+\end{aligned}
 $
 
-on \(|x|<a\). Thus
+on $|x|<a$. Thus
 
 $
-\boxed{\int\frac{dx}{\sqrt{a^2-x^2}}
-=\sin^{-1}\left(\frac xa\right)+C}.
+\begin{gathered}
+\boxed{\int\frac{dx}{\sqrt{a^2-x^2}} = \sin^{-1}\left(\frac xa\right)+C}.
+\end{gathered}
 $
 
 ## How is a linear numerator split over a quadratic denominator?
 
-Let \(Q=ax^2+bx+c\), \(a\ne0\). Since \(Q'=2ax+b\), write
+Let $Q=ax^2+bx+c$, $a\ne0$. Since $Q'=2ax+b$, write
 
 $
-px+q=\frac{p}{2a}(2ax+b)
+\begin{gathered}
+px+q=\frac{p}{2a}(2ax+b) \\
 +\left(q-\frac{pb}{2a}\right).
+\end{gathered}
 $
 
 Then
 
 $
-\boxed{
-\int\frac{px+q}{Q}\,dx
-=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}
-}.
+\begin{gathered}
+\boxed{\int\frac{px+q}{Q}\,dx = \frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}.
+\end{gathered}
 $
 
-The first part is logarithmic; complete the square or factorise \(Q\) to evaluate the remaining standard integral.
+The first part is logarithmic; complete the square or factorise $Q$ to evaluate the remaining standard integral.
 
 ## How is the reduction formula for powers of sine obtained? — Elements extension
 
-Let \(I_n=\int\sin^n x\,dx\), \(n>1\). Use integration by parts with \(u=\sin^{n-1}x\) and \(dv=\sin x\,dx\):
+Let $I_n=\int\sin^n x\,dx$, $n>1$. Use integration by parts with $u=\sin^{n-1}x$ and $dv=\sin x\,dx$:
 
 $
 \begin{aligned}
@@ -115,16 +125,18 @@ I_n
 \end{aligned}
 $
 
-Collect \(I_n\) terms:
+Collect $I_n$ terms:
 
 $
-\boxed{
-I_n=-\frac{\sin^{n-1}x\cos x}{n}
-+\frac{n-1}{n}I_{n-2}
+\begin{gathered}
+\boxed{ \\
+I_n=-\frac{\sin^{n-1}x\cos x}{n} \\
++\frac{n-1}{n}I_{n-2} \\
 }.
+\end{gathered}
 $
 
-For \(J_n=\int_0^{\pi/2}\sin^n x\,dx\), the boundary term is zero, so
+For $J_n=\int_0^{\pi/2}\sin^n x\,dx$, the boundary term is zero, so
 
 $
 \boxed{J_n=\frac{n-1}{n}J_{n-2}}.

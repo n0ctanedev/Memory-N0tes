@@ -21,39 +21,39 @@ Box I contains 6 red and 9 green balls; Box II contains 8 red and 12 green balls
 
 - [x] E₁ and F₁ are independent.
 - [ ] E₂ and F₂ are dependent.
-- [x] \(P(F_1\mid E_1)=P(F_1\mid E_2)\).
-- [ ] \(P(F_1\mid E_1)>P(F_2\mid E_2)\).
+- [x] $P(F_1\mid E_1)=P(F_1\mid E_2)$.
+- [ ] $P(F_1\mid E_1)>P(F_2\mid E_2)$.
 
 ---
 
-Each box has the same red fraction, \(2/5\). Thus \(P(F_1\mid E_1)=P(F_1\mid E_2)=2/5\), which makes E₁ and F₁ independent. E₂ and F₂ are also independent, so the second statement is false. The green fraction is \(3/5\), which is greater than \(2/5\), so the final statement is false.
+Each box has the same red fraction, $2/5$. Thus $P(F_1\mid E_1)=P(F_1\mid E_2)=2/5$, which makes E₁ and F₁ independent. E₂ and F₂ are also independent, so the second statement is false. The green fraction is $3/5$, which is greater than $2/5$, so the final statement is false.
 </Quiz>
 
 <Quiz id="math-probability-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
 **[Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/probability/)**
 
-Three independent manufacturing units M₁, M₂ and M₃ produce bulbs in the ratio 2:2:1. Overall, 20% of bulbs are defective; 15% of M₁'s bulbs are defective; and \(P(M_2\mid D)=2/5\), where D denotes a defective bulb. Find the probability that a bulb produced by M₃ is defective.
+Three independent manufacturing units M₁, M₂ and M₃ produce bulbs in the ratio 2:2:1. Overall, 20% of bulbs are defective; 15% of M₁'s bulbs are defective; and $P(M_2\mid D)=2/5$, where D denotes a defective bulb. Find the probability that a bulb produced by M₃ is defective.
 
 [[0.3]]
 
 ---
 
-Take 100 bulbs: 40, 40 and 20 from M₁, M₂ and M₃. There are 20 defective; M₁ contributes 6 and M₂ contributes 8. Therefore M₃ contributes 6 defective out of 20, giving probability \(6/20=0.3\).
+Take 100 bulbs: 40, 40 and 20 from M₁, M₂ and M₃. There are 20 defective; M₁ contributes 6 and M₂ contributes 8. Therefore M₃ contributes 6 defective out of 20, giving probability $6/20=0.3$.
 </Quiz>
 
 <Quiz id="math-probability-adv-pyq-2025-p1" title="JEE Advanced 2025 · Paper 1">
 **[Verified PYQ · JEE Advanced 2025 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/probability/)**
 
-Three students S₁,S₂,S₃ work independently. U: at least one can solve a problem; V: S₁ can solve, given neither S₂ nor S₃ can; W: S₂ can solve and S₃ cannot; T: S₃ can solve. Given \(P(U)=1/2\), \(P(V)=1/10\) and \(P(W)=1/12\), find \(P(T)\).
+Three students S₁,S₂,S₃ work independently. U: at least one can solve a problem; V: S₁ can solve, given neither S₂ nor S₃ can; W: S₂ can solve and S₃ cannot; T: S₃ can solve. Given $P(U)=1/2$, $P(V)=1/10$ and $P(W)=1/12$, find $P(T)$.
 
-- [x] \(13/36\)
-- [ ] \(1/3\)
-- [ ] \(19/60\)
-- [ ] \(1/4\)
+- [x] $13/36$
+- [ ] $1/3$
+- [ ] $19/60$
+- [ ] $1/4$
 
 ---
 
-Let pᵢ be the probability that Sᵢ solves it. \(P(V)=p_1=1/10\). From \(P(U)=1/2\), \((1-p_2)(1-p_3)=5/9\). Also \(p_2(1-p_3)=1/12\). Adding gives \(1-p_3=5/9+1/12=23/36\), so \(p_3=13/36\).
+Let pᵢ be the probability that Sᵢ solves it. $P(V)=p_1=1/10$. From $P(U)=1/2$, $(1-p_2)(1-p_3)=5/9$. Also $p_2(1-p_3)=1/12$. Adding gives $1-p_3=5/9+1/12=23/36$, so $p_3=13/36$.
 </Quiz>
 
 ## Original probable practice — not PYQs
@@ -63,18 +63,14 @@ Let pᵢ be the probability that Sᵢ solves it. \(P(V)=p_1=1/10\). From \(P(U)=
 
 A test detects a condition with 90% sensitivity and has a 5% false-positive rate. The condition occurs in 1% of a population. Given a positive test, what is the probability that the person has the condition?
 
-- [ ] \(0.01\)
-- [ ] \(0.05\)
-- [x] \(\frac\{2\}\{13\}\)
-- [ ] \(0.90\)
+- [ ] $0.01$
+- [ ] $0.05$
+- [x] $\frac{2}{13}$
+- [ ] $0.90$
 
 ---
 
-By Bayes' theorem,
-\[
-P(C\mid +)=\frac\{0.90(0.01)\}\{0.90(0.01)+0.05(0.99)\}
-=\frac\{0.009\}\{0.0585\}=\frac\{2\}\{13\}.
-\]
+By Bayes' theorem, $P(C\mid +)=\frac{0.90(0.01)}{0.90(0.01)+0.05(0.99)}=\frac{0.009}{0.0585}=\frac{2}{13}$.
 </Quiz>
 
 <Quiz id="math-probability-adv-prob-02" title="Binomial distribution">
@@ -82,29 +78,29 @@ P(C\mid +)=\frac\{0.90(0.01)\}\{0.90(0.01)+0.05(0.99)\}
 
 A fair coin is tossed 5 times. Find the probability of getting exactly 3 heads.
 
-- [ ] \(1/8\)
-- [x] \(5/16\)
-- [ ] \(3/8\)
-- [ ] \(1/2\)
+- [ ] $1/8$
+- [x] $5/16$
+- [ ] $3/8$
+- [ ] $1/2$
 
 ---
 
-There are \(\binom53=10\) arrangements with 3 heads. Each sequence has probability \(1/32\), so the result is \(10/32=5/16\).
+There are $\binom53=10$ arrangements with 3 heads. Each sequence has probability $1/32$, so the result is $10/32=5/16$.
 </Quiz>
 
 <Quiz id="math-probability-adv-prob-03" title="Expectation">
 **Original probable practice — not a PYQ.**
 
-A discrete random variable X takes values 0, 1 and 2 with probabilities 1/4, 1/2 and 1/4, respectively. Find \(E(X)\).
+A discrete random variable X takes values 0, 1 and 2 with probabilities 1/4, 1/2 and 1/4, respectively. Find $E(X)$.
 
-- [ ] \(1/2\)
-- [x] \(1\)
-- [ ] \(3/2\)
-- [ ] \(2\)
+- [ ] $1/2$
+- [x] $1$
+- [ ] $3/2$
+- [ ] $2$
 
 ---
 
-\(E(X)=0(1/4)+1(1/2)+2(1/4)=1\).
+$E(X)=0(1/4)+1(1/2)+2(1/4)=1$.
 </Quiz>
 
 ## Results
