@@ -1,31 +1,30 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { build } from 'esbuild';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
 
-// Bundle the same TypeScript helpers imported by the search component. This
-// makes the regression tests executable with Node's built-in test runner and
-// avoids adding a separate test framework to the notes site.
-const bundled = await build({
-  stdin: {
-    contents: [
-      "export { filterSubjectScopedResults, dedupeSubjectSearchEntries } from './src/search-scope.ts';",
-      "export { rankSearchResults } from './src/search-ranking.ts';",
-    ].join('\n'),
-    resolveDir: process.cwd(),
-    sourcefile: 'search-regression-tests.ts',
-    loader: 'ts',
-  },
-  bundle: true,
-  format: 'esm',
-  platform: 'node',
-  write: false,
-});
-const moduleUrl = 'data:text/javascript;base64,' + Buffer.from(bundled.outputFiles[0].text).toString('base64');
-const {
-  filterSubjectScopedResults,
-  dedupeSubjectSearchEntries,
-  rankSearchResults,
-} = await import(moduleUrl);
+// Transpile the exact helpers with the project's declared TypeScript compiler.
+const compilerOptions = {
+  module: ts.ModuleKind.ES2022,
+  target: ts.ScriptTarget.ES2022,
+};
+const rankingSource = await readFile(new URL('../src/search-ranking.ts', import.meta.url), 'utf8');
+const scopeSource = await readFile(new URL('../src/search-scope.ts', import.meta.url), 'utf8');
+const transpile = (source, fileName) => ts.transpileModule(source, {
+  compilerOptions,
+  fileName,
+}).outputText;
+const toModuleUrl = (source) => 'data:text/javascript;base64,' + Buffer.from(source).toString('base64');
+
+const rankingUrl = toModuleUrl(transpile(rankingSource, 'search-ranking.ts'));
+const scopeJavaScript = transpile(scopeSource, 'search-scope.ts')
+  .replace("from './search-ranking.js'", "from '" + rankingUrl + "'");
+if (scopeJavaScript === transpile(scopeSource, 'search-scope.ts')) {
+  throw new Error('Unable to link the subject search helper to the ranking module.');
+}
+const scopeUrl = toModuleUrl(scopeJavaScript);
+const { rankSearchResults } = await import(rankingUrl);
+const { filterSubjectScopedResults, dedupeSubjectSearchEntries } = await import(scopeUrl);
 
 const basePath = '/memory-n0tes/';
 const pages = [
