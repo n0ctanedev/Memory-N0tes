@@ -55,7 +55,7 @@ Create `formula-sheet.md` when a chapter or subject benefits from a dedicated fo
 
 Use a consistent **setup / conditions → final result** layout:
 
-- Box only the final formula or final result that the student should recall or apply.
+- Box only the final formula or final result that the student should recall or apply. Precede each boxed display-result block with the hidden source marker `<!-- formula-result -->`; this lets the content validator check final results without mistakenly requiring setup/case expressions to be boxed.
 - Do not box definitions, substitutions, variable declarations, assumptions, domain restrictions, sign conventions, validity conditions, labels, case conditions or intermediate steps.
 - When a result has several cases, show the case condition as ordinary unboxed mathematics, then put only that case's final formula in a box. Keep every case visually separate.
 - A derivation or chain of transformations is not a formula card: leave its working unboxed and box only the last line/result.
