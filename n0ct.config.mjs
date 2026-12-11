@@ -107,6 +107,16 @@ const config = {
 
   versioning: false,
 
+  // Search ranking is deliberately tag-first. Content is Pagefind's baseline
+  // weight (1), followed by description, title, then page tags.
+  search: {
+    maxResults: 12,
+    proximity: { maxParentLevels: 0 },
+    ranking: {
+      metaWeights: { tags: 12, title: 8, description: 4 },
+    },
+  },
+
   integrations: {
     basePath: {},
     announcement: {
@@ -137,6 +147,17 @@ const config = {
           },
           endDate: '2027-02-01',
         },
+        {
+          id: 'subject-scoped-search-2026-12-12',
+          content: 'Search is now advanced and subject-scoped. Open or switch subjects to search within that subject only.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Browse subjects',
+            href: '/topics/maths/',
+          },
+          endDate: '2027-01-12',
+        },
       ],
     },
     kbd: {},
@@ -145,6 +166,7 @@ const config = {
     llmActions: {},
     sidebarSwipe: {},
     linksValidator: {},
+    tags: { show: false },
     blog: {
       prefix: 'blog',
       navigation: 'header-start',
@@ -238,6 +260,7 @@ const config = {
 
   starlight: {
     lastUpdated: true,
+    components: { Search: './src/components/SubjectSearch.astro' },
     editLink: { baseUrl: 'https://github.com/n0ctanedev/memory-n0tes/edit/main/src/content/docs/' },
     customCss: ['./src/styles/custom.css'],
   },
