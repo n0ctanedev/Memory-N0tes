@@ -8,7 +8,7 @@ Before a PR, confirm:
 - Academic source and applicable syllabus were followed.
 - Every mathematical expression uses valid single-dollar KaTeX delimiters; no raw TeX commands remain outside math.
 - Chemical species/reactions use mhchem inside KaTeX.
-- Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed.
+- Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed. Each boxed display result is preceded by `<!-- formula-result -->`, and the validator checks each marked result rather than every mathematical expression.
 - Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
 - Diagrams are accurate, labelled, legible, use meaningful alt text and are stored in the chapter's assets/ directory when external SVG assets are used.
