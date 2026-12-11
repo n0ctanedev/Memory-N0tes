@@ -1,6 +1,6 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
+description: "Twenty JEE Advanced Integral Calculus questions: three paper-verified PYQs and seventeen original worked practice items."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,36 +10,35 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Integrals — JEE Advanced
 
-The available indefinite-integration archive contains five historical paper questions from 2006–2012. These are actual archived questions; original probable practice is separated below. Native explanations appear only after submission.
+This bank contains three verified paper questions and seventeen independently written practice items. The practice section covers substitution, partial fractions, standard and radical forms, definite-integral properties, and area under simple curves. **Original practice items are not PYQs.**
 
 ## Verified previous-year questions
 
-<Quiz id="math-integrals-adv-pyq-2012-p1" title="JEE Advanced 2012 · Paper 1">
-**[Verified PYQ · JEE Advanced 2012 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+<Quiz id="math-integrals-adv-pyq-2012-p1-q45" title="JEE Advanced 2012 · Paper 1 · Q45">
+**Verified PYQ · JEE Advanced 2012 · Paper 1 · Question 45**
 
-Evaluate $\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx$.
-Let $t=\sec x+\tan x$.
+Evaluate \(\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx\).
 
-- [ ] $-t^{-11/2}(1/11-1/(7t^2))+C$
-- [ ] $t^{-11/2}(1/11-1/(7t^2))+C$
-- [x] $-t^{-11/2}(1/11+t^2/7)+C$
-- [ ] $t^{-11/2}(1/11+1/(7t^2))+C$
+- [ ] \(-t^{-11/2}(1/11- t^2/7)+C\)
+- [ ] \(t^{-11/2}(1/11-t^2/7)+C\)
+- [x] \(-t^{-11/2}(1/11+t^2/7)+C\)
+- [ ] \(t^{-11/2}(1/11+t^2/7)+C\)
 
 ---
 
-Since $dt=\sec x\,t\,dx$ and $\sec x=(t+t^{-1})/2$, the integral becomes $\frac12\int(t^{-9/2}+t^{-13/2})dt$. Its antiderivative is $-t^{-7/2}/7-t^{-11/2}/11+C$, equal to the third option, $-t^{-11/2}(1/11+t^2/7)+C$.
+Put \(t=\sec x+\tan x\). Then \(dt=\sec x\,t\,dx\) and \(\sec x=(t+t^{-1})/2\). Therefore the integral becomes \(\frac12\int(t^{-9/2}+t^{-13/2})\,dt=-t^{-7/2}/7-t^{-11/2}/11+C\). Factor \(t^{-11/2}\) to obtain option (C).
 </Quiz>
 
-<Quiz id="math-integrals-adv-pyq-2007-p1" title="IIT-JEE 2007 · Paper 1">
-**[Verified PYQ · IIT-JEE 2007 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+<Quiz id="math-integrals-adv-pyq-2007-p1-q57" title="JEE Advanced 2007 · Paper 1 · Q57">
+**Verified PYQ · JEE Advanced 2007 · Paper 1 · Question 57**
 
-Let $F(x)$ be an indefinite integral of $\sin^2x$. Consider:
+Let \(F(x)\) be an indefinite integral of \(\sin^2x\). Consider:
 
-I. $F(x+\pi)=F(x)$ for all real $x$.
+I. \(F(x+\pi)=F(x)\) for all real \(x\).
 
-II. $\sin^2(x+\pi)=\sin^2x$ for all real $x$.
+II. \(\sin^2(x+\pi)=\sin^2x\) for all real \(x\).
 
-Which is correct?
+Which statement is correct?
 
 - [ ] Both statements are true, and II explains I.
 - [ ] Both statements are true, but II does not explain I.
@@ -48,75 +47,285 @@ Which is correct?
 
 ---
 
-An antiderivative is $F(x)=x/2-\sin(2x)/4+C$, so $F(x+\pi)=F(x)+\pi/2$; I is false. The integrand $\sin^2x$ has period $\pi$, so II is true.
+An antiderivative is \(F(x)=x/2-\sin2x/4+C\). Hence \(F(x+\pi)=F(x)+\pi/2\), so I is false. The integrand \(\sin^2x\) has period \(\pi\), so II is true.
 </Quiz>
 
-<Quiz id="math-integrals-adv-pyq-2007-p2" title="IIT-JEE 2007 · Paper 2">
-**[Verified PYQ · IIT-JEE 2007 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+<Quiz id="math-integrals-adv-pyq-2007-p2-q52" title="JEE Advanced 2007 · Paper 2 · Q52">
+**Verified PYQ · JEE Advanced 2007 · Paper 2 · Question 52**
 
-For $n\ge2$, define $f(x)=x/(1+x^n)^{1/n}$, and let $g$ be the composition of $f$ with itself $n$ times. Evaluate $\int x^{n-2}g(x)\,dx$.
+For \(n\ge2\), let \(f(x)=\frac{x}{(1+x^n)^{1/n}}\), and let \(g\) be the composition of \(f\) with itself \(n\) times. Evaluate \(\int x^{n-2}g(x)\,dx\).
 
-- [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
-- [ ] $\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C$
-- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n(n+1)}+C$
-- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n+1}+C$
+- [x] \(\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C\)
+- [ ] \(\frac{(1+nx^n)^{1-1/n}}{n-1}+C\)
+- [ ] \(\frac{(1+nx^n)^{1+1/n}}{n(n+1)}+C\)
+- [ ] \(\frac{(1+nx^n)^{1+1/n}}{n+1}+C\)
 
 ---
 
-Iteration gives $g(x)=x/(1+nx^n)^{1/n}$. Hence the integrand is $x^{n-1}(1+nx^n)^{-1/n}$. Put $u=1+nx^n$, so $du=n^2x^{n-1}dx$. The integral is $\frac1\{n^2\}\int u^{-1/n}du=\frac{u^{1-1/n}}{n(n-1)}+C$.
+One composition changes \(x/(1+kx^n)^{1/n}\) to \(x/(1+(k+1)x^n)^{1/n}\). Therefore \(g(x)=x/(1+nx^n)^{1/n}\). Put \(u=1+nx^n\), so \(du=n^2x^{n-1}\,dx\). The integral becomes \(\frac1{n^2}\int u^{-1/n}\,du=\frac{u^{1-1/n}}{n(n-1)}+C\).
 </Quiz>
 
-## Original probable practice — not PYQs
+## Original practice — not PYQs
 
-<Quiz id="math-integrals-adv-prob-01" title="Substitution">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-integrals-adv-practice-04" title="Partial fractions with quadratic factors">
+**Original practice — not a PYQ.**
 
-Evaluate $\int \frac{2x}{1+x^2}\,dx$.
+Evaluate \(\int\frac{dx}{(x^2+1)(x^2+4)}\).
 
-- [x] $\ln(1+x^2)+C$
-- [ ] $2\ln(1+x^2)+C$
-- [ ] $\tan^{-1}(x^2)+C$
-- [ ] $\frac{1}{1+x^2}+C$
+- [x] \(\frac13(\tan^{-1}x-\frac12\tan^{-1}(x/2))+C\)
+- [ ] \(\tan^{-1}x-\tan^{-1}(x/2)+C\)
+- [ ] \(\frac12(\tan^{-1}x-\tan^{-1}(x/2))+C\)
+- [ ] (rac13lnleft|rac{x^2+1}{x^2+4}ight|+C)
 
 ---
 
-Put $u=1+x^2$, so $du=2x\,dx$. The integral is $\ln|u|+C=\ln(1+x^2)+C$.
+Use \(\frac1{(x^2+1)(x^2+4)}=\frac13(\frac1{x^2+1}-\frac1{x^2+4})\). Integrate both inverse-tangent forms.
 </Quiz>
 
-<Quiz id="math-integrals-adv-prob-02" title="Integration by parts">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-integrals-adv-practice-05" title="Reflection property">
+**Original practice — not a PYQ.**
 
-Evaluate $\int x\cos x\,dx$.
+Evaluate \(\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx\).
 
-- [x] $x\sin x+\cos x+C$
-- [ ] $x\sin x-\cos x+C$
-- [ ] $x\cos x+\sin x+C$
-- [ ] $-x\sin x+\cos x+C$
+- [ ] \(\pi/8\)
+- [x] \(\pi/4\)
+- [ ] \(\pi/2\)
+- [ ] (1)
 
 ---
 
-Take $u=x$, $dv=\cos x\,dx$. Then $\int x\cos x\,dx=x\sin x-\int\sin x\,dx=x\sin x+\cos x+C$.
+Under \(x\mapsto\pi/2-x\), the integral is also \(\int_0^{\pi/2}\frac{\cos x}{\sin x+\cos x}\,dx\). Adding both forms gives \(2I=\pi/2\), hence \(I=\pi/4\).
 </Quiz>
 
-<Quiz id="math-integrals-adv-prob-03" title="Partial fractions">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-integrals-adv-practice-06" title="Quadratic denominator with a linear numerator">
+**Original practice — not a PYQ.**
 
-Evaluate $\int \frac{1}{x^2-1}\,dx$, for $|x|>1$.
+Evaluate \(\int\frac{3x+2}{x^2+2x+5}\,dx\).
 
-- [x] $\frac12\ln\left|\frac{x-1}{x+1}\right|+C$
-- [ ] $\ln|x^2-1|+C$
-- [ ] $\tan^{-1}x+C$
-- [ ] $\frac12\ln|x^2-1|+C$
+- [x] \(\frac32\ln(x^2+2x+5)-\frac12\tan^{-1}\frac{x+1}{2}+C\)
+- [ ] \(\frac32\ln(x^2+2x+5)+\frac12\tan^{-1}\frac{x+1}{2}+C\)
+- [ ] \(\ln(x^2+2x+5)-\tan^{-1}(x+1)+C\)
+- [ ] \(\frac32\ln(x^2+2x+5)-\tan^{-1}\frac{x+1}{2}+C\)
 
 ---
 
-Use $1/(x^2-1)=\frac12[1/(x-1)-1/(x+1)]$. Integrating gives $\frac12\ln|(x-1)/(x+1)|+C$.
+Write \(3x+2=\frac32(2x+2)-1\). The first term gives \(\frac32\ln Q\). For the remainder, \(Q=(x+1)^2+4\), so \(\int dx/Q=\frac12\tan^{-1}((x+1)/2)\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-07" title="Rational derivative with a repeated denominator">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{x}{(x^2+1)^2}\,dx\).
+
+- [ ] \(\frac1{2(x^2+1)}+C\)
+- [x] \(-\frac1{2(x^2+1)}+C\)
+- [ ] \(\ln(x^2+1)+C\)
+- [ ] \(-\frac1{x^2+1}+C\)
+
+---
+
+Put \(u=x^2+1\), \(du=2x\,dx\). Then \(\frac12\int u^{-2}\,du=-1/(2u)+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-08" title="Distinct real roots">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{dx}{x^2-1}\), for \(|x|>1\).
+
+- [x] \(\frac12\ln\left|\frac{x-1}{x+1}\right|+C\)
+- [ ] \(\ln|x^2-1|+C\)
+- [ ] \(\tan^{-1}x+C\)
+- [ ] \(\frac12\ln|x^2-1|+C\)
+
+---
+
+Factor \(x^2-1=(x-1)(x+1)\). The decomposition is \(\frac12(1/(x-1)-1/(x+1))\); integrate term by term.
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-09" title="Definite integral by substitution">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx\).
+
+- [ ] \(\pi/4\)
+- [x] \(\pi/2\)
+- [ ] \(\pi\)
+- [ ] (1)
+
+---
+
+Put \(u=\cos x\), \(du=-\sin x\,dx\). The limits change from \(1\) to \(-1\), giving \(\int_{-1}^1du/(1+u^2)=\pi/2\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-10" title="Definite radical integral">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int_0^1\frac{x}{\sqrt{1-x^2}}\,dx\).
+
+- [ ] (1/2)
+- [x] (1)
+- [ ] (pi/4)
+- [ ] (2)
+
+---
+
+Put \(u=1-x^2\), \(du=-2x\,dx\). The integral is \(-\frac12\int_1^0u^{-1/2}\,du=1\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-11" title="Area between two curves">
+**Original practice — not a PYQ.**
+
+The area enclosed by \(y=2x\) and \(y=x^2\) between their intersections is:
+
+- [ ] (1)
+- [x] (4/3)
+- [ ] (2)
+- [ ] (8/3)
+
+---
+
+The intersections satisfy \(x^2=2x\), so \(x=0,2\). The line is above the parabola on this interval. Area \(=\int_0^2(2x-x^2)\,dx=4/3\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-12" title="Integration by parts with an endpoint">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int_0^{\pi/2}x\cos x\,dx\).
+
+- [ ] \(\frac\pi2+1\)
+- [x] \(\frac\pi2-1\)
+- [ ] (1)
+- [ ] (pi/2)
+
+---
+
+By parts, \(\int x\cos x\,dx=x\sin x+\cos x\). Evaluating from \(0\) to \(\pi/2\) gives \(\pi/2-1\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-13" title="Improper logarithmic integral">
+**Original practice — not a PYQ.**
+
+Evaluate the convergent improper integral \(\int_0^1\ln x\,dx\).
+
+- [ ] (0)
+- [x] (-1)
+- [ ] (1)
+- [ ] (-1/2)
+
+---
+
+An antiderivative is \(x\ln x-x\). The limit \(x\ln x\to0\) as \(x\to0^+\), so the value is \(-1\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-14" title="Completed-square denominator">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{dx}{x^2+2x+2}\).
+
+- [x] \(\tan^{-1}(x+1)+C\)
+- [ ] \(\frac12\tan^{-1}(x+1)+C\)
+- [ ] \(\ln(x^2+2x+2)+C\)
+- [ ] \(\sin^{-1}(x+1)+C\)
+
+---
+
+Complete the square: \(x^2+2x+2=(x+1)^2+1\). The integral is \(\tan^{-1}(x+1)+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-15" title="Exponential substitution">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{e^x}{1+e^x}\,dx\).
+
+- [ ] \(\frac{e^x}{1+e^x}+C\)
+- [x] \(\ln(1+e^x)+C\)
+- [ ] \(\ln(e^x)+C\)
+- [ ] \(\tan^{-1}(e^x)+C\)
+
+---
+
+Put \(u=1+e^x\), so \(du=e^x\,dx\). The result is \(\ln u+C=\ln(1+e^x)+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-16" title="Linear numerator under a radical">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{2x+1}{\sqrt{x^2+x+1}}\,dx\).
+
+- [ ] \(\sqrt{x^2+x+1}+C\)
+- [x] \(2\sqrt{x^2+x+1}+C\)
+- [ ] \(\ln|x^2+x+1|+C\)
+- [ ] \(\tan^{-1}(2x+1)+C\)
+
+---
+
+The derivative of \(Q=x^2+x+1\) is \(2x+1\). Therefore \(\int Q^{-1/2}\,dQ=2\sqrt Q+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-17" title="Simplifying a rational integrand">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int\frac{x^2+2}{x^2+1}\,dx\).
+
+- [ ] \(x-\tan^{-1}x+C\)
+- [x] \(x+\tan^{-1}x+C\)
+- [ ] \(\ln(x^2+1)+C\)
+- [ ] \(2\tan^{-1}x+C\)
+
+---
+
+Divide or split the numerator: \((x^2+2)/(x^2+1)=1+1/(x^2+1)\). Integrate to obtain \(x+\tan^{-1}x+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-18" title="Repeated integration by parts">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int x^2e^x\,dx\).
+
+- [x] \(e^x(x^2-2x+2)+C\)
+- [ ] \(e^x(x^2+2x+2)+C\)
+- [ ] \(e^x(x^2-2)+C\)
+- [ ] \(e^x(x^2-x+1)+C\)
+
+---
+
+Use parts twice: \(\int x^2e^x\,dx=x^2e^x-2\int xe^x\,dx=e^x(x^2-2x+2)+C\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-19" title="Definite integral by integration by parts">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int_0^\pi x\sin x\,dx\).
+
+- [ ] (0)
+- [ ] (1)
+- [x] (pi)
+- [ ] (2pi)
+
+---
+
+By parts, \(\int x\sin x\,dx=-x\cos x+\sin x\). At \(\pi\) this is \(\pi\); at \(0\) it is \(0\).
+</Quiz>
+
+<Quiz id="math-integrals-adv-practice-20" title="Radical substitution with changed limits">
+**Original practice — not a PYQ.**
+
+Evaluate \(\int_0^1\frac{dx}{\sqrt{x}(1+\sqrt{x})}\).
+
+- [x] \(2(1-\ln2)\)
+- [ ] \(\ln2\)
+- [ ] \(2\ln2\)
+- [ ] \(1-\ln2\)
+
+---
+
+Put \(t=\sqrt{x}\), so \(x=t^2\), \(dx=2t\,dt\), and the limits remain \(0,1\). The integral is \(2\int_0^1dt/(1+t)=2\ln2\).
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-JEE Advanced marking varies by paper and question. These native results show correctness, not an official total or a partial-credit estimate.
+JEE Advanced marking schemes vary by paper and question type. These native results show correctness, not an official total or partial-credit estimate.
 
-**PYQ source:** [Chapter-wise indefinite-integration archive](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
+**Official paper references:** [JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) · [JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) · [JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) · [Official archive](https://jeeadv.ac.in/archive.html).

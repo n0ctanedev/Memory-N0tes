@@ -1,6 +1,6 @@
 ---
 title: "Integrals — General MCQ"
-description: "Twenty-four progressive Class XII Mathematics MCQs on integration methods, CHSE quadratic forms and definite integrals."
+description: "Thirty progressive Class XII Mathematics MCQs on the CHSE Integrals syllabus and standard quadratic and radical forms."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -11,7 +11,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Integrals — General MCQ
 
-24 original questions, progressing from direct antiderivatives to the full CHSE quadratic/radical forms and definite-integral properties.
+30 original questions, progressing from direct antiderivatives and substitution to CHSE quadratic/radical forms, partial fractions, integration by parts and definite-integral properties.
 
 ## A · Direct integration and substitution
 
@@ -387,6 +387,76 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
     </Quiz>
   </TabItem>
 </Tabs>
+
+
+## F · Standard forms and definite-integral applications
+
+<Quiz id="math-int-gen-q25" autoNumber={true} autoSubmit={true}>
+  Evaluate \(\int \frac{dx}{x^2-16}\), for \(|x|>4\).
+
+  - [ ] \(\frac14\ln\left|\frac{x+4}{x-4}\right|+C\)
+  - [x] \(\frac18\ln\left|\frac{x-4}{x+4}\right|+C\)
+  - [ ] \(\frac14\tan^{-1}(x/4)+C\)
+  - [ ] \(\ln|x^2-16|+C\)
+
+  Factor \(x^2-16=(x-4)(x+4)\). The partial fractions are \(\frac18\left(\frac1{x-4}-\frac1{x+4}\right)\), which gives the keyed logarithm.
+</Quiz>
+
+<Quiz id="math-int-gen-q26" autoNumber={true} autoSubmit={true}>
+  Evaluate \(\int \frac{dx}{\sqrt{25-x^2}}\), for \(-5<x<5\).
+
+  - [ ] \(\ln|x+\sqrt{25-x^2}|+C\)
+  - [ ] \(\tan^{-1}(x/5)+C\)
+  - [x] \(\sin^{-1}(x/5)+C\)
+  - [ ] \(5\sin^{-1}(x/5)+C\)
+
+  Differentiate \(\sin^{-1}(x/5)\): its derivative is \(1/\sqrt{25-x^2}\).
+</Quiz>
+
+<Quiz id="math-int-gen-q27" autoNumber={true} autoSubmit={true}>
+  Which is an antiderivative of \(\sqrt{x^2-9}\) on \(x>3\)?
+
+  - [ ] \(\frac{x}{2}\sqrt{x^2-9}+\frac92\ln|x+\sqrt{x^2-9}|+C\)
+  - [x] \(\frac{x}{2}\sqrt{x^2-9}-\frac92\ln|x+\sqrt{x^2-9}|+C\)
+  - [ ] \(x\sqrt{x^2-9}-9\ln|x+\sqrt{x^2-9}|+C\)
+  - [ ] \(\frac12\sqrt{x^2-9}-\frac92\ln|x+\sqrt{x^2-9}|+C\)
+
+  The standard form is \(\int\sqrt{x^2-a^2}\,dx=\frac{x}{2}\sqrt{x^2-a^2}-\frac{a^2}{2}\ln|x+\sqrt{x^2-a^2}|+C\). Put \(a=3\).
+</Quiz>
+
+<Quiz id="math-int-gen-q28" autoNumber={true} autoSubmit={true}>
+  Evaluate \(\int\frac{x+3}{\sqrt{x^2+6x+13}}\,dx\).
+
+  - [ ] \(\ln|x^2+6x+13|+C\)
+  - [ ] \(\frac12\sqrt{x^2+6x+13}+C\)
+  - [x] \(\sqrt{x^2+6x+13}+C\)
+  - [ ] \(2\sqrt{x^2+6x+13}+C\)
+
+  The derivative of the expression under the root is \(2x+6=2(x+3)\). The integral is therefore \(\frac12\int Q^{-1/2}\,dQ=\sqrt Q+C\).
+</Quiz>
+
+<Quiz id="math-int-gen-q29" autoNumber={true} autoSubmit={true}>
+  Evaluate \(\int_0^1 xe^{x^2}\,dx\).
+
+  - [ ] \(e-1\)
+  - [x] \(\frac{e-1}{2}\)
+  - [ ] \(\frac{e}{2}\)
+  - [ ] \(1-\frac1e\)
+
+  Put \(u=x^2\), so \(du=2x\,dx\). The transformed limits are \(0\) and \(1\), giving \(\frac12[e^u]_0^1=\frac{e-1}{2}\).
+</Quiz>
+
+<Quiz id="math-int-gen-q30" autoNumber={true} autoSubmit={true}>
+  Evaluate \(\int \sin x\cos x\,dx\).
+
+  - [ ] \(\cos^2x+C\)
+  - [ ] \(\sin^2x+C\)
+  - [x] \(\frac12\sin^2x+C\)
+  - [ ] \(\frac12\cos^2x+C\)
+
+  Put \(u=\sin x\), \(du=\cos x\,dx\). Then the integral is \(\int u\,du=\frac12u^2+C\).
+</Quiz>
+
 
 ## Results
 
