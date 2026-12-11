@@ -101,6 +101,7 @@ const config = {
       },
     },
     pwa: {
+      appleTouchIcon: 'favicon.svg',
       notifications: {
         blog: { enabled: true, sender: 'Memory N0tes' },
         announcements: false,
