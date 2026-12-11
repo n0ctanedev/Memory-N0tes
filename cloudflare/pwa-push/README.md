@@ -19,6 +19,8 @@ The Worker does not poll the site or use Periodic Background Sync. A Cloudflare 
 
 The public VAPID key is stored in Worker vars and exposed only by /api/config.
 
+The setup CLI creates this project's KV namespace as `memory-n0tes-SUBSCRIPTIONS`. This is the Cloudflare resource name; the Worker binding remains `SUBSCRIPTIONS` and must not be renamed.
+
 ## Deployment
 
 Use the project CLI from the documentation project root:
