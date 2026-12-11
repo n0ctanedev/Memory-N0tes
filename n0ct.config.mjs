@@ -124,7 +124,6 @@ const config = {
             text: 'Open chapter',
             href: '/topics/maths/applications-of-derivatives/',
           },
-          startDate: '2026-12-12',
           endDate: '2027-01-11',
         },
       ],
