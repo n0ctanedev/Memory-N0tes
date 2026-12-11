@@ -15,29 +15,29 @@ These results follow **Elements of Mathematics, Class XII, Chapter 9**. The list
 Let $t=g(x)$, and let $F'(t)=f(t)$. By the chain rule,
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{d}{dx}F(g(x)) \\
-=F'(g(x))g'(x) \\
-=f(g(x))g'(x).
-\end{gathered}
+&=F'(g(x))g'(x) \\
+&=f(g(x))g'(x).
+\end{aligned}
 $
 
 Therefore an antiderivative is
 
 $
-\begin{gathered}
+\begin{aligned}
 \boxed{\int f(g(x))g'(x)\,dx \\
-=\int f(t)\,dt,\qquad t=g(x)}.
-\end{gathered}
+&=\int f(t)\,dt,\qquad t=g(x)}.
+\end{aligned}
 $
 
 For a definite integral, transform both limits with the same substitution:
 
 $
-\begin{gathered}
+\begin{aligned}
 \boxed{\int_a^b f(g(x))g'(x)\,dx \\
-=\int_{g(a)}^{g(b)}f(t)\,dt}.
-\end{gathered}
+&=\int_{g(a)}^{g(b)}f(t)\,dt}.
+\end{aligned}
 $
 
 ## How is the integration-by-parts formula obtained?
@@ -61,37 +61,37 @@ Choose $u$ so that $du$ is simpler than the original factor. The result should r
 For $a>0$:
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{d}{dx}\left[\frac1a\tan^{-1}\left(\frac xa\right)\right] \\
-=\frac1{x^2+a^2}.
-\end{gathered}
+&=\frac1{x^2+a^2}.
+\end{aligned}
 $
 
 Hence
 
 $
-\begin{gathered}
+\begin{aligned}
 \boxed{\int\frac{dx}{x^2+a^2} \\
-=\frac1a\tan^{-1}\left(\frac xa\right)+C}.
-\end{gathered}
+&=\frac1a\tan^{-1}\left(\frac xa\right)+C}.
+\end{aligned}
 $
 
 Also,
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{d}{dx}\left[\sin^{-1}\left(\frac xa\right)\right] \\
-=\frac1{\sqrt{a^2-x^2}}
-\end{gathered}
+&=\frac1{\sqrt{a^2-x^2}}
+\end{aligned}
 $
 
 on $|x|<a$. Thus
 
 $
-\begin{gathered}
+\begin{aligned}
 \boxed{\int\frac{dx}{\sqrt{a^2-x^2}} \\
-=\sin^{-1}\left(\frac xa\right)+C}.
-\end{gathered}
+&=\sin^{-1}\left(\frac xa\right)+C}.
+\end{aligned}
 $
 
 ## How is a linear numerator split over a quadratic denominator?
@@ -108,13 +108,13 @@ $
 Then
 
 $
-\begin{gathered}
+\begin{aligned}
 \boxed{ \\
 \int\frac{px+q}{Q}\,dx \\
-=\frac{p}{2a}\ln|Q| \\
+&=\frac{p}{2a}\ln|Q| \\
 +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q} \\
 }.
-\end{gathered}
+\end{aligned}
 $
 
 The first part is logarithmic; complete the square or factorise $Q$ to evaluate the remaining standard integral.

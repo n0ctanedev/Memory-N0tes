@@ -17,10 +17,10 @@ Let the displacement of a particle at time $t$ be $s=f(t)$.
 The average velocity over a short interval $\Delta t$ is
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{\Delta s}{\Delta t} \\
-=\frac{f(t+\Delta t)-f(t)}{\Delta t}.
-\end{gathered}
+&=\frac{f(t+\Delta t)-f(t)}{\Delta t}.
+\end{aligned}
 $
 
 Taking the limit as $\Delta t\to0$ gives instantaneous velocity:
@@ -91,10 +91,10 @@ At an interior stationary point $x=c$, $f'(c)=0$.
 **Second derivative test:** if $f''$ is continuous near $c$, Taylor's local expansion gives
 
 $
-\begin{gathered}
+\begin{aligned}
 f(c+h)-f(c) \\
-=\frac12 f''(c)h^2+o(h^2),
-\end{gathered}
+&=\frac12 f''(c)h^2+o(h^2),
+\end{aligned}
 $
 
 because $f'(c)=0$. For small non-zero $h$, the sign is therefore determined by $f''(c)$:
@@ -110,10 +110,10 @@ For absolute extrema on a closed interval, compare every interior critical value
 Let $y=f(x)$ and increase $x$ by a small amount $\Delta x$. Differentiability gives
 
 $
-\begin{gathered}
+\begin{aligned}
 \Delta y=f(x+\Delta x)-f(x) \\
-=f'(x)\Delta x+o(\Delta x).
-\end{gathered}
+&=f'(x)\Delta x+o(\Delta x).
+\end{aligned}
 $
 
 The differential is defined by the linear part:
@@ -127,11 +127,11 @@ For a sufficiently small increment, take $dx=\Delta x$ and use $\Delta y\approx 
 For $y=x^n$:
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{dy}{y} \\
-=\frac{nx^{n-1}dx}{x^n} \\
-=\boxed{n\frac{dx}{x}}.
-\end{gathered}
+&=\frac{nx^{n-1}dx}{x^n} \\
+&=\boxed{n\frac{dx}{x}}.
+\end{aligned}
 $
 
 Thus the approximate percentage error in $y=x^n$ is $n$ times the percentage error in $x$, for small relative error.

@@ -271,11 +271,11 @@ $
 **L'Hôpital's rule** applies directly to a quotient of differentiable functions when the limit is of the form $0/0$ or $\infty/\infty$ and the derivative quotient limit exists (or diverges in the permitted extended sense):
 
 $
-\begin{gathered}
+\begin{aligned}
 \lim_{x\to a}\frac{f(x)}{g(x)} \\
-= \\
+&= \\
 \lim_{x\to a}\frac{f'(x)}{g'(x)}
-\end{gathered}
+\end{aligned}
 $
 
 provided the theorem's hypotheses hold. It is not a licence to differentiate numerator and denominator in every limit.

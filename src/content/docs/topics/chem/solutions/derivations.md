@@ -93,11 +93,11 @@ $
 Substitute mole expressions:
 
 $
-\begin{gathered}
+\begin{aligned}
 \frac{\Delta p_1}{p_1^0} \\
-=\frac{w_2/M_2}{w_1/M_1} \\
-=\frac{w_2M_1}{M_2w_1}
-\end{gathered}
+&=\frac{w_2/M_2}{w_1/M_1} \\
+&=\frac{w_2M_1}{M_2w_1}
+\end{aligned}
 $
 
 Rearrange:
@@ -119,10 +119,10 @@ $
 For $w_2$ g solute of molar mass $M_2$ in $w_1$ g solvent:
 
 $
-\begin{gathered}
+\begin{aligned}
 m=\frac{w_2/M_2}{w_1/1000} \\
-=\frac{1000w_2}{M_2w_1}
-\end{gathered}
+&=\frac{1000w_2}{M_2w_1}
+\end{aligned}
 $
 
 Substitute into the boiling-point relation:
@@ -231,10 +231,10 @@ Start with 1 mol of A. Let the degree of association be $\alpha$.
 Total moles of particles after association:
 
 $
-\begin{gathered}
+\begin{aligned}
 n_{\mathrm{particles}}=1-\alpha+\frac{\alpha}{2} \\
-=1-\frac{\alpha}{2}
-\end{gathered}
+&=1-\frac{\alpha}{2}
+\end{aligned}
 $
 
 Initial moles of particles = 1. Therefore:
