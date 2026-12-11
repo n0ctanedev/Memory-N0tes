@@ -22,7 +22,7 @@ These publishers/material collections may be evaluated for chapter-wise practice
 - **Arihant** — entrance-exam practice and PYQ publications: https://arihantbooks.com/
 - **Xam Idea** — possible board-practice reference; verify an Odisha CHSE-specific edition before use.
 - **Usha Publications** — possible board-practice reference; verify an Odisha CHSE-specific edition before use.
-- **Lumineet** — chapter-wise JEE Main PYQ archive used as a question locator; verify each item against the original paper and official NTA answer key: https://www.lumineet.com/
+- **Lumineet** — chapter-wise JEE Main PYQ archive used as a question locator; verify each item against the original paper and official NTA answer key: https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q12
 
 ## Educators and revision-video references
 
@@ -31,7 +31,7 @@ Hindi revision videos may be selected from established educators/channels after 
 - **Physics Wallah (PW)** — https://www.pw.live/
 - **NextToppers (NT)** — https://www.nexttoppers.com/
 - **Science and Fun (SNF)** — https://www.youtube.com/@ScienceAndFun
-- **All About Mathematics (Nitin Goyal)** — Hindi Class XII Maths revision material: https://www.youtube.com/@AllAboutMathematics
+- **All About Mathematics (Nitin Goyal)** — Hindi Class XII Maths revision material: https://www.youtube.com/watch?v=Ru_MxfyVyzQ
 - **Rajwant Sir** — Physics educator; use a verified, chapter-relevant Hindi revision video.
 - **Tapur Ma'am** — NextToppers educator; use a verified, chapter-relevant Hindi revision video.
 
