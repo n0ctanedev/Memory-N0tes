@@ -22,6 +22,7 @@ if (!scopeJavaScript.includes(packageUrl)) {
 }
 const scopeUrl = 'data:text/javascript;base64,' + Buffer.from(scopeJavaScript).toString('base64');
 const { filterSubjectScopedResults } = await import(scopeUrl);
+const { rankSearchResults } = await import(packageUrl);
 
 const basePath = '/memory-n0tes/';
 const pages = [
@@ -73,4 +74,52 @@ test('subject matching includes nested chapter routes but not similarly prefixed
     false,
   );
   assert.deepEqual(results.map((page) => page.title), ['Maths', 'Nested maths']);
+});
+
+test('N0ctane 1.6.3 consolidates canonical Pagefind aliases and merges unique section matches', () => {
+  const results = rankSearchResults(
+    [
+      {
+        url: '/memory-n0tes/topics/maths/integrals/index.html?source=pagefind',
+        title: 'Integrals',
+        excerpt: 'Original result',
+        sub_results: [
+          {
+            url: '/memory-n0tes/topics/maths/integrals/index.html#standard-forms',
+            title: 'Standard forms',
+          },
+        ],
+      },
+      {
+        url: '/memory-n0tes/topics/maths/integrals/?source=alias#top',
+        title: 'Duplicate alias',
+        excerpt: 'Duplicate result',
+        sub_results: [
+          {
+            url: '/memory-n0tes/topics/maths/integrals/#standard-forms',
+            title: 'Standard forms duplicate',
+          },
+          {
+            url: '/memory-n0tes/topics/maths/integrals/#integration-by-parts',
+            title: 'Integration by parts',
+          },
+        ],
+      },
+    ],
+    '/memory-n0tes/topics/maths/integrals/',
+    {
+      proximity: {
+        priority: ['same-page', 'same-directory', 'same-parent', 'global'],
+      },
+    },
+    basePath,
+  );
+
+  assert.equal(results.length, 1);
+  assert.equal(results[0].result.title, 'Integrals');
+  assert.equal(results[0].result.excerpt, 'Original result');
+  assert.deepEqual(
+    results[0].result.sub_results.map((section) => section.title),
+    ['Standard forms', 'Integration by parts'],
+  );
 });
