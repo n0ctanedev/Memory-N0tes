@@ -34,6 +34,27 @@ function checkFrontmatter(data, label) {
   }
 }
 
+function checkInternalSearchTags(data, label) {
+  const frontmatter = data.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const tagBlock = frontmatter?.[1]?.match(/^tags:\s*\r?\n((?:[ \t]+-[^\r\n]*(?:\r?\n|$))+)/m);
+  if (!tagBlock) {
+    errors.push(label + ": missing internal search tags");
+    return;
+  }
+
+  const tags = tagBlock[1].split(/\r?\n/)
+    .map(line => line.replace(/^[ \t]*-[ \t]*/, '').trim())
+    .filter(Boolean)
+    .map(tag => tag.replace(/^(?:'([^']*)'|"([^"]*)")$/, (_match, single, double) => single ?? double));
+
+  if (tags.length === 0) errors.push(label + ": internal search tags must not be empty");
+  if (tags.length > 20) errors.push(label + ": has " + tags.length + " internal search tags; maximum is 20");
+  const normalized = tags.map(tag => tag.toLocaleLowerCase());
+  if (new Set(normalized).size !== normalized.length) {
+    errors.push(label + ": internal search tags contain duplicate entries");
+  }
+}
+
 function checkQuizPage(data, label, examPage = false, minimum = 0) {
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   const ids = new Set();
@@ -129,6 +150,10 @@ async function checkPage(file, subject, chapter, name) {
   pageCount++;
   checkFrontmatter(data, label);
 
+  if (["index.md", "index.mdx", "formula-sheet.md", "rule-sheet.md"].includes(name)) {
+    checkInternalSearchTags(data, label);
+  }
+
   const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
   if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
@@ -200,6 +225,14 @@ try {
   }
   if (!/quizDefaults\s*:\s*\{[^}]*shuffle\s*:\s*true/.test(config)) {
     errors.push("Quiz config: site-wide answer shuffle must be enabled");
+  }
+  if (!/tags:\s*\{\s*show:\s*false\s*\}/.test(config)) {
+    errors.push("Search tags: integrations.tags.show must be false so internal tags are hidden");
+  }
+  const searchWeights = config.match(/metaWeights:\s*\{\s*tags:\s*(\d+),\s*title:\s*(\d+),\s*description:\s*(\d+)/);
+  if (!searchWeights || !(Number(searchWeights[1]) > Number(searchWeights[2]) &&
+      Number(searchWeights[2]) > Number(searchWeights[3]) && Number(searchWeights[3]) > 1)) {
+    errors.push("Search weights: require tags > title > description > default content weight (1)");
   }
 } catch {
   errors.push("Quiz config: unable to read n0ct.config.mjs");
