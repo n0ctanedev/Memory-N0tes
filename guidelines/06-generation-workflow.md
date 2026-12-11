@@ -16,7 +16,8 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Hindi revision videos from trusted teachers/channels.
+- Three chapter-relevant Hindi/Hinglish revision videos in the ~10-minute, ~30-minute and >1-hour bands, each from a different YouTube channel; record verified runtimes and scope.
+- Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures and their reuse/licensing status.
 
@@ -25,26 +26,28 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place the Hindi synced video tabs at the top.
+- Place the three distinct-channel revision-video tabs at the top, with actual runtimes right-aligned in minutes.
 - Curate notes from the correct subject source and syllabus.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
 
 ## 4. Create optional reference pages
 
-Create relevant formula, rule and resources pages only when useful. Formula sheets use identity/formula pairs with one individually boxed formula per entry. Rule sheets use a compact table. Never create empty optional files.
+Create relevant formula, rule and resources pages only when useful. Formula sheets use a setup/conditions → final-result layout: box only the final formula/result, leave conventions/cases/intermediate steps unboxed, and separate each variant with a blank line. Rule sheets use a compact table. Never create empty optional files.
 
 ## 5. Create derivations or diagrams
 
 - PCM: write full, reproducible derivations where appropriate.
 - Biology: add useful diagrams and processes.
-- Include graphs and figures where they improve understanding.
+- Audit official PYQ pages for graph/diagram-dependent questions. Preserve source diagrams faithfully; if suitable visual PYQs are unavailable, add original graph-based practice items where the topic supports them and label them Practice.
+- Include graphs and figures where they materially contribute to the reasoning; do not add decoration.
 - Store downloaded assets inside the chapter's assets/ folder and avoid duplicate files.
 
 ## 6. Create Boards Questions and General MCQ
 
 - Boards Questions must contain **at least 30 distinct questions**, with complete worked answers. Cover the full CHSE chapter scope, include identifiable CHSE PYQs wherever available and fill topic/format gaps with source-grounded CHSE-pattern probables. Include short, long, numerical, proof, graph and diagram formats where applicable to the current CHSE pattern.
 - General MCQ must contain **at least 25 distinct native Quiz questions**, each with a checked answer and explanation. Cover the chapter progressively from foundational understanding to challenging application/synthesis.
+- Audit every JEE Main and JEE Advanced question source for graphs/diagrams; include a few genuine graph/diagram-dependent items where relevant, using verified source diagrams for PYQs or original SVGs for clearly labelled Practice.
 - Use stable question numbering for Boards Questions (Q01, Q02, …) and stable unique Quiz IDs for MCQs.
 - Vary the tested skill and difficulty. Do not pad counts with duplicates, cosmetic number changes or unsupported filler.
 - Do not label invented practice as a sourced probable or PYQ. Preserve source locators and verification notes in chapter resources/disclosure.
