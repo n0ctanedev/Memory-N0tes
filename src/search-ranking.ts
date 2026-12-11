@@ -18,13 +18,6 @@ export interface RankedSearchResult<T> {
   relevance: number;
 }
 
-const DEFAULT_SEARCH_PRIORITY: readonly N0ctSearchScope[] = [
-  'same-page',
-  'same-directory',
-  'same-parent',
-  'global',
-];
-
 function decodeSegment(segment: string): string {
   try {
     return decodeURIComponent(segment);
