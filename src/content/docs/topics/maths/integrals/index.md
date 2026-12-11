@@ -10,7 +10,7 @@ sidebar:
 
 <small>Elements of Mathematics · Class XII · Chapter 9</small>
 
-[Chapter formula sheet](/topics/maths/integrals/formula-sheet/) · [CHSE written practice](/topics/maths/integrals/boards-questions/) · [General MCQ](/topics/maths/integrals/general-mcq/)
+[Chapter formula sheet](/topics/maths/integrals/formula-sheet/) · [General MCQ](/topics/maths/integrals/general-mcq/)
 
 ## Chapter map
 
@@ -88,7 +88,6 @@ $
 
 Differentiate the result as a quick check.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Substitution
 
@@ -115,7 +114,6 @@ $
 
 For a definite integral, either substitute back before applying the original limits, or transform both limits to the new variable. Do not mix the two approaches.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Trigonometric integrals
 
@@ -145,7 +143,6 @@ $
 \end{aligned}
 $
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Standard quadratic forms
 
@@ -293,7 +290,6 @@ $
 \end{aligned}
 $
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Integration by parts
 
@@ -322,7 +318,6 @@ $
 \int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C
 $
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Definite integrals and the Fundamental Theorem
 
@@ -348,7 +343,6 @@ $
 \end{aligned}
 $
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Properties of definite integrals
 
@@ -377,20 +371,16 @@ because $x^3$ is odd, $\cos x$ is even and their product is odd.
 
 For $I=\int_0^a f(x)\,dx$, substituting $x\mapsto a-x$ gives $I=\int_0^a f(a-x)\,dx$. Add the two expressions if their integrands simplify.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Reduction formulae (Elements extension)
 
 A reduction formula expresses an integral with index $n$ in terms of one with a smaller index. Use integration by parts and the trigonometric identity needed to simplify the residual integral. These are included for the broader Elements chapter; do not treat them as a separate item in the published CHSE core list unless a current syllabus update explicitly adds them.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/integrals/boards-questions/)
 
 ## Connected practice
 
-- [Textbook exercise questions](/topics/maths/integrals/boards-questions/) — source-verified Elements questions only, with original exercise numbering and worked solutions; extraction is pending wherever the printed source cannot yet be verified.
 - [Formula sheet](/topics/maths/integrals/formula-sheet/) — standard forms, techniques and definite-integral properties.
 - [General MCQ](/topics/maths/integrals/general-mcq/) — 24 progressive questions.
-- [Applications of Integrals](/topics/maths/applications-of-integrals/) — area applications after integration methods.
 
 ## Final revision map
 

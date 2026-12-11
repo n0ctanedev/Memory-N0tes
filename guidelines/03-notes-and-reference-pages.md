@@ -1,0 +1,68 @@
+# 3. Notes, diagrams and reference pages
+
+## Chapter overview — index.mdx
+
+Keep the existing overview's content structure and presentation. The extension changes to MDX to support imports and synced tabs; it is not permission to rewrite the chapter into a new format.
+
+- Keep concise, complete, exam-oriented notes.
+- Preserve definitions, laws, conditions, assumptions, units, exceptions, sign conventions, notation, diagrams, graphs, classifications and useful textbook examples.
+- Use headings, tables, callouts and short explanations. Avoid filler, generic study advice and repeated explanations.
+- Put the Hindi revision-video tabs at the very top of the chapter, before the notes.
+- Keep the existing chapter map/quick navigation and final revision summary when present.
+- Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
+- PCB notes use NCERT terminology and treatment while respecting CHSE scope.
+
+## KaTeX — strict correctness
+
+KaTeX correctness is mandatory, especially in Maths.
+
+- Every mathematical expression must use valid single-dollar delimiters. Inline: $...$. Display math: a single $ on a line by itself before and after the expression.
+- This includes variables, numbers with mathematical units, fractions, powers, subscripts, inequalities, vectors, matrices, table expressions, answer choices and worked steps.
+- Never leave TeX commands such as \frac, \sqrt, \Delta, \mathrm, \ce or \boxed outside math delimiters.
+- Do not use $$...$$, \(...\) or \[...\]. Do not mix delimiter styles.
+- Check every opening/closing dollar sign, brace, command and environment. Do not assume a long page is valid because some expressions render.
+- Use source-consistent notation. Define symbols, units, domains, sign conventions and validity conditions.
+- Chemical species and reactions use mhchem inside math, for example $\ce{2H2 + O2 -> 2H2O}$.
+- Multiline derivations use valid aligned or gathered environments. Alignment points must be correct. Do not start a row with a bare equals sign or nest math environments.
+- Use \boxed{...} for final results where helpful. Do not box every intermediate step in ordinary notes.
+
+Visually review rendered math and run the KaTeX check. Fix syntax errors instead of replacing expressions with plain-text approximations.
+
+## Derivations — PCM
+
+Create derivations.md when the chapter contains meaningful derivations, proofs or standard results.
+
+- Give full, reproducible steps; do not replace a derivation with prose or skip a transformation students must reproduce.
+- Start from the correct law, definition, identity, diagram or assumption.
+- State conditions, domains, units, sign conventions and limits affecting the result.
+- Include a graph, physical sketch, circuit, ray diagram or other figure wherever it improves the derivation.
+- Typeset the final result correctly in KaTeX.
+- Do not manufacture derivations for chapters that do not need them.
+
+## Diagrams and processes — Biology
+
+Use diagrams-and-processes.md for useful biological diagrams, structures, pathways, cycles and ordered processes.
+
+- Use clear NCERT-style diagrams where appropriate; a diagram is not compulsory for every subsection.
+- Include accurate labels, orientation, hierarchy, arrows and a short text explanation.
+- Prefer clean original SVGs or properly reusable, attributed assets over blurry screenshots.
+- Store each asset in the chapter's assets/ directory and provide meaningful alt text.
+- Never create a derivations page for Biology.
+
+## Formula sheets — optional
+
+Create formula-sheet.md only when a chapter or subject benefits from a dedicated formula reference.
+
+Present **formula identity → formula(s)** pairs. Box each distinct formula individually with KaTeX. Related formulae can sit together, but must have separate boxes and enough visual spacing to scan comfortably; do not force a line break for every formula.
+
+Keep symbol meanings, SI units, validity conditions and caveats adjacent to the relevant formula, outside the box. Do not add unrelated equations just to fill the sheet. Subject-level formula sheets may remain at topics/<subject>/formula-sheet.md.
+
+## Rule sheets — optional
+
+Create rule-sheet.md for useful rule systems such as IUPAC naming, reaction rules, conventions, classifications or decision procedures.
+
+Use a table with whichever columns fit: **Rule/element**, **When to use**, **How to apply**, **Example**, and **Result/object**. Keep examples correct and sufficiently explicit. Do not create a rule sheet when there is no meaningful rule set.
+
+## Resources — optional
+
+Use resources.md for a small, curated set of useful external references: textbooks, official syllabus/papers, Hindi videos, question-bank references and supplementary learning material. Avoid link dumps. Actual notes and questions must remain useful without opening external links.

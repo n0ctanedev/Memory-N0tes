@@ -1,51 +1,94 @@
 // @ts-check
 
-/** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] @param {boolean} [chapterFormulaSheet] */
-const chapter = (subject, slug, title, middlePage = 'derivations', chapterFormulaSheet = false) => {
-  const middle = middlePage === 'diagrams-and-processes'
-    ? { slug: 'topics/' + subject + '/' + slug + '/diagrams-and-processes', label: 'Diagrams & Processes' }
-    : { slug: 'topics/' + subject + '/' + slug + '/derivations', label: 'Derivations' };
-  const exams = [
-    { slug: 'topics/' + subject + '/' + slug + '/boards-questions', label: 'Boards Questions' },
-    { slug: 'topics/' + subject + '/' + slug + '/jee-mains', label: 'JEE Main' },
-    { slug: 'topics/' + subject + '/' + slug + '/jee-advanced', label: 'JEE Advanced' },
-  ];
-  if (subject === 'phys' || subject === 'chem') exams.push({ slug: 'topics/' + subject + '/' + slug + '/neet', label: 'NEET' });
-  return {
-    label: title, collapsed: true,
-    items: [
-      { slug: 'topics/' + subject + '/' + slug, label: 'Overview' },
-      { slug: 'topics/' + subject + '/' + slug + '/general-mcq', label: 'General MCQ' },
-      ...(chapterFormulaSheet ? [{ slug: 'topics/' + subject + '/' + slug + '/formula-sheet', label: 'Formula Sheet' }] : []),
-      middle, ...exams,
-    ],
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+const docsRoot = resolve(process.cwd(), 'src/content/docs/topics');
+/** @param {string} subject @param {string} relativePath */
+const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
+  existsSync(resolve(docsRoot, subject, relativePath + ext)),
+);
+
+/**
+ * @typedef {{ slug: string, label: string } | { label: string, collapsed: true, items: SidebarItem[] }} SidebarItem
+ * @typedef {{ label: string, id: string, icon: string, link: string, items: SidebarItem[] }} SidebarTopic
+ */
+
+/**
+ * @param {string} subject
+ * @param {string} slug
+ * @param {string} title
+ * @param {'derivations'|'diagrams-and-processes'} [middlePage]
+ * @returns {SidebarItem}
+ */
+const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'diagrams-and-processes' : 'derivations') => {
+  /** @type {SidebarItem[]} */
+  const items = [];
+  /** @param {string} page @param {string} label */
+  const add = (page, label) => {
+    const relativePath = page ? slug + '/' + page : slug + '/index';
+    if (hasDoc(subject, relativePath)) {
+      items.push({
+        slug: 'topics/' + subject + '/' + slug + (page ? '/' + page : ''),
+        label,
+      });
+    }
   };
+
+  add('', 'Overview');
+  add('general-mcq', 'General MCQ');
+  add('formula-sheet', 'Formula Sheet');
+  add('rule-sheet', 'Rule Sheet');
+  add(middlePage, middlePage === 'diagrams-and-processes' ? 'Diagrams & Processes' : 'Derivations');
+  add('boards-questions', 'Boards Questions');
+
+  if (subject !== 'biology') {
+    add('jee-mains', 'JEE Main');
+    add('jee-advanced', 'JEE Advanced');
+  }
+  if (subject !== 'maths') add('neet', 'NEET');
+  add('resources', 'Resources');
+
+  return { label: title, collapsed: true, items };
 };
 
-/** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters @param {boolean} [formulaSheet] */
-const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => ({
-  label, id, icon, link: '/topics/' + slug + '/',
-  items: [
-    { slug: 'topics/' + slug, label: 'Overview' },
-    ...(formulaSheet ? [{ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' }] : []),
-    ...chapters.map(([chapterSlug, title]) => chapter(
+/**
+ * @param {string} label
+ * @param {string} id
+ * @param {string} icon
+ * @param {string} slug
+ * @param {Array<[string, string]>} chapters
+ * @param {boolean} [formulaSheet]
+ * @returns {SidebarTopic | null}
+ */
+const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
+  /** @type {SidebarItem[]} */
+  const items = [];
+  if (hasDoc(slug, 'index')) items.push({ slug: 'topics/' + slug, label: 'Overview' });
+  if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
+    items.push({ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' });
+  }
+
+  const registeredChapters = chapters
+    .filter(([chapterSlug]) => hasDoc(slug, chapterSlug + '/index'))
+    .map(([chapterSlug, title]) => chapter(
       slug,
       chapterSlug,
       title,
-      'derivations',
-      slug === 'maths' && ['applications-of-derivatives', 'integrals'].includes(chapterSlug),
-    )),
-  ],
-});
+      slug === 'biology' ? 'diagrams-and-processes' : 'derivations',
+    ));
+  items.push(...registeredChapters);
+  if (registeredChapters.length === 0) return null;
+
+  return { label, id, icon, link: '/topics/' + slug + '/', items };
+};
 
 /** @type {Array<[string, string]>} */
-const maths = [["relations-and-functions","Relations and Functions"],["inverse-trigonometric-functions","Inverse Trigonometric Functions"],["matrices","Matrices"],["determinants","Determinants"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of Integrals"],["differential-equations","Differential Equations"],["vector-algebra","Vector Algebra"],["three-dimensional-geometry","Three Dimensional Geometry"],["linear-programming","Linear Programming"],["probability","Probability"]];
+const maths = [["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
-const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["current-electricity","Current Electricity"],["moving-charges-and-magnetism","Moving Charges and Magnetism"],["magnetism-and-matter","Magnetism and Matter"],["electromagnetic-induction","Electromagnetic Induction"],["alternating-current","Alternating Current"],["electromagnetic-waves","Electromagnetic Waves"],["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],["wave-optics","Wave Optics"],["dual-nature-of-radiation-and-matter","Dual Nature of Radiation and Matter"],["atoms","Atoms"],["nuclei","Nuclei"],["semiconductor-electronics","Semiconductor Electronics: Materials, Devices and Simple Circuits"]];
+const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
-const chemistry = [["solutions","Solutions"],["electrochemistry","Electrochemistry"],["chemical-kinetics","Chemical Kinetics"],["d-and-f-block-elements","The d- and f-Block Elements"],["coordination-compounds","Coordination Compounds"],["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"],["amines","Amines"],["biomolecules","Biomolecules"]];
-/** @type {Array<[string, string]>} */
-const biology = [];
+const chemistry = [["solutions","Solutions"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
@@ -59,8 +102,7 @@ const config = {
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
       subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
-      subjectTopic('Biology', 'biology', 'lucide:leaf', 'biology', biology, false),
-    ],
+    ].filter((topic) => topic !== null),
   },
 
   versioning: false,

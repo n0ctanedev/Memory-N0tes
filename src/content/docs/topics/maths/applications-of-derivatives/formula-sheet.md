@@ -8,7 +8,7 @@ sidebar:
 
 # Applications of Derivatives — Formula Sheet
 
-[Full notes and method examples](/topics/maths/applications-of-derivatives/) · [Solved board questions](/topics/maths/applications-of-derivatives/boards-questions/)
+[Full notes and method examples](/topics/maths/applications-of-derivatives/)
 
 ## Motion
 
