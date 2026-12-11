@@ -8,10 +8,13 @@ Before a PR, confirm:
 - Academic source and applicable syllabus were followed.
 - Every mathematical expression uses valid single-dollar KaTeX delimiters; no raw TeX commands remain outside math.
 - Chemical species/reactions use mhchem inside KaTeX.
-- Formula-sheet formulas are individually boxed and readable.
+- Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed.
+- Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
-- Diagrams are accurate, labelled, legible and stored in the chapter's assets/ directory.
-- Revision videos are Hindi, relevant, accessible and use consistent synced provider tabs.
+- Diagrams are accurate, labelled, legible, use meaningful alt text and are stored in the chapter's assets/ directory when external SVG assets are used.
+- JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
+- Each chapter has quick (~10 min), mid-length (~30 min) and full (>1 hour) videos from three different YouTube channels; the actual runtime is shown on the right of each tab label in minutes.
+- Video titles, channels, teachers, language, accessibility and chapter scope are verified. Any unavailable duration tier or curriculum mismatch is disclosed, not hidden.
 - Boards Questions begins with a section index, contains at least **30 distinct numbered questions**, and supplies complete, checked worked answers.
 - General MCQ contains at least **25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.
 - Every applicable JEE Main page and JEE Advanced page contains at least **20 distinct questions**; every applicable NEET page also contains at least **20**.
