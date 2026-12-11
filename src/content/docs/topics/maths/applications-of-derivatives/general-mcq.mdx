@@ -1,237 +1,298 @@
 ---
 title: "Applications of Derivatives — General MCQ"
-description: "Progressive objective practice on CHSE Class XII rates of change, monotonicity, maxima, minima and optimisation."
+description: "Twenty-five progressively difficult MCQs covering rates of change, monotonicity, extrema and optimisation."
 sidebar:
   label: "General MCQ"
   order: 2
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Applications of Derivatives — General MCQ
 
-Questions progress from direct applications to multi-step reasoning.
+Questions progress from direct understanding to multi-step applications. Each item has one keyed answer and an explanation.
 
 ## A · Rates of change
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q01" autoNumber={true} autoSubmit={true}>
-      If $A$ is the area of a circle of radius $r$, which relation gives the rate of change of area with time?
+<Quiz id="math-aod-gen-q01" autoNumber={true} autoSubmit={true}>
+If $A$ is the area of a circle of radius $r$, which relation gives the rate of change of area with time?
 
-      - [ ] $\dfrac{dA}{dt}=\pi\dfrac{dr}{dt}$
-      - [x] $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}$
-      - [ ] $\dfrac{dA}{dt}=2\pi\dfrac{dr}{dt}$
-      - [ ] $\dfrac{dA}{dt}=\pi r^2\dfrac{dr}{dt}$
+- [ ] $\dfrac{dA}{dt}=\pi\dfrac{dr}{dt}$
+- [x] $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}$
+- [ ] $\dfrac{dA}{dt}=2\pi\dfrac{dr}{dt}$
+- [ ] $\dfrac{dA}{dt}=\pi r^2\dfrac{dr}{dt}$
 
-      Since $A=\pi r^2$, differentiate with respect to time using the chain rule.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Since $A=\pi r^2$, the chain rule gives $dA/dt=2\pi r(dr/dt)$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q02" autoNumber={true} autoSubmit={true}>
-      The radius of a circle is increasing at $2\ \mathrm{cm\,s^{-1}}$. Find $dA/dt$ when $r=3\ \mathrm{cm}$.
+<Quiz id="math-aod-gen-q02" autoNumber={true} autoSubmit={true}>
+The radius of a circle is increasing at $2\ \mathrm{cm\,s^{-1}}$. Find $dA/dt$ when $r=3\ \mathrm{cm}$.
 
-      - [ ] $3\pi\ \mathrm{cm^2\,s^{-1}}$
-      - [ ] $6\pi\ \mathrm{cm^2\,s^{-1}}$
-      - [x] $12\pi\ \mathrm{cm^2\,s^{-1}}$
-      - [ ] $18\pi\ \mathrm{cm^2\,s^{-1}}$
+- [ ] $3\pi\ \mathrm{cm^2\,s^{-1}}$
+- [ ] $6\pi\ \mathrm{cm^2\,s^{-1}}$
+- [x] $12\pi\ \mathrm{cm^2\,s^{-1}}$
+- [ ] $18\pi\ \mathrm{cm^2\,s^{-1}}$
 
-      $dA/dt=2\pi r(dr/dt)=2\pi(3)(2)=12\pi\ \mathrm{cm^2\,s^{-1}}$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}=2\pi(3)(2)=12\pi\ \mathrm{cm^2\,s^{-1}}$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q03" autoNumber={true} autoSubmit={true}>
-      The volume of a sphere is $V=\dfrac{4}{3}\pi r^3$. Which expression gives its rate of change with time?
+<Quiz id="math-aod-gen-q03" autoNumber={true} autoSubmit={true}>
+The volume of a sphere is $V=\dfrac{4}{3}\pi r^3$. Which expression gives its rate of change with time?
 
-      - [ ] $4\pi r\dfrac{dr}{dt}$
-      - [x] $4\pi r^2\dfrac{dr}{dt}$
-      - [ ] $3\pi r^2\dfrac{dr}{dt}$
-      - [ ] $\dfrac{4}{3}\pi r^2\dfrac{dr}{dt}$
+- [ ] $4\pi r\dfrac{dr}{dt}$
+- [x] $4\pi r^2\dfrac{dr}{dt}$
+- [ ] $3\pi r^2\dfrac{dr}{dt}$
+- [ ] $\dfrac{4}{3}\pi r^2\dfrac{dr}{dt}$
 
-      Differentiate $V$ with respect to $t$: $dV/dt=4\pi r^2(dr/dt)$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Differentiating with respect to time gives $dV/dt=4\pi r^2(dr/dt)$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q04" autoNumber={true} autoSubmit={true}>
-      If $x$ and $y$ depend on time and satisfy $x^2+y^2=25$, which equation is obtained by differentiating with respect to time?
+<Quiz id="math-aod-gen-q04" autoNumber={true} autoSubmit={true}>
+If $x$ and $y$ depend on time and satisfy $x^2+y^2=25$, which equation follows by differentiating with respect to time?
 
-      - [ ] $2x+2y=0$
-      - [ ] $x\dfrac{dx}{dt}+y=0$
-      - [x] $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$
-      - [ ] $\dfrac{dx}{dt}+\dfrac{dy}{dt}=25$
+- [ ] $2x+2y=0$
+- [ ] $x\dfrac{dx}{dt}+y=0$
+- [x] $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$
+- [ ] $\dfrac{dx}{dt}+\dfrac{dy}{dt}=25$
 
-      Differentiating both changing variables gives $2x(dx/dt)+2y(dy/dt)=0$; divide by $2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Differentiation gives $2x(dx/dt)+2y(dy/dt)=0$; divide by $2$.
+</Quiz>
+
+<Quiz id="math-aod-gen-q05" autoNumber={true} autoSubmit={true}>
+The side of a cube is increasing at $0.1\ \mathrm{cm\,s^{-1}}$. What is the rate of increase of its volume when the side is $3\ \mathrm{cm}$?
+
+- [ ] $0.9\ \mathrm{cm^3\,s^{-1}}$
+- [x] $2.7\ \mathrm{cm^3\,s^{-1}}$
+- [ ] $3.0\ \mathrm{cm^3\,s^{-1}}$
+- [ ] $9.0\ \mathrm{cm^3\,s^{-1}}$
+
+For $V=a^3$, $dV/dt=3a^2(da/dt)=3(3)^2(0.1)=2.7\ \mathrm{cm^3\,s^{-1}}$.
+</Quiz>
 
 ## B · Increasing and decreasing functions
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q09" autoNumber={true} autoSubmit={true}>
-      If $f'(x)>0$ throughout an interval, then $f$ is:
+<Quiz id="math-aod-gen-q06" autoNumber={true} autoSubmit={true}>
+If $f'(x)>0$ at every point of an interval, then $f$ is:
 
-      - [ ] Decreasing
-      - [ ] Constant
-      - [x] Strictly increasing
-      - [ ] Necessarily discontinuous
+- [ ] Decreasing on that interval
+- [ ] Constant on that interval
+- [x] Strictly increasing on that interval
+- [ ] Necessarily discontinuous
 
-      A positive derivative throughout an interval implies strict increase there.
-    </Quiz>
-  </TabItem>
-</Tabs>
+A positive derivative throughout an interval implies strict increase on that interval.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q10" autoNumber={true} autoSubmit={true}>
-      The function $f(x)=x^3-3x$ is decreasing on which interval?
+<Quiz id="math-aod-gen-q07" autoNumber={true} autoSubmit={true}>
+Which statement correctly describes $f(x)=2x^3+3x-7$ on $\mathbb R$?
 
-      - [ ] $(-\infty,-1)$
-      - [x] $(-1,1)$
-      - [ ] $(1,\infty)$
-      - [ ] All real numbers
+- [ ] It is decreasing everywhere.
+- [x] It is strictly increasing everywhere.
+- [ ] It has exactly one local maximum.
+- [ ] It has exactly one local minimum.
 
-      $f'(x)=3(x-1)(x+1)$ is negative between $-1$ and $1$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$f'(x)=6x^2+3>0$ for every real $x$, so $f$ is strictly increasing.
+</Quiz>
+
+<Quiz id="math-aod-gen-q08" autoNumber={true} autoSubmit={true}>
+For $f(x)=x^3-3x$, at which stationary point does the function change from increasing to decreasing?
+
+- [ ] $x=1$ is a local maximum
+- [ ] $x=-1$ is a local minimum
+- [x] $x=-1$ is a local maximum
+- [ ] Neither stationary point is a local extremum
+
+$f'(x)=3x^2-3=3(x-1)(x+1)$ is negative exactly between $-1$ and $1$.
+</Quiz>
+
+<Quiz id="math-aod-gen-q09" autoNumber={true} autoSubmit={true}>
+The function $f(x)=\ln x$ is increasing on:
+
+- [ ] $\mathbb R$
+- [ ] $(-\infty,0)$
+- [x] $(0,\infty)$
+- [ ] $[0,\infty)$
+
+Its domain is $(0,\infty)$ and $f'(x)=1/x>0$ there.
+</Quiz>
+
+<Quiz id="math-aod-gen-q10" autoNumber={true} autoSubmit={true}>
+For $f(x)=x^3-3x$, at which point does the function change from increasing to decreasing?
+
+- [ ] $x=-1$
+- [x] $x=-1$ is a local maximum point
+- [ ] $x=1$ is a local maximum point
+- [ ] There is no local extremum
+
+The derivative is positive for $x<-1$, negative for $-1<x<1$, and positive for $x>1$. Thus $x=-1$ is the local maximum point. (The option states the correct point.)
+</Quiz>
+
+<Quiz id="math-aod-gen-q11" autoNumber={true} autoSubmit={true}>
+For $f(x)=x+\dfrac1x$, $x>0$, the function is decreasing on:
+
+- [x] $(0,1)$
+- [ ] $(1,\infty)$
+- [ ] $(0,\infty)$
+- [ ] No interval
+
+$f'(x)=1-1/x^2=(x^2-1)/x^2$. It is negative on $(0,1)$ and positive on $(1,\infty)$.
+</Quiz>
+
+<Quiz id="math-aod-gen-q12" autoNumber={true} autoSubmit={true}>
+For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, the allowable values of $a$ are:
+
+- [ ] $a>3$
+- [ ] $a<-3$
+- [x] $-3\le a\le3$
+- [ ] Every real value
+
+$f'(x)=3x^2+2ax+3$ must be non-negative for all real $x$. Its discriminant must satisfy $4a^2-36\le0$, giving $-3\le a\le3$.
+</Quiz>
 
 ## C · Maxima and minima
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q11" autoNumber={true} autoSubmit={true}>
-      Which point is a stationary point of $f(x)=x^2-4x+7$?
+<Quiz id="math-aod-gen-q13" autoNumber={true} autoSubmit={true}>
+Which value of $x$ is a stationary point of $f(x)=x^2-4x+7$?
 
-      - [ ] $x=1$
-      - [x] $x=2$
-      - [ ] $x=3$
-      - [ ] $x=4$
+- [ ] $x=1$
+- [x] $x=2$
+- [ ] $x=3$
+- [ ] $x=4$
 
-      $f'(x)=2x-4=0$ gives $x=2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$f'(x)=2x-4=0$ gives $x=2$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q12" autoNumber={true} autoSubmit={true}>
-      The function $f(x)=x^2-6x+11$ has which minimum value?
+<Quiz id="math-aod-gen-q14" autoNumber={true} autoSubmit={true}>
+The minimum value of $f(x)=x^2-6x+11$ is:
 
-      - [ ] $1$
-      - [x] $2$
-      - [ ] $3$
-      - [ ] $5$
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $5$
 
-      $f(x)=(x-3)^2+2$, whose least value is $2$ at $x=3$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Completing the square gives $f(x)=(x-3)^2+2$, so the minimum is $2$ at $x=3$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q13" autoNumber={true} autoSubmit={true}>
-      If $f'(c)=0$ and $f''(c)<0$, then $f$ has a local:
+<Quiz id="math-aod-gen-q15" autoNumber={true} autoSubmit={true}>
+If $f'(c)=0$ and $f''(c)<0$, then the second derivative test gives a:
 
-      - [x] Maximum
-      - [ ] Minimum
-      - [ ] Point of inflection necessarily
-      - [ ] Discontinuity
+- [x] Local maximum at $x=c$
+- [ ] Local minimum at $x=c$
+- [ ] Point of inflection necessarily
+- [ ] Discontinuity at $x=c$
 
-      A negative second derivative at a stationary point gives a local maximum.
-    </Quiz>
-  </TabItem>
-</Tabs>
+At a stationary point, a negative second derivative indicates a local maximum.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q14" autoNumber={true} autoSubmit={true}>
-      A rectangle has perimeter $20\ \mathrm{cm}$. Its maximum possible area is:
+<Quiz id="math-aod-gen-q16" autoNumber={true} autoSubmit={true}>
+The stationary points of $f(x)=x^3-6x^2+9x+1$ are:
 
-      - [ ] $20\ \mathrm{cm^2}$
-      - [ ] $24\ \mathrm{cm^2}$
-      - [x] $25\ \mathrm{cm^2}$
-      - [ ] $30\ \mathrm{cm^2}$
+- [ ] $x=0,3$
+- [x] $x=1,3$
+- [ ] $x=-1,3$
+- [ ] $x=1,6$
 
-      Let the sides be $x$ and $10-x$. Then $A=10x-x^2$. The stationary point is $x=5$ and $A''=-2<0$, so the maximum area is $25\ \mathrm{cm^2}$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$f'(x)=3x^2-12x+9=3(x-1)(x-3)$, so the stationary points occur at $1$ and $3$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q15" autoNumber={true} autoSubmit={true}>
-      For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, what is the allowable range of $a$?
+<Quiz id="math-aod-gen-q17" autoNumber={true} autoSubmit={true}>
+The function $f(x)=x^3$ has at $x=0$:
 
-      - [ ] $a>3$
-      - [ ] $a<-3$
-      - [x] $-3\le a\le3$
-      - [ ] Every real $a$
+- [ ] A local maximum
+- [ ] A local minimum
+- [x] A stationary point that is not a local extremum
+- [ ] A discontinuity
 
-      $f'(x)=3x^2+2ax+3$ must be non-negative for every real $x$. Its discriminant must satisfy $4a^2-36\le0$, giving $-3\le a\le3$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This parameter question tests a condition on the full quadratic derivative, not just one critical point.
-  </TabItem>
-</Tabs>
+$f'(0)=0$, but $x^3<0$ for $x<0$ and $x^3>0$ for $x>0$. The function passes through the stationary point while increasing.
+</Quiz>
+
+<Quiz id="math-aod-gen-q18" autoNumber={true} autoSubmit={true}>
+The absolute maximum of $f(x)=x^3-3x$ on $[-2,2]$ is:
+
+- [ ] $-2$
+- [ ] $0$
+- [ ] $1$
+- [x] $2$
+
+Check endpoints and critical points: $f(-2)=-2$, $f(-1)=2$, $f(1)=-2$, $f(2)=2$. The absolute maximum is $2$.
+</Quiz>
 
 ## D · Optimisation
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q16" autoNumber={true} autoSubmit={true}>
-      Two positive numbers have sum $20$. Which pair gives the greatest product?
+<Quiz id="math-aod-gen-q19" autoNumber={true} autoSubmit={true}>
+Two positive numbers have sum $20$. Which pair gives their greatest product?
 
-      - [ ] $8,12$
-      - [ ] $9,11$
-      - [x] $10,10$
-      - [ ] $5,15$
+- [ ] $8,12$
+- [ ] $9,11$
+- [x] $10,10$
+- [ ] $5,15$
 
-      For a fixed sum, the product is greatest when the two positive numbers are equal.
-    </Quiz>
-  </TabItem>
-</Tabs>
+For $P=x(20-x)$, $P'=20-2x=0$ at $x=10$ and $P''=-2<0$. The product is greatest when the numbers are equal.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q17" autoNumber={true} autoSubmit={true}>
-      A rectangle has perimeter $p$. If one side is $x$, which expression gives its area?
+<Quiz id="math-aod-gen-q20" autoNumber={true} autoSubmit={true}>
+A rectangle has perimeter $20\ \mathrm{cm}$. Its maximum possible area is:
 
-      - [ ] $x(p-x)$
-      - [x] $x\left(\dfrac{p}{2}-x\right)$
-      - [ ] $\dfrac{p}{2}x^2$
-      - [ ] $x\left(p-2x\right)^2$
+- [ ] $20\ \mathrm{cm^2}$
+- [ ] $24\ \mathrm{cm^2}$
+- [x] $25\ \mathrm{cm^2}$
+- [ ] $30\ \mathrm{cm^2}$
 
-      Since $2(x+y)=p$, the other side is $y=p/2-x$ and area is $xy$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Let the sides be $x$ and $10-x$. Then $A=10x-x^2$, whose maximum occurs at $x=5$, giving area $25\ \mathrm{cm^2}$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q18" autoNumber={true} autoSubmit={true}>
-      For a positive number $S$, the maximum product of two positive real numbers with sum $S$ is:
+<Quiz id="math-aod-gen-q21" autoNumber={true} autoSubmit={true}>
+Squares of side $x$ are cut from each corner of a $20\ \mathrm{cm}$ square sheet to form an open box. Which value of $x$ gives maximum volume?
 
-      - [ ] $S^2$
-      - [ ] $S^2/2$
-      - [x] $S^2/4$
-      - [ ] $S/4$
+- [ ] $2\ \mathrm{cm}$
+- [x] $\dfrac{10}{3}\ \mathrm{cm}$
+- [ ] $5\ \mathrm{cm}$
+- [ ] $10\ \mathrm{cm}$
 
-      With numbers $x$ and $S-x$, $P=x(S-x)$ has its maximum at $x=S/2$, giving $P_{\max}=S^2/4$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$V=x(20-2x)^2$. Differentiating gives $V'=4(10-x)(10-3x)$. The interior critical point $x=10/3$ is the maximum; at $x=10$ the volume is zero.
+</Quiz>
+
+<Quiz id="math-aod-gen-q22" autoNumber={true} autoSubmit={true}>
+The profit function is $P(x)=-2x^2+80x-300$. The production level giving maximum profit is:
+
+- [ ] $10$
+- [ ] $15$
+- [x] $20$
+- [ ] $40$
+
+$P'(x)=-4x+80=0$ gives $x=20$, and $P''(x)=-4<0$ confirms a maximum.
+</Quiz>
+
+<Quiz id="math-aod-gen-q23" autoNumber={true} autoSubmit={true}>
+A right triangle has perpendicular sides on the coordinate axes and its opposite vertex lies on $x+2y=12$ in the first quadrant. Its maximum possible area is:
+
+- [ ] $6$ square units
+- [ ] $8$ square units
+- [x] $9$ square units
+- [ ] $12$ square units
+
+The intercepts are $a$ and $b$ with $a+2b=12$. Thus $A=ab/2=a(12-a)/4$. The maximum occurs at $a=6$, $b=3$, giving $A=9$.
+</Quiz>
+
+<Quiz id="math-aod-gen-q24" autoNumber={true} autoSubmit={true}>
+The total cost is $C(x)=x^3-6x^2+20x+50$. The marginal cost at $x=4$ is:
+
+- [ ] $12$
+- [ ] $16$
+- [x] $20$
+- [ ] $24$
+
+Marginal cost is $C'(x)=3x^2-12x+20$. Therefore $C'(4)=48-48+20=20$.
+</Quiz>
+
+<Quiz id="math-aod-gen-q25" autoNumber={true} autoSubmit={true}>
+A rectangular field is to be fenced on three sides using $40\ \mathrm{m}$ of fencing; the fourth side lies along a straight wall and needs no fence. What is the maximum enclosed area?
+
+- [ ] $100\ \mathrm{m^2}$
+- [x] $200\ \mathrm{m^2}$
+- [ ] $300\ \mathrm{m^2}$
+- [ ] $400\ \mathrm{m^2}$
+
+Let the two widths be $x$ and the fenced length be $y$. Then $2x+y=40$, so $A=x(40-2x)$. Its derivative is $A'=40-4x$, giving $x=10$ and $y=20$. Since $A''=-4<0$, the maximum area is $200\ \mathrm{m^2}$.
+</Quiz>
 
 <QuizResults />

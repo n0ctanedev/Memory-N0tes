@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Verified JEE Advanced previous-year question with a complete worked explanation."
+description: "Twenty JEE Advanced PYQ and practice problems spanning monotonicity, extrema, Rolle's theorem, MVT, tangents, normals and optimisation."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,12 +10,14 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of Derivatives — JEE Advanced
 
-## Verified previous-year question
+Ten paper-identified previous-year problems are followed by ten harder syllabus-aligned practice problems. Multiple-correct questions retain multiple keyed options. Read every worked solution after attempting the item.
 
-<Quiz id="math-aod-jee-advanced-2026-paper1-q1" title="JEE Advanced 2026 · Paper 1 · Q1">
-**[Verified PYQ · JEE Advanced 2026 · Paper 1 · Q1](https://jeeadv.ac.in/documents/p1_english.pdf)**
+## A · Previous-year questions
 
-Consider the function $f:(0,\infty)\to\mathbb{R}$ given by
+<Quiz id="math-aod-jee-advanced-2026-p1-q1" title="JEE Advanced 2026 · Paper 1 · Q1">
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q1**
+
+For $x>0$, let
 
 $
 f(x)=\sqrt{x}\ln x-x+1.
@@ -23,39 +25,584 @@ $
 
 Which statement is true?
 
-- [ ] The derivative of $f$ is decreasing on $(0,1)$.
-- [ ] The function has a local maximum at some point in $(0,\infty)$.
-- [ ] The function has a local minimum at some point in $(0,\infty)$.
-- [x] The function has neither a local maximum nor a local minimum in $(0,\infty)$.
+- [ ] $f'$ is decreasing on $(0,1)$.
+- [ ] $f$ has a local maximum in $(0,\infty)$.
+- [ ] $f$ has a local minimum in $(0,\infty)$.
+- [x] $f$ has neither a local maximum nor a local minimum in $(0,\infty)$.
 
 ---
 
 Differentiate:
 
 $
-f'(x)=\frac{\ln x+2}{2\sqrt{x}}-1.
+\begin{aligned}
+&f'(x)=\frac{\ln x+2}{2\sqrt{x}}-1, \\
+&\qquad \\
+&f''(x)=-\frac{\ln x}{4x^{3/2}}.
+\end{aligned}
 $
 
-Differentiate again:
+Thus $f'$ increases on $(0,1)$ and decreases on $(1,\infty)$, so its global maximum occurs at $x=1$. Since $f'(1)=0$, we have $f'(x)\le0$ for all $x>0$, with equality only at $1$. The derivative does not change sign, so $f$ is strictly decreasing and has no local extremum.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2025-p1-q3" title="JEE Advanced 2025 · Paper 1 · Q3">
+**Verified PYQ · JEE Advanced 2025 · Paper 1 · Q3**
+
+Let
 
 $
-f''(x)=-\frac{\ln x}{4x^{3/2}}.
+f(x)=
+\begin{cases}
+2-2x^2-x^2\sin(1/x),&x\ne0,\\
+2,&x=0.
+\end{cases}
 $
 
-For $0<x<1$, $\ln x<0$, so $f''(x)>0$ and $f'$ is increasing. For $x>1$, $\ln x>0$, so $f''(x)<0$ and $f'$ is decreasing. Hence $f'$ has its global maximum at $x=1$.
+Which statement is true?
+
+- [ ] $f$ is not differentiable at $0$.
+- [ ] There is a $δ>0$ such that $f$ decreases on $(0,δ)$.
+- [x] For every $δ>0$, $f$ is not increasing on $(-δ,0)$.
+- [ ] $x=0$ is a local minimum.
+
+---
+
+At the origin,
 
 $
-f'(1)=\frac{2}{2}-1=0.
+\begin{aligned}
+&f'(0)=\lim_{x\to0}\frac{f(x)-f(0)}x \\
+&=\lim_{x\to0}\left(-2x-x\sin\frac1x\right)=0.
+\end{aligned}
 $
 
-Therefore $f'(x)\le0$ for all $x>0$, with equality only at $x=1$. The function is strictly decreasing and has no local maximum or minimum.
+For $x\ne0$,
 
 $
-\boxed{\text{Option D}}
+f'(x)=-4x-2x\sin\frac1x+\cos\frac1x.
+$
+
+The oscillating cosine term dominates as $x\to0$, so the derivative takes both signs in every interval immediately to the left of zero. Therefore $f$ cannot be increasing on any $(-\delta,0)$. Also,
+
+$
+f(x)-f(0)=-x^2\left(2+\sin\frac1x\right)<0
+$
+
+for every $x\ne0$, so $0$ is a strict local maximum, not a minimum.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2025-p1-q15" title="JEE Advanced 2025 · Paper 1 · Q15">
+**Verified PYQ · JEE Advanced 2025 · Paper 1 · Q15 · Matching type**
+
+For each item below, find the required natural number or count.
+
+- **P:** Minimum $n$ for which $\left[\dfrac{10x^3-45x^2+60x+35}{n}\right]$ is continuous on $[1,2]$.
+- **Q:** Minimum $n$ for which $(2n^2-13n-15)(x^3+3x)$ is increasing on $\mathbb R$.
+- **R:** Smallest natural $n>5$ for which $x=3$ is a local minimum of $(x^2-9)^n(x^2+2x+3)$.
+- **S:** Number of points where $\sum_{k=0}^{4}\left(\sin|x-k|+\cos\left|x-k+\frac12\right|\right)$ is not differentiable.
+
+The matching is:
+
+- [ ] $P\to8,\ Q\to9,\ R\to5,\ S\to6$
+- [x] $P\to9,\ Q\to8,\ R\to6,\ S\to5$
+- [ ] $P\to10,\ Q\to8,\ R\to9,\ S\to5$
+- [ ] $P\to9,\ Q\to6,\ R\to8,\ S\to5$
+
+---
+
+**P:** Put $p(x)=10x^3-45x^2+60x+35$. Then $p'(x)=30(x-1)(x-2)\le0$ on $[1,2]$, and $p$ decreases from $60$ to $55$. For the floor function to remain constant, no multiple of $n$ may lie in $(55,60]$. The smallest such natural number is $n=9$.
+
+**Q:** Since $x^3+3x$ is strictly increasing, the coefficient must be positive:
+
+$
+2n^2-13n-15=(2n-15)(n+1)>0.
+$
+
+The smallest natural value is $n=8$.
+
+**R:** Near $x=3$, the second factor is positive and $(x^2-9)^n$ has a local minimum at $3$ when $n$ is even. The smallest even natural number greater than $5$ is $6$.
+
+**S:** The cosine absolute-value terms are smooth because cosine is even. Each $\sin|x-k|$ has a corner at $x=k$, for $k=0,1,2,3,4$. There are five distinct non-differentiable points.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2025-p2-q8" title="JEE Advanced 2025 · Paper 2 · Q8">
+**Verified PYQ · JEE Advanced 2025 · Paper 2 · Q8 · Multiple correct**
+
+Let
+
+$
+f(x)=
+\begin{cases}
+\dfrac{6x+\sin x}{2x+\sin x},&x\ne0,\\[2mm]
+\dfrac73,&x=0.
+\end{cases}
+$
+
+Which statements are true?
+
+- [ ] $x=0$ is a point of local maximum.
+- [x] $x=0$ is a point of local minimum.
+- [x] $f$ has exactly three local maxima in $[\pi,6\pi]$.
+- [x] $f$ has exactly one local minimum in $[2\pi,4\pi]$.
+
+---
+
+For $x\ne0$, write
+
+$
+\begin{aligned}
+&f(x)=1+\frac{4}{2+h(x)}, \\
+&\qquad h(x)=\frac{\sin x}{x}.
+\end{aligned}
+$
+
+Near zero, $h(x)<1=h(0)$ for non-zero $x$, so $f(x)>7/3=f(0)$: zero is a local minimum.
+
+For $x>0$, stationary points of $h$ satisfy $\tan x=x$. At the root in each interval $(n\pi,n\pi+\pi/2)$, $h$ has a minimum when $n$ is odd and a maximum when $n$ is even. Since $f$ varies in the opposite direction to $h$, the maxima of $f$ in $[\pi,6\pi]$ correspond to $n=1,3,5$ (three points), while the only minimum in $[2\pi,4\pi]$ corresponds to $n=2$.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2024-p2-q10" title="JEE Advanced 2024 · Paper 2 · Q10">
+**Verified PYQ · JEE Advanced 2024 · Paper 2 · Q10 · Numerical**
+
+Let
+
+$
+\begin{aligned}
+&f(x)=\frac{(\sin x+2)(x^{2023}+2024x+2025)} \\
+&{e^{\pi x}(x^2-x+3)}.
+\end{aligned}
+$
+
+How many real solutions does $f(x)=0$ have?
+
+- [ ] $0$
+- [x] $1$
+- [ ] $2$
+- [ ] $3$
+
+---
+
+The factors $\sin x+2$, $e^{\pi x}$ and $x^2-x+3$ never vanish; in fact $\sin x+2\ge1$ and the quadratic has discriminant $-11$. Thus zeros come only from $p(x)=x^{2023}+2024x+2025$.
+
+$
+p'(x)=2023x^{2022}+2024>0.
+$
+
+So $p$ is strictly increasing. Being an odd-degree polynomial with positive leading coefficient, it goes from $-\infty$ to $+\infty$. It has exactly one real zero.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2023-p2-q7" title="JEE Advanced 2023 · Paper 2 · Q7">
+**Verified PYQ · JEE Advanced 2023 · Paper 2 · Q7 · Multiple correct**
+
+Let $f$ be twice differentiable on $\mathbb R$, with $f''(x)>0$ on $(-1,1)$. Let $X_f$ be the number of solutions of $f(x)=x$ in $(-1,1)$. Which statements are true?
+
+- [x] There exists such an $f$ with $X_f=0$.
+- [x] Every such function satisfies $X_f\le2$.
+- [x] There exists such an $f$ with $X_f=2$.
+- [ ] No such function can have $X_f=1$.
+
+---
+
+Put $g(x)=f(x)-x$. Then $g''(x)=f''(x)>0$, so $g$ is strictly convex. Three distinct zeros would force, by Rolle's theorem applied twice, a zero of $g''$, which is impossible. Hence $X_f\le2$.
+
+Examples prove attainability:
+- $f(x)=x^2+1$ gives $g=x^2-x+1>0$, so $X_f=0$.
+- $f(x)=2x^2$ gives $g=x(2x-1)$, with two roots in $(-1,1)$.
+- $f(x)=x^2$ gives $g=x(x-1)$, with exactly one root in the open interval.
+
+Thus A, B and C are true.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2021-p1-q12" title="JEE Advanced 2021 · Paper 1 · Q12">
+**Verified PYQ · JEE Advanced 2021 · Paper 1 · Q12 · Multiple correct**
+
+Let
+
+$
+f(x)=\frac{x^2-3x-6}{x^2+2x+4}.
+$
+
+Which statements are true?
+
+- [x] $f$ is decreasing on $(-2,-1)$.
+- [x] $f$ is increasing on $(1,2)$.
+- [ ] $f$ is onto $\mathbb R$.
+- [ ] The range of $f$ is $[-3/2,2]$.
+
+---
+
+Differentiate:
+
+$
+f'(x)=\frac{5x(x+4)}{(x^2+2x+4)^2}.
+$
+
+The denominator is always positive. Therefore $f$ increases on $(-\infty,-4)$ and $(0,\infty)$, and decreases on $(-4,0)$. This proves A and B.
+
+For completeness, the stationary values are $f(0)=-3/2$ and $f(-4)=11/6$. The range is $[-3/2,11/6]$, so the function is not onto $\mathbb R$ and D is false.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2021-p2-q10" title="JEE Advanced 2021 · Paper 2 · Q10">
+**Verified PYQ · JEE Advanced 2021 · Paper 2 · Q10 · Numerical**
+
+For $x>0$, define
+
+$
+f_2(x)=98(x-1)^{50}-600(x-1)^{49}+2450.
+$
+
+Let $m_2$ and $n_2$ be the numbers of local minima and local maxima, respectively, of $f_2$ on $(0,\infty)$. Find $6m_2+4n_2+8m_2n_2$.
+
+- [ ] $0$
+- [ ] $4$
+- [x] $6$
+- [ ] $8$
+
+---
+
+$
+f_2'(x)=4900(x-1)^{48}(x-7).
+$
+
+The factor $(x-1)^{48}$ is non-negative and does not change sign at $x=1$; hence $x=1$ is not a local extremum. At $x=7$, the derivative changes from negative to positive, so there is one local minimum and no local maximum. Thus $m_2=1$ and $n_2=0$.
+
+$
+\boxed{6m_2+4n_2+8m_2n_2=6}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2020-p1-q6" title="JEE Advanced 2020 · Paper 1 · Q6">
+**Verified PYQ · JEE Advanced 2020 · Paper 1 · Q6 · Numerical**
+
+Consider all rectangles in the region
+
+$
+\begin{aligned}
+&0\le x\le\frac\pi2, \\
+&\qquad 0\le y\le2\sin2x,
+\end{aligned}
+$
+
+with one side on the $x$-axis. Find the area of the rectangle with maximum perimeter.
+
+- [ ] $\pi$
+- [x] $\dfrac{\pi}{2\sqrt3}$
+- [ ] $\dfrac{3\pi}{2}$
+- [ ] $\dfrac{\pi\sqrt3}{2}$
+
+---
+
+By symmetry, let the half-width of the rectangle be $\alpha$. Its width is $2\alpha$ and its height is $2\cos2\alpha$. The perimeter is
+
+$
+P(\alpha)=2(2\alpha+2\cos2\alpha).
+$
+
+$
+P'(\alpha)=4(1-2\sin2\alpha)=0
+$
+
+gives $\alpha=\pi/12$ for the maximum (the admissible stationary alternative is not the maximum). The area is
+
+$
+\begin{aligned}
+&A=(2\alpha)(2\cos2\alpha) \\
+&=\frac\pi6\cdot\sqrt3 \\
+&=\boxed{\frac{\pi}{2\sqrt3}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-2017-p1-q52" title="JEE Advanced 2017 · Paper 1 · Q52">
+**Adapted PYQ · JEE Advanced 2017 · Paper 1 · Q52**
+
+For $x>0$, let $f(x)=x+\ln x-x\ln x$. Which pair of statements is correct?
+
+- [ ] $f'$ is increasing on $(0,\infty)$ and $f'$ has no zero.
+- [x] $f'$ is strictly decreasing on $(0,\infty)$ and has exactly one zero in $(1,e)$.
+- [ ] $f''$ has a zero in $(1,e)$ and $f$ is increasing on $(e,e^2)$.
+- [ ] $f'$ is increasing on $(e,e^2)$ and tends to $0$ as $x\to\infty$.
+
+---
+
+$
+\begin{aligned}
+&f'(x)=\frac1x-\ln x, \\
+&\qquad \\
+&f''(x)=-\frac{1+x}{x^2}<0.
+\end{aligned}
+$
+
+Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/e-1<0$, so by continuity it has exactly one zero in $(1,e)$.
+</Quiz>
+
+## B · Advanced practice
+
+<Quiz id="math-aod-jee-advanced-practice-q11" title="Practice · Tangent and normal to an implicit curve">
+**Probable · Tangent and normal**
+
+For the curve $x^2+xy+y^2=7$, find the slope of the normal at $(1,2)$.
+
+- [ ] $-4/5$
+- [x] $5/4$
+- [ ] $-5/4$
+- [ ] $4/5$
+
+---
+
+Differentiate implicitly:
+
+$
+2x+y+x\frac{dy}{dx}+2y\frac{dy}{dx}=0.
+$
+
+At $(1,2)$,
+
+$
+\frac{dy}{dx}=-\frac{2x+y}{x+2y}=-\frac45.
+$
+
+The normal is perpendicular to the tangent, so its slope is
+
+$
+\boxed{\frac54}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q12" title="Practice · Rolle's theorem">
+**Probable · Rolle's theorem**
+
+Let $f(x)=x^3-3x$ on $[-\sqrt3,\sqrt3]$. Which values of $c$ satisfy the conclusion of Rolle's theorem?
+
+- [ ] $c=0$ only
+- [ ] $c=\pm\sqrt3$
+- [x] $c=-1$ and $c=1$
+- [ ] No such value exists
+
+---
+
+The function is continuous on the closed interval, differentiable inside it, and
+
+$
+f(-\sqrt3)=f(\sqrt3)=0.
+$
+
+Rolle's theorem guarantees at least one point with $f'(c)=0$. Here
+
+$
+f'(x)=3x^2-3=3(x-1)(x+1),
+$
+
+so the two values are $c=-1$ and $c=1$.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q13" title="Practice · Lagrange mean value theorem">
+**Probable · Lagrange mean value theorem**
+
+For $f(x)=\ln x$ on $[1,e^2]$, find the point $c$ guaranteed by the Lagrange mean value theorem.
+
+- [ ] $c=1$
+- [ ] $c=e$
+- [x] $c=\dfrac{e^2-1}{2}$
+- [ ] $c=\dfrac{2}{e^2-1}$
+
+---
+
+The theorem gives
+
+$
+\begin{aligned}
+&f'(c)=\frac{f(e^2)-f(1)}{e^2-1} \\
+&=\frac{2}{e^2-1}.
+\end{aligned}
+$
+
+Since $f'(c)=1/c$,
+
+$
+\boxed{c=\frac{e^2-1}{2}}.
+$
+
+This value lies strictly between $1$ and $e^2$.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q14" title="Practice · Parameter for global monotonicity">
+**Probable · Parameter and monotonicity**
+
+Find the condition on real $a,b$ for $f(x)=x^3+ax^2+bx$ to be increasing on all of $\mathbb R$.
+
+- [ ] $b\le a^2/3$
+- [x] $b\ge a^2/3$
+- [ ] $b>a^2$
+- [ ] $b$ must be positive and $a=0$
+
+---
+
+$
+f'(x)=3x^2+2ax+b.
+$
+
+For this quadratic to be non-negative for every real $x$, its discriminant must be non-positive:
+
+$
+\begin{aligned}
+&4a^2-12b\le0 \\
+&\quad\Longrightarrow\quad \\
+&\boxed{b\ge\frac{a^2}{3}}.
+\end{aligned}
+$
+
+The leading coefficient is positive, so this condition is also sufficient.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q15" title="Practice · Global minimum on positive domain">
+**Probable · Monotonicity and absolute minimum**
+
+For $x>0$, the function $f(x)=x+\dfrac1x+\ln x$ has its global minimum at which point?
+
+- [ ] $x=1$
+- [x] $x=\dfrac{\sqrt5-1}{2}$
+- [ ] $x=\dfrac{\sqrt5+1}{2}$
+- [ ] It has no minimum.
+
+---
+
+$
+\begin{aligned}
+&f'(x)=1-\frac1{x^2}+\frac1x \\
+&=\frac{x^2+x-1}{x^2}.
+\end{aligned}
+$
+
+The only positive root is $x=(\sqrt5-1)/2$. Since the numerator is negative before this root and positive after it, $f$ decreases and then increases. Also $f(x)\to\infty$ at both ends of the positive domain, so this is the global minimum.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q16" title="Practice · Absolute extrema of a quartic">
+**Probable · Absolute maximum and minimum**
+
+Find the absolute maximum value of $f(x)=x^4-4x^3+4x^2$ on $[-1,3]$.
+
+- [ ] $0$
+- [ ] $1$
+- [x] $9$
+- [ ] $16$
+
+---
+
+$
+f'(x)=4x(x-1)(x-2).
+$
+
+The critical points in the interval are $0,1,2$. Compare the function at the critical points and endpoints:
+
+$
+f(-1)=9,\quad f(0)=0,\quad f(1)=1,
+$
+
+$
+f(2)=0,\quad f(3)=9.
+$
+
+Hence
+
+$
+\boxed{f_{\max}=9}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q17" title="Practice · Optimisation under a parabola">
+**Probable · Maximum-area rectangle**
+
+A rectangle is symmetric about the $y$-axis, has its base on the $x$-axis and its upper vertices on $y=12-x^2$. Find its maximum area.
+
+- [ ] $16$
+- [ ] $24$
+- [x] $32$
+- [ ] $36$
+
+---
+
+Let the upper-right vertex be $(x,12-x^2)$, with $0\le x\le\sqrt{12}$. The rectangle's width is $2x$ and its height is $12-x^2$.
+
+$
+A(x)=2x(12-x^2)=24x-2x^3.
+$
+
+$
+\begin{aligned}
+&A'(x)=24-6x^2=0 \\
+&\quad\Longrightarrow\quad x=2.
+\end{aligned}
+$
+
+Since $A''(x)=-12x<0$ for $x>0$, the maximum area is
+
+$
+\boxed{A_{\max}=4(12-4)=32}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q18" title="Practice · Local extrema of a non-smooth function">
+**Probable · First derivative and corner points**
+
+How many local extrema does $f(x)=|x^2-1|$ have on $\mathbb R$?
+
+- [ ] $0$
+- [ ] $1$
+- [x] $3$
+- [ ] $4$
+
+---
+
+For $|x|>1$, $f=x^2-1$; for $|x|<1$, $f=1-x^2$. The function has local maxima at $x=0$ (value $1$) and local minima at $x=\pm1$ (value $0$). Thus it has three local extrema in total.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q19" title="Practice · Number of real roots">
+**Probable · Roots from monotonicity and extrema**
+
+How many distinct real roots does $x^3-3x+1=0$ have?
+
+- [ ] $1$
+- [ ] $2$
+- [x] $3$
+- [ ] $0$
+
+---
+
+Let $f(x)=x^3-3x+1$. Then $f'(x)=3(x^2-1)$, so the function increases on $(-\infty,-1)$, decreases on $(-1,1)$ and increases on $(1,\infty)$.
+
+$
+f(-1)=3>0,\qquad f(1)=-1<0.
+$
+
+Also $f(x)\to-\infty$ as $x\to-\infty$ and $f(x)\to\infty$ as $x\to\infty$. Each monotonic branch therefore contributes one root: there are exactly three distinct real roots.
+</Quiz>
+
+<Quiz id="math-aod-jee-advanced-practice-q20" title="Practice · Mean value theorem inequality">
+**Probable · MVT application**
+
+For real $a<b$, which inequality is always true?
+
+- [ ] $|\sin b-\sin a|>|b-a|$
+- [x] $|\sin b-\sin a|\le|b-a|$
+- [ ] $\sin b-\sin a=b-a$
+- [ ] $|\sin b-\sin a|\le1$ only when $b-a\le1$
+
+---
+
+Apply the Lagrange mean value theorem to $f(x)=\sin x$ on $[a,b]$. There exists $c\in(a,b)$ such that
+
+$
+\sin b-\sin a=(b-a)\cos c.
+$
+
+Since $|\cos c|\le1$,
+
+$
+\boxed{|\sin b-\sin a|\le|b-a|}.
 $
 </Quiz>
 
 <QuizResults />
 
-- [Official JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/documents/p1_english.pdf)
-- [Official JEE Advanced 2026 Paper 1 final answer key](https://jeeadv.ac.in/documents/p1_solutions_final.pdf)
+- [Official JEE Advanced question papers and answer keys](https://jeeadv.ac.in/archive.html)

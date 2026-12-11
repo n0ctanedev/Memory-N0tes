@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "Verified JEE Main previous-year question with a worked explanation."
+description: "Twenty verified and practice questions covering the current JEE Main applications-of-derivatives syllabus, with worked solutions."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -11,50 +11,520 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Applications of Derivatives — JEE Main
 
-## Verified previous-year question
+Seventeen paper-identified PYQs (with shift details where recorded) are followed by three syllabus-aligned practice questions. Every PYQ label identifies its paper; practice items are not presented as past questions.
 
-<Quiz id="math-aod-jee-main-2026-apr04-s2-q12" title="JEE Main 2026 · 04 April · Shift 2 · Q12">
-**[Verified PYQ · JEE Main 2026 · 04 April · Shift 2 · Q12](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q12)**
+## A · Recent previous-year questions
 
-The maximum value of $16\sin\left(\frac{x}{2}\right)\cos^3\left(\frac{x}{2}\right)$ on $0\le x\le\pi$ is:
+<Quiz id="math-aod-jee-main-2026-apr05-s1-q01" title="JEE Main 2026 · 05 April · Shift 1 · Q19">
+**Verified PYQ · JEE Main 2026 · 05 April · Shift 1 · Q19**
 
-- [ ] $\dfrac{3\sqrt{3}}{2}$
-- [x] $3\sqrt{3}$
-- [ ] $4\sqrt{3}$
-- [ ] $6\sqrt{3}$
+A differentiable function satisfies $f\left(\dfrac{x+y}{3}\right)=\dfrac{f(x)+f(y)}{3}$ for all real $x,y$, and $f'(0)=3$. Find the minimum value of $g(x)=3+e^x f(x)$.
+
+- [ ] $3(e+1)/e$
+- [x] $3(e-1)/e$
+- [ ] $3/e$
+- [ ] $3e$
 
 ---
 
-Put $t=x/2$. Then $0\le t\le\pi/2$. Define
+Putting $x=y=0$ gives $f(0)=0$. Differentiating with respect to $x$ gives $f'\left(\dfrac{x+y}{3}\right)=f'(x)$. Now set $x=0$ and $y=3t$; then $f'(t)=f'(0)=3$ for every real $t$, so $f(x)=3x$. Thus $g(x)=3+3xe^x$ and $g'(x)=3e^x(x+1)$. The derivative changes from negative to positive at $x=-1$.
 
 $
-h(t)=16\sin t\cos^3t.
+g(-1)=3-\frac3e=\boxed{\frac{3(e-1)}e}.
 $
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2026-apr04-s2-q12" title="JEE Main 2026 · 04 April · Shift 2 · Q12">
+**Verified PYQ · JEE Main 2026 · 04 April · Shift 2 · Q12**
+
+The maximum value of $16\sin(x/2)\cos^3(x/2)$ on $0\le x\le\pi$ is:
+
+- [ ] $3\sqrt3/2$
+- [x] $3\sqrt3$
+- [ ] $4\sqrt3$
+- [ ] $6\sqrt3$
+
+---
+
+Put $t=x/2$, so $0\le t\le\pi/2$. Let $h(t)=16\sin t\cos^3t$. Then
+
+$
+h'(t)=16\cos^2t(\cos^2t-3\sin^2t).
+$
+
+The interior stationary point is $t=\pi/6$. The endpoints give zero, while
+
+$
+\begin{aligned}
+&h(\pi/6)=16\cdot\frac12\cdot\left(\frac{\sqrt3}{2}\right)^3 \\
+&=\boxed{3\sqrt3}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2026-apr02-s2-q03" title="JEE Main 2026 · 02 April · Shift 2">
+**Verified PYQ · JEE Main 2026 · 02 April · Shift 2 · Q3**
+
+A polynomial $f$ of degree $5$ has extrema at $x=1$ and $x=-1$. Also, $\lim_{x\to0}f(x)/x^3=-5$. Find $f(2)-f(-2)$.
+
+- [ ] $0$
+- [ ] $50$
+- [ ] $92$
+- [x] $112$
+
+---
+
+The limit fixes the first three terms, so write $f(x)=ax^5+bx^4-5x^3$. Since both given points are stationary,
+
+$
+\begin{aligned}
+f'(x)&=5ax^4+4bx^3-15x^2,\\
+5a+4b&=15,\\
+5a-4b&=15.
+\end{aligned}
+$
+
+Hence $a=3$ and $b=0$. Thus $f(x)=3x^5-5x^3$, and
+
+$
+f(2)-f(-2)=56-(-56)=\boxed{112}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan27-s2-q01" title="JEE Main 2024 · 27 January · Shift 2">
+**Verified PYQ · JEE Main 2024 · 27 January · Shift 2**
+
+Let $f''(x)>0$ on $(0,3)$ and define $g(x)=3f(x/3)+f(3-x)$. If $g$ decreases on $(0,\alpha)$ and increases on $(\alpha,3)$, find $8\alpha$.
+
+- [ ] $24$
+- [ ] $0$
+- [x] $18$
+- [ ] $20$
+
+---
 
 Differentiate:
 
 $
+g'(x)=f'(x/3)-f'(3-x).
+$
+
+Since $f''>0$, the derivative $f'$ is strictly increasing. Therefore $g'(x)=0$ exactly when $x/3=3-x$, giving $x=9/4$. This is the change from decreasing to increasing.
+
+$
+\boxed{8\alpha=8\cdot\frac94=18}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan29-s1-q02" title="JEE Main 2024 · 29 January · Shift 1">
+**Verified PYQ · JEE Main 2024 · 29 January · Shift 1**
+
+In an arithmetic progression, the sixth term is $2$. If the product of the first, fourth and fifth terms has a local maximum, what is the common difference?
+
+- [ ] $2/3$
+- [x] $8/5$
+- [ ] $3/2$
+- [ ] $5/8$
+
+---
+
+Let the common difference be $d$. Then $a_1=2-5d$, $a_4=2-2d$ and $a_5=2-d$. Their product is
+
+$
 \begin{aligned}
-h'(t)
-&=16\left(\cos^4t-3\sin^2t\cos^2t\right)\\
-&=16\cos^2t\left(\cos^2t-3\sin^2t\right).
+&P(d)=(2-5d)(2-2d)(2-d) \\
+&=8-32d+34d^2-10d^3.
 \end{aligned}
 $
 
-The interior stationary point satisfies $\tan^2t=1/3$, so $t=\pi/6$. At the endpoints, $h(0)=h(\pi/2)=0$. At the stationary point,
+$
+P'(d)=-32+68d-30d^2=0
+$
+
+gives $d=2/3$ or $d=8/5$. Since $P''(d)=68-60d$, only $d=8/5$ gives a local maximum.
+
+$
+\boxed{d=\frac85}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan29-s2-q03" title="JEE Main 2024 · 29 January · Shift 2">
+**Verified PYQ · JEE Main 2024 · 29 January · Shift 2**
+
+For $f(x)=\dfrac{x}{x^2-6x-16}$, determine the intervals on which $f$ is decreasing.
+
+- [ ] Only $(-2,8)$
+- [ ] Only $(-\infty,-2)$
+- [x] $(-\infty,-2)$, $(-2,8)$ and $(8,\infty)$
+- [ ] $(-\infty,8)$
+
+---
+
+The domain excludes $x=-2$ and $x=8$. The derivative is
 
 $
 \begin{aligned}
-h\left(\frac{\pi}{6}\right)
-&=16\left(\frac12\right)\left(\frac{\sqrt3}{2}\right)^3\\
-&=3\sqrt3.
+&f'(x)=\frac{x^2-6x-16-x(2x-6)}{(x^2-6x-16)^2} \\
+&=-\frac{x^2+16}{(x^2-6x-16)^2}.
 \end{aligned}
 $
 
-Therefore,
+It is strictly negative wherever defined. Thus $f$ decreases on each connected interval of its domain.
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan29-s2-q04" title="JEE Main 2024 · 29 January · Shift 2">
+**Verified PYQ · JEE Main 2024 · 29 January · Shift 2**
+
+For $f(x)=2x+3x^{2/3}$, which statement about its local extrema is correct?
+
+- [ ] One local minimum and no local maximum
+- [ ] One local maximum and no local minimum
+- [x] One local maximum and one local minimum
+- [ ] Two local maxima and one local minimum
+
+---
+
+For $x\ne0$,
 
 $
-\boxed{h_{\max}=3\sqrt3}.
+f'(x)=2+2x^{-1/3}.
+$
+
+The derivative is zero at $x=-1$ and is undefined at $x=0$, where the function itself is defined. Its sign is positive on $(-\infty,-1)$, negative on $(-1,0)$ and positive on $(0,\infty)$. Therefore $x=-1$ is a local maximum and $x=0$ is a local minimum.
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan30-s1-q05" title="JEE Main 2024 · 30 January · Shift 1">
+**Verified PYQ · JEE Main 2024 · 30 January · Shift 1**
+
+A triangle has one vertex at the origin. Its other vertices are $(x,y)$ and $(-x,y)$ on $y=-2x^2+54$, with $y>0$. Find its maximum area.
+
+- [ ] $88$
+- [ ] $122$
+- [ ] $92$
+- [x] $108$
+
+---
+
+For $x>0$, the area is
+
+$
+A(x)=\frac12(2x)y=x(54-2x^2)=54x-2x^3.
+$
+
+$
+\begin{aligned}
+&A'(x)=54-6x^2=0 \\
+&\quad\Longrightarrow\quad x=3.
+\end{aligned}
+$
+
+Since $A''(x)=-12x<0$ for $x>0$, this is a maximum. The corresponding height is $y=36$.
+
+$
+\boxed{A_{\max}=3\cdot36=108}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan31-s2-q07" title="JEE Main 2024 · 31 January · Shift 2">
+**Verified PYQ · JEE Main 2024 · 31 January · Shift 2**
+
+The function $f(x)=e^{x^3-3x+1}$ maps $(-\infty,-1]$ one-to-one onto $(a,b]$. Find the distance of $P(2b+4,a+2)$ from the line $x+e^{-3}y=4$.
+
+- [x] $2\sqrt{1+e^6}$
+- [ ] $4\sqrt{1+e^6}$
+- [ ] $3\sqrt{1+e^6}$
+- [ ] $\sqrt{1+e^6}$
+
+---
+
+$
+f'(x)=3(x^2-1)e^{x^3-3x+1}\ge0
+$
+
+on $(-\infty,-1]$, with strict increase in the interior. Also $f(x)\to0$ as $x\to-\infty$ and $f(-1)=e^3$. Hence $a=0$ and $b=e^3$, so $P=(2e^3+4,2)$.
+
+The distance to $x+e^{-3}y-4=0$ is
+
+$
+\begin{aligned}
+&\frac{|2e^3+2e^{-3}|}{\sqrt{1+e^{-6}}} \\
+&=\boxed{2\sqrt{1+e^6}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr04-q10" title="JEE Main 2024 · 04 April">
+**Verified PYQ · JEE Main 2024 · 04 April**
+
+Let $f(x)=3\sqrt{x-2}+\sqrt{4-x}$ on its real domain. If $\alpha$ and $\beta$ are its minimum and maximum values, respectively, find $\alpha^2+2\beta^2$.
+
+- [ ] $44$
+- [x] $42$
+- [ ] $24$
+- [ ] $38$
+
+---
+
+The domain is $[2,4]$. For an interior stationary point,
+
+$
+f'(x)=\frac{3}{2\sqrt{x-2}}-\frac{1}{2\sqrt{4-x}}=0.
+$
+
+Thus $9(4-x)=x-2$, so $x=19/5$. Its value is $2\sqrt5$. Endpoint values are $f(2)=\sqrt2$ and $f(4)=3\sqrt2$. Therefore $\alpha=\sqrt2$ and $\beta=2\sqrt5$.
+
+$
+\boxed{\alpha^2+2\beta^2=2+40=42}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr05-s2-q13" title="JEE Main 2024 · 05 April · Shift 2">
+**Verified PYQ · JEE Main 2024 · 05 April · Shift 2**
+
+For real $x$ such that $8x-x^2-12\ge0$, let
+
+$
+F(x)=\left(\sqrt{8x-x^2-12}-4\right)^2+(x-7)^2.
+$
+
+If $M$ and $m$ are its maximum and minimum values, find $M^2-m^2$.
+
+- [ ] $1440$
+- [ ] $800$
+- [x] $1600$
+- [ ] $1680$
+
+---
+
+Put $y=\sqrt{8x-x^2-12}$. Then $(x-4)^2+y^2=4$ and $y\ge0$. Thus $F(x)$ is the squared distance from $(x,y)$ on the upper semicircle of radius $2$ centred at $(4,0)$ to the fixed point $(7,4)$.
+
+The distance from the centre to the fixed point is $5$. The nearest distance is $5-2=3$, so $m=9$. On the upper semicircle the farthest point is the left endpoint $(2,0)$, at distance $\sqrt{41}$, so $M=41$.
+
+$
+\boxed{M^2-m^2=41^2-9^2=1600}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr08-s1-q14" title="JEE Main 2024 · 08 April · Shift 1">
+**Verified PYQ · JEE Main 2024 · 08 April · Shift 1**
+
+For $f(x)=4\cos^3x+3\sqrt3\cos^2x-10$, how many points of local maximum lie in $(0,2\pi)$?
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $4$
+
+---
+
+Differentiate:
+
+$
+f'(x)=-6\cos x\sin x(2\cos x+\sqrt3).
+$
+
+The stationary points in $(0,2\pi)$ are $\pi/2$, $5\pi/6$, $\pi$, $7\pi/6$ and $3\pi/2$. Checking the sign of $f'$ on either side shows a positive-to-negative change at $5\pi/6$ and $\pi$ only. The number of local maxima is
+
+$
+\boxed{2}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr08-s1-q15" title="JEE Main 2024 · 08 April · Shift 1">
+**Verified PYQ · JEE Main 2024 · 08 April · Shift 1**
+
+How many critical points does $f(x)=(x-2)^{2/3}(2x+1)$ have?
+
+- [ ] $0$
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+
+---
+
+For $x\ne2$,
+
+$
+f'(x)=\frac{10(x-1)}{3(x-2)^{1/3}}.
+$
+
+The derivative is zero at $x=1$ and undefined at $x=2$. Since $f$ is defined at both points, both are critical points.
+
+$
+\boxed{2}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr09-s1-q17" title="JEE Main 2024 · 09 April · Shift 1">
+**Verified PYQ · JEE Main 2024 · 09 April · Shift 1**
+
+A variable line passes through $(3,5)$ and meets the positive coordinate axes at $(a,0)$ and $(0,b)$. Find the minimum area of the triangle formed with the origin.
+
+- [x] $30$
+- [ ] $25$
+- [ ] $40$
+- [ ] $35$
+
+---
+
+The intercept form of the line gives $3/a+5/b=1$, with $a>3$. Hence $b=5a/(a-3)$ and
+
+$
+A(a)=\frac{ab}{2}=\frac{5a^2}{2(a-3)}.
+$
+
+Differentiating,
+
+$
+A'(a)=\frac{5a(a-6)}{2(a-3)^2}.
+$
+
+The area decreases up to $a=6$ and increases afterwards. Then $b=10$ and
+
+$
+\boxed{A_{\min}=\frac12(6)(10)=30}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2025-apr02-s1-q02" title="JEE Main 2025 · 02 April · Shift 1">
+**Verified PYQ · JEE Main 2025 · 02 April · Shift 1**
+
+For $a>0$, $f(x)=2x^3-9ax^2+12a^2x+1$ has local maximum and minimum values at $p$ and $q$, respectively. If $p^2=q$, find $f(3)$.
+
+- [ ] $10$
+- [ ] $55$
+- [x] $37$
+- [ ] $23$
+
+---
+
+$
+f'(x)=6(x-a)(x-2a).
+$
+
+The derivative changes from positive to negative at $x=a$, and from negative to positive at $x=2a$. Therefore $p=a$ and $q=2a$. The condition $p^2=q$ gives $a^2=2a$. Since $a>0$, $a=2$.
+
+$
+f(3)=54-9(2)(9)+12(4)(3)+1=\boxed{37}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2025-apr03-s2-q03" title="JEE Main 2025 · 03 April · Shift 2">
+**Verified PYQ · JEE Main 2025 · 03 April · Shift 2**
+
+Let $f(x)=\bigl||x+2|-2|x|\bigr|$. If $m$ and $n$ are the numbers of local minima and local maxima, respectively, find $m+n$.
+
+- [ ] $5$
+- [x] $3$
+- [ ] $2$
+- [ ] $4$
+
+---
+
+The changes in the linear expression inside the outer absolute value occur at $x=-2$ and $x=0$, and its zeros are $x=-2/3$ and $x=2$. The resulting piecewise slopes of $f$ are $-1,-3,+3,-1,+1$ on the five consecutive intervals.
+
+Thus there are local minima at $x=-2/3$ and $x=2$, and a local maximum at $x=0$. Therefore
+
+$
+\boxed{m+n=2+1=3}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2025-apr04-s2-q04" title="JEE Main 2025 · 04 April · Shift 2">
+**Verified PYQ · JEE Main 2025 · 04 April · Shift 2**
+
+For $a>0$, $f(x)=6x^3-45ax^2+108a^2x+1$ has local maximum and minimum points at $x_1$ and $x_2$, respectively. If $x_1x_2=54$, find $a+x_1+x_2$.
+
+- [ ] $15$
+- [ ] $13$
+- [x] $18$
+- [ ] $24$
+
+---
+
+$
+f'(x)=18(x-2a)(x-3a).
+$
+
+So the local maximum occurs at $x_1=2a$ and the local minimum at $x_2=3a$. Then $6a^2=54$, hence $a=3$. Therefore
+
+$
+a+x_1+x_2=3+6+9=\boxed{18}.
+$
+</Quiz>
+
+## B · Syllabus-aligned practice
+
+<Quiz id="math-aod-jee-main-practice-q18" title="Practice · Parameter condition for monotonicity">
+**Probable · Monotonicity with a parameter**
+
+Find the condition on real $a,b$ such that $f(x)=x^3+ax^2+bx$ is increasing on all of $\mathbb R$.
+
+- [ ] $b\le a^2/3$
+- [x] $b\ge a^2/3$
+- [ ] $b>a^2$
+- [ ] No restriction on $a,b$
+
+---
+
+$
+f'(x)=3x^2+2ax+b.
+$
+
+For this quadratic to be non-negative for every real $x$, its discriminant must be non-positive:
+
+$
+\begin{aligned}
+&4a^2-12b\le0 \\
+&\quad\Longrightarrow\quad \\
+&\boxed{b\ge\frac{a^2}{3}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-practice-q19" title="Practice · Absolute extrema on a closed interval">
+**Probable · Absolute maximum and minimum**
+
+Find the absolute minimum value of $f(x)=x^4-4x^2+2$ on $[-2,2]$.
+
+- [ ] $-4$
+- [x] $-2$
+- [ ] $0$
+- [ ] $2$
+
+---
+
+$
+f'(x)=4x(x^2-2).
+$
+
+The critical points in the interval are $0$ and $\pm\sqrt2$. Comparing the values at these points and the endpoints gives $f(0)=2$, $f(\pm2)=2$ and $f(\pm\sqrt2)=-2$.
+
+$
+\boxed{f_{\min}=-2}.
+$
+</Quiz>
+
+<Quiz id="math-aod-jee-main-practice-q20" title="Practice · Related rates">
+**Probable · Rate of change of sphere volume**
+
+The radius of a spherical bubble increases at $0.5\ \mathrm{cm\,s^{-1}}$. At the instant when its radius is $4\ \mathrm{cm}$, find the rate of increase of its volume.
+
+- [ ] $8\pi\ \mathrm{cm^3\,s^{-1}}$
+- [ ] $16\pi\ \mathrm{cm^3\,s^{-1}}$
+- [x] $32\pi\ \mathrm{cm^3\,s^{-1}}$
+- [ ] $64\pi\ \mathrm{cm^3\,s^{-1}}$
+
+---
+
+For a sphere $V=4\pi r^3/3$. Differentiate with respect to time:
+
+$
+\begin{aligned}
+&\frac{dV}{dt}=4\pi r^2\frac{dr}{dt} \\
+&=4\pi(4)^2(0.5) \\
+&=\boxed{32\pi\ \mathrm{cm^3\,s^{-1}}}.
+\end{aligned}
 $
 </Quiz>
 
