@@ -78,7 +78,7 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
 )}
 
 <script>
-  import { dedupeSearchResults, rankSearchResults } from '@n0ctanedev/starlight-n0ct';
+  import { rankSearchResults } from '@n0ctanedev/starlight-n0ct';
   import { filterSubjectScopedResults } from '../search-scope.js';
   import { moveSearchDialog } from '../search-dialog.js';
   import type { NormalizedN0ctSearchConfig, RankedSearchResult } from '@n0ctanedev/starlight-n0ct';
@@ -334,17 +334,15 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
         if (request !== this.activeSearch) return;
 
         const validEntries = entries.filter((entry): entry is SearchEntry => Boolean(entry));
-        // Use the base package's first canonical dedupe pass before subject scoping.
-        const deduplicatedEntries = dedupeSearchResults(validEntries, this.baseUrl);
         const includeBlog = this.blogFilter?.checked === true;
         const filteredEntries = filterSubjectScopedResults(
-          deduplicatedEntries,
+          validEntries,
           window.location.pathname,
           this.baseUrl,
           includeBlog,
           this.dataset.blogPrefix,
         );
-        // The shared contextual ranker applies its independent second guard.
+        // N0ctane 1.6.3 owns canonical page deduplication and unique section merging.
         const ranked = rankSearchResults(
           filteredEntries,
           window.location.pathname,
