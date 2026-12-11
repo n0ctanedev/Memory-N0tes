@@ -103,7 +103,7 @@ function checkBoardsPage(data, label, subject) {
     if (!/direct questions printed in Elements/i.test(data)) {
       errors.push(label + ": Mathematics Boards Questions must state the direct-Elements-only rule");
     }
-    if (!/printed chapter, exercise\/section and question number/i.test(data)) {
+    if (!/Elements chapter number and title, exercise\/section and printed question number/i.test(data)) {
       errors.push(label + ": missing exact Elements source-locator requirement");
     }
     if (/Verified CHSE PYQ|Original CHSE-pattern practice/i.test(data)) {
