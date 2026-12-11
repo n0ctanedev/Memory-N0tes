@@ -42,3 +42,41 @@
   font-weight: 500;
   white-space: nowrap;
 }
+
+
+/* Per-chapter runtime suffixes: durations remain right-aligned in minutes. */
+.revision-video-tabs [role='tablist'] > li.tab {
+  flex: 1 0 13rem;
+}
+.revision-video-tabs [role='tablist'] > li.tab > [role='tab'] {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.revision-video-tabs [role='tablist'] > li.tab > [role='tab']::after {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--sl-color-gray-3);
+  font-size: 0.75em;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.revision-video-tabs--aod [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '12 min';
+}
+.revision-video-tabs--aod [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '22 min';
+}
+.revision-video-tabs--aod [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '334 min';
+}
+.revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '17 min';
+}
+.revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '26 min';
+}
+.revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '338 min';
+}
