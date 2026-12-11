@@ -14,3 +14,31 @@
 .sl-markdown-content h3 {
   scroll-margin-top: 5rem;
 }
+
+/* Keep revision-video runtimes aligned to the right edge of each tab. */
+.revision-video-tabs [role='tablist'] > li.tab {
+  flex: 1 0 12rem;
+}
+.revision-video-tabs [role='tablist'] > li.tab > [role='tab'] {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.revision-video-tabs [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '17 min';
+}
+.revision-video-tabs [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '~25 min';
+}
+.revision-video-tabs [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '137 min';
+}
+.revision-video-tabs [role='tablist'] > li.tab > [role='tab']::after {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--sl-color-gray-3);
+  font-size: 0.75em;
+  font-weight: 500;
+  white-space: nowrap;
+}
