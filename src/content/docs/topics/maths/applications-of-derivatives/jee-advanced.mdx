@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
+description: "Verified JEE Advanced previous-year question with a complete worked explanation."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,103 +10,52 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of Derivatives — JEE Advanced
 
-This page uses the native Starlight quiz interface. Worked explanations appear after each question is submitted. **JEE Advanced marking is paper- and question-specific**, so native correctness results are shown without inventing a universal partial-credit score.
+## Verified previous-year question
 
-## Verified previous-year questions
+<Quiz id="math-aod-jee-advanced-2026-paper1-q1" title="JEE Advanced 2026 · Paper 1 · Q1">
+**[Verified PYQ · JEE Advanced 2026 · Paper 1 · Q1](https://jeeadv.ac.in/documents/p1_english.pdf)**
 
-<Quiz id="math-aod-adv-pyq-2026-p1-01" title="JEE Advanced 2026 · Paper 1">
-**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
+Consider the function $f:(0,\infty)\to\mathbb{R}$ given by
 
-Let P lie on the parabola y=x² with tangent slope 4. Let Q lie in the first quadrant on x²+y²=2 with tangent slope −1. Let R lie in the first quadrant on x²+4y²=8 with tangent slope −1/2. Find the radius of the circle through P, Q and R.
+$
+f(x)=\sqrt{x}\ln x-x+1.
+$
 
-- [x] √10/2
-- [ ] √5
-- [ ] √10
-- [ ] 2√5
+Which statement is true?
 
----
-
-At P, 2x=4 gives P=(2,4). At Q, −x/y=−1 gives Q=(1,1). At R, −x/(4y)=−1/2 gives x=2y and R=(2,1). The angle at R is 90°, and PQ=√10 is the diameter. Radius = √10/2.
-</Quiz>
-
-<Quiz id="math-aod-adv-pyq-2026-p1-02" title="JEE Advanced 2026 · Paper 1">
-**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
-
-Consider f:(0,∞)→ℝ defined by f(x)=√x ln x−x+1. Which statement is true?
-
-- [ ] f′ is decreasing on (0,1).
-- [ ] f has a local maximum in (0,∞).
-- [ ] f has a local minimum in (0,∞).
-- [x] f has neither a local maximum nor a local minimum.
+- [ ] The derivative of $f$ is decreasing on $(0,1)$.
+- [ ] The function has a local maximum at some point in $(0,\infty)$.
+- [ ] The function has a local minimum at some point in $(0,\infty)$.
+- [x] The function has neither a local maximum nor a local minimum in $(0,\infty)$.
 
 ---
 
-f′(x)=(ln x)/(2√x)+1/√x−1 and f″(x)=−(ln x)/(4x^(3/2)). Thus f′ increases on (0,1), decreases on (1,∞), and has maximum f′(1)=0. It is non-positive and vanishes only at x=1, so f is strictly decreasing with no local extremum.
+Differentiate:
+
+$
+f'(x)=\frac{\ln x+2}{2\sqrt{x}}-1.
+$
+
+Differentiate again:
+
+$
+f''(x)=-\frac{\ln x}{4x^{3/2}}.
+$
+
+For $0<x<1$, $\ln x<0$, so $f''(x)>0$ and $f'$ is increasing. For $x>1$, $\ln x>0$, so $f''(x)<0$ and $f'$ is decreasing. Hence $f'$ has its global maximum at $x=1$.
+
+$
+f'(1)=\frac{2}{2}-1=0.
+$
+
+Therefore $f'(x)\le0$ for all $x>0$, with equality only at $x=1$. The function is strictly decreasing and has no local maximum or minimum.
+
+$
+\boxed{\text{Option D}}
+$
 </Quiz>
-
-<Quiz id="math-aod-adv-pyq-2025-p1-03" title="JEE Advanced 2025 · Paper 1 · adapted sub-question">
-**[Verified PYQ · JEE Advanced 2025 · Paper 1 · adapted](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
-
-For g(x)=(2n²−13n−15)(x³+3x), x∈ℝ, what is the least natural number n for which g is increasing on ℝ?
-
-[[8]]
-
----
-
-Since x³+3x is strictly increasing, g is increasing when 2n²−13n−15>0. Factorising gives (2n−15)(n+1)>0, so n>15/2. The least natural number is 8.
-</Quiz>
-
-## Original probable practice — not PYQs
-
-<Quiz id="math-applications-derivatives-adv-prob-1" title="Rectangle optimisation">
-**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
-
-A rectangle has perimeter 20 cm. What is its maximum possible area?
-
-- [ ] 20 cm²
-- [ ] 24 cm²
-- [x] 25 cm²
-- [ ] 30 cm²
-
----
-
-Let the sides be x and 10−x. A=x(10−x)=10x−x². The stationary point x=5 is a maximum, giving area 25 cm².
-</Quiz>
-
-<Quiz id="math-applications-derivatives-adv-prob-2" title="Monotonicity">
-**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
-
-For f(x)=x³−3x, on which intervals is f increasing?
-
-- [ ] (−1,1) only
-- [x] (−∞,−1) and (1,∞)
-- [ ] (−∞,1) only
-- [ ] (−∞,−1) and (−1,1)
-
----
-
-f′(x)=3(x²−1), which is positive for x&lt;−1 and x>1.
-</Quiz>
-
-<Quiz id="math-applications-derivatives-adv-prob-3" title="Local minimum">
-**[Original probable practice — not a PYQ](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/)**
-
-Find the minimum value of x²−6x+11 over ℝ.
-
-- [ ] 1
-- [x] 2
-- [ ] 3
-- [ ] 5
-
----
-
-x²−6x+11=(x−3)²+2, so the minimum is 2.
-</Quiz>
-
-## Results
 
 <QuizResults />
 
-The native results show submitted answers and correctness. They are not an official paper total, rank or percentile.
-
-**PYQ source:** [Chapter-wise JEE Advanced archive and worked solutions](https://www.molsynapse.com/maths/jee-advanced/application-of-derivatives/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
+- [Official JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/documents/p1_english.pdf)
+- [Official JEE Advanced 2026 Paper 1 final answer key](https://jeeadv.ac.in/documents/p1_solutions_final.pdf)
