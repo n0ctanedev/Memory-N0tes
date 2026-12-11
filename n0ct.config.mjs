@@ -14,11 +14,6 @@ const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
  * @typedef {{ label: string, id: string, icon: string, link: string, items: SidebarItem[] }} SidebarTopic
  */
 
-/** @param {string} subject @param {string} relativePath */
-const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
-  existsSync(resolve(docsRoot, subject, relativePath + ext)),
-);
-
 /**
  * @param {string} subject
  * @param {string} slug
