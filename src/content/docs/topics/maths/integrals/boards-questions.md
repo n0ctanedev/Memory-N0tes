@@ -385,10 +385,7 @@ $
 For $a=3$,
 
 $
-\begin{aligned}
-\boxed{\frac{x}{2}\sqrt{9-x^2} \\
-&+\frac92\sin^{-1}\left(\frac x3\right)+C}.
-\end{aligned}
+\boxed{\frac{x}{2}\sqrt{9-x^2} +\frac92\sin^{-1}\left(\frac x3\right)+C}.
 $
 
 ### Q18 — Square root of $x^2-a^2$
@@ -412,10 +409,7 @@ $
 For $a=2$,
 
 $
-\begin{aligned}
-\boxed{\frac{x}{2}\sqrt{x^2-4} \\
-&-2\ln\left|x+\sqrt{x^2-4}\right|+C}.
-\end{aligned}
+\boxed{\frac{x}{2}\sqrt{x^2-4} -2\ln\left|x+\sqrt{x^2-4}\right|+C}.
 $
 
 ### Q19 — Square root of a positive-leading quadratic
@@ -435,20 +429,13 @@ $
 The standard result is
 
 $
-\begin{aligned}
-\int\sqrt{u^2+a^2}\,du \\
-&=\frac12\left(u\sqrt{u^2+a^2} \\
-&+a^2\ln\left|u+\sqrt{u^2+a^2}\right|\right)+C.
-\end{aligned}
+\int\sqrt{u^2+a^2}\,du =\frac12\left(u\sqrt{u^2+a^2} +a^2\ln\left|u+\sqrt{u^2+a^2}\right|\right)+C.
 $
 
 Therefore,
 
 $
-\begin{aligned}
-\boxed{\frac12\left((x+1)\sqrt{x^2+2x+5} \\
-&+4\ln\left|x+1+\sqrt{x^2+2x+5}\right|\right)+C}.
-\end{aligned}
+\boxed{\frac12\left((x+1)\sqrt{x^2+2x+5} +4\ln\left|x+1+\sqrt{x^2+2x+5}\right|\right)+C}.
 $
 
 ### Q20 — Square root of a negative-leading quadratic
@@ -462,10 +449,7 @@ Evaluate $\int\sqrt{4-x^2}\,dx$, for $-2<x<2$.
 This is the $a^2-x^2$ form with $a=2$:
 
 $
-\begin{aligned}
-\boxed{\frac{x}{2}\sqrt{4-x^2} \\
-&+2\sin^{-1}\left(\frac x2\right)+C}.
-\end{aligned}
+\boxed{\frac{x}{2}\sqrt{4-x^2} +2\sin^{-1}\left(\frac x2\right)+C}.
 $
 
 ## Partial fractions and integration by parts
@@ -537,10 +521,7 @@ $
 $
 
 $
-\begin{aligned}
-\boxed{\ln(x^2+4x+8) \\
-&-\frac12\tan^{-1}\left(\frac{x+2}{2}\right)+C}
-\end{aligned}
+\boxed{\ln(x^2+4x+8) -\frac12\tan^{-1}\left(\frac{x+2}{2}\right)+C}
 $
 
 ### Q24 — Improper rational function
