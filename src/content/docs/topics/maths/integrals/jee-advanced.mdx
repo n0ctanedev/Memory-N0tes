@@ -19,37 +19,51 @@ The available indefinite-integration archive contains five historical paper ques
 
 Evaluate
 $
+
 \int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx
+
 $
 Let $t=\sec x+\tan x$.
 
 - [ ] $-t^{-11/2}(1/11-1/(7t^2))+C$
-\begin{gathered}
-- [ ] $t^{-11/2}(1/11-1/(7t^2))+C$ \\
-- [x] $-t^{-11/2}(1/11+t^2/7)+C$ \\
-- [ ] $t^{-11/2}(1/11+1/(7t^2))+C$ \\
---- \\
-Since $dt=\sec x\,t\,dx$ and $\sec x=(t+t^{-1})/2$, the integral becomes $\frac12\int(t^{-9/2}+t^{-13/2})dt$. Its antiderivative is $-t^{-7/2}/7-t^{-11/2}/11+C$, equal to the third option, $-t^{-11/2}(1/11+t^2/7)+C$. \\
-</Quiz> \\
-<Quiz id="math-integrals-adv-pyq-2007-p1" title="IIT-JEE 2007 · Paper 1"> \\
-**[Verified PYQ · IIT-JEE 2007 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)** \\
-Let $F(x)$ be an indefinite integral of $\sin^2x$. Consider: \\
-I. $F(x+\pi)=F(x)$ for all real $x$. \\
-II. $\sin^2(x+\pi)=\sin^2x$ for all real $x$. \\
-Which is correct? \\
-- [ ] Both statements are true, and II explains I. \\
-- [ ] Both statements are true, but II does not explain I. \\
-- [ ] I is true and II is false. \\
-- [x] I is false and II is true. \\
---- \\
-An antiderivative is $F(x)=x/2-\sin(2x)/4+C$, so $F(x+\pi)=F(x)+\pi/2$; I is false. The integrand $\sin^2x$ has period $\pi$, so II is true. \\
-</Quiz> \\
-<Quiz id="math-integrals-adv-pyq-2007-p2" title="IIT-JEE 2007 · Paper 2"> \\
-**[Verified PYQ · IIT-JEE 2007 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)** \\
+- [ ] $t^{-11/2}(1/11-1/(7t^2))+C$
+- [x] $-t^{-11/2}(1/11+t^2/7)+C$
+- [ ] $t^{-11/2}(1/11+1/(7t^2))+C$
+
+---
+
+Since $dt=\sec x\,t\,dx$ and $\sec x=(t+t^{-1})/2$, the integral becomes $\frac12\int(t^{-9/2}+t^{-13/2})dt$. Its antiderivative is $-t^{-7/2}/7-t^{-11/2}/11+C$, equal to the third option, $-t^{-11/2}(1/11+t^2/7)+C$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2007-p1" title="IIT-JEE 2007 · Paper 1">
+**[Verified PYQ · IIT-JEE 2007 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+
+Let $F(x)$ be an indefinite integral of $\sin^2x$. Consider:
+
+I. $F(x+\pi)=F(x)$ for all real $x$.
+
+II. $\sin^2(x+\pi)=\sin^2x$ for all real $x$.
+
+Which is correct?
+
+- [ ] Both statements are true, and II explains I.
+- [ ] Both statements are true, but II does not explain I.
+- [ ] I is true and II is false.
+- [x] I is false and II is true.
+
+---
+
+An antiderivative is $F(x)=x/2-\sin(2x)/4+C$, so $F(x+\pi)=F(x)+\pi/2$; I is false. The integrand $\sin^2x$ has period $\pi$, so II is true.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2007-p2" title="IIT-JEE 2007 · Paper 2">
+**[Verified PYQ · IIT-JEE 2007 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/indefinite-integration/)**
+
 For $n\ge2$, define $f(x)=x/(1+x^n)^{1/n}$, and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
-\end{gathered}
 $
+
 \int x^{n-2}g(x)\,dx.
+
 $
 
 - [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
