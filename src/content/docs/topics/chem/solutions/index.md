@@ -58,6 +58,8 @@ mindmap
       Solid in solid
 ~~~
 
+<a id="expressing-concentration-of-solutions"></a>
+
 ## Expressing concentration of solutions
 
 Let component 1 = solvent and component 2 = solute. Use $w$ for mass, $n$ for amount (mol), $V$ for volume and $M_m$ for molar mass.
@@ -427,6 +429,8 @@ flowchart TB
 - Appreciable even for very dilute solutions.
 - Avoids high temperatures that may affect proteins/polymers.
 
+<a id="abnormal-molar-masses"></a>
+
 ## Abnormal molar masses
 
 Observed colligative properties differ from values calculated using the normal formula when solute particles **associate** or **dissociate**.
@@ -505,6 +509,8 @@ For $\ce{AB <=> A+ + B-}$, $\nu=2$: $i=1+\alpha$.
 | K₂SO₄ | 2.32 | 2.70 | 2.84 | 3 |
 
 For these electrolytes, $i$ approaches the complete-dissociation value as the solution becomes more dilute.
+
+<a id="final-revision-map"></a>
 
 ## Final revision map
 

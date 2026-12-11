@@ -70,7 +70,7 @@ $
 
 At $t=2$: $v(2)=12-24+9=-3\ \mathrm{m\,s^{-1}}$ and $a(2)=0\ \mathrm{m\,s^{-2}}$. The negative velocity means the particle is moving in the negative direction at that instant.
 
-[More motion questions → Boards Questions: Q1–Q2](/topics/maths/applications-of-derivatives/boards-questions/#motion-and-rate-of-change)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Rate of change of related quantities
 
@@ -108,7 +108,7 @@ $
 
 The rate depends on the current radius; it is not constant while the circle grows.
 
-[Related solved patterns → Boards Questions: Q2–Q4](/topics/maths/applications-of-derivatives/boards-questions/#motion-and-rate-of-change)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Tangents and normals
 
@@ -142,7 +142,7 @@ $
 \end{aligned}
 $
 
-[Further tangent/normal practice → Boards Questions Q5](/topics/maths/applications-of-derivatives/boards-questions/#tangents-and-normals-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Increasing and decreasing functions
 
@@ -176,7 +176,7 @@ Critical numbers are $-1$ and $1$.
 | $(-1,1)$ | $-$ | Decreasing |
 | $(1,\infty)$ | $+$ | Increasing |
 
-[Monotonicity practice → Boards Questions Q6–Q8](/topics/maths/applications-of-derivatives/boards-questions/#increasing-and-decreasing-functions)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Maxima and minima
 
@@ -218,7 +218,7 @@ Check endpoints and critical points:
 
 Thus the absolute maximum is $2$ at $x=-1,2$ and the absolute minimum is $-2$ at $x=-2,1$.
 
-[Extrema practice → Boards Questions Q9–Q12](/topics/maths/applications-of-derivatives/boards-questions/#maxima-and-minima)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Differentials and approximate error
 
@@ -254,7 +254,7 @@ $
 
 This is a first-order estimate; the exact change can differ slightly because the approximation omits higher-order terms.
 
-[Error-estimation practice → Boards Questions Q13–Q14](/topics/maths/applications-of-derivatives/boards-questions/#differentials-and-error-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Indeterminate forms
 
@@ -292,7 +292,7 @@ $
 
 For $0\cdot\infty$ or $\infty-\infty$, first rewrite the expression as a quotient if possible. For indeterminate powers, take logarithms and evaluate the resulting limit.
 
-[Indeterminate-form practice → Boards Questions Q15](/topics/maths/applications-of-derivatives/boards-questions/#indeterminate-forms-elements-extension)
+[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Connected practice
 
