@@ -41,7 +41,9 @@ sidebar:
 | Liquid | Solid | Liquid | Glucose in water |
 | Solid | Gas | Solid | Hydrogen in palladium |
 | Solid | Liquid | Solid | Mercury in sodium (amalgam) |
-| Solid | Solid | Solid | Copper in gold |~~~mermaid
+| Solid | Solid | Solid | Copper in gold |
+
+~~~mermaid
 mindmap
   root((Solution))
     Gas
@@ -91,7 +93,9 @@ Mass to moles: $n=\dfrac{w}{M_m}$.
 - Temperature-independent: mass %, ppm, mole fraction and molality are based on masses/mole ratios.
 - Volume-based concentration expressions can vary with temperature when the measured volume changes.
 - **Molarity is temperature-dependent:** solution volume changes with temperature.
-- Do not interchange denominators: molarity uses L of **solution**; molality uses kg of **solvent**.~~~text
+- Do not interchange denominators: molarity uses L of **solution**; molality uses kg of **solvent**.
+
+~~~text
 Molarity → mol solute / L solution  |  Molality → mol solute / kg solvent
 ~~~
 
@@ -130,7 +134,9 @@ $
 - $K_H$: Henry's law constant; depends on gas, solvent and temperature.
 - $p$ vs $x$: straight line through origin; slope = $K_H$.
 - At fixed $p$, larger $K_H$ gives smaller $x$ → lower gas solubility.
-- For gases such as nitrogen and oxygen in water, $K_H$ increases with temperature → solubility decreases on heating.~~~text
+- For gases such as nitrogen and oxygen in water, $K_H$ increases with temperature → solubility decreases on heating.
+
+~~~text
 At fixed pressure: ↑K_H → ↓ dissolved mole fraction → ↓ gas solubility
 ~~~
 
@@ -139,7 +145,9 @@ At fixed pressure: ↑K_H → ↓ dissolved mole fraction → ↓ gas solubility
 - Carbonated drinks: CO₂ is dissolved under high pressure.
 - Scuba diving: high pressure increases gases dissolved in blood. Rapid ascent reduces pressure; dissolved nitrogen forms bubbles → *bends*. The cited tank mixture is 11.7% He, 56.2% N₂ and 32.1% O₂.
 - High altitude: lower partial pressure of O₂ → less oxygen dissolved in blood → *anoxia*.
-- Aquatic species are more comfortable in cold water because gas solubility is higher.~~~mermaid
+- Aquatic species are more comfortable in cold water because gas solubility is higher.
+
+~~~mermaid
 flowchart TB
   P["Increase gas partial pressure"] --> X["More gas dissolves at constant temperature"]
   X --> H["Henry's law: p = K_H x"]
@@ -252,7 +260,9 @@ Does not obey Raoult's law over the entire composition range.
 **Interaction examples**
 
 - Ethanol + acetone: acetone disrupts some hydrogen bonding between ethanol molecules → weaker A–B interactions → positive deviation.
-- Chloroform + acetone: intermolecular hydrogen bonding between chloroform and the carbonyl oxygen of acetone → stronger A–B interactions → negative deviation.~~~text
+- Chloroform + acetone: intermolecular hydrogen bonding between chloroform and the carbonyl oxygen of acetone → stronger A–B interactions → negative deviation.
+
+~~~text
 Positive: weaker A–B → higher vapour pressure  |  Negative: stronger A–B → lower vapour pressure
 ~~~
 ~~~mermaid
@@ -404,7 +414,9 @@ $
 \end{gathered}
 $
 
-Use $T$ in K and choose $R$, pressure and volume units consistently.~~~mermaid
+Use $T$ in K and choose $R$, pressure and volume units consistently.
+
+~~~mermaid
 flowchart TB
   D["Pure solvent or dilute solution"] -->|SPM: solvent passes| C["More concentrated solution"]
   C -->|Apply pressure greater than osmotic pressure| R["Reverse osmosis"]
