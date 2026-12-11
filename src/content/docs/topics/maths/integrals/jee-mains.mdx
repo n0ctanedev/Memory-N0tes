@@ -8,6 +8,8 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
+import integralsSemicircleGraph from './assets/semicircle-signed-area.svg?url';
+import integralsBetweenCurvesGraph from './assets/line-parabola-area.svg?url';
 
 # Integrals — JEE Main
 
@@ -260,6 +262,11 @@ The antiderivative is $\tan^{-1}x$, so the value is $\tan^{-1}1-\tan^{-1}0=\pi/4
 
 Evaluate $\int_{-2}^{2}\sqrt{4-x^2}\,dx$.
 
+<figure>
+  <img src={integralsSemicircleGraph} alt="Upper semicircle of radius two above the x-axis, with the region beneath the arc shaded from x equals minus two to x equals two." width="640" height="360" />
+  <figcaption>Graph of the integrand; the definite integral is the shaded signed area.</figcaption>
+</figure>
+
 - [ ] $\pi$
 - [x] $2\pi$
 - [ ] $4\pi$
@@ -274,6 +281,11 @@ The curve is the upper semicircle of radius $2$. The area is $\frac12\pi(2)^2=2\
 **Original practice — not a PYQ.**
 
 The area enclosed between $y=2x$ and $y=x^2$ from $x=0$ to $x=2$ is:
+
+<figure>
+  <img src={integralsBetweenCurvesGraph} alt="Line y equals two x and parabola y equals x squared intersect at zero zero and two four; the area between them on zero to two is shaded." width="640" height="360" />
+  <figcaption>The line is above the parabola on $0\le x\le2$.</figcaption>
+</figure>
 
 - [ ] $2/3$
 - [x] $4/3$
