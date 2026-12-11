@@ -93,9 +93,11 @@ $
 Substitute mole expressions:
 
 $
-\frac{\Delta p_1}{p_1^0}
-=\frac{w_2/M_2}{w_1/M_1}
+\begin{gathered}
+\frac{\Delta p_1}{p_1^0} \\
+=\frac{w_2/M_2}{w_1/M_1} \\
 =\frac{w_2M_1}{M_2w_1}
+\end{gathered}
 $
 
 Rearrange:
@@ -117,8 +119,10 @@ $
 For $w_2$ g solute of molar mass $M_2$ in $w_1$ g solvent:
 
 $
-m=\frac{w_2/M_2}{w_1/1000}
+\begin{gathered}
+m=\frac{w_2/M_2}{w_1/1000} \\
 =\frac{1000w_2}{M_2w_1}
+\end{gathered}
 $
 
 Substitute into the boiling-point relation:
@@ -227,16 +231,20 @@ Start with 1 mol of A. Let the degree of association be $\alpha$.
 Total moles of particles after association:
 
 $
-n_{\mathrm{particles}}=1-\alpha+\frac{\alpha}{2}
+\begin{gathered}
+n_{\mathrm{particles}}=1-\alpha+\frac{\alpha}{2} \\
 =1-\frac{\alpha}{2}
+\end{gathered}
 $
 
 Initial moles of particles = 1. Therefore:
 
 $
-\boxed{i=1-\frac{\alpha}{2}}
-\qquad
+\begin{gathered}
+\boxed{i=1-\frac{\alpha}{2}} \\
+\qquad \\
 \boxed{\alpha=2(1-i)}
+\end{gathered}
 $
 
 Association reduces particle count, so $i<1$.
@@ -264,9 +272,11 @@ $
 Initial particles = 1. Hence:
 
 $
-\boxed{i=1+\alpha}
-\qquad
+\begin{gathered}
+\boxed{i=1+\alpha} \\
+\qquad \\
 \boxed{\alpha=i-1}
+\end{gathered}
 $
 
 Dissociation increases particle count, so $i>1$.
@@ -285,9 +295,11 @@ i=(1-\alpha)+\nu\alpha
 $
 
 $
-\boxed{i=1+(\nu-1)\alpha}
-\qquad
+\begin{gathered}
+\boxed{i=1+(\nu-1)\alpha} \\
+\qquad \\
 \boxed{\alpha=\frac{i-1}{\nu-1}}
+\end{gathered}
 $
 
 For $\ce{AB <=> A+ + B-}$, $\nu=2$, giving $i=1+\alpha$.
@@ -301,9 +313,11 @@ $
 $
 
 $
-\boxed{\Delta T_b=iK_bm}
-\qquad
+\begin{gathered}
+\boxed{\Delta T_b=iK_bm} \\
+\qquad \\
 \boxed{\Delta T_f=iK_fm}
+\end{gathered}
 $
 
 $

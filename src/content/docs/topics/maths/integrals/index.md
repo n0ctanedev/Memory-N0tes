@@ -41,8 +41,10 @@ $
 - Integration is linear:
 
 $
-\int(af(x)+bg(x))\,dx
+\begin{gathered}
+\int(af(x)+bg(x))\,dx \\
 =a\int f(x)\,dx+b\int g(x)\,dx
+\end{gathered}
 $
 
 There is no general product rule or quotient rule for integration. Use a suitable method instead.
@@ -190,11 +192,13 @@ $
 For a linear numerator, split it into a multiple of $Q'$ and a constant. This identity holds for any $a\ne0$:
 
 $
-\boxed{
-\int\frac{px+q}{Q}\,dx
-=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}
+\begin{gathered}
+\boxed{ \\
+\int\frac{px+q}{Q}\,dx \\
+=\frac{p}{2a}\ln|Q| \\
++\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q} \\
 }.
+\end{gathered}
 $
 
 ### General radical quadratic forms
@@ -230,8 +234,10 @@ $
 For $a<0$, write $A=-a>0$, $h=-b/(2a)$ and $B=c+b^2/(4A)$. When $B>0$,
 
 $
-Q=B-A(x-h)^2,
+\begin{gathered}
+Q=B-A(x-h)^2, \\
 \qquad |x-h|<\sqrt{\frac BA}.
+\end{gathered}
 $
 
 The corresponding real radical integrals are
@@ -251,11 +257,13 @@ $
 For any $a\ne0$, the linear-numerator form follows from $Q'=2ax+b$:
 
 $
-\boxed{
-\int\frac{px+q}{\sqrt Q}\,dx
-=\frac pa\sqrt Q+
-\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}
+\begin{gathered}
+\boxed{ \\
+\int\frac{px+q}{\sqrt Q}\,dx \\
+=\frac pa\sqrt Q+ \\
+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q} \\
 }.
+\end{gathered}
 $
 
 These formulas cover the syllabus forms involving $1/Q$, $1/\sqrt Q$, $(px+q)/Q$, $(px+q)/\sqrt Q$ and $\sqrt Q$, including both signs of the leading coefficient wherever the radical is real.

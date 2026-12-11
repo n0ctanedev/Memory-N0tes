@@ -17,53 +17,55 @@ This chapter's banks include counting functions, one-one/onto behaviour and func
 <Quiz id="math-functions-adv-pyq-2026-p2" title="JEE Advanced 2026 · Paper 2">
 **[Verified PYQ · JEE Advanced 2026 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/functions/)**
 
-Let A=\{1,2,3,4,5\} and B=\{1,2,3,4,5,6,7\}. Let S be the functions f:A→B with f(2)≠2 and f(4)≠4. Let T contain those f for which there exists g:B→ℕ such that \(g(f(x))=2^x\) for every x∈A. Find |T|.
+Let A=\{1,2,3,4,5\} and B=\{1,2,3,4,5,6,7\}. Let S be the functions f:A→B with f(2)≠2 and f(4)≠4. Let T contain those f for which there exists g:B→ℕ such that $g(f(x))=2^x$ for every x∈A. Find |T|.
 
 [[1860]]
 
 ---
 
-If f(x₁)=f(x₂), then \(2^\{x_1\}=2^\{x_2\}\), so f must be injective; conversely, an injective f allows such a g. Total injections are \(7·6·5·4·3=2520\). Subtract those with f(2)=2 (360) and f(4)=4 (360), then add those with both (60): \(2520-360-360+60=1860\).
+If f(x₁)=f(x₂), then $2^{x_1}=2^{x_2}$, so f must be injective; conversely, an injective f allows such a g. Total injections are $7·6·5·4·3=2520$. Subtract those with f(2)=2 (360) and f(4)=4 (360), then add those with both (60): $2520-360-360+60=1860$.
 </Quiz>
 
 <Quiz id="math-functions-adv-pyq-2025-p1-multi" title="JEE Advanced 2025 · Paper 1">
 **[Verified PYQ · JEE Advanced 2025 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/functions/)**
 
-Let \(f:\mathbb N\to\mathbb Z\) and \(g:\mathbb Z\to\mathbb N\) be defined by
-\[
+Let $f:\mathbb N\to\mathbb Z$ and $g:\mathbb Z\to\mathbb N$ be defined by
+$
 f(n)=
-\begin\{cases\}
-(n+1)/2,&n\text\{ odd\},\\
-(4-n)/2,&n\text\{ even\},
-\end\{cases\}
+\begin{cases}
+(n+1)/2,&n\text{ odd},\\
+(4-n)/2,&n\text{ even},
+\end{cases}
 \quad
 g(n)=
-\begin\{cases\}
+\begin{cases}
 3+2n,&n\ge0,\\
 -2n,&n\lt0.
-\end\{cases\}
-\]
+\end{cases}
+$
 Which statements are true?
 
-- [x] \(g\circ f\) is neither one-one nor onto.
-- [ ] \(f\circ g\) is not one-one but is onto.
-- [ ] \(g\) is one-one and onto.
-- [x] \(f\) is not one-one but is onto.
+- [x] $g\circ f$ is neither one-one nor onto.
+- [ ] $f\circ g$ is not one-one but is onto.
+- [ ] $g$ is one-one and onto.
+- [x] $f$ is not one-one but is onto.
 
 ---
 
-f maps 1,3,5,… to 1,2,3,… and 2,4,6,… to 1,0,−1,…, so it is onto ℤ but not one-one because f(1)=f(2)=1. The function g is one-one but misses 1. Also \(g(f(1))=g(f(2))=5\), and g∘f never takes the value 1, so the first statement is true. Finally \(f(g(n))=n+2\), which is one-one and onto ℤ. Thus statement B is false.
+f maps 1,3,5,… to 1,2,3,… and 2,4,6,… to 1,0,−1,…, so it is onto ℤ but not one-one because f(1)=f(2)=1. The function g is one-one but misses 1. Also $g(f(1))=g(f(2))=5$, and g∘f never takes the value 1, so the first statement is true. Finally $f(g(n))=n+2$, which is one-one and onto ℤ. Thus statement B is false.
 </Quiz>
 
 <Quiz id="math-functions-adv-pyq-2025-p1-poly" title="JEE Advanced 2025 · Paper 1">
 **[Verified PYQ · JEE Advanced 2025 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/functions/)**
 
 Let
-\[
-f(x)=a_1+10x+a_2x^2+a_3x^3+x^4,\quad
+$
+\begin{gathered}
+f(x)=a_1+10x+a_2x^2+a_3x^3+x^4,\quad \\
 g(x)=b_1+3x+b_2x^2+b_3x^3+x^4,
-\]
-and \(h(x)=f(x+1)-g(x+2)\). If \(f(x)\ne g(x)\) for every real x, find the coefficient of \(x^3\) in h(x).
+\end{gathered}
+$
+and $h(x)=f(x+1)-g(x+2)$. If $f(x)\ne g(x)$ for every real x, find the coefficient of $x^3$ in h(x).
 
 - [ ] 8
 - [ ] 2
@@ -72,35 +74,35 @@ and \(h(x)=f(x+1)-g(x+2)\). If \(f(x)\ne g(x)\) for every real x, find the coeff
 
 ---
 
-The difference f−g is a polynomial of degree at most 3 that never vanishes. A real cubic must have a real root, so its cubic coefficient must be zero: \(a_3=b_3\). In h, the x³ coefficient is \((a_3+4)-(b_3+8)=-4\).
+The difference f−g is a polynomial of degree at most 3 that never vanishes. A real cubic must have a real root, so its cubic coefficient must be zero: $a_3=b_3$. In h, the x³ coefficient is $(a_3+4)-(b_3+8)=-4$.
 </Quiz>
 
 <Quiz id="math-functions-adv-pyq-2024-p1-match" title="JEE Advanced 2024 · Paper 1">
 **[Verified PYQ · JEE Advanced 2024 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/functions/)**
 
 Define
-\[
+$
 f(x)=
-\begin\{cases\}
+\begin{cases}
 x|x|\sin(1/x),&x\ne0,\\
 0,&x=0,
-\end\{cases\}
+\end{cases}
 \qquad
 g(x)=
-\begin\{cases\}
+\begin{cases}
 1-2x,&0\le x\le1/2,\\
-0,&\text\{otherwise\}.
-\end\{cases\}
-\]
-For \(h(x)=af(x)+b(g(x)+g(1/2-x))+c(x-g(x))+dg(x)\), match:
+0,&\text{otherwise}.
+\end{cases}
+$
+For $h(x)=af(x)+b(g(x)+g(1/2-x))+c(x-g(x))+dg(x)$, match:
 
-P: \(a=0,b=1,c=0,d=0\)
+P: $a=0,b=1,c=0,d=0$
 
-Q: \(a=1,b=0,c=0,d=0\)
+Q: $a=1,b=0,c=0,d=0$
 
-R: \(a=0,b=0,c=1,d=0\)
+R: $a=0,b=0,c=1,d=0$
 
-S: \(a=0,b=0,c=0,d=1\)
+S: $a=0,b=0,c=0,d=1$
 
 with:
 
@@ -113,7 +115,7 @@ with:
 
 ---
 
-For P, \(g(x)+g(1/2-x)\) is 1 on [0,1/2] and 0 elsewhere, so its range is \{0,1\}. For Q, h=f, whose derivative at 0 is 0, so it is differentiable on ℝ. For R, h=x−g(x), which maps the pieces onto all real numbers. For S, h=g, whose range is [0,1]. Thus the matching is C.
+For P, $g(x)+g(1/2-x)$ is 1 on [0,1/2] and 0 elsewhere, so its range is \{0,1\}. For Q, h=f, whose derivative at 0 is 0, so it is differentiable on ℝ. For R, h=x−g(x), which maps the pieces onto all real numbers. For S, h=g, whose range is [0,1]. Thus the matching is C.
 </Quiz>
 
 ## Original probable practice — not PYQs
@@ -121,7 +123,7 @@ For P, \(g(x)+g(1/2-x)\) is 1 on [0,1/2] and 0 elsewhere, so its range is \{0,1\
 <Quiz id="math-functions-adv-prob-01" title="Composition">
 **Original probable practice — not a PYQ.**
 
-Let \(f(x)=(x-1)/(x+1)\). Find f(f(2)).
+Let $f(x)=(x-1)/(x+1)$. Find f(f(2)).
 
 - [ ] −2
 - [x] −1/2
@@ -145,7 +147,7 @@ How many reflexive relations are possible on a set containing three elements?
 
 ---
 
-There are 9 ordered pairs. The three diagonal pairs are compulsory; the other six are optional. The number is \(2^6=64\).
+There are 9 ordered pairs. The three diagonal pairs are compulsory; the other six are optional. The number is $2^6=64$.
 </Quiz>
 
 <Quiz id="math-functions-adv-prob-03" title="Counting functions">
@@ -160,7 +162,7 @@ If A has three elements and B has two elements, how many functions A→B are pos
 
 ---
 
-Each element of A has two independent choices for its image, so there are \(2^3=8\) functions.
+Each element of A has two independent choices for its image, so there are $2^3=8$ functions.
 </Quiz>
 
 ## Results

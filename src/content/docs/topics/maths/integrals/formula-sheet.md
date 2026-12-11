@@ -134,11 +134,13 @@ $
 For any $\boxed{a\ne0}$:
 
 $
-\boxed{
-\int\frac{px+q}{\sqrt Q}\,dx
-=\frac pa\sqrt Q+
-\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}
+\begin{gathered}
+\boxed{ \\
+\int\frac{px+q}{\sqrt Q}\,dx \\
+=\frac pa\sqrt Q+ \\
+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q} \\
 }
+\end{gathered}
 $
 
 ## Partial fractions

@@ -96,9 +96,11 @@ $
 $
 
 $
-\boxed{\text{Relative error}\approx\left|\frac{dy}{y}\right|,
-\qquad
+\begin{gathered}
+\boxed{\text{Relative error}\approx\left|\frac{dy}{y}\right|, \\
+\qquad \\
 \%\text{ error}\approx\left|\frac{dy}{y}\right|100\%}
+\end{gathered}
 $
 
 If $\boxed{y=x^n}$, then:

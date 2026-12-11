@@ -114,9 +114,11 @@ $
 - Exact magnitudes on the axis and equatorial line:
 
 $
-E_{\mathrm{axial}}=\frac{1}{4\pi\varepsilon_0}\frac{2pr}{(r^2-a^2)^2},
-\qquad
+\begin{gathered}
+E_{\mathrm{axial}}=\frac{1}{4\pi\varepsilon_0}\frac{2pr}{(r^2-a^2)^2}, \\
+\qquad \\
 E_{\mathrm{equatorial}}=\frac{1}{4\pi\varepsilon_0}\frac{p}{(r^2+a^2)^{3/2}}
+\end{gathered}
 $
 
 - Torque in a uniform field:

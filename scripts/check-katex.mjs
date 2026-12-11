@@ -112,7 +112,10 @@ function checkFile(source, filename) {
     }
 
     const tex = text.slice(i + 1, end).trim();
-    const display = text.slice(i + 1, end).includes("\n");
+    const openingLine = text.slice(text.lastIndexOf("\n", i - 1) + 1, i).trim();
+    const closingLineEnd = text.indexOf("\n", end + 1);
+    const closingTail = text.slice(end + 1, closingLineEnd < 0 ? text.length : closingLineEnd).trim();
+    const display = openingLine === "" && closingTail === "";
     expressions++;
 
     if (!tex) errors.push(filename + ":" + lineAt(text, i) + ": empty math expression");

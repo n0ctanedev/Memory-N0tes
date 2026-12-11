@@ -46,8 +46,10 @@ A derivative-based question usually asks for one of four things: a rate, a direc
 For rectilinear motion with displacement $s=f(t)$:
 
 $
-v=\frac{ds}{dt}=f'(t),\qquad
+\begin{gathered}
+v=\frac{ds}{dt}=f'(t),\qquad \\
 a=\frac{dv}{dt}=\frac{d^2s}{dt^2}=f''(t)
+\end{gathered}
 $
 
 - $v>0$: motion in the chosen positive direction; $v<0$: motion in the negative direction.
@@ -91,9 +93,11 @@ $
 The radius of a circle increases at $2\ \mathrm{cm\,s^{-1}}$. Find the rate at which its area increases when $r=3$ cm.
 
 $
-A=\pi r^2
-\quad\Longrightarrow\quad
+\begin{gathered}
+A=\pi r^2 \\
+\quad\Longrightarrow\quad \\
 \frac{dA}{dt}=2\pi r\frac{dr}{dt}
+\end{gathered}
 $
 
 At $r=3$ and $dr/dt=2$:
@@ -240,10 +244,12 @@ $
 A radius is measured as $10.0\pm0.1$ cm. Estimate the maximum percentage error in the calculated area $A=\pi r^2$.
 
 $
-\frac{dA}{A}=2\frac{dr}{r}
-\quad\Longrightarrow\quad
-\frac{|dA|}{A}\times100\%
+\begin{gathered}
+\frac{dA}{A}=2\frac{dr}{r} \\
+\quad\Longrightarrow\quad \\
+\frac{|dA|}{A}\times100\% \\
 \approx2\frac{0.1}{10}\times100\%=2\%
+\end{gathered}
 $
 
 This is a first-order estimate; the exact change can differ slightly because the approximation omits higher-order terms.
@@ -255,17 +261,21 @@ This is a first-order estimate; the exact change can differ slightly because the
 A limit is not automatically evaluated by substituting when it produces an indeterminate form. Common forms are
 
 $
-\frac00,\quad \frac{\infty}{\infty},\quad
-0\cdot\infty,\quad \infty-\infty,\quad
+\begin{gathered}
+\frac00,\quad \frac{\infty}{\infty},\quad \\
+0\cdot\infty,\quad \infty-\infty,\quad \\
 0^0,\quad 1^\infty,\quad \infty^0
+\end{gathered}
 $
 
 **L'Hôpital's rule** applies directly to a quotient of differentiable functions when the limit is of the form $0/0$ or $\infty/\infty$ and the derivative quotient limit exists (or diverges in the permitted extended sense):
 
 $
-\lim_{x\to a}\frac{f(x)}{g(x)}
-=
+\begin{gathered}
+\lim_{x\to a}\frac{f(x)}{g(x)} \\
+= \\
 \lim_{x\to a}\frac{f'(x)}{g'(x)}
+\end{gathered}
 $
 
 provided the theorem's hypotheses hold. It is not a licence to differentiate numerator and denominator in every limit.
