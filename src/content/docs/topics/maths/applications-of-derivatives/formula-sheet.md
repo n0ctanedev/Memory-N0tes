@@ -25,7 +25,7 @@ $
 If $F(x,y)=0$ and both $x$ and $y$ vary with time, differentiate the relation with respect to $t$:
 
 $
-F_x\frac{dx}{dt}+F_y\frac{dy}{dt}=0
+\boxed{F_x\frac{dx}{dt}+F_y\frac{dy}{dt}=0}
 $
 
 **Circle**
