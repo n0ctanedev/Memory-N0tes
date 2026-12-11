@@ -4,14 +4,17 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-12-10",
   "vars": {
-    "SITE_URL": "https://docs.example.com/",
-    "GITHUB_REPOSITORY": "owner/repository",
-    "DEPLOY_WORKFLOW": ".github/workflows/docs.yml",
+    "SITE_URL": "https://n0ctanedev.github.io/memory-n0tes/",
+    "GITHUB_REPOSITORY": "n0ctanedev/memory-n0tes",
+    "DEPLOY_WORKFLOW": ".github/workflows/deploy.yml",
     "DEPLOY_BRANCH": "main",
     "VAPID_PUBLIC_KEY": "",
-    "VAPID_SUBJECT": "mailto:admin@example.com"
+    "VAPID_SUBJECT": "mailto:n0ctaneDev@gmail.com"
   },
   "kv_namespaces": [
-    { "binding": "SUBSCRIPTIONS", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
+    {
+      "binding": "SUBSCRIPTIONS",
+      "id": "REPLACE_WITH_KV_NAMESPACE_ID"
+    }
   ]
 }
