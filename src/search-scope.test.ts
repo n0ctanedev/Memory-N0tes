@@ -3,6 +3,7 @@ import {
   dedupeSubjectSearchEntries,
   filterSubjectScopedResults,
 } from './search-scope.js';
+import { rankSearchResults } from './search-ranking.js';
 
 describe('subject-scoped search', () => {
   const basePath = '/memory-n0tes/';
@@ -95,6 +96,21 @@ describe('duplicate search result protection', () => {
       'Substitution',
       'Definite integrals',
     ]);
+  });
+
+  it('still produces one page card after the independent ranking dedupe pass', () => {
+    const duplicateHits = [
+      { url: '/memory-n0tes/topics/maths/integrals/', title: 'Integrals' },
+      { url: '/memory-n0tes/topics/maths/integrals/index.html?source=alternate', title: 'Integrals duplicate' },
+    ];
+    const firstPass = dedupeSubjectSearchEntries(duplicateHits, basePath);
+    const secondPass = rankSearchResults(firstPass, '/memory-n0tes/topics/maths/', {
+      proximity: false,
+    }, basePath);
+
+    expect(firstPass).toHaveLength(1);
+    expect(secondPass).toHaveLength(1);
+    expect(secondPass[0]?.result.title).toBe('Integrals');
   });
 
   it('does not collapse different pages or different section anchors', () => {
