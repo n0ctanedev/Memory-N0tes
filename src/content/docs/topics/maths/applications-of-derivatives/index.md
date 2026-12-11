@@ -291,7 +291,6 @@ For $0\cdot\infty$ or $\infty-\infty$, first rewrite the expression as a quotien
 
 - [Formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) — derivative tests, related-rate relations and error estimates.
 - [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/) — 20 progressive questions.
-- [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) — revise differentiation rules before applying them.
 
 ## Final revision map
 

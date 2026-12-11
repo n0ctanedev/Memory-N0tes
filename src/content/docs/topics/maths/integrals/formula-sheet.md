@@ -8,7 +8,7 @@ sidebar:
 
 # Integrals — Formula Sheet
 
-[Full notes and method examples](/topics/maths/integrals/) · [Solved board questions](/topics/maths/integrals/boards-questions/)
+[Full notes and method examples](/topics/maths/integrals/)
 
 ## Basic antiderivatives
 

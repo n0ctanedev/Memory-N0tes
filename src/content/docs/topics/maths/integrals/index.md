@@ -381,7 +381,6 @@ A reduction formula expresses an integral with index $n$ in terms of one with a 
 
 - [Formula sheet](/topics/maths/integrals/formula-sheet/) — standard forms, techniques and definite-integral properties.
 - [General MCQ](/topics/maths/integrals/general-mcq/) — 24 progressive questions.
-- [Applications of Integrals](/topics/maths/applications-of-integrals/) — area applications after integration methods.
 
 ## Final revision map
 
