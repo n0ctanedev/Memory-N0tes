@@ -35,7 +35,7 @@ All 20 JEE Main quiz items in this refactor are labelled **Original practice —
 - [Official JEE Advanced question-paper archive](https://jeeadv.ac.in/archive.html) — official paper PDFs, including 2007 and 2012.
 - [Official JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) — Paper 1, Question 57, indefinite integral of \(\sin^2x\) and statements about periodicity.
 - [Official JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) — Paper 2, Question 52, composition of a rational function and an indefinite integral.
-- [Official JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Paper 1, Question 45, the integral involving \(\sec^2x/(\sec x+\tan x)^{9/2}\).
+- [Official JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Paper 1, Question 48, the integral involving \(\sec^2x/(\sec x+\tan x)^{9/2}\).
 - [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest published syllabus used as the reference for this refactor. The official 2027 syllabus page stated that the new syllabus was coming soon when checked; verify it again when IIT Delhi publishes it.
 
 ### JEE Advanced bank provenance
