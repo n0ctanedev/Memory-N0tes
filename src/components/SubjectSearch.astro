@@ -80,7 +80,7 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
 
 <script>
   import { rankSearchResults } from '../search-ranking.js';
-  import { filterSubjectScopedResults } from '../search-scope.js';
+  import { dedupeSubjectSearchEntries, filterSubjectScopedResults } from '../search-scope.js';
   import { moveSearchDialog } from '../search-dialog.js';
   import type { NormalizedN0ctSearchConfig, RankedSearchResult } from '../search-ranking.js';
 
@@ -343,8 +343,12 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
           includeBlog,
           this.dataset.blogPrefix,
         );
+        // Guard 1: collapse URL aliases/duplicate Pagefind hits and merge their
+        // unique section matches after scope filtering.
+        const uniqueEntries = dedupeSubjectSearchEntries(filteredEntries, this.baseUrl);
+        // Guard 2: the contextual ranker also deduplicates canonical page URLs.
         const ranked = rankSearchResults(
-          filteredEntries,
+          uniqueEntries,
           window.location.pathname,
           this.config,
           this.baseUrl,
