@@ -129,10 +129,7 @@ Collect $I_n$ terms:
 
 $
 \begin{gathered}
-\boxed{ \\
-I_n=-\frac{\sin^{n-1}x\cos x}{n} \\
-+\frac{n-1}{n}I_{n-2} \\
-}.
+\boxed{I_n=-\frac{\sin^{n-1}x\cos x}{n}+\frac{n-1}{n}I_{n-2}}.
 \end{gathered}
 $
 
