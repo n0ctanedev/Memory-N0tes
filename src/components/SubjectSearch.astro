@@ -1,5 +1,5 @@
 ---
-import type { NormalizedN0ctSearchConfig } from '../search-ranking.js';
+import type { NormalizedN0ctSearchConfig } from '@n0ctanedev/starlight-n0ct';
 
 const runtime = (Astro.locals as any).n0ctane ?? {};
 const searchConfig = runtime.search as NormalizedN0ctSearchConfig | false | undefined;
@@ -78,10 +78,10 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
 )}
 
 <script>
-  import { rankSearchResults } from '../search-ranking.js';
-  import { dedupeSubjectSearchEntries, filterSubjectScopedResults } from '../search-scope.js';
+  import { dedupeSearchResults, rankSearchResults } from '@n0ctanedev/starlight-n0ct';
+  import { filterSubjectScopedResults } from '../search-scope.js';
   import { moveSearchDialog } from '../search-dialog.js';
-  import type { NormalizedN0ctSearchConfig, RankedSearchResult } from '../search-ranking.js';
+  import type { NormalizedN0ctSearchConfig, RankedSearchResult } from '@n0ctanedev/starlight-n0ct';
 
   interface PagefindSection {
     url: string;
@@ -334,20 +334,19 @@ const cancelLabel = Astro.locals.t('search.cancelLabel');
         if (request !== this.activeSearch) return;
 
         const validEntries = entries.filter((entry): entry is SearchEntry => Boolean(entry));
+        // Use the base package's first canonical dedupe pass before subject scoping.
+        const deduplicatedEntries = dedupeSearchResults(validEntries, this.baseUrl);
         const includeBlog = this.blogFilter?.checked === true;
         const filteredEntries = filterSubjectScopedResults(
-          validEntries,
+          deduplicatedEntries,
           window.location.pathname,
           this.baseUrl,
           includeBlog,
           this.dataset.blogPrefix,
         );
-        // Guard 1: collapse URL aliases/duplicate Pagefind hits and merge their
-        // unique section matches after scope filtering.
-        const uniqueEntries = dedupeSubjectSearchEntries(filteredEntries, this.baseUrl);
-        // Guard 2: the contextual ranker also deduplicates canonical page URLs.
+        // The shared contextual ranker applies its independent second guard.
         const ranked = rankSearchResults(
-          uniqueEntries,
+          filteredEntries,
           window.location.pathname,
           this.config,
           this.baseUrl,
