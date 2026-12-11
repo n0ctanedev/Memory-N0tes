@@ -87,12 +87,12 @@ function checkBoardsPage(data, label, minimum = 0) {
   if (!/\b(?:Answer|Solution|Explanation)\b/i.test(data)) {
     errors.push(label + ": page has no visible worked answers");
   }
-  const questions = [...data.matchAll(/^###\\s+Q\\d{2}\\b/gm)];
+  const questions = [...data.matchAll(/^###\s+Q\d{2}\b/gm)];
   if (minimum > 0 && questions.length < minimum) {
     errors.push(label + ": has " + questions.length + " numbered questions; minimum is " + minimum);
   }
   if (minimum > 0) {
-    const numbers = questions.map(match => Number(match[0].match(/Q(\\d{2})/)[1]));
+    const numbers = questions.map(match => Number(match[0].match(/Q(\d{2})/)[1]));
     const expected = Array.from({ length: numbers.length }, (_, index) => index + 1);
     if (numbers.some((number, index) => number !== expected[index])) {
       errors.push(label + ": numbered questions must run sequentially from Q01 without gaps or duplicates");
