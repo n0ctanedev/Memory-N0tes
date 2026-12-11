@@ -47,8 +47,8 @@ export interface SearchSectionLike {
 
 function canonicalSearchPath(value: string, basePath: string): string {
   return normalizeSearchPath(value, basePath)
-    .replace(/\\/index(?:\\.html?)?$/i, '')
-    .replace(/\\.html?$/i, '') || '/';
+    .replace(/\/index(?:\.html?)?$/i, '')
+    .replace(/\.html?$/i, '') || '/';
 }
 
 function sectionIdentity(value: string, basePath: string): string {
