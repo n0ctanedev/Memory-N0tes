@@ -16,6 +16,7 @@ The setup and conditions are shown first. Only the final result to remember is b
 
 Let $y=y(x)$ and $x=x(t)$. The rate with respect to time is
 
+<!-- formula-result -->
 $
 \boxed{\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}}
 $
@@ -24,6 +25,7 @@ $
 
 If $F(x,y)=0$ and both $x$ and $y$ vary with time, differentiate the relation with respect to $t$:
 
+<!-- formula-result -->
 $
 \boxed{F_x\frac{dx}{dt}+F_y\frac{dy}{dt}=0}
 $
@@ -32,6 +34,7 @@ $
 
 Area setup: $A=\pi r^2$.
 
+<!-- formula-result -->
 $
 \boxed{\frac{dA}{dt}=2\pi r\frac{dr}{dt}}
 $
@@ -40,6 +43,7 @@ $
 
 Volume setup: $V=\frac{4}{3}\pi r^3$.
 
+<!-- formula-result -->
 $
 \boxed{\frac{dV}{dt}=4\pi r^2\frac{dr}{dt}}
 $
@@ -48,10 +52,12 @@ $
 
 For a function differentiable on an interval:
 
+<!-- formula-result -->
 $
 \boxed{f'(x)>0\;\Longrightarrow\;f\text{ is strictly increasing}}
 $
 
+<!-- formula-result -->
 $
 \boxed{f'(x)<0\;\Longrightarrow\;f\text{ is strictly decreasing}}
 $
@@ -70,6 +76,7 @@ $
 f':+\;\longrightarrow\;-
 $
 
+<!-- formula-result -->
 $
 \boxed{\text{Local maximum at }x=c}
 $
@@ -78,6 +85,7 @@ $
 f':-\;\longrightarrow\;+
 $
 
+<!-- formula-result -->
 $
 \boxed{\text{Local minimum at }x=c}
 $
@@ -92,6 +100,7 @@ $
 f''(c)<0
 $
 
+<!-- formula-result -->
 $
 \boxed{\text{Local maximum at }x=c}
 $
@@ -100,6 +109,7 @@ $
 f''(c)>0
 $
 
+<!-- formula-result -->
 $
 \boxed{\text{Local minimum at }x=c}
 $
@@ -130,6 +140,7 @@ $
 
 Maximum product:
 
+<!-- formula-result -->
 $
 \boxed{P_{\max}=\frac{S^2}{4}}
 $
