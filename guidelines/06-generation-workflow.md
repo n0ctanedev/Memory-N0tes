@@ -7,7 +7,7 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 - Identify the exact subject and chapter.
 - Work on that chapter only. Do not touch another chapter, even when unrelated problems are visible.
 - Decide whether derivations/diagrams, a formula sheet and a rule sheet are appropriate from the curriculum and topic.
-- If optional-page usefulness cannot be determined confidently, ask which optional pages the maintainer wants. Do not assume.
+- If optional-page usefulness cannot be determined confidently, ask the maintainer which optional pages to include. Do not assume.
 
 ## 2. Gather sources before writing
 
@@ -20,7 +20,7 @@ Build a source plan before drafting:
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures and their reuse/licensing status.
 
-Inspect sources, not just search-result titles. Check chapter mapping, syllabus year, exam year, question identity, answer key and reuse terms.
+Inspect sources, not just search-result titles. Check chapter mapping, syllabus year, exam year, question identity, answer key and reuse terms. Build a topic-by-topic coverage matrix before selecting questions so no examinable subtopic is missed.
 
 ## 3. Write chapter notes
 
@@ -43,18 +43,24 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 6. Create Boards Questions and General MCQ
 
-- Boards Questions: curate actual CHSE PYQs and sourced CHSE-pattern probable questions, provide full worked answers, add diagrams when needed, and start with section quick navigation.
-- General MCQ: use native Quiz components, organise into sections and increase difficulty progressively.
-- Do not invent filler or arbitrary question quotas. Report source gaps.
+- Boards Questions must contain **at least 30 distinct questions**, with complete worked answers. Cover the full CHSE chapter scope, include identifiable CHSE PYQs wherever available and fill topic/format gaps with source-grounded CHSE-pattern probables. Include short, long, numerical, proof, graph and diagram formats where applicable to the current CHSE pattern.
+- General MCQ must contain **at least 25 distinct native Quiz questions**, each with a checked answer and explanation. Cover the chapter progressively from foundational understanding to challenging application/synthesis.
+- Use stable question numbering for Boards Questions (Q01, Q02, …) and stable unique Quiz IDs for MCQs.
+- Vary the tested skill and difficulty. Do not pad counts with duplicates, cosmetic number changes or unsupported filler.
+- Do not label invented practice as a sourced probable or PYQ. Preserve source locators and verification notes in chapter resources/disclosure.
 
 ## 7. Create JEE/NEET pages
 
-- Use the relevant exam sources and current syllabus.
-- Prefer pre-composed, chapter-wise questions and verified PYQs.
-- Add a year label to every PYQ.
-- Provide worked explanations and keep the page concise.
-- Do not create exam pages where the chapter is not syllabus-eligible.
+- Create only the exam pages relevant to the chapter's current official syllabus.
+- JEE Main: **minimum 20 distinct questions**.
+- JEE Advanced: **minimum 20 distinct questions**.
+- NEET: **minimum 20 distinct questions**.
+- These minimums apply separately to each applicable exam page, not as a combined entrance total.
+- Use verified PYQs plus source-grounded probable/practice questions where necessary. Preserve paper/year/shift identity and check original question papers and official answer keys for every PYQ.
+- Provide complete worked explanations for every item.
+- Include a real progression in difficulty and a variety of formats actually supported by the exam and Quiz component.
+- Do not invent question provenance, fabricate PYQs, repeat questions or add out-of-syllabus filler to reach the count.
 
 ## 8. Final audit and PR
 
-Check source alignment, revision videos, question wording, answers, calculations, diagrams, labels, links and KaTeX. Run repository checks/build and prepare a focused PR. Report what was sourced, what was verified, gaps and actual check results. Never merge unless the maintainer asks.
+Check source alignment, coverage matrix, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the minimum counts mechanically and by manual review. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, verification gaps and actual check results. Never merge unless the maintainer asks.

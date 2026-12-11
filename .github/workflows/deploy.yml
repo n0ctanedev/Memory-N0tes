@@ -2,7 +2,7 @@ name: Deploy Memory N0tes
 
 on:
   pull_request:
-    branches: [main, feature/question-structure-formula-sheets, docs/guidelines-and-content-reset]
+    branches: [main, feature/question-structure-formula-sheets, docs/guidelines-and-content-reset, docs/strict-question-bank-minimums]
   push:
     branches: [main, feature/physics-electrostatics-notes]
   workflow_dispatch:
