@@ -4,6 +4,23 @@ description: "Odisha CHSE Class XII Mathematics · Elements of Mathematics Part 
 sidebar:
   label: "Overview"
   order: 1
+tags:
+  - "Probability"
+  - "Conditional probability"
+  - "Multiplication theorem"
+  - "Independent events"
+  - "Total probability theorem"
+  - "Bayes' theorem"
+  - "Random variables"
+  - "Probability distributions"
+  - "Expected value"
+  - "Mean"
+  - "Variance"
+  - "Standard deviation"
+  - "Bernoulli trials"
+  - "Binomial distribution"
+  - "Method selection"
+
 ---
 
 # Chapter map
