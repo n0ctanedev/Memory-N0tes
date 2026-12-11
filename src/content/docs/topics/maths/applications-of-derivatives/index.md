@@ -10,7 +10,7 @@ sidebar:
 
 <small>Elements of Mathematics · Class XII · Chapter 8</small>
 
-[Chapter formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) · [CHSE written practice](/topics/maths/applications-of-derivatives/boards-questions/) · [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/)
+[Chapter formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) · [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/)
 
 ## Chapter map
 
@@ -70,7 +70,6 @@ $
 
 At $t=2$: $v(2)=12-24+9=-3\ \mathrm{m\,s^{-1}}$ and $a(2)=0\ \mathrm{m\,s^{-2}}$. The negative velocity means the particle is moving in the negative direction at that instant.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Rate of change of related quantities
 
@@ -108,7 +107,6 @@ $
 
 The rate depends on the current radius; it is not constant while the circle grows.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Tangents and normals
 
@@ -142,7 +140,6 @@ $
 \end{aligned}
 $
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Increasing and decreasing functions
 
@@ -176,7 +173,6 @@ Critical numbers are $-1$ and $1$.
 | $(-1,1)$ | $-$ | Decreasing |
 | $(1,\infty)$ | $+$ | Increasing |
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Maxima and minima
 
@@ -218,7 +214,6 @@ Check endpoints and critical points:
 
 Thus the absolute maximum is $2$ at $x=-1,2$ and the absolute minimum is $-2$ at $x=-2,1$.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Differentials and approximate error
 
@@ -254,7 +249,6 @@ $
 
 This is a first-order estimate; the exact change can differ slightly because the approximation omits higher-order terms.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Indeterminate forms
 
@@ -292,11 +286,9 @@ $
 
 For $0\cdot\infty$ or $\infty-\infty$, first rewrite the expression as a quotient if possible. For indeterminate powers, take logarithms and evaluate the resulting limit.
 
-[Textbook exercise questions → Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/)
 
 ## Connected practice
 
-- [Board-style worked questions](/topics/maths/applications-of-derivatives/boards-questions/) — each solution links back to the method used here.
 - [Formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) — derivative tests, related-rate relations and error estimates.
 - [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/) — 20 progressive questions.
 - [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) — revise differentiation rules before applying them.

@@ -1,17 +1,16 @@
 # Agent Instructions — Memory N0tes
 
-- Astro + Starlight, N0ct theme v1.5.1. Follow GUIDELINES.md.
-- Academic sources: CHSE Odisha and Bureau's Elements of Mathematics for Maths; official NCERT for Physics, Chemistry and Biology.
-- Maths chapters: overview, general MCQ, derivations, board questions, JEE Main and JEE Advanced.
-- Physics/Chemistry add NEET; Biology uses diagrams/processes, board questions and NEET.
-- Maths, Physics and Chemistry each have a subject formula sheet.
-- Verify PYQ year, shift/paper and final answer source; otherwise label Original practice.
-- Keep Maths syllabus extensions separate from CHSE core.
-- Multiline KaTeX uses aligned/gathered with valid alignment points outside subscripts/superscripts. Chemistry uses mhchem.
-- Store diagrams in chapter assets with descriptive filenames and meaningful alt text.
-- JEE Main/NEET use the cited year's raw marks; JEE Advanced is question-specific. Show raw marks, not rank.
-- Use only public/favicon.svg as the PWA and notification icon; do not add generated PWA icon assets.
-- Blog posts live under src/content/docs/blog/ and use the configured n0ctanedev author profile.
-- PWA Web Push is event-driven through the Cloudflare Worker in cloudflare/pwa-push; never add polling.
-- npm run check includes Astro, content structure and KaTeX tests. npm run build must pass before claiming build verification.
-- Do not merge PRs unless explicitly requested. Never disguise pending pages or unverified PYQs as complete.
+- Read GUIDELINES.md and the relevant files under guidelines/ before editing study content.
+- Work on exactly one maintainer-requested chapter at a time. Do not refactor other chapters opportunistically.
+- Register only chapters and pages that contain real content. Never create placeholder files, empty boilerplate pages or pending-content notices.
+- Chapter overviews use index.mdx and start with Hindi synced revision-video tabs. Subject indexes may remain index.md.
+- Notes: Elements + CHSE scope for Mathematics; NCERT baseline with CHSE scope for PCB.
+- Boards Questions: CHSE PYQs plus sourced CHSE-pattern probable questions in every subject, including Maths; provide detailed worked answers and diagrams where needed.
+- JEE/NEET: follow the current exam syllabus, prefer pre-composed verified questions, label PYQs with their year and explain every answer. Do not invent filler or arbitrary quotas.
+- Create optional derivation/diagram, formula and rule pages only when academically useful. Ask when optionality is genuinely unclear.
+- Hindi revision videos only; prioritise trusted teachers/channels.
+- Use strict single-dollar KaTeX syntax for every mathematical expression. Chemical notation uses mhchem. Box every formula-sheet formula individually.
+- Store chapter assets under that chapter's assets/ directory with descriptive names and meaningful alt text.
+- Keep question pages uncluttered, but maintain truthful source acknowledgement in SOURCE-DISCLOSURE.md and useful chapter references in resources.md. Credits do not grant reproduction rights.
+- Run npm run check and npm run build. Report actual results; never claim checks passed if they did not.
+- Do not merge pull requests unless explicitly requested by the maintainer.
