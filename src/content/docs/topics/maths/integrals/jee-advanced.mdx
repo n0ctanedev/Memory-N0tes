@@ -7,6 +7,7 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?url';
 
 # Integrals — JEE Advanced
 
@@ -172,19 +173,38 @@ Evaluate $\int_0^1\frac{x}{\sqrt{1-x^2}}\,dx$.
 Put $u=1-x^2$, $du=-2x\,dx$. The integral is $-\frac12\int_1^0u^{-1/2}\,du=1$.
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-11" title="Area between two curves">
-**Original practice — not a PYQ.**
+<Quiz id="math-integrals-adv-practice-11" title="Practice · Signed and unsigned area from a graph">
+**Original graphical practice — not a PYQ.**
 
-The area enclosed by $y=2x$ and $y=x^2$ between their intersections is:
+The graph of a continuous, piecewise-linear function $f$ is shown. Let
 
-- [ ] (1)
-- [x] (4/3)
-- [ ] (2)
-- [ ] (8/3)
+$
+I=\int_{-2}^{3}f(x)\,dx,
+\qquad
+J=\int_{-2}^{3}|f(x)|\,dx.
+$
+
+Find $J^2-I^2$.
+
+<figure>
+  <img src={integralsSignedAreaGraph} alt="Piecewise linear graph through the points minus two zero, zero two, two zero, and three minus one. The graph is above the x-axis from minus two to two and below it from two to three." width="640" height="360" />
+  <figcaption>Positive and negative regions are shaded separately.</figcaption>
+</figure>
+
+- [ ] $4$
+- [x] $8$
+- [ ] $9$
+- [ ] $16$
 
 ---
 
-The intersections satisfy $x^2=2x$, so $x=0,2$. The line is above the parabola on this interval. Area $=\int_0^2(2x-x^2)\,dx=4/3$.
+The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=\frac12$.
+
+Therefore $I=A_+-A_-=\frac72$ and $J=A_++A_-=\frac92$. Hence
+
+$
+J^2-I^2=(J-I)(J+I)=1\times8=\boxed{8}.
+$
 </Quiz>
 
 <Quiz id="math-integrals-adv-practice-12" title="Integration by parts with an endpoint">
