@@ -114,35 +114,27 @@ async function checkFormulaSheet(file, label) {
   });
   if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
 
-  // Newly migrated sheets mark final display-result blocks. Legacy sheets keep
-  // the previous all-boxed convention until they are refactored individually.
-  const markers = [...codeFree.matchAll(/<!--\\s*formula-result\\s*-->/g)];
+  // Newly migrated sheets mark their final display-result blocks. Legacy sheets
+  // retain the previous all-boxed convention until refactored individually.
+  const markers = [...codeFree.matchAll(/<!--\s*formula-result\s*-->/g)];
   if (markers.length) {
-    const markedResults = [...codeFree.matchAll(/<!--\\s*formula-result\\s*-->\\s*\\r?\\n\\s*\\$[ \\t]*\\r?\\n([\\s\\S]*?)\\r?\\n\\s*\\$(?!\\$)/g)];
+    const markedResults = [...codeFree.matchAll(/<!--\s*formula-result\s*-->\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
     if (markers.length !== markedResults.length) {
       errors.push(label + ": every formula-result marker must immediately precede one display-math block");
     }
     for (const [index, match] of markedResults.entries()) {
-      if (!/\\\\boxed\\s*\\{/.test(match[1])) {
+      if (!/\\boxed\s*\{/.test(match[1])) {
         errors.push(label + ": final formula-result " + (index + 1) + " is not boxed");
       }
     }
   } else {
     for (const [index, tex] of spans.entries()) {
-      if (!/\\\\boxed\\s*\\{/.test(tex)) {
+      if (!/\\boxed\s*\{/.test(tex)) {
         errors.push(label + ": legacy formula " + (index + 1) + " is not individually boxed");
       }
     }
   }
-  if (!markers.length) errors.push(label + ": no final formula-result blocks are marked");
-  if (markers.length !== markedResults.length) {
-    errors.push(label + ": every formula-result marker must immediately precede one display-math block");
-  }
-  for (const [index, match] of markedResults.entries()) {
-    if (!/\\boxed\s*\{/.test(match[1])) {
-      errors.push(label + ": final formula-result " + (index + 1) + " is not boxed");
-    }
-  }
+
   if (/\\\(|\\\[|\$\$/.test(codeFree)) {
     errors.push(label + ": legacy or doubled KaTeX delimiters are not allowed");
   }
