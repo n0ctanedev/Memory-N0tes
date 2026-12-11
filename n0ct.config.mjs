@@ -74,7 +74,19 @@ const config = {
     llmActions: {},
     sidebarSwipe: {},
     linksValidator: {},
-    blog: false,
+    blog: {
+      prefix: 'blog',
+      navigation: 'header-start',
+      metrics: { readingTime: true, words: 'rounded' },
+      authors: {
+        n0ctanedev: {
+          name: 'N0ctane._.Dev',
+          title: 'The Dev Guy',
+          picture: 'https://github.com/n0ctanedev.png',
+          url: 'https://github.com/n0ctanedev',
+        },
+      },
+    },
     imageZoom: {},
     codeblocks: {},
     katex: { strict: 'warn' },
@@ -88,7 +100,12 @@ const config = {
         confetti: false,
       },
     },
-    pwa: {},
+    pwa: {
+      notifications: {
+        blog: { enabled: true, sender: 'Memory N0tes' },
+        announcements: false,
+      },
+    },
   },
 
   icons: { iconDir: './src/icons', include: { lucide: ['*'] } },
