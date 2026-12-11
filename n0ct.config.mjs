@@ -111,7 +111,7 @@ const config = {
   // weight (1), followed by description, title, then page tags.
   search: {
     maxResults: 12,
-    proximity: { maxParentLevels: 0 },
+    proximity: {},
     ranking: {
       metaWeights: { tags: 12, title: 8, description: 4 },
     },
@@ -149,7 +149,7 @@ const config = {
         },
         {
           id: 'subject-scoped-search-2026-12-12',
-          content: 'Search is now advanced and subject-scoped. Open or switch subjects to search within that subject only.',
+          content: 'Search is now advanced and subject-scoped. Change the selected subject to search within its notes.',
           variant: 'tip',
           dismissible: true,
           link: {
