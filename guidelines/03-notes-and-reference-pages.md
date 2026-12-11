@@ -17,7 +17,7 @@ Keep the existing overview's content structure and presentation. The extension c
 Every overview/index and notes page (`index.md` / `index.mdx`) and every formula-sheet or rule-sheet page must declare a frontmatter `tags` array. These tags are search metadata only; they are hidden in the published UI by `integrations.tags.show: false` and must not be repeated as visible chips or prose.
 
 - Add a separate tag for each meaningful main content heading and searchable named item: laws, formulas, reactions, definitions, classifications, standard forms, named tests and methods.
-- Keep separate concepts separate. For example, Henry's law and Raoult's law are two tags; do not combine them into `Henry's law and Raoult's law`.
+- Keep separate concepts separate. For example, `Henry` and `Raoult` are two separate tags; do not combine them into `Henry's law and Raoult's law`.
 - Use precise names a student is likely to search (`Henry`, `Raoult`, `Bayes' theorem`, `Coulomb's law`, `Cannizzaro reaction`, `integration by parts`).
 - Subject indexes should include the subject identity and the names of the published chapter topics listed there.
 - Keep the list concise, accurate, de-duplicated and within the schema's 20-tag maximum.
