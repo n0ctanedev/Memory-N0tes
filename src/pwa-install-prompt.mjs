@@ -165,7 +165,7 @@ const installPromptScript = `(() => {
     '.memory-n0tes-install-later{border-color:var(--n0ct-border,#444a66)!important;color:var(--n0ct-text-secondary,#b7bfdc);background:transparent}',
     '@media(max-width:38rem){.memory-n0tes-install-prompt{inset-inline:max(.75rem,env(safe-area-inset-left));inset-block-end:max(.75rem,env(safe-area-inset-bottom));width:auto}}',
     '@media(prefers-reduced-motion:reduce){.memory-n0tes-install-prompt{transition:none;transform:none}}',
-  ].join('\n');
+  ].join(' ');
   document.head.append(style);
 
   window.addEventListener('beforeinstallprompt', (event) => {
