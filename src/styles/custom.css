@@ -43,13 +43,13 @@
   content: '333 min';
 }
 .revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
-  content: '137 min';
+  content: '25 min';
 }
 .revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
-  content: '338 min';
+  content: '366 min';
 }
 .revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
-  content: '366 min';
+  content: '137 min';
 }
 .revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(4) > [role='tab']::after {
   content: '372 min';
