@@ -3,6 +3,28 @@ title: "Chemistry Formula & Rules Sheet"
 description: "NCERT Class XII Chemistry physical formulae, organic IUPAC and reaction rules, inorganic rules"
 sidebar:
   label: "Formula & Rules"
+tags:
+  - "Mole fraction"
+  - "Molarity"
+  - "Molality"
+  - "Henry's law"
+  - "Raoult's law"
+  - "van't Hoff factor"
+  - "Nernst equation"
+  - "Faraday's laws"
+  - "Arrhenius equation"
+  - "Zero-order kinetics"
+  - "First-order kinetics"
+  - "Half-life"
+  - "Lanthanoid contraction"
+  - "Crystal field splitting"
+  - "IUPAC nomenclature"
+  - "Wurtz reaction"
+  - "Aldol reaction"
+  - "Cannizzaro reaction"
+  - "Esterification"
+  - "Diazotisation"
+
 ---
 # Chemistry — Formula & Rules Sheet
 
