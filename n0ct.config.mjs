@@ -9,10 +9,25 @@ const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
   existsSync(resolve(docsRoot, subject, relativePath + ext)),
 );
 
-/** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] */
-/** @returns {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items'][number]} */
+/**
+ * @typedef {{ slug: string, label: string } | { label: string, collapsed: true, items: SidebarItem[] }} SidebarItem
+ * @typedef {{ label: string, id: string, icon: string, link: string, items: SidebarItem[] }} SidebarTopic
+ */
+
+/** @param {string} subject @param {string} relativePath */
+const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
+  existsSync(resolve(docsRoot, subject, relativePath + ext)),
+);
+
+/**
+ * @param {string} subject
+ * @param {string} slug
+ * @param {string} title
+ * @param {'derivations'|'diagrams-and-processes'} [middlePage]
+ * @returns {SidebarItem}
+ */
 const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'diagrams-and-processes' : 'derivations') => {
-  /** @type {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items']} */
+  /** @type {SidebarItem[]} */
   const items = [];
   /** @param {string} page @param {string} label */
   const add = (page, label) => {
@@ -42,10 +57,17 @@ const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'dia
   return { label: title, collapsed: true, items };
 };
 
-/** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters @param {boolean} [formulaSheet] */
-/** @returns {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic | null} */
+/**
+ * @param {string} label
+ * @param {string} id
+ * @param {string} icon
+ * @param {string} slug
+ * @param {Array<[string, string]>} chapters
+ * @param {boolean} [formulaSheet]
+ * @returns {SidebarTopic | null}
+ */
 const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
-  /** @type {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items']} */
+  /** @type {SidebarItem[]} */
   const items = [];
   if (hasDoc(slug, 'index')) items.push({ slug: 'topics/' + slug, label: 'Overview' });
   if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
@@ -72,8 +94,6 @@ const maths = [["applications-of-derivatives","Applications of Derivatives"],["i
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
 const chemistry = [["solutions","Solutions"]];
-/** @type {Array<[string, string]>} */
-const biology = [];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
@@ -87,7 +107,7 @@ const config = {
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
       subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
-    ].filter(/** @param {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic | null} topic */ (topic) => topic !== null),
+    ].filter((topic) => topic !== null),
   },
 
   versioning: false,
