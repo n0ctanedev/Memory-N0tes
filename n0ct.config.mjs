@@ -3,7 +3,7 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const docsRoot = resolve(process.cwd(), 'src/content/docs');
+const docsRoot = resolve(process.cwd(), 'src/content/docs/topics');
 const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
   existsSync(resolve(docsRoot, subject, relativePath + ext)),
 );
