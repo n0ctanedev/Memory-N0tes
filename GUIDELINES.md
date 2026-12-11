@@ -279,7 +279,7 @@ For every Maths chapter, add a distinct section titled **Tricky Questions — El
 
 ## 12. Starlight-N0ct v1.5.1 implementation contract
 
-The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
+The project uses the published `@n0ctanedev/starlight-n0ct` v1.5.1 API.
 
 - Configure Starlight through `starlight(n0ctane(n0ctConfig))`.
 - Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
