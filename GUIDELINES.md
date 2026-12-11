@@ -16,13 +16,15 @@ The primary academic source depends on the subject.
 - When Elements contains material omitted from the current rationalised CHSE outline, retain useful material only in a clearly labelled **Elements extension / textbook challenge** section. Do not describe it as compulsory syllabus content.
 - The \`boards-questions.md\` page contains only direct questions printed in Elements in-text examples and exercise sets, with original chapter/exercise/question numbering and a complete worked solution. Never use adapted, reworded, invented, coaching or exercise-pattern variants there. Do not copy entire published exercise sets or answer keys; use a verified textbook source locator where reproducing the full prompt is not appropriate.
 
-### Physics, Chemistry and Biology — NCERT
+### Physics, Chemistry and Biology — NCERT baseline; CHSE board-question authority
 
-- Use only the relevant **official NCERT Class XII textbook** as the academic source.
-- NCERT is the authority for definitions, terminology, notation, formulae, assumptions, conditions, examples, diagrams, classifications and syllabus scope.
-- Do not supplement these subjects with coaching modules, guidebooks, websites, memory-based facts or unsourced shortcuts.
-- Do not silently repair, extend or reinterpret an NCERT statement. Flag genuine ambiguity for review.
-- Keep the edition and textbook part in the page metadata or opening source note when useful.
+- For chapter overviews, general MCQs, explanations and foundational reference material, use the relevant **official NCERT Class XII textbook** as the normal academic baseline. Preserve its definitions, terminology, notation, formulae, assumptions, conditions, examples, diagrams and classifications where applicable.
+- This NCERT baseline is **not an eligibility restriction for the Boards Questions page**. Physics, Chemistry and Biology boards questions must follow the CHSE Odisha syllabus and actual CHSE examination style. A genuine CHSE question or a valid CHSE-syllabus topic must not be rejected merely because it is absent from, worded differently in, or treated differently by NCERT.
+- Use verified CHSE Odisha previous-year questions (PYQs) first. Where verified PYQs do not adequately cover a chapter or topic, add original questions that follow the applicable CHSE syllabus and the official question pattern for the relevant examination year. Label original practice clearly; never present it as a PYQ.
+- For answers, verify the expected knowledge against the applicable CHSE syllabus and reliable academic sources. NCERT may be used as a cross-check, but it must not silently narrow the CHSE syllabus or be treated as the sole source of eligible board questions.
+- Do not substitute CBSE questions, JEE/NEET questions, coaching-module questions or another state's board questions for CHSE PYQs. Such material may not be relabelled as CHSE material.
+- For Biology, preserve the paper's actual section identity (Botany or Zoology) and the chapter/topic mapping. Do not assume the two sections use the same paper code, question numbering or marks.
+- Record the applicable syllabus year, examination year and question-pattern notification whenever they affect scope or format. Do not assume an old pattern or mark distribution remains current.
 
 ### General source discipline
 
@@ -196,33 +198,58 @@ Subject-specific emphasis:
 - **Physics:** derivations from the correct physical law, diagrams where useful, vector/scalar nature, direction, sign conventions, units and limiting cases.
 - **Chemistry:** mathematical development of NCERT relations, concentration/thermodynamic assumptions, particle counting and units. Chemical equations use mhchem.
 
-## 9. Boards Questions — direct textbook exercises only
+## 9. Boards Questions — Elements-only Mathematics; CHSE PYQs + practice for other subjects
 
-The \`boards-questions.md\` page is **not** a generic CHSE-style practice bank. It is a companion to the primary textbook and may contain only questions that are actually printed in that book.
+The \`boards-questions.md\` page follows a **different source rule by subject**. Do not apply a single textbook-only rule to all four subjects.
 
-### Source by subject
+### Mathematics — direct Elements textbook questions only
 
-- **Mathematics:** direct questions from the Odisha State Bureau's *Elements of Mathematics* exercise sets and in-text examples. Preserve the original consolidated-edition chapter, exercise and question numbering. Part I / Part II are packaging splits of the same book, not a different source.
-- **Physics and Chemistry:** direct in-text questions and end-of-chapter exercises from the official NCERT Class XII textbook used for that chapter.
-- The question must be verified against the actual printed source before it is added. A syllabus topic, a familiar textbook pattern, a coaching question or an old paper does not prove that a question appears in the textbook.
+- Use only questions actually printed in the Odisha State Bureau's *Higher Secondary (+2) Elements of Mathematics* Class XII textbook: in-text examples/questions and end-of-exercise questions.
+- Preserve the original consolidated-edition chapter number/title, exercise or section, and printed question number. Part I / Part II are locating aids for the same textbook content, not alternate question sources.
+- Every item must identify its exact printed source locator. Include a page number only when checked against the edition being used.
+- Give a complete, independently checked worked solution immediately after the question or source locator. Preserve all given data, notation, conditions and subparts.
+- Do **not** add CHSE PYQs, original board-style questions, adapted/reworded variants, coaching questions, number-swapped questions or questions merely inspired by an Elements exercise to the Mathematics Boards Questions page.
+- If an Elements question cannot be verified against the printed book, leave it out and mark extraction as pending. Do not fill gaps with invented textbook questions.
 
-### Allowed content
+### Physics, Chemistry and Biology — verified CHSE PYQs first, then original CHSE-pattern practice
 
-- Include the direct textbook question, or an exact source locator (chapter + exercise/section + printed question number) with a short locator label when reproducing the full question is not permitted.
-- Retain the source's order, mathematical/chemical notation, stated values, diagrams, conditions and sub-question structure.
-- Give a complete, independently checked worked solution immediately after the question or locator. The solution may explain the steps in original words, but it must answer that exact printed question.
-- Include the precise source locator for every item. Page numbers may be added when verified; never guess them.
-- If the complete source is not available for verification, leave the question out and state that the extraction is pending. An honest empty page is preferable to a plausible-looking fabricated bank.
+These pages are **not limited to NCERT textbook questions**. Their scope is the applicable CHSE Odisha +2 syllabus and the actual CHSE question style. Questions may test prescribed CHSE content even when the same question or treatment does not appear in NCERT.
 
-### Prohibited content
+#### Source priority and verification
 
-- No invented, adapted, reworded, "exercise-pattern", board-style, probable, coaching or number-swapped questions.
-- No generic 2-mark / 3-mark / long-answer prompts invented from syllabus headings.
-- No JEE / NEET questions or unverified CHSE previous-year questions on this page.
-- Do not call a question a textbook question merely because it tests the same concept or resembles an exercise.
-- Do not infer exercise numbers, question numbers, marks, exam years or paper references.
+1. Check the Odisha Government's [Sikhya Jyoti — CHSE Question Papers portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) first.
+2. Check the [official CHSE Odisha syllabus and notifications](https://chseodisha.nic.in/syllabus/) and the latest applicable CHSE question-pattern / examination notification. Use the syllabus and pattern for the student's relevant registration cohort and examination year.
+3. Check official CHSE-hosted model papers, question papers and answer-key material where available.
+4. If an official file cannot be retrieved, a reputable third-party archive may be used to locate a scan. Verify the scan's printed CHSE heading, examination/year, subject, paper or section, set/code and question numbering. Cite the archive as the host of the copy; do not describe a third-party-created worksheet as an official paper.
 
-A CHSE previous-year question belongs in an exam-specific PYQ bank only when its year, paper/session and official source are verified. It must never be mixed into the textbook-exercise page.
+A question is a **verified CHSE PYQ** only when the underlying question paper can be identified and checked. A model/sample paper is not automatically a PYQ: label it as an official CHSE model/sample paper, separately from an actual past examination question.
+
+#### Verified CHSE PYQ entries
+
+- Label each question **Verified CHSE PYQ** and record every available identifier: examination name, year, Annual / Supplementary status, subject, paper or section, set/code, printed question number and marks.
+- Link directly to the paper or to the exact archive record. Record page number only when visible and verified. Do not invent missing metadata.
+- Preserve the original question's intent, conditions, values, diagrams, subparts and expected response type. Clearly mark any shortened or paraphrased prompt as a paraphrase; do not call it verbatim.
+- Verify each solution independently. Use an official final key or marking scheme when one exists; otherwise note that the worked solution is independently prepared and not an official answer key.
+- Never label a CBSE question, another board's paper, a coaching question, an unverified memory-based question or an original practice question as a CHSE PYQ.
+
+#### Original CHSE-pattern practice
+
+- After adding available verified PYQs, fill meaningful chapter/topic coverage gaps with **original CHSE-pattern practice — not a PYQ**.
+- Base every original item on the current applicable CHSE syllabus and the latest applicable official CHSE question pattern. It does not have to be copied or adapted from NCERT, but the tested knowledge must be within the CHSE syllabus.
+- Match the question form, command wording, marks, expected answer depth and difficulty shown by the applicable CHSE pattern and authenticated papers. Do not impose generic 2-mark / 3-mark / 5-mark categories unless the applicable pattern actually uses them.
+- Mark every original item visibly **Original CHSE-pattern practice — not a PYQ**. Do not call it predicted, guaranteed, repeated or high-probability; do not imply that it appeared in an examination.
+- Keep PYQs and original practice in visibly separate sections. Never mix their labels, source notes or counts. There is no fixed quota: include as many verified PYQs as the available papers support, then add only distinct practice questions needed for syllabus and question-type coverage.
+- Do not duplicate a question merely by changing numbers, names or option order. Every item must test a distinct concept, inference, condition, explanation, diagram, comparison, derivation or calculation pattern appropriate to CHSE.
+- For Biology, preserve Botany / Zoology identity and the exact section, paper and source metadata shown on the paper. Do not merge or relabel section-specific questions.
+
+#### Answer quality and restrictions
+
+- Give a complete, independently checked answer immediately after each question. Match the expected board mark level: concise where the paper expects a short response, and sufficiently developed for long answers, derivations and numericals.
+- For numericals, show given data, required quantity, the governing relation, substitution, calculation and final result with units. For diagrams, include readable labels and the relationships asked by the question.
+- Keep mathematical and chemical notation correct and use KaTeX / mhchem under Section 5. Preserve sign conventions, units, reaction conditions and biological labels.
+- Use the current CHSE syllabus to decide eligibility. NCERT is a useful academic cross-check, **not a filter** for whether a Physics, Chemistry or Biology question belongs on this page.
+- Never invent a past-paper year, session, set, code, question number, marks, wording, key or source URL. If a source cannot be verified, classify the question as original CHSE-pattern practice or leave it out.
+- Do not reproduce complete question papers, complete answer scripts or entire textbook exercise sets. Keep question-level source attribution and reproduce only the material needed for the study note.
 
 ## 10. Subject-specific standards
 
@@ -230,7 +257,7 @@ A CHSE previous-year question belongs in an exam-specific PYQ bank only when its
 
 - Preserve chemical formulae, charges, reaction conditions, catalysts, state symbols and equilibrium arrows.
 - Distinguish definitions, assumptions, idealisations, approximations and limiting cases.
-- Include mechanisms, intermolecular interactions, graphs, reaction sequences and structure/property relationships only where NCERT includes them.
+- For overviews and general MCQs, keep mechanisms, intermolecular interactions, graphs, reaction sequences and structure/property relationships within the NCERT baseline. Boards Questions may include any such material that is in the applicable CHSE syllabus or a verified CHSE paper, even when NCERT does not cover it.
 - Use mhchem for all reactions and chemical species.
 - For physical chemistry numericals, show the formula, correct unit conversions, substitution and final unit.
 - For concentration calculations, distinguish solution volume from solvent mass; for gas-law expressions use the correct temperature and pressure units.
@@ -255,7 +282,7 @@ A CHSE previous-year question belongs in an exam-specific PYQ bank only when its
 - Use KaTeX for all notation. Verify every calculation independently; do not trust a secondary solution page as the answer key.
 ### Biology
 
-- Prioritise labelled structures, locations, functions, stages, cycles, sequences, inputs/outputs, comparisons and NCERT terminology.
+- For overviews and general MCQs, prioritise labelled structures, locations, functions, stages, cycles, sequences, inputs/outputs, comparisons and NCERT terminology. For Boards Questions, follow CHSE paper wording and syllabus scope, including valid Botany/Zoology material not found in NCERT.
 - Keep every label on a diagram unambiguous; follow the figure's orientation and hierarchy.
 - Convert processes into ordered flow diagrams where that preserves their biology.
 - Use comparison tables for similar structures, stages, groups or processes.
@@ -292,7 +319,9 @@ The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
 ## 13. Completion checklist
 
-- [ ] Academic statements are traceable to the correct primary textbook (Elements + current CHSE syllabus for Maths; NCERT for other subjects).
+- [ ] Academic statements are traceable to the correct source: Elements + current CHSE syllabus for Maths; NCERT as the normal academic baseline for Physics/Chemistry/Biology notes; CHSE syllabus and verified papers for their Boards Questions pages.
+- [ ] Mathematics Boards Questions contain only verified, direct Elements textbook questions.
+- [ ] Physics/Chemistry/Biology Boards Questions separate verified CHSE PYQs from clearly labelled original CHSE-pattern practice; neither section is restricted to NCERT questions.
 - [ ] Overview covers every required primary-textbook concept in the applicable scope and ends with a condensed recap.
 - [ ] Chapter map links to every major section heading.
 - [ ] All formulae compile with KaTeX; chemical notation uses mhchem correctly.
@@ -360,5 +389,5 @@ Every applicable JEE Main, JEE Advanced and NEET bank must contain a meaningful 
 - \`npm run check:katex\` scans **all Markdown and MDX files** under \`src/content/docs\`, excluding fenced and inline code, and compiles every math span with the project's pinned KaTeX and mhchem.
 - Accept only single-dollar delimiters; report legacy \`\\(...\\)\` / \`\\[...\\]\`, \`$$\`, unmatched delimiters and raw TeX commands outside math.
 - Multiline displays use aligned or gathered. Alignment markers must be in valid columns and outside subscripts/superscripts. Never use a line-leading equals sign.
-- The content check must ensure all five formula sheets have every formula individually boxed and every Boards Questions page follows the textbook-only source rule.
+- The content check must ensure all five formula sheets have every formula individually boxed; Mathematics Boards Questions follow the Elements-only rule; and Physics/Chemistry/Biology Boards Questions separate verified CHSE PYQs from original CHSE-pattern practice.
 - CI must run \`npm run check\` and \`npm run build\`. Do not claim success without successful runs.

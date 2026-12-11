@@ -90,24 +90,45 @@ function checkExamPage(data, label, subject, chapter, filename) {
 }
 
 
-function checkBoardsPage(data, label) {
-  if (!data.includes("## Source rule") || !data.includes("## Textbook questions")) {
-    errors.push(label + ": Boards Questions must use the textbook-only structure");
+function checkBoardsPage(data, label, subject) {
+  if (!data.includes("## Source rule")) {
+    errors.push(label + ": missing Boards Questions source rule");
+    return;
   }
-  const prohibited = [
-    /original board-style practice/i,
-    /original adaptations?/i,
-    /practice variants?/i,
-    /exercise patterns?/i,
-    /CHSE Odisha:\s*2-mark definitions/i,
-    /high-priority .*exercise pattern/i,
-    /^###\s*(?:Q|Question)\s*\d+\./m
-  ];
-  for (const pattern of prohibited) {
-    if (pattern.test(data)) errors.push(label + ": contains non-textbook or invented board-question content (" + pattern + ")");
+
+  if (subject === "maths") {
+    if (!data.includes("## Elements textbook questions")) {
+      errors.push(label + ": Mathematics Boards Questions must use the Elements textbook-question structure");
+    }
+    if (!/direct questions printed in Elements/i.test(data)) {
+      errors.push(label + ": Mathematics Boards Questions must state the direct-Elements-only rule");
+    }
+    if (!/printed chapter, exercise\/section and question number/i.test(data)) {
+      errors.push(label + ": missing exact Elements source-locator requirement");
+    }
+    if (/Verified CHSE PYQ|Original CHSE-pattern practice/i.test(data)) {
+      errors.push(label + ": Mathematics Boards Questions must not include PYQs or original board-style practice");
+    }
+    return;
   }
-  if (!/printed chapter, exercise\/section and question number/i.test(data)) {
-    errors.push(label + ": missing exact textbook source-locator requirement");
+
+  if (!data.includes("## Verified CHSE PYQs")) {
+    errors.push(label + ": missing a separate Verified CHSE PYQs section");
+  }
+  if (!data.includes("## Original CHSE-pattern practice — not a PYQ")) {
+    errors.push(label + ": missing a separate Original CHSE-pattern practice section");
+  }
+  if (!/CHSE syllabus/i.test(data) || !/question pattern/i.test(data)) {
+    errors.push(label + ": must reference the applicable CHSE syllabus and official question pattern");
+  }
+  if (!/NCERT.{0,120}(not|no).{0,80}(filter|eligibility)/is.test(data)) {
+    errors.push(label + ": must state that NCERT is not an eligibility filter for CHSE board questions");
+  }
+  if (/only direct questions printed in the primary textbook|textbook-only structure/i.test(data)) {
+    errors.push(label + ": Physics/Chemistry/Biology Boards Questions must not be restricted to textbook-only questions");
+  }
+  if (/CHSE Odisha:\s*2-mark definitions/i.test(data)) {
+    errors.push(label + ": do not hard-code generic mark categories; follow the current CHSE pattern");
   }
 }
 
@@ -151,7 +172,7 @@ async function check(file, label, subject, chapter, name) {
   if (!data.startsWith("---\n")) errors.push(label + ": missing frontmatter");
   if (!/^title:\s*.+$/m.test(data)) errors.push(label + ": missing title");
   if (!/^description:\s*.+$/m.test(data)) errors.push(label + ": missing description");
-  if (name === "boards-questions.md") checkBoardsPage(data, label);
+  if (name === "boards-questions.md") checkBoardsPage(data, label, subject);
   if (data.includes("ExamBank.astro") || /<ExamBank\b/.test(data)) {
     errors.push(label + ": legacy ExamBank component must be replaced with native Quiz blocks");
   }

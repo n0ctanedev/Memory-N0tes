@@ -1,6 +1,6 @@
 ---
 title: "Continuity and Differentiability — Boards Questions"
-description: "Direct Elements exercise questions and verified worked solutions for Continuity and Differentiability."
+description: "Direct Elements textbook questions and verified worked solutions for Continuity and Differentiability."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -8,16 +8,16 @@ sidebar:
 
 # Continuity and Differentiability — Boards Questions
 
-**Primary source:** Odisha State Bureau, *Higher Secondary (+2) Elements of Mathematics*. The older consolidated edition is treated as one continuous text; Part I / Part II are packaging splits, not content revisions.
+**Primary source:** Odisha State Bureau, *Higher Secondary (+2) Elements of Mathematics* (Class XII). Use the consolidated edition as the continuous reference; Part I / Part II are locating aids.
 
 ## Source rule
 
-This page contains **only direct questions printed in the primary textbook**: in-text questions/examples and end-of-chapter exercise questions. It is not a collection of board-style, probable, coaching or adapted practice.
+This page contains **only direct questions printed in Elements**: in-text examples/questions and end-of-exercise questions. It is not a CHSE PYQ collection or a board-style practice bank.
 
-Every item must carry its printed chapter, exercise/section and question number. Preserve the exact mathematical data, chemical notation, diagrams, conditions and sub-question structure. Add a complete, independently checked solution directly under that source item.
+Every item must identify the original Elements chapter number and title, exercise/section and printed question number. Preserve the question's exact mathematical data, notation, conditions, diagrams and subparts. Give a complete, independently checked worked solution immediately below it. Add page numbers only when verified against the edition used.
 
-Do not invent or infer question text, exercise labels, question numbers, page numbers or marks. A question that merely resembles a textbook exercise is not eligible. CHSE previous-year questions belong in a separate PYQ collection and require a verified paper/year source.
+Do not include CHSE PYQs, original CHSE-pattern practice, adapted/reworded questions, coaching questions, number-swapped variants or questions merely inspired by an Elements exercise. Do not infer source locators. If the printed question cannot be verified, leave it out and mark extraction as pending.
 
-## Textbook questions
+## Elements textbook questions
 
-<small>Extraction pending — no question is published until its exact source locator and printed wording can be verified against the textbook.</small>
+<small>Extraction pending — publish an item only after its exact Elements chapter, exercise/section and printed question number have been checked against the textbook.</small>
