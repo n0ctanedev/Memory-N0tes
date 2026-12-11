@@ -235,7 +235,7 @@ for (const item of calculusCoverage) {
 }
 
 const integralOverview = await readFile(new URL("maths/integrals/index.md", root), "utf8");
-for (const required of ["General rational quadratic forms", "General radical quadratic forms", "For \\(a<0\\)", "D=0"]) {
+for (const required of ["General rational quadratic forms", "General radical quadratic forms", "For $a<0$", "D=0"]) {
   if (!integralOverview.includes(required)) {
     errors.push("maths/integrals/index.md: missing general integral case " + required);
   }
