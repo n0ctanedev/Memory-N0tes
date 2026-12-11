@@ -126,6 +126,17 @@ const config = {
           },
           endDate: '2027-01-11',
         },
+        {
+          id: 'chapter-maths-integrals-2026-12-12',
+          content: 'Maths - Integrals have been refactored... Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/integrals/',
+          },
+          endDate: '2027-02-01',
+        },
       ],
     },
     kbd: {},
