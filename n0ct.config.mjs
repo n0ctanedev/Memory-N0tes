@@ -4,13 +4,17 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const docsRoot = resolve(process.cwd(), 'src/content/docs/topics');
+/** @param {string} subject @param {string} relativePath */
 const hasDoc = (subject, relativePath) => ['.md', '.mdx'].some((ext) =>
   existsSync(resolve(docsRoot, subject, relativePath + ext)),
 );
 
 /** @param {string} subject @param {string} slug @param {string} title @param {'derivations'|'diagrams-and-processes'} [middlePage] */
+/** @returns {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items'][number]} */
 const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'diagrams-and-processes' : 'derivations') => {
+  /** @type {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items']} */
   const items = [];
+  /** @param {string} page @param {string} label */
   const add = (page, label) => {
     const relativePath = page ? slug + '/' + page : slug + '/index';
     if (hasDoc(subject, relativePath)) {
@@ -39,7 +43,9 @@ const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'dia
 };
 
 /** @param {string} label @param {string} id @param {string} icon @param {string} slug @param {Array<[string, string]>} chapters @param {boolean} [formulaSheet] */
+/** @returns {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic | null} */
 const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
+  /** @type {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic['items']} */
   const items = [];
   if (hasDoc(slug, 'index')) items.push({ slug: 'topics/' + slug, label: 'Overview' });
   if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
@@ -81,7 +87,7 @@ const config = {
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
       subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
-    ].filter(Boolean),
+    ].filter(/** @param {import('@n0ctanedev/starlight-n0ct').N0ctSidebarTopic | null} topic */ (topic) => topic !== null),
   },
 
   versioning: false,
