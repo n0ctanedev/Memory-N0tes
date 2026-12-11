@@ -106,7 +106,7 @@ function checkBoardsPage(data, label, subject) {
     if (!/Elements chapter number and title, exercise\/section and printed question number/i.test(data)) {
       errors.push(label + ": missing exact Elements source-locator requirement");
     }
-    if (/^#{2,3}\\s*(?:Verified CHSE PYQs|Original CHSE-pattern practice)/im.test(data)) {
+    if (/^#{2,3}\s*(?:Verified CHSE PYQs|Original CHSE-pattern practice)/im.test(data)) {
       errors.push(label + ": Mathematics Boards Questions must not include PYQs or original board-style practice");
     }
     return;
