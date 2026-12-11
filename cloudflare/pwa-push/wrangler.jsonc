@@ -1,20 +1,37 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "n0ctane-pwa-push",
+  "name": "memory-n0tes-push",
   "main": "src/index.ts",
-  "compatibility_date": "2026-12-10",
+  "compatibility_date": "2026-12-11",
   "vars": {
     "SITE_URL": "https://n0ctanedev.github.io/memory-n0tes/",
     "GITHUB_REPOSITORY": "n0ctanedev/memory-n0tes",
     "DEPLOY_WORKFLOW": ".github/workflows/deploy.yml",
     "DEPLOY_BRANCH": "main",
-    "VAPID_PUBLIC_KEY": "",
+    "VAPID_PUBLIC_KEY": "BAkM8EsTiYHZW4G4j338Iv18fbB8UUZfqGvUPWglUvgdu-RNkrghf1zYGZ6xDURGzvbpdpS0o-ahqz5B7kD2P0w",
     "VAPID_SUBJECT": "mailto:n0ctaneDev@gmail.com"
   },
   "kv_namespaces": [
     {
       "binding": "SUBSCRIPTIONS",
-      "id": "REPLACE_WITH_KV_NAMESPACE_ID"
+      "id": "b615d29431e94ab6bf604f5e131785f9"
     }
-  ]
+  ],
+  "queues": {
+    "producers": [
+      {
+        "binding": "PUSH_QUEUE",
+        "queue": "memory-n0tes-push-deliveries"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "memory-n0tes-push-deliveries",
+        "max_batch_size": 20,
+        "max_batch_timeout": 1,
+        "max_retries": 5,
+        "dead_letter_queue": "memory-n0tes-push-dead-letter"
+      }
+    ]
+  }
 }

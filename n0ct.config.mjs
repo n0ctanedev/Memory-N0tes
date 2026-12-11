@@ -105,6 +105,8 @@ const config = {
       notifications: {
         blog: { enabled: true, sender: 'Memory N0tes' },
         announcements: false,
+      
+        push: { endpoint: "https://memory-n0tes-push.n0ctanedev.workers.dev" }
       },
     },
   },
