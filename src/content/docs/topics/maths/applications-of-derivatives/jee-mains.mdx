@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
+description: "Verified JEE Main previous-year question with a worked explanation."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -11,105 +11,55 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Applications of Derivatives — JEE Main
 
-Verified JEE Main questions followed by separate original probable practice. Explanations appear only after submission. **JEE Main marking: +4 correct · −1 incorrect · 0 unanswered.**
+## Verified previous-year question
 
-## Verified previous-year questions
+<Quiz id="math-aod-jee-main-2026-apr04-s2-q12" title="JEE Main 2026 · 04 April · Shift 2 · Q12">
+**[Verified PYQ · JEE Main 2026 · 04 April · Shift 2 · Q12](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q12)**
 
-<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 05 Apr · Shift 1">
-**[Verified PYQ · JEE Main 2026 · 05 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/application-of-derivatives/)**
+The maximum value of $16\sin\left(\frac{x}{2}\right)\cos^3\left(\frac{x}{2}\right)$ on $0\le x\le\pi$ is:
 
-Let f: ℝ → ℝ be differentiable and satisfy f(3x+y)=3f(x)+f(y) for all real x,y, with f′(0)=3. Find the minimum value of g(x)=3+3xeˣ.
-
-- [x] 3−3/e
-- [ ] 3+3/e
-- [ ] 3−e/3
-- [ ] 3e
+- [ ] $\dfrac{3\sqrt{3}}{2}$
+- [x] $3\sqrt{3}$
+- [ ] $4\sqrt{3}$
+- [ ] $6\sqrt{3}$
 
 ---
 
-Putting x=y=0 gives f(0)=0. Differentiating with respect to x and setting x=0 gives f′(y)=3, so f(x)=3x. Then g(x)=3+3xeˣ and g′(x)=3eˣ(1+x), which changes from negative to positive at x=−1. The minimum is g(−1)=3−3/e.
+Put $t=x/2$. Then $0\le t\le\pi/2$. Define
+
+$
+h(t)=16\sin t\cos^3t.
+$
+
+Differentiate:
+
+$
+\begin{aligned}
+h'(t)
+&=16\left(\cos^4t-3\sin^2t\cos^2t\right)\\
+&=16\cos^2t\left(\cos^2t-3\sin^2t\right).
+\end{aligned}
+$
+
+The interior stationary point satisfies $\tan^2t=1/3$, so $t=\pi/6$. At the endpoints, $h(0)=h(\pi/2)=0$. At the stationary point,
+
+$
+\begin{aligned}
+h\left(\frac{\pi}{6}\right)
+&=16\left(\frac12\right)\left(\frac{\sqrt3}{2}\right)^3\\
+&=3\sqrt3.
+\end{aligned}
+$
+
+Therefore,
+
+$
+\boxed{h_{\max}=3\sqrt3}.
+$
 </Quiz>
-
-<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 04 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 04 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/application-of-derivatives/)**
-
-Find the maximum value of 16 sin(x/2) cos³(x/2) on 0≤x≤π.
-
-- [ ] 2√3
-- [x] 3√3
-- [ ] 4√3
-- [ ] 6√3
-
----
-
-Put y=x/2, so 0≤y≤π/2. Differentiate h(y)=16 sin y cos³y. Its interior critical point satisfies tan²y=1/3, so sin y=1/2 and cos y=√3/2. The maximum is 16(1/2)(3√3/8)=3√3.
-</Quiz>
-
-<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 02 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 02 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/application-of-derivatives/)**
-
-A polynomial f of degree 5 has extrema at x=1 and x=−1, and lim(x→0) f(x)/x³=−5. Find f(2)−f(−2).
-
-
-[[112]]
-
----
-
-The limit forces f(x)=ax⁵+bx⁴−5x³. Since f′(1)=f′(−1)=0, 5a+4b=15 and 5a−4b=15, so a=3 and b=0. Thus f(x)=3x⁵−5x³, f(2)=56 and f(−2)=−56. The required difference is 112.
-</Quiz>
-
-## Original probable practice — not PYQs
-
-<Quiz id="math-main-probable-04" title="Optimisation">
-**Original probable practice — not a PYQ.**
-
-A rectangle has perimeter 20 cm. What is its maximum possible area?
-
-- [ ] 20 cm²
-- [ ] 24 cm²
-- [x] 25 cm²
-- [ ] 30 cm²
-
----
-
-Let sides be x and 10−x. Area A=x(10−x)=10x−x². A′=10−2x=0 gives x=5; A″=−2&lt;0, so the maximum area is 25 cm².
-</Quiz>
-
-<Quiz id="math-main-probable-05" title="Monotonicity">
-**Original probable practice — not a PYQ.**
-
-For f(x)=x³−3x, on which intervals is f increasing?
-
-- [ ] (−1,1) only
-- [x] (−∞,−1) and (1,∞)
-- [ ] (−∞,1) only
-- [ ] (−∞,−1) and (−1,1)
-
----
-
-f′(x)=3x²−3=3(x−1)(x+1). It is positive for x&lt;−1 and x>1, so f increases on those intervals.
-</Quiz>
-
-<Quiz id="math-main-probable-06" title="Local extrema">
-**Original probable practice — not a PYQ.**
-
-Find the minimum value of x²−6x+11 for real x.
-
-- [ ] 1
-- [x] 2
-- [ ] 3
-- [ ] 5
-
----
-
-Complete the square: x²−6x+11=(x−3)²+2. The minimum is 2 at x=3.
-</Quiz>
-
-## Results and marking
 
 <QuizResults />
+
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
-
-**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/application-of-derivatives/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+[Official NTA JEE Main document archive](https://jeemain.nta.nic.in/documents/)

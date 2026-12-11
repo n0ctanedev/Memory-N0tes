@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — General MCQ"
-description: "Twenty progressive Class XII Mathematics MCQs covering CHSE core and Elements extensions."
+description: "Progressive objective practice on CHSE Class XII rates of change, monotonicity, maxima, minima and optimisation."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -11,21 +11,21 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Applications of Derivatives — General MCQ
 
-20 original questions, ordered from core recall to multi-step application. Questions labelled **Elements extension** practise material beyond the current CHSE core list.
+Questions progress from direct applications to multi-step reasoning.
 
-## A · Motion and rates
+## A · Rates of change
 
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q01" autoNumber={true} autoSubmit={true}>
-      If $s(t)$ denotes displacement, which expression gives acceleration?
+      If $A$ is the area of a circle of radius $r$, which relation gives the rate of change of area with time?
 
-      - [ ] $\dfrac{ds}{dt}$
-      - [x] $\dfrac{d^2s}{dt^2}$
-      - [ ] $\dfrac{dt}{ds}$
-      - [ ] $\left(\dfrac{ds}{dt}\right)^2$
+      - [ ] $\dfrac{dA}{dt}=\pi\dfrac{dr}{dt}$
+      - [x] $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}$
+      - [ ] $\dfrac{dA}{dt}=2\pi\dfrac{dr}{dt}$
+      - [ ] $\dfrac{dA}{dt}=\pi r^2\dfrac{dr}{dt}$
 
-      Velocity is $ds/dt$; acceleration is its derivative with respect to time.
+      Since $A=\pi r^2$, differentiate with respect to time using the chain rule.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -33,14 +33,14 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q02" autoNumber={true} autoSubmit={true}>
-      A particle has displacement $s=t^3-3t^2+2t$. Its velocity at $t=2$ is:
+      The radius of a circle is increasing at $2\ \mathrm{cm\,s^{-1}}$. Find $dA/dt$ when $r=3\ \mathrm{cm}$.
 
-      - [ ] $-2$
-      - [x] $2$
-      - [ ] $4$
-      - [ ] $6$
+      - [ ] $3\pi\ \mathrm{cm^2\,s^{-1}}$
+      - [ ] $6\pi\ \mathrm{cm^2\,s^{-1}}$
+      - [x] $12\pi\ \mathrm{cm^2\,s^{-1}}$
+      - [ ] $18\pi\ \mathrm{cm^2\,s^{-1}}$
 
-      $v=ds/dt=3t^2-6t+2$; hence $v(2)=12-12+2=2$.
+      $dA/dt=2\pi r(dr/dt)=2\pi(3)(2)=12\pi\ \mathrm{cm^2\,s^{-1}}$.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -48,14 +48,14 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q03" autoNumber={true} autoSubmit={true}>
-      For the displacement in Q2, the acceleration at $t=2$ is:
+      The volume of a sphere is $V=\dfrac{4}{3}\pi r^3$. Which expression gives its rate of change with time?
 
-      - [ ] $0$
-      - [x] $6$
-      - [ ] $12$
-      - [ ] $18$
+      - [ ] $4\pi r\dfrac{dr}{dt}$
+      - [x] $4\pi r^2\dfrac{dr}{dt}$
+      - [ ] $3\pi r^2\dfrac{dr}{dt}$
+      - [ ] $\dfrac{4}{3}\pi r^2\dfrac{dr}{dt}$
 
-      $a=d^2s/dt^2=6t-6$; at $t=2$, $a=6$.
+      Differentiate $V$ with respect to $t$: $dV/dt=4\pi r^2(dr/dt)$.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -63,84 +63,19 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q04" autoNumber={true} autoSubmit={true}>
-      The radius of a circle increases at $3$ cm s$^{-1}$. When $r=2$ cm, $dA/dt$ equals:
+      If $x$ and $y$ depend on time and satisfy $x^2+y^2=25$, which equation is obtained by differentiating with respect to time?
 
-      - [ ] $3\pi$
-      - [ ] $6\pi$
-      - [x] $12\pi$
-      - [ ] $18\pi$
+      - [ ] $2x+2y=0$
+      - [ ] $x\dfrac{dx}{dt}+y=0$
+      - [x] $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$
+      - [ ] $\dfrac{dx}{dt}+\dfrac{dy}{dt}=25$
 
-      $A=\pi r^2$, so $dA/dt=2\pi r(dr/dt)=2\pi(2)(3)=12\pi$ cm$^2$s$^{-1}$.
+      Differentiating both changing variables gives $2x(dx/dt)+2y(dy/dt)=0$; divide by $2$.
     </Quiz>
   </TabItem>
 </Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q05" autoNumber={true} autoSubmit={true}>
-      The volume of a sphere is $V=\frac43\pi r^3$. Which is $dV/dt$?
-
-      - [ ] $4\pi r\,dr/dt$
-      - [x] $4\pi r^2\,dr/dt$
-      - [ ] $3\pi r^2\,dr/dt$
-      - [ ] $\frac43\pi r^2\,dr/dt$
-
-      Differentiate with respect to time using the chain rule: $dV/dt=4\pi r^2(dr/dt)$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-## B · Tangents, normals and implicit differentiation — Elements extension
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q06" autoNumber={true} autoSubmit={true}>
-      The slope of the tangent to $y=x^2+3x$ at $x=1$ is:
-
-      - [ ] $2$
-      - [ ] $3$
-      - [x] $5$
-      - [ ] $6$
-
-      $dy/dx=2x+3$; at $x=1$, the slope is $5$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q07" autoNumber={true} autoSubmit={true}>
-      A tangent has slope $-2$. The slope of its normal is:
-
-      - [ ] $2$
-      - [ ] $-2$
-      - [x] $\frac12$
-      - [ ] $-\frac12$
-
-      The normal is perpendicular to the tangent, so $m_nm_t=-1$ and $m_n=1/2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q08" autoNumber={true} autoSubmit={true}>
-      For the curve $x^2+y^2=25$, the derivative $dy/dx$ is:
-
-      - [ ] $x/y$
-      - [x] $-x/y$
-      - [ ] $-y/x$
-      - [ ] $y/x$
-
-      Implicit differentiation gives $2x+2y(dy/dx)=0$, hence $dy/dx=-x/y$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This is an Elements extension pattern. Differentiate both sides with respect to the independent variable; $y$ is a function of $x$.
-  </TabItem>
-</Tabs>
-
-## C · Monotonicity — CHSE core
+## B · Increasing and decreasing functions
 
 <Tabs>
   <TabItem label="Question">
@@ -149,10 +84,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       - [ ] Decreasing
       - [ ] Constant
-      - [x] Increasing
+      - [x] Strictly increasing
       - [ ] Necessarily discontinuous
 
-      A positive derivative throughout an interval implies the function is strictly increasing there.
+      A positive derivative throughout an interval implies strict increase there.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -160,19 +95,19 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q10" autoNumber={true} autoSubmit={true}>
-      The function $f(x)=x^3-3x$ is decreasing on:
+      The function $f(x)=x^3-3x$ is decreasing on which interval?
 
       - [ ] $(-\infty,-1)$
       - [x] $(-1,1)$
       - [ ] $(1,\infty)$
       - [ ] All real numbers
 
-      $f'(x)=3(x-1)(x+1)$ is negative only between $-1$ and $1$.
+      $f'(x)=3(x-1)(x+1)$ is negative between $-1$ and $1$.
     </Quiz>
   </TabItem>
 </Tabs>
 
-## D · Critical points and extrema
+## C · Maxima and minima
 
 <Tabs>
   <TabItem label="Question">
@@ -207,14 +142,14 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q13" autoNumber={true} autoSubmit={true}>
-      If $f'(c)=0$ and $f''(c)\\lt0$, then $f$ has a local:
+      If $f'(c)=0$ and $f''(c)<0$, then $f$ has a local:
 
       - [x] Maximum
       - [ ] Minimum
       - [ ] Point of inflection necessarily
       - [ ] Discontinuity
 
-      A negative second derivative means the graph is locally concave down at the stationary point.
+      A negative second derivative at a stationary point gives a local maximum.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -222,14 +157,14 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q14" autoNumber={true} autoSubmit={true}>
-      A rectangle has perimeter $24$ cm. Its maximum possible area is:
+      A rectangle has perimeter $20\ \mathrm{cm}$. Its maximum possible area is:
 
-      - [ ] $24$ cm$^2$
-      - [ ] $30$ cm$^2$
-      - [x] $36$ cm$^2$
-      - [ ] $48$ cm$^2$
+      - [ ] $20\ \mathrm{cm^2}$
+      - [ ] $24\ \mathrm{cm^2}$
+      - [x] $25\ \mathrm{cm^2}$
+      - [ ] $30\ \mathrm{cm^2}$
 
-      If sides are $x$ and $12-x$, then $A=12x-x^2$; its maximum occurs at $x=6$, so $A=36$.
+      Let the sides be $x$ and $10-x$. Then $A=10x-x^2$. The stationary point is $x=5$ and $A''=-2<0$, so the maximum area is $25\ \mathrm{cm^2}$.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -237,34 +172,34 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q15" autoNumber={true} autoSubmit={true}>
-      For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, the allowable range of $a$ is:
+      For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, what is the allowable range of $a$?
 
-      - [ ] $a\\gt3$
-      - [ ] $a\\lt-3$
+      - [ ] $a>3$
+      - [ ] $a<-3$
       - [x] $-3\le a\le3$
       - [ ] Every real $a$
 
-      $f'(x)=3x^2+2ax+3$ must be non-negative for all $x$, so its discriminant $4a^2-36$ must be non-positive.
+      $f'(x)=3x^2+2ax+3$ must be non-negative for every real $x$. Its discriminant must satisfy $4a^2-36\le0$, giving $-3\le a\le3$.
     </Quiz>
   </TabItem>
   <TabItem label="More">
-    This parameter question checks a global condition on a quadratic derivative, rather than a single stationary point.
+    This parameter question tests a condition on the full quadratic derivative, not just one critical point.
   </TabItem>
 </Tabs>
 
-## E · Differentials and limits — Elements extension
+## D · Optimisation
 
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q16" autoNumber={true} autoSubmit={true}>
-      If $y=x^3$, then the differential $dy$ is:
+      Two positive numbers have sum $20$. Which pair gives the greatest product?
 
-      - [ ] $x^2\,dx$
-      - [ ] $2x\,dx$
-      - [x] $3x^2\,dx$
-      - [ ] $3x\,dx$
+      - [ ] $8,12$
+      - [ ] $9,11$
+      - [x] $10,10$
+      - [ ] $5,15$
 
-      $dy=(dy/dx)dx=3x^2dx$.
+      For a fixed sum, the product is greatest when the two positive numbers are equal.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -272,14 +207,14 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q17" autoNumber={true} autoSubmit={true}>
-      If $y=x^4$, the approximate relative error satisfies:
+      A rectangle has perimeter $p$. If one side is $x$, which expression gives its area?
 
-      - [ ] $dy/y=dx/x$
-      - [ ] $dy/y=2dx/x$
-      - [ ] $dy/y=3dx/x$
-      - [x] $dy/y=4dx/x$
+      - [ ] $x(p-x)$
+      - [x] $x\left(\dfrac{p}{2}-x\right)$
+      - [ ] $\dfrac{p}{2}x^2$
+      - [ ] $x\left(p-2x\right)^2$
 
-      Since $dy=4x^3dx$ and $y=x^4$, division gives $dy/y=4dx/x$.
+      Since $2(x+y)=p$, the other side is $y=p/2-x$ and area is $xy$.
     </Quiz>
   </TabItem>
 </Tabs>
@@ -287,48 +222,16 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 <Tabs>
   <TabItem label="Question">
     <Quiz id="math-aod-gen-q18" autoNumber={true} autoSubmit={true}>
-      Evaluate $\lim_{x\to0}\dfrac{\sin 5x}{x}$.
+      For a positive number $S$, the maximum product of two positive real numbers with sum $S$ is:
 
-      - [ ] $1/5$
-      - [ ] $1$
-      - [x] $5$
-      - [ ] $0$
+      - [ ] $S^2$
+      - [ ] $S^2/2$
+      - [x] $S^2/4$
+      - [ ] $S/4$
 
-      Using $\lim_{u\to0}\sin u/u=1$, the limit is $5$.
+      With numbers $x$ and $S-x$, $P=x(S-x)$ has its maximum at $x=S/2$, giving $P_{\max}=S^2/4$.
     </Quiz>
   </TabItem>
 </Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q19" autoNumber={true} autoSubmit={true}>
-      Evaluate $\lim_{x\to0}\dfrac{e^{3x}-1}{2x}$.
-
-      - [ ] $1/2$
-      - [ ] $1$
-      - [x] $3/2$
-      - [ ] $3$
-
-      This is $0/0$. Differentiating numerator and denominator gives $3e^{3x}/2$, whose limit is $3/2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="math-aod-gen-q20" autoNumber={true} autoSubmit={true}>
-      Evaluate $\lim_{x\to\infty}(1+\frac{1}{x})^x$.
-
-      - [ ] $1$
-      - [x] $e$
-      - [ ] $e^2$
-      - [ ] $\infty$
-
-      Taking logarithms gives $\ln L=\lim x\ln(1+1/x)=1$, so $L=e$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-## Results
 
 <QuizResults />

@@ -1,0 +1,238 @@
+---
+title: "Applications of Derivatives"
+description: "Odisha CHSE Class XII Mathematics notes on rates of change, increasing and decreasing functions, and maxima and minima."
+sidebar:
+  label: "Overview"
+  order: 1
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Applications of Derivatives
+
+<small>Class XII Mathematics · Odisha CHSE · Elements of Mathematics</small>
+
+<Tabs syncKey="revision-video-provider">
+  <TabItem label="NextToppers">
+    <div class="not-content">
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube-nocookie.com/embed/3czseEZaHss"
+        title="Applications of Derivatives rapid revision in Hindi by Kuldeep Sir, NextToppers"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+      ></iframe>
+    </div>
+    <small>Hindi rapid revision · Kuldeep Sir · NextToppers · Published 28 January 2026.</small>
+
+    [Watch on YouTube](https://www.youtube.com/watch?v=3czseEZaHss)
+
+    <small>This revision is marketed for CBSE. Use it for the overlapping concepts; the CHSE scope below controls what is examinable here.</small>
+  </TabItem>
+  <TabItem label="All About Mathematics">
+    <div class="not-content">
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube-nocookie.com/embed/Ru_MxfyVyzQ"
+        title="Applications of Derivatives rapid revision in Hindi by Nitin Goyal"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+      ></iframe>
+    </div>
+    <small>Hindi rapid revision · Nitin Goyal · All About Mathematics · 11 min 32 sec.</small>
+
+    [Watch on YouTube](https://www.youtube.com/watch?v=Ru_MxfyVyzQ)
+  </TabItem>
+</Tabs>
+
+## Chapter map
+
+- [Rate of change of quantities](#rate-of-change-of-quantities)
+- [Increasing and decreasing functions](#increasing-and-decreasing-functions)
+- [Maxima and minima](#maxima-and-minima)
+- [Optimisation](#optimisation)
+- [Final revision map](#final-revision-map)
+
+## CHSE scope
+
+The current CHSE Mathematics syllabus lists applications of derivatives through **rate of change of quantities**, **increasing/decreasing functions**, and **maxima/minima**. This page keeps those topics as the core. Do not treat unrelated derivative applications as compulsory board scope merely because they appear in a broader reference.
+
+## Rate of change of quantities
+
+If a quantity $y$ depends on $x$, and $x$ changes with time $t$, the chain rule gives the rate of change of $y$ with respect to time.
+
+$
+\boxed{\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}}
+$
+
+**Linked quantities**
+
+When two changing quantities satisfy $F(x,y)=0$, differentiate the complete relation with respect to time. Treat both variables as functions of time.
+
+$
+\boxed{\frac{d}{dt}F(x(t),y(t))=0}
+$
+
+**Worked example — area of a circle**
+
+The radius of a circle is increasing at $0.2\ \mathrm{cm\,s^{-1}}$. Find the rate at which its area increases when $r=5\ \mathrm{cm}$.
+
+$
+\begin{aligned}
+A&=\pi r^2,\\
+\frac{dA}{dt}&=2\pi r\frac{dr}{dt},\\
+\frac{dA}{dt}&=2\pi(5)(0.2).
+\end{aligned}
+$
+
+$
+\boxed{\frac{dA}{dt}=2\pi\ \mathrm{cm^2\,s^{-1}}}
+$
+
+Differentiate first, then substitute the instant's values. Substituting too early can remove the dependence on the changing variable.
+
+## Increasing and decreasing functions
+
+For a function differentiable on an interval:
+
+- If $f'(x)>0$ throughout the interval, $f$ is strictly increasing.
+- If $f'(x)<0$ throughout the interval, $f$ is strictly decreasing.
+
+**Sign-chart method**
+
+1. Find the domain of $f$.
+2. Calculate $f'(x)$ and solve $f'(x)=0$.
+3. Include points where $f'$ is undefined, provided $f$ itself is defined there.
+4. Divide the domain into intervals and test the sign of $f'$.
+5. State the intervals of increase and decrease separately.
+
+**Worked example**
+
+Find the increasing and decreasing intervals of $f(x)=x^3-3x$.
+
+$
+\begin{aligned}
+f'(x)&=3x^2-3\\
+&=3(x-1)(x+1).
+\end{aligned}
+$
+
+The critical numbers are $x=-1$ and $x=1$.
+
+| Interval | Sign of $f'(x)$ | Behaviour |
+|---|---:|---|
+| $(-\infty,-1)$ | $+$ | Increasing |
+| $(-1,1)$ | $-$ | Decreasing |
+| $(1,\infty)$ | $+$ | Increasing |
+
+A zero derivative at an isolated point does not by itself make a function constant on an interval.
+
+## Maxima and minima
+
+A **local maximum** is a value greater than or equal to nearby function values. A **local minimum** is less than or equal to nearby function values.
+
+An interior critical point is a point $c$ in the domain where $f'(c)=0$ or $f'(c)$ does not exist.
+
+### First derivative test
+
+Check the sign of $f'$ immediately to the left and right of a critical point.
+
+- $+→-$: local maximum.
+- $-→+$: local minimum.
+- No sign change: neither conclusion follows from this test.
+
+### Second derivative test
+
+At a stationary point $c$ where $f'(c)=0$:
+
+- If $f''(c)<0$, $f$ has a local maximum.
+- If $f''(c)>0$, $f$ has a local minimum.
+- If $f''(c)=0$, the test is inconclusive.
+
+### Absolute extrema on a closed interval
+
+For a continuous function on $[a,b]$, compare the function values at:
+
+1. Every interior critical point.
+2. The left endpoint $a$.
+3. The right endpoint $b$.
+
+The greatest value is the absolute maximum; the least value is the absolute minimum.
+
+**Worked example**
+
+Find the absolute maximum and minimum of $f(x)=x^3-3x$ on $[-2,2]$.
+
+$
+f'(x)=3(x^2-1)=0\quad\Longrightarrow\quad x=-1,1
+$
+
+Check the endpoints and critical points:
+
+| $x$ | $-2$ | $-1$ | $1$ | $2$ |
+|---:|---:|---:|---:|---:|
+| $f(x)$ | $-2$ | $2$ | $-2$ | $2$ |
+
+$
+\begin{aligned}
+\text{Absolute maximum}&=\boxed{2}\\
+\text{Absolute minimum}&=\boxed{-2}
+\end{aligned}
+$
+
+The maximum occurs at $x=-1,2$; the minimum occurs at $x=-2,1$.
+
+## Optimisation
+
+Optimisation problems ask for the greatest or least value of a quantity under a given condition.
+
+**Reliable sequence**
+
+1. Define the variable and its permitted interval.
+2. Express the quantity to be optimised as a function of one variable.
+3. Differentiate and find the critical points.
+4. Use a derivative test and check any permitted endpoints.
+5. State the result with its units.
+
+**Worked example — maximum product**
+
+Two positive numbers have sum $30$. Find the greatest possible product.
+
+Let the first number be $x$. The second is $30-x$.
+
+$
+\begin{aligned}
+P(x)&=x(30-x),\\
+P'(x)&=30-2x.
+\end{aligned}
+$
+
+At a stationary point, $P'(x)=0$, so $x=15$. Also, $P''(x)=-2<0$, hence the product is maximum.
+
+$
+\begin{aligned}
+\text{Numbers}&=\boxed{15,15}\\
+P_{\max}&=\boxed{225}
+\end{aligned}
+$
+
+## Final revision map
+
+| Question cue | Method | Check |
+|---|---|---|
+| Two quantities change together | Differentiate their relation with respect to $t$ | Keep both chain-rule terms |
+| Rate of $y$ when $x$ changes | $\dfrac{dy}{dt}=\dfrac{dy}{dx}\dfrac{dx}{dt}$ | Use consistent units |
+| Increasing interval | Test where $f'(x)>0$ | Respect the domain |
+| Decreasing interval | Test where $f'(x)<0$ | Respect the domain |
+| Local maximum | $f'$ changes $+\to-$ | Or $f''(c)<0$ when applicable |
+| Local minimum | $f'$ changes $-\to+$ | Or $f''(c)>0$ when applicable |
+| Absolute extrema on $[a,b]$ | Compare critical points and both endpoints | Do not omit endpoints |
+| Optimisation | Form one-variable objective, then differentiate | Check admissible boundaries |
+
+[Formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) · [Derivations](/topics/maths/applications-of-derivatives/derivations/) · [Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/) · [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/) · [Resources](/topics/maths/applications-of-derivatives/resources/)

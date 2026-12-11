@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — Derivations"
-description: "Question-led derivations and standard results from Elements Chapter 8, with CHSE core methods clearly identified."
+description: "Full, reproducible derivations and standard results for the CHSE Class XII Applications of Derivatives syllabus."
 sidebar:
   label: "Derivations"
   order: 3
@@ -8,131 +8,109 @@ sidebar:
 
 # Applications of Derivatives — Derivations
 
-These derivations follow **Elements of Mathematics, Class XII, Chapter 8**. Rates of change, monotonicity and extrema are CHSE core; tangents/normals, differentials and indeterminate forms are retained as wider Elements practice.
+These derivations focus on the CHSE Class XII scope: rates of change, increasing/decreasing functions, and maxima/minima.
 
-## How are velocity and acceleration obtained from displacement?
+## How is the rate of change of a dependent quantity obtained?
 
-Let the displacement of a particle at time $t$ be $s=f(t)$.
+Let $y=f(x)$, where $x$ is itself a function of time $t$. By the chain rule,
 
-The average velocity over a short interval $\Delta t$ is
+$
+\boxed{\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}}
+$
+
+For two related quantities satisfying $F(x,y)=0$, differentiate both sides with respect to $t$:
 
 $
 \begin{aligned}
-\frac{\Delta s}{\Delta t} \\
-&=\frac{f(t+\Delta t)-f(t)}{\Delta t}.
+\frac{d}{dt}F(x(t),y(t))&=0,\\
+\frac{\partial F}{\partial x}\frac{dx}{dt}
++
+\frac{\partial F}{\partial y}\frac{dy}{dt}&=0.
 \end{aligned}
 $
 
-Taking the limit as $\Delta t\to0$ gives instantaneous velocity:
+This relation connects their instantaneous rates. Substitute the known values only after differentiating.
 
-$
-\boxed{v=\frac{ds}{dt}=f'(t)}.
-$
-
-Acceleration is the rate of change of velocity:
-
-$
-\boxed{a=\frac{dv}{dt}=\frac{d^2s}{dt^2}=f''(t)}.
-$
-
-**Remember:** speed is $|v|$; the sign of $v$ gives direction along the chosen axis.
-
-## How is the equation of a tangent to a curve obtained? — Elements extension
-
-At $P(x_1,y_1)$ on $y=f(x)$, the slope of the tangent is the limiting slope of secants:
-
-$
-m_t=\left.\frac{dy}{dx}\right|_{(x_1,y_1)}.
-$
-
-Using the point-slope equation of a straight line:
-
-$
-\boxed{y-y_1=m_t(x-x_1)}.
-$
-
-The normal is perpendicular to the tangent. When $m_t\ne0$, the product of their slopes is $-1$:
-
-$
-\begin{gathered}
-m_t m_n=-1 \\
-\quad\Longrightarrow\quad \\
-\boxed{y-y_1=-\frac1{m_t}(x-x_1)}.
-\end{gathered}
-$
-
-A horizontal tangent has a vertical normal; treat this case separately instead of dividing by zero.
-
-## Why does the sign of the derivative determine monotonicity? — CHSE core
-
-Suppose $f$ is continuous on $[x_1,x_2]$ and differentiable inside it. By the Mean Value Theorem, some $c\in(x_1,x_2)$ satisfies
-
-$
-f(x_2)-f(x_1)=f'(c)(x_2-x_1).
-$
-
-Since $x_2-x_1>0$:
-
-- If $f'(x)>0$ throughout an interval, then $f(x_2)>f(x_1)$: $f$ is increasing.
-- If $f'(x)<0$ throughout an interval, then $f(x_2)<f(x_1)$: $f$ is decreasing.
-
-The sign must hold throughout the interval; checking only one point is insufficient.
-
-## How do the first- and second-derivative tests classify stationary points? — CHSE core
-
-At an interior stationary point $x=c$, $f'(c)=0$.
-
-**First derivative test:** inspect the sign of $f'$ on either side.
-
-- $+\to-$: the function rises and then falls, so $c$ is a local maximum.
-- $-\to+$: the function falls and then rises, so $c$ is a local minimum.
-- No sign change: neither conclusion follows.
-
-**Second derivative test:** if $f''$ is continuous near $c$, Taylor's local expansion gives
+**Example — rate of change of a circle's area**
 
 $
 \begin{aligned}
-f(c+h)-f(c) \\
-&=\frac12 f''(c)h^2+o(h^2),
+A&=\pi r^2,\\
+\frac{dA}{dt}&=2\pi r\frac{dr}{dt}.
 \end{aligned}
 $
 
-because $f'(c)=0$. For small non-zero $h$, the sign is therefore determined by $f''(c)$:
+At $r=5\ \mathrm{cm}$ and $dr/dt=0.2\ \mathrm{cm\,s^{-1}}$:
+
+$
+\boxed{\frac{dA}{dt}=2\pi\ \mathrm{cm^2\,s^{-1}}}
+$
+
+## Why does the sign of the derivative determine monotonicity?
+
+Let $f$ be continuous on $[a,b]$ and differentiable on $(a,b)$. By the Mean Value Theorem, there is some $c\in(a,b)$ such that
+
+$
+f(b)-f(a)=f'(c)(b-a).
+$
+
+Since $b-a>0$:
+
+- If $f'(x)>0$ throughout the interval, then $f'(c)>0$ and $f(b)>f(a)$. Hence $f$ is strictly increasing.
+- If $f'(x)<0$ throughout the interval, then $f'(c)<0$ and $f(b)<f(a)$. Hence $f$ is strictly decreasing.
+
+The sign condition must hold throughout the interval, not merely at one selected point.
+
+## How does the first derivative test classify a stationary point?
+
+Let $f'(c)=0$ at an interior point $c$. Examine the sign of $f'$ on the two sides of $c$.
+
+- If $f'$ changes from positive to negative, the function increases before $c$ and decreases after it. Therefore, $c$ is a local maximum.
+- If $f'$ changes from negative to positive, the function decreases before $c$ and increases after it. Therefore, $c$ is a local minimum.
+- If the sign does not change, the test does not establish a local extremum.
+
+The sign change is essential; $f'(c)=0$ alone is not enough.
+
+## How does the second derivative test classify a stationary point?
+
+Suppose $f'(c)=0$ and $f''$ is continuous near $c$. Taylor's expansion about $c$ gives
+
+$
+\begin{aligned}
+f(c+h)-f(c)
+&=f'(c)h+\frac{1}{2}f''(c)h^2+o(h^2)\\
+&=\frac{1}{2}f''(c)h^2+o(h^2).
+\end{aligned}
+$
+
+For sufficiently small non-zero $h$, the sign is determined by $f''(c)$:
 
 - $f''(c)<0$: local maximum.
 - $f''(c)>0$: local minimum.
-- $f''(c)=0$: test inconclusive.
+- $f''(c)=0$: inconclusive; use another test.
 
-For absolute extrema on a closed interval, compare every interior critical value with both endpoint values.
+For absolute extrema on a closed interval, this test does not replace checking both endpoints.
 
-## How does a differential estimate a small change? — Elements extension
+## How is the maximum product of two numbers with a fixed sum found?
 
-Let $y=f(x)$ and increase $x$ by a small amount $\Delta x$. Differentiability gives
-
-$
-\begin{aligned}
-\Delta y=f(x+\Delta x)-f(x) \\
-&=f'(x)\Delta x+o(\Delta x).
-\end{aligned}
-$
-
-The differential is defined by the linear part:
-
-$
-\boxed{dy=f'(x)\,dx}.
-$
-
-For a sufficiently small increment, take $dx=\Delta x$ and use $\Delta y\approx dy$.
-
-For $y=x^n$:
+Let two positive numbers have sum $S$. If one number is $x$, the other is $S-x$.
 
 $
 \begin{aligned}
-\frac{dy}{y} \\
-&=\frac{nx^{n-1}dx}{x^n} \\
-&=\boxed{n\frac{dx}{x}}.
+P(x)&=x(S-x)=Sx-x^2,\\
+P'(x)&=S-2x,\\
+P'(x)=0&\Longrightarrow x=\frac{S}{2}.
 \end{aligned}
 $
 
-Thus the approximate percentage error in $y=x^n$ is $n$ times the percentage error in $x$, for small relative error.
+Since
 
+$
+P''(x)=-2<0,
+$
+
+the stationary point gives a maximum. Therefore the product is greatest when the two numbers are equal.
+
+$
+\boxed{P_{\max}=\frac{S^2}{4}}
+$
