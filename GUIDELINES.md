@@ -27,6 +27,7 @@ Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](S
 - Board answers must be fully worked and explained; add a readable diagram when a question needs one.
 - Revision videos must be in Hindi and from trusted educators/channels.
 - Every mathematical expression must be correctly delimited and validated with KaTeX. Formula-sheet entries must be boxed individually.
+- Add internal search tags to every subject/chapter overview (`index.md` / `index.mdx`) and every formula/rule sheet. Tags must be individual concepts/headings, not combined topic phrases; they are hidden on the live page and used only for search. Do not tag question banks, derivations, diagrams, resources or other pages.
 - Never claim a source, question, answer key, syllabus, page or build was verified unless it was actually checked.
 
 ## Conflict resolution
