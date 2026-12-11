@@ -89,6 +89,59 @@ function checkExamPage(data, label, subject, chapter, filename) {
   }
 }
 
+
+function checkBoardsPage(data, label) {
+  if (!data.includes("## Source rule") || !data.includes("## Textbook questions")) {
+    errors.push(label + ": Boards Questions must use the textbook-only structure");
+  }
+  const prohibited = [
+    /original board-style practice/i,
+    /original adaptations?/i,
+    /practice variants?/i,
+    /exercise patterns?/i,
+    /CHSE Odisha:\s*2-mark definitions/i,
+    /high-priority .*exercise pattern/i,
+    /^###\s*(?:Q|Question)\s*\d+\./m
+  ];
+  for (const pattern of prohibited) {
+    if (pattern.test(data)) errors.push(label + ": contains non-textbook or invented board-question content (" + pattern + ")");
+  }
+  if (!/printed chapter, exercise\/section and question number/i.test(data)) {
+    errors.push(label + ": missing exact textbook source-locator requirement");
+  }
+}
+
+async function checkFormulaSheets() {
+  const paths = [
+    "chem/formula-sheet.md",
+    "phys/formula-sheet.md",
+    "maths/formula-sheet.md",
+    "maths/applications-of-derivatives/formula-sheet.md",
+    "maths/integrals/formula-sheet.md"
+  ];
+  for (const relative of paths) {
+    let data;
+    try { data = await readFile(new URL(relative, root), "utf8"); }
+    catch { errors.push(relative + ": missing formula sheet"); continue; }
+
+    const codeFree = data.replace(/\x60{3}[\s\S]*?\x60{3}/g, "").replace(/\x60[^\x60]*\x60/g, "");
+    const spans = [];
+    let remaining = codeFree.replace(/(?<!\$)\$[ \t]*\r?\n([\s\S]*?)\r?\n[ \t]*\$(?!\$)/g, (_match, tex) => {
+      spans.push(tex);
+      return "";
+    });
+    remaining.replace(/(?<!\$)\$(?!\$)([^\n$]+?)\$(?!\$)/g, (_match, tex) => {
+      spans.push(tex);
+      return "";
+    });
+    if (!spans.length) errors.push(relative + ": formula sheet contains no KaTeX formulae");
+    for (const [index, tex] of spans.entries()) {
+      if (!/\\boxed\s*\{/.test(tex)) errors.push(relative + ": formula " + (index + 1) + " is not boxed");
+    }
+    if (/\\\(|\\\[|\$\$/.test(codeFree)) errors.push(relative + ": legacy or doubled KaTeX delimiters are not allowed");
+  }
+}
+
 async function check(file, label, subject, chapter, name) {
   let data;
   try { data = await readFile(file, "utf8"); }
@@ -98,6 +151,7 @@ async function check(file, label, subject, chapter, name) {
   if (!data.startsWith("---\n")) errors.push(label + ": missing frontmatter");
   if (!/^title:\s*.+$/m.test(data)) errors.push(label + ": missing title");
   if (!/^description:\s*.+$/m.test(data)) errors.push(label + ": missing description");
+  if (name === "boards-questions.md") checkBoardsPage(data, label);
   if (data.includes("ExamBank.astro") || /<ExamBank\b/.test(data)) {
     errors.push(label + ": legacy ExamBank component must be replaced with native Quiz blocks");
   }
@@ -177,13 +231,7 @@ for (const item of calculusCoverage) {
     errors.push(label + "/general-mcq.mdx: expected one QuizResults after the full question set");
   }
 
-  const boardPage = contents["boards-questions.md"] ?? "";
-  const questionNumbers = [...boardPage.matchAll(/^### Q(\d+)\./gm)].map(match => Number(match[1]));
-  const expectedNumbers = Array.from({ length: item.questions }, (_, index) => index + 1);
-  if (questionNumbers.length !== item.questions ||
-      questionNumbers.some((number, index) => number !== expectedNumbers[index])) {
-    errors.push(label + "/boards-questions.md: expected complete sequential solved questions Q1–Q" + item.questions);
-  }
+
 }
 
 const integralOverview = await readFile(new URL("maths/integrals/index.md", root), "utf8");
@@ -192,6 +240,8 @@ for (const required of ["General rational quadratic forms", "General radical qua
     errors.push("maths/integrals/index.md: missing general integral case " + required);
   }
 }
+
+await checkFormulaSheets();
 
 try {
   const config = await readFile(new URL("../n0ct.config.mjs", import.meta.url), "utf8");

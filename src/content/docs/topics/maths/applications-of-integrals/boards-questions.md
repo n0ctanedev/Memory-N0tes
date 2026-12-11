@@ -1,6 +1,6 @@
 ---
 title: "Applications of Integrals — Boards Questions"
-description: "Boards Questions questions for Applications of Integrals"
+description: "Direct Elements exercise questions and verified worked solutions for Applications of Integrals."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -8,11 +8,16 @@ sidebar:
 
 # Applications of Integrals — Boards Questions
 
-CHSE Odisha: 2-mark definitions/reasons, 3-mark explanations/numericals, long answers and prescribed derivations.
+**Primary source:** Odisha State Bureau, *Higher Secondary (+2) Elements of Mathematics*. The older consolidated edition is treated as one continuous text; Part I / Part II are packaging splits, not content revisions.
 
+## Source rule
 
-:::note[Question bank pending]
-This page is reserved for CHSE Odisha questions. Add PYQ year only after checking an identifiable examination paper or official model paper.
-:::
+This page contains **only direct questions printed in the primary textbook**: in-text questions/examples and end-of-chapter exercise questions. It is not a collection of board-style, probable, coaching or adapted practice.
 
-[CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/)
+Every item must carry its printed chapter, exercise/section and question number. Preserve the exact mathematical data, chemical notation, diagrams, conditions and sub-question structure. Add a complete, independently checked solution directly under that source item.
+
+Do not invent or infer question text, exercise labels, question numbers, page numbers or marks. A question that merely resembles a textbook exercise is not eligible. CHSE previous-year questions belong in a separate PYQ collection and require a verified paper/year source.
+
+## Textbook questions
+
+<small>Extraction pending — no question is published until its exact source locator and printed wording can be verified against the textbook.</small>

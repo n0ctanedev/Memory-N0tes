@@ -2,10 +2,160 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import katex from "katex";
 import "katex/contrib/mhchem";
-const root=path.resolve("src/content/docs"),errors=[];let expressions=0,files=0;
-async function walk(dir){const entries=await readdir(dir,{withFileTypes:true}),out=[];for(const e of entries){const p=path.join(dir,e.name);if(e.isDirectory())out.push(...await walk(p));else if(/\.(md|mdx)$/i.test(e.name))out.push(p)}return out}
-function stripCode(s){const tick=String.fromCharCode(96),lines=s.split(/\r?\n/),kept=[];let fence=null;for(const line of lines){const t=line.trimStart(),ch=t[0];let n=0;while(t[n]===ch&&(ch===tick||ch==="~"))n++;const isFence=n>=3&&(ch===tick||ch==="~");if(fence){if(isFence&&ch===fence.ch&&n>=fence.n)fence=null;continue}if(isFence){fence={ch,n};continue}kept.push(line)}const raw=kept.join("\n").replace(/<!--[\s\S]*?-->/g,"");let out="";for(let i=0;i<raw.length;){if(raw.charCodeAt(i)!==96){out+=raw[i++];continue}let n=1;while(raw.charCodeAt(i+n)===96)n++;const delim=tick.repeat(n),end=raw.indexOf(delim,i+n);if(end<0){i+=n;continue}i=end+n}return out}
-function escaped(s,i){let n=0;for(let j=i-1;j>=0&&s[j]==="\\\\";j--)n++;return n%2===1}
-function findMath(s,file){const spans=[];for(let i=0;i<s.length;i++){if(s[i]!=="$"||escaped(s,i))continue;const display=s[i+1]==="$",size=display?2:1;let end=-1;for(let j=i+size;j<s.length;j++){if(s[j]!=="$"||escaped(s,j))continue;if(display&&s[j+1]!=="$")continue;if(!display&&s[j+1]==="$")continue;end=j;break}if(end<0){errors.push(file+":"+s.slice(0,i).split("\n").length+": unmatched dollar delimiter");break}spans.push({tex:s.slice(i+size,end).trim(),line:s.slice(0,i).split("\n").length,display});i=end+size-1}return spans}
-for(const file of await walk(root)){files++;const rel=path.relative(process.cwd(),file),source=stripCode(await readFile(file,"utf8"));for(const m of findMath(source,rel)){expressions++;if(m.display&&m.tex.split("\n").some(line=>/^\s*=/.test(line)))errors.push(rel+":"+m.line+": display math row starts with equals; use aligned columns");try{katex.renderToString(m.tex,{displayMode:m.display,throwOnError:true,strict:"error",trust:false})}catch(e){errors.push(rel+":"+m.line+": "+(e instanceof Error?e.message:String(e))+" ["+m.tex.slice(0,150).replace(/\s+/g," ")+"]")}}}
-if(errors.length){console.error("KaTeX smoke test failed:");for(const e of errors)console.error("- "+e);process.exitCode=1}else console.log("KaTeX smoke test OK: "+expressions+" expressions compiled across "+files+" files.");
+
+const root = path.resolve("src/content/docs");
+const errors = [];
+let expressions = 0;
+let files = 0;
+
+async function walk(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  const out = [];
+  for (const entry of entries) {
+    const file = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...await walk(file));
+    else if (/\.(md|mdx)$/i.test(entry.name)) out.push(file);
+  }
+  return out;
+}
+
+function mask(value) {
+  return value.replace(/[^\n]/g, " ");
+}
+
+function stripCode(source) {
+  const tick = String.fromCharCode(96);
+  const lines = source.split(/\r?\n/);
+  const kept = [];
+  let fence = null;
+
+  for (const line of lines) {
+    const trimmed = line.trimStart();
+    const ch = trimmed[0];
+    let n = 0;
+    while (trimmed[n] === ch && (ch === tick || ch === "~")) n++;
+    const isFence = n >= 3 && (ch === tick || ch === "~");
+
+    if (fence) {
+      kept.push(mask(line));
+      if (isFence && ch === fence.ch && n >= fence.n) fence = null;
+      continue;
+    }
+    if (isFence) {
+      fence = { ch, n };
+      kept.push(mask(line));
+      continue;
+    }
+    kept.push(line);
+  }
+
+  let text = kept.join("\n").replace(/<!--[\s\S]*?-->/g, match => mask(match));
+  let output = "";
+  for (let i = 0; i < text.length;) {
+    if (text[i] !== tick) {
+      output += text[i++];
+      continue;
+    }
+    let n = 1;
+    while (text[i + n] === tick) n++;
+    const delimiter = tick.repeat(n);
+    const end = text.indexOf(delimiter, i + n);
+    if (end < 0) {
+      output += text.slice(i, i + n);
+      i += n;
+      continue;
+    }
+    output += mask(text.slice(i, end + n));
+    i = end + n;
+  }
+  return output;
+}
+
+function isEscaped(text, index) {
+  let slashes = 0;
+  for (let i = index - 1; i >= 0 && text[i] === "\\"; i--) slashes++;
+  return slashes % 2 === 1;
+}
+
+function lineAt(text, index) {
+  return text.slice(0, index).split("\n").length;
+}
+
+function checkFile(source, filename) {
+  const text = stripCode(source);
+  const outside = [...text];
+  const mathRanges = [];
+
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === "\\" && (text[i + 1] === "(" || text[i + 1] === "[") && !isEscaped(text, i)) {
+      errors.push(filename + ":" + lineAt(text, i) + ": legacy \\( \\) or \\[ \\] delimiter; use single-dollar KaTeX");
+    }
+
+    if (text[i] !== "$" || isEscaped(text, i)) continue;
+
+    if (text[i + 1] === "$" || text[i - 1] === "$") {
+      errors.push(filename + ":" + lineAt(text, i) + ": doubled $$ delimiter is not allowed");
+      continue;
+    }
+
+    let end = -1;
+    for (let j = i + 1; j < text.length; j++) {
+      if (text[j] === "$" && !isEscaped(text, j) && text[j + 1] !== "$" && text[j - 1] !== "$") {
+        end = j;
+        break;
+      }
+    }
+
+    if (end < 0) {
+      errors.push(filename + ":" + lineAt(text, i) + ": unmatched dollar delimiter");
+      break;
+    }
+
+    const tex = text.slice(i + 1, end).trim();
+    const display = text.slice(i + 1, end).includes("\n");
+    expressions++;
+
+    if (!tex) errors.push(filename + ":" + lineAt(text, i) + ": empty math expression");
+    if (display && !/\\begin\{(?:aligned|gathered|cases|array|matrix|pmatrix|bmatrix|vmatrix|Vmatrix)\}/.test(tex)) {
+      errors.push(filename + ":" + lineAt(text, i) + ": multiline display must use an aligned, gathered, cases or matrix environment");
+    }
+    if (display && tex.split("\n").some(row => /^\s*=/.test(row))) {
+      errors.push(filename + ":" + lineAt(text, i) + ": display-math row starts with equals; use an aligned column");
+    }
+
+    try {
+      katex.renderToString(tex, {
+        displayMode: display,
+        throwOnError: true,
+        strict: "error",
+        trust: false
+      });
+    } catch (error) {
+      errors.push(filename + ":" + lineAt(text, i) + ": " + (error instanceof Error ? error.message : String(error)) +
+        " [" + tex.slice(0, 160).replace(/\s+/g, " ") + "]");
+    }
+
+    mathRanges.push([i, end]);
+    for (let j = i; j <= end; j++) if (outside[j] !== "\n") outside[j] = " ";
+    i = end;
+  }
+
+  const plain = outside.join("");
+  const rawCommand = /\\(?:frac|dfrac|tfrac|sqrt|sum|prod|lim|partial|Delta|theta|pi|alpha|beta|gamma|mathrm|text|ce|boxed|begin|end|cdot|times|div|pm|mp|neq|leq|geq|infty|vec|mathbf|mathbb|overline|underline|left|right|operatorname|sin|cos|tan|cot|sec|csc|log|ln|exp|angle|mu|sigma|omega|epsilon|rho|phi|psi|lambda|Gamma|cdots|dots)\b/;
+  const raw = rawCommand.exec(plain);
+  if (raw) errors.push(filename + ":" + lineAt(text, raw.index) + ": raw TeX command outside math delimiters: " + raw[0]);
+}
+
+for (const file of await walk(root)) {
+  files++;
+  const relative = path.relative(process.cwd(), file);
+  checkFile(await readFile(file, "utf8"), relative);
+}
+
+if (errors.length) {
+  console.error("KaTeX lint failed:");
+  for (const error of errors) console.error("- " + error);
+  process.exitCode = 1;
+} else {
+  console.log("KaTeX lint OK: " + expressions + " expressions compiled across " + files + " Markdown/MDX files.");
+}

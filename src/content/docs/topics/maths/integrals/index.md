@@ -151,7 +151,7 @@ Complete the square before choosing a formula. The CHSE syllabus currently liste
 
 ### Familiar standard forms
 
-Assume \(a>0\). Work on intervals where each denominator is non-zero and each square root is real.
+Assume $a>0$. Work on intervals where each denominator is non-zero and each square root is real.
 
 $
 \begin{aligned}
@@ -172,7 +172,7 @@ $
 
 ### General rational quadratic forms
 
-Let \(Q=ax^2+bx+c\), \(a\ne0\), and \(D=b^2-4ac\). Complete the square:
+Let $Q=ax^2+bx+c$, $a\ne0$, and $D=b^2-4ac$. Complete the square:
 
 $
 Q=\frac{(2ax+b)^2-D}{4a}.
@@ -187,7 +187,7 @@ $
 \end{cases}
 $
 
-For a linear numerator, split it into a multiple of \(Q'\) and a constant. This identity holds for any \(a\ne0\):
+For a linear numerator, split it into a multiple of $Q'$ and a constant. This identity holds for any $a\ne0$:
 
 $
 \boxed{
@@ -199,7 +199,7 @@ $
 
 ### General radical quadratic forms
 
-Let \(Q=ax^2+bx+c\). For \(a>0\), \(Q>0\) and \(D\ne0\), the standard results are
+Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$, the standard results are
 
 $
 \begin{aligned}
@@ -212,7 +212,7 @@ $
 \end{aligned}
 $
 
-For \(a>0\) with \(D=0\), put \(h=-b/(2a)\), so \(Q=a(x-h)^2\). On either side of \(h\):
+For $a>0$ with $D=0$, put $h=-b/(2a)$, so $Q=a(x-h)^2$. On either side of $h$:
 
 $
 \begin{aligned}
@@ -227,7 +227,7 @@ $
 \end{aligned}
 $
 
-For \(a<0\), write \(A=-a>0\), \(h=-b/(2a)\) and \(B=c+b^2/(4A)\). When \(B>0\),
+For $a<0$, write $A=-a>0$, $h=-b/(2a)$ and $B=c+b^2/(4A)$. When $B>0$,
 
 $
 Q=B-A(x-h)^2,
@@ -248,7 +248,7 @@ $
 \end{aligned}
 $
 
-For any \(a\ne0\), the linear-numerator form follows from \(Q'=2ax+b\):
+For any $a\ne0$, the linear-numerator form follows from $Q'=2ax+b$:
 
 $
 \boxed{
@@ -258,7 +258,7 @@ $
 }.
 $
 
-These formulas cover the syllabus forms involving \(1/Q\), \(1/\sqrt Q\), \((px+q)/Q\), \((px+q)/\sqrt Q\) and \(\sqrt Q\), including both signs of the leading coefficient wherever the radical is real.
+These formulas cover the syllabus forms involving $1/Q$, $1/\sqrt Q$, $(px+q)/Q$, $(px+q)/\sqrt Q$ and $\sqrt Q$, including both signs of the leading coefficient wherever the radical is real.
 
 ## Partial fractions
 
