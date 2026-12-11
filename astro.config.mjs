@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import n0ctConfig from './n0ct.config.mjs';
 import { n0ctane, n0ctaneAstro } from '@n0ctanedev/starlight-n0ct';
+import { createMemoryN0ctInstallPromptIntegration } from './src/pwa-install-prompt.mjs';
 
 // Keep N0ctane's Expressive Code defaults, but wrap long lines whenever a
 // code display is unavoidable (for example, in technical documentation).
@@ -30,6 +31,7 @@ export default defineConfig({
   base: process.env.BASE_PATH ?? '/memory-n0tes',
   output: 'static',
   integrations: [
+    createMemoryN0ctInstallPromptIntegration(),
     ...n0ctaneAstro(n0ctConfig),
     starlight(wrappedStarlightConfig),
   ],

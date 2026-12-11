@@ -9,12 +9,12 @@ const compilerOptions = {
   target: ts.ScriptTarget.ES2022,
 };
 const scopeSource = await readFile(new URL('../src/search-scope.ts', import.meta.url), 'utf8');
-const packageUrl = import.meta.resolve('@n0ctanedev/starlight-n0ct');
+const packageUrl = import.meta.resolve('@n0ctanedev/starlight-n0ct/search-ranking');
 const scopeJavaScript = ts.transpileModule(scopeSource, {
   compilerOptions,
   fileName: 'search-scope.ts',
 }).outputText.replace(
-  "from '@n0ctanedev/starlight-n0ct'",
+  "from '@n0ctanedev/starlight-n0ct/search-ranking'",
   "from '" + packageUrl + "'",
 );
 if (!scopeJavaScript.includes(packageUrl)) {
@@ -76,7 +76,7 @@ test('subject matching includes nested chapter routes but not similarly prefixed
   assert.deepEqual(results.map((page) => page.title), ['Maths', 'Nested maths']);
 });
 
-test('N0ctane 1.6.3 consolidates canonical Pagefind aliases and merges unique section matches', () => {
+test('N0ctane 1.6.4 retains canonical Pagefind deduplication and merges unique section matches', () => {
   const results = rankSearchResults(
     [
       {

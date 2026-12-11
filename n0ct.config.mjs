@@ -194,6 +194,8 @@ const config = {
       },
     },
     pwa: {
+      // Memory N0tes uses its automatic install suggestion instead of the header install button.
+      installButton: false,
       appleTouchIcon: 'favicon.svg',
       notifications: {
         blog: { enabled: true, sender: 'Blog Updates' },

@@ -1,7 +1,7 @@
 import {
   isSearchPathWithinPrefix,
   normalizeSearchPath,
-} from '@n0ctanedev/starlight-n0ct';
+} from '@n0ctanedev/starlight-n0ct/search-ranking';
 
 /**
  * Scope documentation results to the subject currently being viewed.

@@ -8,7 +8,7 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "preview": "astro preview --host 0.0.0.0",
-    "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/test-search.mjs && node scripts/check-content.mjs && node scripts/check-katex.mjs",
+    "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/test-search.mjs && node scripts/test-pwa-install-prompt.mjs && node scripts/check-content.mjs && node scripts/check-katex.mjs",
     "check:content": "node scripts/check-content.mjs",
     "check:katex": "node scripts/check-katex.mjs"
   },
@@ -22,7 +22,7 @@
     "@astrojs/check": "^0.9.4",
     "@astrojs/starlight": "^0.43.1",
     "@iconify-json/lucide": "^1.2.155",
-    "@n0ctanedev/starlight-n0ct": "1.6.3",
+    "@n0ctanedev/starlight-n0ct": "1.6.4",
     "starlight-quiz": "^1.0.3",
     "starlight-sidebar-topics": "^0.9.0",
     "starlight-versions": "^0.10.2",
