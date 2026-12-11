@@ -83,7 +83,7 @@ function lineAt(text, index) {
 
 function checkFile(source, filename) {
   const text = stripCode(source);
-  const outside = [...text];
+  const outside = text.split("");
   const mathRanges = [];
 
   for (let i = 0; i < text.length; i++) {
@@ -119,7 +119,7 @@ function checkFile(source, filename) {
     expressions++;
 
     if (!tex) errors.push(filename + ":" + lineAt(text, i) + ": empty math expression");
-    if (display && !/\\begin\{(?:aligned|gathered|cases|array|matrix|pmatrix|bmatrix|vmatrix|Vmatrix)\}/.test(tex)) {
+    if (display && tex.includes("\n") && !/\\begin\{(?:aligned|gathered|cases|array|matrix|pmatrix|bmatrix|vmatrix|Vmatrix)\}/.test(tex)) {
       errors.push(filename + ":" + lineAt(text, i) + ": multiline display must use an aligned, gathered, cases or matrix environment");
     }
     if (display && tex.split("\n").some(row => /^\s*=/.test(row))) {
