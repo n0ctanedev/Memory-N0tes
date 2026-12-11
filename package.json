@@ -29,12 +29,19 @@
     "astro": "^7.4.12",
     "typescript": "^5.9.0",
     "vite": "^8.3.6",
-    "katex": "^0.19.1"
+    "katex": "^0.19.1",
+    "starlight-blog": "^0.30.2"
   },
   "overrides": {
     "katex": "^0.19.1"
   },
   "resolutions": {
     "katex": "^0.19.1"
-  }
+  },
+  "author": "N0ctane._.Dev <n0ctaneDev@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n0ctanedev/memory-n0tes.git"
+  },
+  "homepage": "https://n0ctanedev.github.io/memory-n0tes/"
 }
