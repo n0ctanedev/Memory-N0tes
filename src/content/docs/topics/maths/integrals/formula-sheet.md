@@ -56,18 +56,12 @@ $
 
 $
 \begin{gathered}
-\boxed{\int\frac{dx}{x^2+a^2}
-=\frac1a\tan^{-1}\frac xa+C} \\
-\boxed{\int\frac{dx}{a^2-x^2}
-=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C} \\
-\boxed{\int\frac{dx}{x^2-a^2}
-=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C} \\
-\boxed{\int\frac{dx}{\sqrt{a^2-x^2}}
-=\sin^{-1}\frac xa+C} \\
-\boxed{\int\frac{dx}{\sqrt{x^2+a^2}}
-=\ln|x+\sqrt{x^2+a^2}|+C} \\
-\boxed{\int\frac{dx}{\sqrt{x^2-a^2}}
-=\ln|x+\sqrt{x^2-a^2}|+C.}
+\boxed{\int\frac{dx}{x^2+a^2} =\frac1a\tan^{-1}\frac xa+C} \\
+\boxed{\int\frac{dx}{a^2-x^2} =\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C} \\
+\boxed{\int\frac{dx}{x^2-a^2} =\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C} \\
+\boxed{\int\frac{dx}{\sqrt{a^2-x^2}} =\sin^{-1}\frac xa+C} \\
+\boxed{\int\frac{dx}{\sqrt{x^2+a^2}} =\ln|x+\sqrt{x^2+a^2}|+C} \\
+\boxed{\int\frac{dx}{\sqrt{x^2-a^2}} =\ln|x+\sqrt{x^2-a^2}|+C.}
 \end{gathered}
 $
 
@@ -80,9 +74,7 @@ Let $\boxed{Q=ax^2+bx+c}$, $\boxed{a\ne0}$, and $\boxed{D=b^2-4ac}$.
 $
 \begin{gathered}
 \boxed{\int\frac{dx}{Q} = \begin{cases} \frac{2}{\sqrt{-D}}\tan^{-1}\frac{2ax+b}{\sqrt{-D}}+C,D<0, \frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C,D>0, -\frac2{2ax+b}+C,D=0, \end{cases}} \\
-\boxed{\int\frac{px+q}{Q}\,dx
-=\frac{p}{2a}\ln|Q|
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}.}
+\boxed{\int\frac{px+q}{Q}\,dx =\frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}.}
 \end{gathered}
 $
 
@@ -90,11 +82,8 @@ For $\boxed{a>0}$, $\boxed{Q>0}$ and $\boxed{D\ne0}$:
 
 $
 \begin{gathered}
-\boxed{\int\frac{dx}{\sqrt Q}
-=\frac1{\sqrt a}\ln|2ax+b+2\sqrt a\sqrt Q|+C} \\
-\boxed{\int\sqrt Q\,dx
-=\frac{(2ax+b)\sqrt Q}{4a}
-+\frac{4ac-b^2}{8a^{3/2}}\ln|2ax+b+2\sqrt a\sqrt Q|+C.}
+\boxed{\int\frac{dx}{\sqrt Q} =\frac1{\sqrt a}\ln|2ax+b+2\sqrt a\sqrt Q|+C} \\
+\boxed{\int\sqrt Q\,dx =\frac{(2ax+b)\sqrt Q}{4a} +\frac{4ac-b^2}{8a^{3/2}}\ln|2ax+b+2\sqrt a\sqrt Q|+C.}
 \end{gathered}
 $
 
@@ -103,8 +92,7 @@ For $\boxed{a>0}$, $\boxed{D=0}$, and $\boxed{h=-b/(2a)}$, so $\boxed{Q=a(x-h)^2
 $
 \begin{gathered}
 \boxed{\int\frac{dx}{\sqrt Q} = \begin{cases} \frac1{\sqrt a}\ln|x-h|+C,x>h, -\frac1{\sqrt a}\ln|x-h|+C,x<h, \end{cases}} \\
-\boxed{\int\sqrt Q\,dx
-=\frac{\sqrt a}{2}(x-h)|x-h|+C.}
+\boxed{\int\sqrt Q\,dx =\frac{\sqrt a}{2}(x-h)|x-h|+C.}
 \end{gathered}
 $
 
@@ -112,11 +100,8 @@ For $\boxed{a<0}$, put $\boxed{A=-a>0}$, $\boxed{h=-b/(2a)}$, $\boxed{B=c+b^2/(4
 
 $
 \begin{gathered}
-\boxed{\int\frac{dx}{\sqrt Q}
-=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C} \\
-\boxed{\int\sqrt Q\,dx
-=\frac{x-h}{2}\sqrt Q
-+\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C.}
+\boxed{\int\frac{dx}{\sqrt Q} =\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C} \\
+\boxed{\int\sqrt Q\,dx =\frac{x-h}{2}\sqrt Q +\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C.}
 \end{gathered}
 $
 
@@ -159,11 +144,7 @@ $
 $
 
 $
-\boxed{\int_{-a}^{a}f(x)\,dx=
-\begin{cases}
-0,f\text{ odd},\\
-2\int_0^a f(x)\,dx,f\text{ even}.
-\end{cases}}
+\boxed{\int_{-a}^{a}f(x)\,dx= \begin{cases} 0,f\text{ odd},\\ 2\int_0^a f(x)\,dx,f\text{ even}. \end{cases}}
 $
 
 ## Common traps
