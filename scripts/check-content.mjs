@@ -5,6 +5,19 @@ const errors = [];
 let pageCount = 0;
 let chapterCount = 0;
 
+// Existing content is migrated one chapter at a time. Remove a chapter from this
+// set only in the PR that brings every applicable bank in that chapter up to the
+// strict minimums. Never add newly authored chapters here.
+const LEGACY_QUESTION_BANK_CHAPTERS = new Set([
+  "chem/solutions",
+  "maths/applications-of-derivatives",
+  "maths/integrals",
+  "maths/probability",
+  "maths/vector-algebra",
+  "phys/electric-charges-and-fields",
+  "phys/electrostatic-potential-and-capacitance",
+]);
+
 async function exists(file) {
   try { await access(file); return true; } catch { return false; }
 }
@@ -23,7 +36,7 @@ function checkFrontmatter(data, label) {
   }
 }
 
-function checkQuizPage(data, label, examPage = false) {
+function checkQuizPage(data, label, examPage = false, minimum = 0) {
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   const ids = new Set();
 
@@ -59,7 +72,7 @@ function checkQuizPage(data, label, examPage = false) {
   return matches.length;
 }
 
-function checkBoardsPage(data, label) {
+function checkBoardsPage(data, label, minimum = 0) {
   const hasIndex =
     /^##\s+(?:Sections|Quick navigation|Quick index|Contents)\b/im.test(data) ||
     /^\*\*Sections\*\*/im.test(data);
@@ -103,11 +116,12 @@ async function checkPage(file, subject, chapter, name) {
   pageCount++;
   checkFrontmatter(data, label);
 
-  if (name === "general-mcq.mdx") checkQuizPage(data, label, false);
+  const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
+  if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    checkQuizPage(data, label, true);
+    checkQuizPage(data, label, true, legacyBank ? 0 : 20);
   }
-  if (name === "boards-questions.md") checkBoardsPage(data, label);
+  if (name === "boards-questions.md") checkBoardsPage(data, label, legacyBank ? 0 : 30);
   if (name === "formula-sheet.md") await checkFormulaSheet(file, label);
 }
 
@@ -184,4 +198,5 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log("Content structure OK: " + chapterCount + " registered chapter folders and " + pageCount + " content/reference pages checked.");
+  console.log("Strict question-bank minimums enforced for all non-legacy chapters; " + LEGACY_QUESTION_BANK_CHAPTERS.size + " existing chapters remain on the one-at-a-time migration allowlist.");
 }
