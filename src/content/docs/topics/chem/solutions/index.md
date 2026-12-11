@@ -4,6 +4,26 @@ description: "Complete compressed NCERT Class XII Chemistry notes on solutions, 
 sidebar:
   label: "Overview"
   order: 1
+tags:
+  - "Solutions"
+  - "Types of solutions"
+  - "Concentration terms"
+  - "Mole fraction"
+  - "Molarity"
+  - "Molality"
+  - "Solubility"
+  - "Henry's law"
+  - "Raoult's law"
+  - "Ideal solutions"
+  - "Non-ideal solutions"
+  - "Azeotropes"
+  - "Colligative properties"
+  - "Relative lowering of vapour pressure"
+  - "Elevation of boiling point"
+  - "Depression of freezing point"
+  - "Osmotic pressure"
+  - "van't Hoff factor"
+
 ---
 
 # 1 · Solutions
