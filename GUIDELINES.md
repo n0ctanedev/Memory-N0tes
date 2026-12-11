@@ -69,7 +69,7 @@ The overview should cover the full chapter within the applicable scope of its pr
 
 ## 5. Mathematics and chemical notation — KaTeX
 
-Starlight-N0ct v1.5.1 KaTeX is enabled project-wide.
+Starlight-N0ct v1.3.0 KaTeX is enabled project-wide.
 
 - Use KaTeX for every mathematical expression, including short symbols in prose, tables, option text and units where practical.
 - Inline maths uses single-dollar delimiters: $a^2+b^2=c^2$.
@@ -108,7 +108,7 @@ $
 
 ## 6. Diagrams and visual explanations — Mermaid
 
-Mermaid is enabled through Starlight-N0ct v1.5.1.
+Mermaid is enabled through Starlight-N0ct v1.3.0.
 
 - Use a Mermaid diagram when it clarifies classification, decision logic, a process, a cycle, a causal relationship, a sequence or a comparison.
 - Keep labels short, readable and scientifically precise.
@@ -277,9 +277,9 @@ For every Maths chapter, add a distinct section titled **Tricky Questions — El
 - Use root-relative internal links such as `/topics/chem/solutions/derivations/#heading-id` for cross-page navigation. The N0ct base-path integration adds the GitHub Pages base automatically.
 - Avoid relative cross-page links: the configured Starlight links validator rejects them.
 
-## 12. Starlight-N0ct v1.5.1 implementation contract
+## 12. Starlight-N0ct v1.3.0 implementation contract
 
-The project uses the published `@n0ctanedev/starlight-n0ct` v1.5.1 API.
+The project uses the published `@n0ctanedev/starlight-n0ct` v1.2.x API.
 
 - Configure Starlight through `starlight(n0ctane(n0ctConfig))`.
 - Register Astro-side features through `...n0ctaneAstro(n0ctConfig)` **before** the Starlight integration.
@@ -363,17 +363,3 @@ Every applicable JEE Main, JEE Advanced and NEET bank must contain a meaningful 
 - Multiline displays use aligned or gathered. Alignment markers must be in valid alignment columns and outside subscripts/superscripts. Never use a line-leading equals sign.
 - CI must run npm run check and npm run build. Do not claim success without successful runs.
 
-
-
-## Blog and PWA notifications
-
-- Use Starlight-N0ct **v1.5.1**. Keep the Blog integration enabled with the configured author ID `n0ctanedev`; blog content belongs in `src/content/docs/blog/`.
-- Blog frontmatter must declare `title`, `description`, `date`, `authors: [n0ctanedev]`, relevant `tags`, and a concise `excerpt`.
-- The public author identity is **N0ctane._.Dev** (The Dev Guy), linked to `https://github.com/n0ctanedev`. Use the GitHub profile picture URL `https://github.com/n0ctanedev.png`; do not create a duplicate local avatar.
-- Register `blogSchema(context)` in the Starlight docs collection schema alongside `topicSchema`, so Blog frontmatter is validated by the actual plugin schema.
-- Web Push uses the Cloudflare Worker under `cloudflare/pwa-push/` and the existing `public/sw.js`; import `public/n0ctane-notifications-sw.js` into that service worker. Do not register a second service worker.
-- Push notifications are event-driven from the successful GitHub Pages deployment workflow webhook. **Never implement polling or a configurable polling interval.**
-- Blog notifications use the public Blog RSS feed. Keep the `/memory-n0tes/` base path in the published site URL and ensure notification click-through URLs resolve to the correct post.
-- The first Worker feed scan establishes a baseline. Do not promise or expect notifications for posts that existed before that initial scan.
-- The Cloudflare Worker URL is public configuration only. Never commit `WEBHOOK_SECRET`, `VAPID_PRIVATE_KEY`, Cloudflare API tokens, or account credentials. Store secrets in Cloudflare/GitHub settings as documented in the PWA integration guide.
-- Use the existing `public/favicon.svg` for PWA and notification imagery. Do not add generated `pwa-192.png` / `pwa-512.png` files or replace the existing manifest icon.
