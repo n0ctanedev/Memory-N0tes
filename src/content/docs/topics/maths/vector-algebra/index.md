@@ -4,6 +4,23 @@ description: "Odisha CHSE Class XII Mathematics · Elements of Mathematics Part 
 sidebar:
   label: "Overview"
   order: 1
+tags:
+  - "Vector algebra"
+  - "Scalars"
+  - "Vectors"
+  - "Direction ratios"
+  - "Position vectors"
+  - "Vector components"
+  - "Vector operations"
+  - "Section formula"
+  - "Scalar product"
+  - "Dot product"
+  - "Projections"
+  - "Vector product"
+  - "Cross product"
+  - "Scalar triple product"
+  - "Coplanarity"
+
 ---
 
 # Chapter map
