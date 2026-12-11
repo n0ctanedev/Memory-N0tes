@@ -25,19 +25,17 @@ $
 Therefore an antiderivative is
 
 $
-\begin{aligned}
-\boxed{\int f(g(x))g'(x)\,dx \\
-&=\int f(t)\,dt,\qquad t=g(x)}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int f(g(x))g'(x)\,dx = \int f(t)\,dt,\qquad t=g(x)}.
+\end{gathered}
 $
 
 For a definite integral, transform both limits with the same substitution:
 
 $
-\begin{aligned}
-\boxed{\int_a^b f(g(x))g'(x)\,dx \\
-&=\int_{g(a)}^{g(b)}f(t)\,dt}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int_a^b f(g(x))g'(x)\,dx = \int_{g(a)}^{g(b)}f(t)\,dt}.
+\end{gathered}
 $
 
 ## How is the integration-by-parts formula obtained?
@@ -70,10 +68,9 @@ $
 Hence
 
 $
-\begin{aligned}
-\boxed{\int\frac{dx}{x^2+a^2} \\
-&=\frac1a\tan^{-1}\left(\frac xa\right)+C}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int\frac{dx}{x^2+a^2} = \frac1a\tan^{-1}\left(\frac xa\right)+C}.
+\end{gathered}
 $
 
 Also,
@@ -88,10 +85,9 @@ $
 on $|x|<a$. Thus
 
 $
-\begin{aligned}
-\boxed{\int\frac{dx}{\sqrt{a^2-x^2}} \\
-&=\sin^{-1}\left(\frac xa\right)+C}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int\frac{dx}{\sqrt{a^2-x^2}} = \sin^{-1}\left(\frac xa\right)+C}.
+\end{gathered}
 $
 
 ## How is a linear numerator split over a quadratic denominator?
@@ -108,13 +104,9 @@ $
 Then
 
 $
-\begin{aligned}
-\boxed{ \\
-\int\frac{px+q}{Q}\,dx \\
-&=\frac{p}{2a}\ln|Q| \\
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q} \\
-}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int\frac{px+q}{Q}\,dx = \frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}.
+\end{gathered}
 $
 
 The first part is logarithmic; complete the square or factorise $Q$ to evaluate the remaining standard integral.

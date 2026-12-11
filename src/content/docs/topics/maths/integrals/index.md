@@ -192,13 +192,9 @@ $
 For a linear numerator, split it into a multiple of $Q'$ and a constant. This identity holds for any $a\ne0$:
 
 $
-\begin{aligned}
-\boxed{ \\
-\int\frac{px+q}{Q}\,dx \\
-&=\frac{p}{2a}\ln|Q| \\
-+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q} \\
-}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int\frac{px+q}{Q}\,dx = \frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}.
+\end{gathered}
 $
 
 ### General radical quadratic forms
@@ -257,13 +253,9 @@ $
 For any $a\ne0$, the linear-numerator form follows from $Q'=2ax+b$:
 
 $
-\begin{aligned}
-\boxed{ \\
-\int\frac{px+q}{\sqrt Q}\,dx \\
-&=\frac pa\sqrt Q+ \\
-\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q} \\
-}.
-\end{aligned}
+\begin{gathered}
+\boxed{\int\frac{px+q}{\sqrt Q}\,dx = \frac pa\sqrt Q+ \left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}.
+\end{gathered}
 $
 
 These formulas cover the syllabus forms involving $1/Q$, $1/\sqrt Q$, $(px+q)/Q$, $(px+q)/\sqrt Q$ and $\sqrt Q$, including both signs of the leading coefficient wherever the radical is real.

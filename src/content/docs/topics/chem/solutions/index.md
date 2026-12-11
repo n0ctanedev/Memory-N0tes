@@ -209,10 +209,9 @@ $
 **Relative lowering of vapour pressure (RLVP)**
 
 $
-\begin{aligned}
-\boxed{\frac{p_1^0-p_1}{p_1^0}=x_2 \\
-&=\frac{n_2}{n_1+n_2}}
-\end{aligned}
+\begin{gathered}
+\boxed{\frac{p_1^0-p_1}{p_1^0}=x_2 = \frac{n_2}{n_1+n_2}}
+\end{gathered}
 $
 
 For a dilute solution, $n_2\ll n_1$:
@@ -440,12 +439,9 @@ Observed colligative properties differ from values calculated using the normal f
 **van't Hoff factor $i$**
 
 $
-\begin{aligned}
-\boxed{ \\
-i=\frac{\text{observed colligative property}}{\text{calculated colligative property}} \\
-&=\frac{\text{normal molar mass}}{\text{observed molar mass}} \\
-}
-\end{aligned}
+\begin{gathered}
+\boxed{i=\frac{\text{observed colligative property}}{\text{calculated colligative property}} = \frac{\text{normal molar mass}}{\text{observed molar mass}}}
+\end{gathered}
 $
 
 Also, $i$ is the ratio of actual moles of particles in solution to moles expected before association/dissociation.
