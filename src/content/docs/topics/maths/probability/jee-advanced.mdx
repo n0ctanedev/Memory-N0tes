@@ -10,7 +10,7 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Probability — JEE Advanced
 
-This bank contains **20 distinct questions**: two source-verified PYQs and eighteen original practice problems. The practice section extends to distributions, expectation, variance and Bernoulli/binomial models. The 2027 detailed JEE Advanced syllabus had not yet been published when this chapter was reviewed; the extension scope therefore follows the latest complete published 2026 syllabus. Multi-select items use native all-or-nothing correctness display; no generic partial-credit score is claimed.
+This bank contains **20 distinct questions**: two source-verified PYQs and eighteen original practice problems. The practice section extends to P&C-based event probabilities, conditional structures, distributions, expectation and variance of random variables, matching the latest complete published JEE Advanced Probability and Statistics syllabus. Bernoulli/binomial distribution is kept out of this entrance bank because it is not listed in that syllabus. The 2027 detailed syllabus had not yet been published when this chapter was reviewed. Multi-select items use native all-or-nothing correctness display; no generic partial-credit score is claimed.
 
 ## Verified previous-year questions
 
@@ -160,30 +160,30 @@ If $E(X)=3/2$ and $\operatorname{Var}(X)=3/4$, define $Y=2X+3$. Find $E(Y)$ and 
 $E(aX+b)=aE(X)+b$, so $E(Y)=2(3/2)+3=6$. Variance is unaffected by adding a constant and scales by the square: $\operatorname{Var}(Y)=2^2(3/4)=3$.
 </Quiz>
 
-<Quiz id="math-adv-prob-practice-11" title="Binomial exact probability">
-Eight independent trials each have success probability $1/4$. Find the probability of exactly two successes.
+<Quiz id="math-adv-prob-practice-11" title="Conditional probability with combinations">
+A box contains 4 red and 5 blue balls. Three balls are selected simultaneously at random. Given that at least one red ball is selected, find the probability that exactly two red balls are selected.
 
-- [ ] $729/16384$
-- [x] $5103/16384$
-- [ ] $5103/8192$
-- [ ] $7/16$
+- [ ] $5/14$
+- [x] $15/37$
+- [ ] $5/21$
+- [ ] $10/37$
 
 ---
 
-$P(X=2)=\binom82(1/4)^2(3/4)^6=28(1/16)(729/4096)=5103/16384$.
+The total number of selections is $\binom93=84$. Exactly two red balls can be selected in $\binom42\binom51=30$ ways. The number of selections with no red balls is $\binom53=10$, so the number with at least one red is $84-10=74$. The required conditional probability is $30/74=15/37$.
 </Quiz>
 
-<Quiz id="math-adv-prob-practice-12" title="Binomial complement">
-Five independent trials have success probability $1/5$. Find the probability of at least one success.
+<Quiz id="math-adv-prob-practice-12" title="Variance from a combinatorial distribution">
+A box contains 4 red and 5 blue balls. Three balls are selected simultaneously at random. Let $X$ be the number of red balls selected. Find $\operatorname{Var}(X)$.
 
-- [ ] $1024/3125$
-- [x] $2101/3125$
-- [ ] $4/5$
-- [ ] $1/5$
+- [ ] $4/9$
+- [x] $5/9$
+- [ ] $2/3$
+- [ ] $3/4$
 
 ---
 
-Use the complement of zero successes: $1-(4/5)^5=1-1024/3125=2101/3125$.
+The distribution is $P(X=0)=\binom53/\binom93=10/84$, $P(X=1)=\binom41\binom52/84=40/84$, $P(X=2)=\binom42\binom51/84=30/84$, and $P(X=3)=\binom43/84=4/84$. Therefore $E(X)=4/3$ and $E(X^2)=7/3$. Hence $\operatorname{Var}(X)=7/3-(4/3)^2=5/9$.
 </Quiz>
 
 <Quiz id="math-adv-prob-practice-13" title="Distribution from sampling">

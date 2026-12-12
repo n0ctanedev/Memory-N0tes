@@ -100,7 +100,7 @@ $
 \boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
 $
 
-## JEE Main extension
+## JEE Main / JEE Advanced extension
 
 ### Addition theorem
 
@@ -130,7 +130,7 @@ $
 \boxed{\sigma=\sqrt{\operatorname{Var}(X)}}
 $
 
-### Binomial distribution
+### Elements textbook extension: binomial distribution
 
 Conditions: fixed $n$, independent trials and constant success probability $p$; $q=1-p$.
 

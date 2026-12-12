@@ -76,7 +76,7 @@ The published CHSE Odisha Class XII Probability unit includes **conditional prob
 
 Let $S$ be the sample space; $A,B,E,F$ denote events; $A'$ is the complement of $A$; and $A\cap B$ means both events occur. The expression $P(A\mid B)$ means the probability of $A$ after restricting attention to outcomes in $B$.
 
-**Keep extensions separate:** the addition theorem appears in the current JEE Main probability syllabus, but is not listed in the CHSE Probability unit. Variance and standard deviation of a random variable, Bernoulli trials and the binomial distribution are useful Elements/JEE Advanced extensions; they are not presented as compulsory CHSE Probability content.
+**Keep extensions separate:** the addition theorem appears in the JEE Main and JEE Advanced probability syllabi, but is not listed in the CHSE Probability unit. Variance and standard deviation of a random variable are covered by Elements and the JEE Advanced syllabus, but are not part of the listed CHSE Probability core. Bernoulli trials and the binomial distribution appear in the Elements textbook extension; they are not listed in the CHSE, JEE Main 2027 or JEE Advanced 2026 Probability syllabi.
 
 ## Events and basic rules
 
@@ -252,7 +252,7 @@ For the previous distribution, $E(X)=0(1/4)+1(1/2)+2(1/4)=1$. The mean is a long
 
 ## Textbook and entrance extensions
 
-### JEE Main: addition theorem
+### JEE Main and JEE Advanced: addition theorem
 
 The current JEE Main syllabus includes the addition theorem. It is useful for the probability of at least one of two events:
 
@@ -273,7 +273,7 @@ $
 
 The computational identity is $\operatorname{Var}(X)=E(X^2)-[E(X)]^2$, with $E(X^2)=\sum_i x_i^2p_i$. Standard deviation is the non-negative square root of variance. This is useful textbook/entrance extension content, not part of the CHSE Probability unit's listed requirements.
 
-### Bernoulli trials and binomial distribution
+### Elements textbook extension: Bernoulli trials and binomial distribution
 
 A Bernoulli trial has two outcomes: success and failure. For a binomial model, the number of trials $n$ is fixed, trials are independent and success probability $p$ is constant. Let $q=1-p$. Then
 
@@ -281,7 +281,7 @@ $
 P(X=r)=\binom{n}{r}p^rq^{n-r},\qquad r=0,1,\ldots,n.
 $
 
-For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Elements/JEE Advanced extension; do not label it as part of the CHSE Probability core.
+For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Elements textbook extension only; do not label it as part of the CHSE, JEE Main or JEE Advanced Probability syllabus.
 
 ## Method selection and common traps
 
@@ -293,7 +293,7 @@ For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Eleme
 | Several disjoint and exhaustive alternatives | Total probability |
 | Source unknown after observing an outcome | Bayes' theorem |
 | Values of $X$ with listed probabilities | Validate distribution, then calculate expectation |
-| “At least one of two events” in JEE Main | Addition theorem |
+| “At least one of two events” in JEE Main / Advanced | Addition theorem |
 
 - **Conditioning direction:** $P(A\mid B)$ has denominator $P(B)$.
 - **Replacement:** update the denominator only for a draw without replacement.
@@ -315,7 +315,7 @@ For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Eleme
 | Bayes | Prior × likelihood divided by total evidence |
 | Valid distribution | $p_i\geq0$ and $\sum_i p_i=1$ |
 | Mean | $E(X)=\sum_i x_i p_i$ |
-| JEE Main addition theorem | $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ |
+| JEE Main / Advanced addition theorem | $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ |
 | Extension: variance | $E(X^2)-[E(X)]^2$ |
 
 **Last check:** identify the conditioning event first; write the partition before total probability/Bayes; update counts after a non-replacement draw; and validate the distribution before calculating its mean.

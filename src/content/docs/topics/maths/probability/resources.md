@@ -16,6 +16,7 @@ sidebar:
 - [Elements of Mathematics, Class XII — Probability, Exercise 6(a)](https://www.embibe.com/books/Elements-of-Mathematics-Class-12/Probability/EXERCISES-6(a)/kve4418054-1) — exercise locator and question-style reference.
 - [Elements of Mathematics, Class XII — Probability, Exercise 6(b)](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability/EXERCISES-6(b)/kve4418054-2) — exercise locator and question-style reference.
 - [Elements of Mathematics — Probability chapter locator](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability) — use the printed book to confirm exact exercise numbering and wording.
+- [Chapter 6 contents scan](https://odishabooksolutions.com/adminPanel/assets/uploads/1704089929-chapter-file.pdf#page=7) — the contents list covers conditional probability, independence, total probability/Bayes, random variables, mean/variance, Bernoulli trials and binomial distribution in Sections 6.1–6.9. This is a textbook reference, not the authority for the CHSE syllabus.
 
 The Boards Questions bank contains 30 original CHSE-core practice problems. It is informed by official CHSE question-bank themes and Elements exercise styles, but question wording and worked solutions are independently prepared. No unverified item is labelled a CHSE PYQ.
 
@@ -30,7 +31,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 - [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) — original papers and answer documents.
 - [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multi-correct Probability question (Paper 1, Q5).
 - [JEE Advanced 2025 Paper 2 question paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf) — source and answer record for the 2025 manufacturing-units Probability question (Paper 2, Q11).
-- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete published syllabus used for the entrance extension. The 2027 detailed syllabus was not yet available when this chapter was reviewed.
+- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this chapter. Its Probability and Statistics section includes addition/multiplication rules, conditional probability, independence, total probability, Bayes, P&C-based probability, and mean/variance of a random variable. It does not list Bernoulli trials or the binomial distribution. The 2027 detailed syllabus was not yet available when this chapter was reviewed.
 
 The JEE Advanced bank has two source-verified PYQs and eighteen independently written practice problems. The latter are labelled as practice and are not attributed to a past paper.
 

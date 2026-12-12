@@ -190,7 +190,7 @@ $
 
 This is an extension, not part of the CHSE Probability unit's listed mean requirement.
 
-## Elements / JEE Advanced extension: binomial distribution
+## Elements textbook extension: binomial distribution
 
 Consider $n$ independent Bernoulli trials. Each has success probability $p$ and failure probability $q=1-p$.
 
