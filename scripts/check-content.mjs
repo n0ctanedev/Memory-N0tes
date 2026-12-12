@@ -10,7 +10,6 @@ let chapterCount = 0;
 // strict minimums. Never add newly authored chapters here.
 const LEGACY_QUESTION_BANK_CHAPTERS = new Set([
   "chem/solutions",
-  "phys/electrostatic-potential-and-capacitance",
 ]);
 
 async function exists(file) {
