@@ -144,6 +144,8 @@ $
 
 because $\vec b-\vec a=-(\vec a-\vec b)$. Equality is possible only when both differences are the zero vector, i.e. $\vec a=\vec b$.
 
+## Operations and section formula
+
 ### Q08 — Linear combination in two dimensions
 
 <small>Elements · Exercise 12(a), Q3(i)</small>
