@@ -16,7 +16,7 @@ sidebar:
 - [Government of Odisha Class XII CHSE Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — secondary CHSE-pattern practice reference. It was prepared against an earlier examination pattern and is filtered against the current syllabus before use.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — official reference for chapter explanations, standard data, examples and derivations.
 
-The 30 board questions are independently written CHSE-pattern practice based on the current syllabus and the topics represented in the official CHSE question bank / government workbook. They are labelled **Probable**, not PYQs: no in-scope Solutions question with a sufficiently verifiable CHSE paper identity and authoritative answer record was selected for this bank. Their wording and numerical values are not represented as verbatim reproductions of a publisher’s exercise.
+The 30 board questions are independently written, syllabus-filtered **Probable** practice. Their source mapping is explicit beside each item: CHSE Chemistry Question Bank 2023, Unit I (one-mark Q12–Q14; short-answer Q1, Q3, Q6, Q9–Q10, Q12–Q25; long-answer Q2 and Q4–Q7), the Government of Odisha 2022 Chemistry Workbook, Solutions unit (fill-in Q53 and Group C Q5–Q9), and NCERT Class XII Chemistry Exercises 1.1–1.2. Numerical variants use changed values / compounds and independently written wording and solutions; the public pages do not reproduce the source question sets verbatim. These are **not PYQs**: no actual CHSE examination paper plus authoritative final answer record was identified for an in-scope Solutions question during this pass.
 
 ## Entrance scope and official references
 
@@ -53,4 +53,4 @@ Do not treat a title’s wording as proof of runtime or scope. Recheck the appro
 
 ## Source integrity
 
-The question banks distinguish verified PYQs from independently authored practice. The official CHSE question bank and government workbook are acknowledged as topic references, not sources of verbatim reproductions. Third-party question wording, diagrams and solutions remain subject to their respective ownership and reuse terms.
+The question banks distinguish verified PYQs from independently authored practice. The official CHSE question bank and government workbook are cited as question-pattern and topic references. Student-facing problems are original wording and calculations, not facsimiles of the source banks. Third-party question wording, diagrams and solutions remain subject to their respective ownership and reuse terms.
