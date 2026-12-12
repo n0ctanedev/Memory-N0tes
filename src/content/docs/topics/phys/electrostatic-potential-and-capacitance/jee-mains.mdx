@@ -1,46 +1,336 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Main"
-description: "JEE Main PYQ and capacitor numerical practice"
+description: "22 JEE Main questions on potential, conductors, dielectrics, capacitors and stored energy, including verified 2026 PYQs."
 sidebar:
   label: "JEE Main"
-  order: 5
+  order: 6
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrostatic Potential and Capacitance — JEE Main
 
-The first problem is adapted from the NTA **B.Tech 2 April 2026, Shift 1** paper, Physics Q32. Its diagram shows a dielectric slab of $K=5$ filling half the separation of an initially air-filled parallel-plate capacitor. The practice options are reformatted.
+The bank contains **20 independently authored Practice questions** and **2 paraphrased verified PYQs** from JEE Main 2026, 2 April, Shift 1. PYQ labels retain the original question numbers and shift. All items have worked explanations.
 
-<Quiz id="epc-main-2026-q32" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q32">
-An air-filled parallel-plate capacitor has capacitance C. A dielectric slab of relative permittivity $K=5$ fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?
+## Verified JEE Main PYQs
 
-- [ ] 33.34%
+<Quiz id="epc-main-2026-apr02-s1-q32" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q32">
+An air-filled parallel-plate capacitor has capacitance $C$. A dielectric slab of relative permittivity $K=5$ fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?
+
+- [ ] 33.33%
 - [x] 66.67%
 - [ ] 200%
 - [ ] 400%
 
 ---
 
-The air and dielectric layers are in series along the field. $C'/C=2K/(K+1)=10/6=5/3$, so the increase is $66.67\%$.
+The dielectric and air layers are in series along the field. For equal layer thicknesses,
+
+$
+\frac{C'}{C}=\frac{2K}{K+1}
+=\frac{10}{6}=\frac53
+$
+
+Percentage increase:
+
+$
+\left(\frac53-1\right)\times100\%=66.67\%
+$
+
+This is a paraphrased JEE Main 2026 PYQ; see the NTA final-answer-key record in Resources.
 </Quiz>
 
-<Quiz id="epc-main-original-02" title="Dielectric inserted into an isolated capacitor">
-A $4\,\mu\mathrm F$ capacitor is charged to 100 V and disconnected from the battery. A dielectric of relative permittivity 2 completely fills the gap. What is the new stored energy in mJ? Enter the value as an integer.
+<Quiz id="epc-main-2026-apr02-s1-q34" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q34">
+Two conducting spheres of radii $8\ \mathrm{cm}$ and $18\ \mathrm{cm}$ are connected by a thin wire and reach electrostatic equilibrium. Find the ratio of the magnitudes of the electric fields at the surfaces of the smaller and larger spheres.
 
-[[10]]
+- [ ] $3/2$
+- [ ] $2/3$
+- [ ] $4/9$
+- [x] $9/4$
 
 ---
 
-The charge remains fixed. Initial energy is $\frac12 CV^2=20\ \mathrm{mJ}$. After C doubles, $U=Q^2/(2C)$ halves to $10\ \mathrm{mJ}$.
+The connected spheres have equal potential, $V$. At a spherical conductor's surface, $E=V/R$. Thus
+
+$
+\frac{E_{\mathrm{small}}}{E_{\mathrm{large}}}
+=\frac{V/8}{V/18}
+=\frac{18}{8}=\frac94
+$
+
+This is a paraphrased JEE Main 2026 PYQ; the NTA final answer key is linked in Resources.
+</Quiz>
+
+## Potential and potential energy — Practice
+
+<Quiz id="epc-main-01" title="Potential at a point due to two charges">
+Charges $+q$ and $-2q$ are at equal distances $r$ from point P. The potential at P is:
+
+- [ ] $3kq/r$
+- [ ] $kq/r$
+- [x] $-kq/r$
+- [ ] Zero
+
+---
+
+Potential is a scalar, so $V=kq/r-2kq/r=-kq/r$.
+</Quiz>
+
+<Quiz id="epc-main-02" title="Potential difference and field">
+In a uniform electric field of magnitude $E$, points A and B are separated by displacement vector $\vec d$. Their potential difference is:
+
+- [ ] $+E d$ for every orientation
+- [x] $V_B-V_A=-\vec E\cdot\vec d$
+- [ ] $+\vec E\cdot\vec d$
+- [ ] Zero for every orientation
+
+---
+
+Potential decreases along the field. The work done by the field per unit charge is $\vec E\cdot\vec d$, hence $V_B-V_A=-\vec E\cdot\vec d$.
+</Quiz>
+
+<Quiz id="epc-main-03" title="Potential due to a short dipole">
+At a distant point on the equatorial plane of an ideal electric dipole, the potential is:
+
+- [x] Zero
+- [ ] $kp/r^2$
+- [ ] $2kp/r^2$
+- [ ] $kp/r^3$
+
+---
+
+$V=kp\cos\theta/r^2$. On the equatorial plane, $\theta=90^\circ$, so the potential is zero.
+</Quiz>
+
+<Quiz id="epc-main-04" title="Potential of a spherical shell">
+A thin uniformly charged spherical shell has charge $Q$ and radius $R$. Its potential at the centre is:
+
+- [ ] Zero
+- [ ] $kQ/R^2$
+- [x] $kQ/R$
+- [ ] $kQ/(2R)$
+
+---
+
+The electric field inside the shell is zero, so the potential is constant inside and equals the surface value $kQ/R$.
+</Quiz>
+
+<Quiz id="epc-main-05" title="Potential energy of a three-charge system">
+Three charges are assembled from infinite separation. Which expression gives their total electrostatic potential energy?
+
+- [ ] Sum of individual charge magnitudes
+- [x] Sum of the three pair-interaction energies
+- [ ] Only the energy of the largest pair
+- [ ] Product of all three charges divided by one distance
+
+---
+
+Each pair contributes once: $U=k(q_1q_2/r_{12}+q_1q_3/r_{13}+q_2q_3/r_{23})$.
+</Quiz>
+
+<Quiz id="epc-main-06" title="Work from potential difference">
+A charge $-2\ \mu\mathrm C$ moves from A to B, where $V_B-V_A=10\ \mathrm V$. The change in its potential energy is:
+
+- [ ] $+20\ \mu\mathrm J$
+- [x] $-20\ \mu\mathrm J$
+- [ ] $+5\ \mu\mathrm J$
+- [ ] Zero
+
+---
+
+$\Delta U=q\Delta V=(-2\ \mu\mathrm C)(10\ \mathrm V)=-20\ \mu\mathrm J$.
+</Quiz>
+
+## Conductors and dielectrics — Practice
+
+<Quiz id="epc-main-07" title="Conductor in electrostatic equilibrium">
+Which statements are correct for a conductor in electrostatic equilibrium?
+
+- [x] The field inside its conducting material is zero.
+- [x] Its surface is an equipotential.
+- [ ] Excess charge is necessarily uniform over every conductor.
+- [x] The field immediately outside a smooth surface is normal to it.
+
+---
+
+The first, second and fourth are electrostatic-equilibrium conditions. Uniform charge density requires additional symmetry and is not true for every conductor.
+</Quiz>
+
+<Quiz id="epc-main-08" title="Electrostatic shielding">
+A closed conducting cavity contains no charge. When the conductor is in electrostatic equilibrium, the field inside the cavity due to external static fields is:
+
+- [ ] Equal to the external field
+- [ ] Infinite
+- [x] Zero
+- [ ] Dependent only on the cavity volume
+
+---
+
+The conducting enclosure shields the empty cavity from external electrostatic fields under electrostatic-equilibrium conditions.
+</Quiz>
+
+<Quiz id="epc-main-09" title="Capacitance of an isolated sphere">
+The capacitance of an isolated conducting sphere of radius $R$ in vacuum is:
+
+- [ ] $\varepsilon_0R$
+- [ ] $4\pi\varepsilon_0/R$
+- [x] $4\pi\varepsilon_0R$
+- [ ] $R/(4\pi\varepsilon_0)$
+
+---
+
+For a sphere, $V=kQ/R$. Thus $C=Q/V=R/k=4\pi\varepsilon_0R$.
+</Quiz>
+
+<Quiz id="epc-main-10" title="Dielectric inserted into a connected capacitor">
+A dielectric completely fills a capacitor while it remains connected to an ideal battery. Which quantities increase when $K$ increases?
+
+- [x] Capacitance
+- [x] Charge magnitude
+- [ ] Potential difference
+- [x] Stored energy
+
+---
+
+The battery fixes $V$. Since $C$ increases, $Q=CV$ and $U=\frac12CV^2$ both increase.
+</Quiz>
+
+## Capacitor combinations — Practice
+
+<Quiz id="epc-main-11" title="Three equal capacitors in series">
+Three identical capacitors, each of capacitance $6\ \mu\mathrm F$, are connected in series. Their equivalent capacitance is:
+
+- [ ] $18\ \mu\mathrm F$
+- [ ] $6\ \mu\mathrm F$
+- [x] $2\ \mu\mathrm F$
+- [ ] $1\ \mu\mathrm F$
+
+---
+
+For three equal capacitors in series, $C_{\mathrm{eq}}=C/3=2\ \mu\mathrm F$.
+</Quiz>
+
+<Quiz id="epc-main-12" title="Parallel combination">
+Capacitors of $2\ \mu\mathrm F$, $3\ \mu\mathrm F$ and $5\ \mu\mathrm F$ are connected in parallel. The equivalent capacitance is:
+
+- [ ] $1\ \mu\mathrm F$
+- [ ] $5\ \mu\mathrm F$
+- [x] $10\ \mu\mathrm F$
+- [ ] $30\ \mu\mathrm F$
+
+---
+
+For parallel capacitors, capacitances add: $C_{\mathrm{eq}}=2+3+5=10\ \mu\mathrm F$.
+</Quiz>
+
+<Quiz id="epc-main-13" title="Series charge">
+Two capacitors $C$ and $2C$ are connected in series to a battery. The ratio of charge magnitudes on them is:
+
+- [x] $1:1$
+- [ ] $1:2$
+- [ ] $2:1$
+- [ ] $1:4$
+
+---
+
+The same magnitude of charge appears on every capacitor in an ideal series string.
+</Quiz>
+
+<Quiz id="epc-main-14" title="Voltage division in series capacitors">
+Capacitors $C$ and $2C$ are connected in series across total voltage $V$. The voltage across capacitor $C$ is:
+
+- [ ] $V/3$
+- [x] $2V/3$
+- [ ] $V/2$
+- [ ] $V$
+
+---
+
+The charge magnitude is common. $V_C=Q/C$ and $V_{2C}=Q/(2C)$, so voltage divides inversely to capacitance. Therefore $V_C=2V/3$.
+</Quiz>
+
+<Quiz id="epc-main-15" title="Energy with fixed charge">
+A capacitor is disconnected from its battery and a dielectric doubles its capacitance. Its stored energy becomes:
+
+- [ ] Double
+- [ ] Four times
+- [x] Half
+- [ ] Unchanged
+
+---
+
+The capacitor is isolated, so $Q$ is fixed. $U=Q^2/(2C)$, hence doubling $C$ halves $U$.
+</Quiz>
+
+<Quiz id="epc-main-16" title="Energy with fixed voltage">
+A capacitor remains connected to a battery. Its plate separation is halved, with fringing neglected. The stored energy becomes:
+
+- [ ] Half
+- [x] Double
+- [ ] Four times
+- [ ] Unchanged
+
+---
+
+For a parallel-plate capacitor, halving $d$ doubles $C$. The battery holds $V$ fixed, so $U=\frac12CV^2$ doubles.
+</Quiz>
+
+## Mixed and numerical Practice
+
+<Quiz id="epc-main-17" title="Half-gap dielectric ratio">
+An initially air-filled capacitor has a dielectric slab of relative permittivity $K=3$ filling half the separation. The ratio $C'/C_0$ is:
+
+- [x] $3/2$
+- [ ] $4/3$
+- [ ] $2$
+- [ ] $2/3$
+
+---
+
+The layers are in series, so $C'/C_0=2K/(K+1)=6/4=3/2$.
+</Quiz>
+
+<Quiz id="epc-main-18" title="Charge stored in a capacitor">
+A $5\ \mu\mathrm F$ capacitor is connected to $20\ \mathrm V$. The magnitude of charge on either plate is:
+
+- [ ] $4\ \mu\mathrm C$
+- [ ] $25\ \mu\mathrm C$
+- [x] $100\ \mu\mathrm C$
+- [ ] $400\ \mu\mathrm C$
+
+---
+
+$Q=CV=5\ \mu\mathrm F\times20\ \mathrm V=100\ \mu\mathrm C$.
+</Quiz>
+
+<Quiz id="epc-main-19" title="Capacitor energy numerical">
+A $2\ \mu\mathrm F$ capacitor is charged to $50\ \mathrm V$. Its stored energy is:
+
+- [ ] $1.0\ \mathrm{mJ}$
+- [x] $2.5\ \mathrm{mJ}$
+- [ ] $5.0\ \mathrm{mJ}$
+- [ ] $10\ \mathrm{mJ}$
+
+---
+
+$U=\frac12CV^2=\frac12(2\times10^{-6})(50)^2=2.5\times10^{-3}\ \mathrm J=2.5\ \mathrm{mJ}$.
+</Quiz>
+
+<Quiz id="epc-main-20" title="Potential gradient">
+The electric potential varies with position as $V(x)=5x^2$ (SI units). The electric-field component at $x=2\ \mathrm m$ is:
+
+- [ ] $+20\ \mathrm{N/C}$
+- [x] $-20\ \mathrm{N/C}$
+- [ ] $+10\ \mathrm{N/C}$
+- [ ] $-10\ \mathrm{N/C}$
+
+---
+
+$E_x=-dV/dx=-10x$. At $x=2\ \mathrm m$, $E_x=-20\ \mathrm{N/C}$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
-<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is derived from native quiz results. It is not a percentile or rank estimate.
-
-[Official NTA JEE Main question-paper archive](https://jeemain.nta.nic.in/sitemap/)
+The 2026 Q32 and Q34 items are paraphrased PYQs; the remaining 20 are Practice questions. Native correctness is not a percentile or rank estimate.
