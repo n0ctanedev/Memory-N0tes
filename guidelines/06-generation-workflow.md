@@ -16,7 +16,7 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Three chapter-relevant Hindi/Hinglish revision videos in the ~10-minute, ~30-minute and >1-hour bands, each from a different YouTube channel; record verified runtimes and scope.
+- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot of 60–90 minutes; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the strict whitelist and verification rules in 05-revision-videos.md. Do not count one video twice or relax a duration to fill a slot.
 - Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures and their reuse/licensing status.
@@ -26,7 +26,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place the three distinct-channel revision-video tabs at the top, with actual runtimes right-aligned in minutes.
+- Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
 - Curate notes from the correct subject source and syllabus.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.

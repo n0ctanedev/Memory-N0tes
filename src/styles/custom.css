@@ -56,5 +56,14 @@
 }
 
 .revision-video-tabs--vector-algebra [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
-  content: '282 min';
+  content: '18 min';
+}
+.revision-video-tabs--vector-algebra [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '143 min';
+}
+.revision-video-tabs--probability [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '21 min';
+}
+.revision-video-tabs--probability [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '135 min';
 }
