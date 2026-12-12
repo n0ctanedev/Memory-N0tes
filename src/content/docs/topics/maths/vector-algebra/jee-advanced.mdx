@@ -456,7 +456,7 @@ $
 
 If $\vec a\cdot\vec b=1$ and $\vec a\cdot\vec c=2$, then simplify $\vec a\times(\vec b\times\vec c)$.
 
-- [ ] $2\vec b-\vec c$
+- [ ] $2\vec b+\vec c$
 - [x] $2\vec b-\vec c$
 - [ ] $\vec b-2\vec c$
 - [ ] $\vec0$
@@ -477,7 +477,7 @@ $
 
 If $[\vec a,\vec b,\vec c]=-7$, find $[\vec b,\vec a,\vec c]$.
 
-[[-7]]
+[[7]]
 
 ---
 
@@ -524,6 +524,55 @@ $
 $
 
 Terms with repeated vectors vanish. Also $[\vec b,\vec c,\vec a]=[\vec a,\vec b,\vec c]=3$ by cyclic invariance. Thus the result is $\boxed{-3}$.
+</Quiz>
+
+<Quiz id="math-vector-adv-practice-19" title="Linearity and cyclic property of the scalar triple product">
+**Original practice — not a PYQ.**
+
+If $[\vec a,\vec b,\vec c]=6$, find $[\vec a+\vec b,\vec b+\vec c,\vec c+\vec a]$.
+
+[[12]]
+
+---
+
+Expand by linearity. All terms with a repeated vector vanish, leaving
+
+$
+[\vec a,\vec b,\vec c]+[\vec b,\vec c,\vec a].
+$
+
+The two remaining terms are equal by cyclic invariance. Hence the value is $\boxed{2\times6=12}$.
+</Quiz>
+
+<Quiz id="math-vector-adv-practice-20" title="Cross product of sum and difference">
+**Original practice — not a PYQ.**
+
+Let $\vec a,\vec b$ be unit vectors with $\vec a\cdot\vec b=\frac13$. Find $|(\vec a+\vec b)\times(\vec a-\vec b)|$.
+
+- [ ] $\frac{2\sqrt2}{3}$
+- [ ] $\frac{2}{3}$
+- [x] $\frac{4\sqrt2}{3}$
+- [ ] $\frac43$
+
+---
+
+Expand the cross product:
+
+$
+(\vec a+\vec b)\times(\vec a-\vec b)=-2(\vec a\times\vec b).
+$
+
+Then
+
+$
+\begin{aligned}
+|(\vec a+\vec b)\times(\vec a-\vec b)|^2
+&=4\bigl(|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\bigr)\\
+&=4\left(1-\frac19\right)=\frac{32}{9}.
+\end{aligned}
+$
+
+Therefore the magnitude is $\boxed{\frac{4\sqrt2}{3}}$.
 </Quiz>
 
 ## Results
