@@ -3,6 +3,26 @@ title: "Mathematics Formula Sheet"
 description: "CHSE Odisha Class XII Mathematics formulae from Elements of Mathematics"
 sidebar:
   label: "Formula Sheet"
+tags:
+  - "Relations"
+  - "Functions"
+  - "Inverse trigonometric functions"
+  - "Matrices"
+  - "Determinants"
+  - "Differentiation"
+  - "Derivatives"
+  - "Applications of derivatives"
+  - "Indefinite integrals"
+  - "Definite integrals"
+  - "Applications of integrals"
+  - "Differential equations"
+  - "Vector algebra"
+  - "3D geometry"
+  - "Linear programming"
+  - "Probability"
+  - "Conditional probability"
+  - "Bayes' theorem"
+
 ---
 # Mathematics — Formula Sheet
 

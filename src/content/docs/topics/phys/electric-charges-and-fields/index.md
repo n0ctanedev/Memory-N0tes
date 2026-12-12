@@ -4,6 +4,24 @@ description: "NCERT Class XII Physics — charge, Coulomb force, electric field,
 sidebar:
   label: "Overview"
   order: 1
+tags:
+  - "Electric charges"
+  - "Properties of electric charge"
+  - "Conservation of charge"
+  - "Quantisation of charge"
+  - "Coulomb's law"
+  - "Electric force"
+  - "Electric field"
+  - "Electric field intensity"
+  - "Superposition principle"
+  - "Electric field lines"
+  - "Electric dipole"
+  - "Dipole moment"
+  - "Electric flux"
+  - "Gauss's law"
+  - "Gaussian surfaces"
+  - "Standard Gauss-law results"
+
 ---
 
 # Chapter map

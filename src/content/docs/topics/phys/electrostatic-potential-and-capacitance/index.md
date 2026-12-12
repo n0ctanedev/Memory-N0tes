@@ -4,6 +4,26 @@ description: "NCERT Class XII Physics — electric potential, conductors, dielec
 sidebar:
   label: "Overview"
   order: 1
+tags:
+  - "Electrostatic potential"
+  - "Potential difference"
+  - "Potential due to a point charge"
+  - "Potential due to charge distributions"
+  - "Equipotential surfaces"
+  - "Electrostatic potential energy"
+  - "Potential energy of a system of charges"
+  - "Conductors in electrostatic equilibrium"
+  - "Dielectrics"
+  - "Relative permittivity"
+  - "Capacitance"
+  - "Parallel-plate capacitor"
+  - "Capacitors in series"
+  - "Capacitors in parallel"
+  - "Stored energy"
+  - "Energy density"
+  - "Dielectric slab"
+  - "Capacitor colour code"
+
 ---
 
 # Chapter map

@@ -4,6 +4,20 @@ description: "Final results for rates of change, monotonicity, extrema and optim
 sidebar:
   label: "Formula Sheet"
   order: 2
+tags:
+  - "Chain rule"
+  - "Related rates"
+  - "Rate of change"
+  - "Circle area"
+  - "Sphere volume"
+  - "Increasing functions"
+  - "Decreasing functions"
+  - "Stationary points"
+  - "First derivative test"
+  - "Second derivative test"
+  - "Local maximum"
+  - "Local minimum"
+  - "Optimisation"
 ---
 
 # Applications of Derivatives — Formula Sheet

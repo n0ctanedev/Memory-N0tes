@@ -3,6 +3,28 @@ title: "Physics Formula Sheet"
 description: "NCERT Class XII Physics equations and sign conventions"
 sidebar:
   label: "Formula Sheet"
+tags:
+  - "Coulomb's law"
+  - "Electric field"
+  - "Electric dipole"
+  - "Gauss's law"
+  - "Electric flux"
+  - "Electric potential"
+  - "Potential difference"
+  - "Capacitance"
+  - "Parallel-plate capacitor"
+  - "Current electricity"
+  - "Ohm's law"
+  - "Kirchhoff's laws"
+  - "Magnetic field"
+  - "Lorentz force"
+  - "Faraday's law"
+  - "Lenz's law"
+  - "Alternating current"
+  - "Impedance"
+  - "Lens formula"
+  - "Photoelectric effect"
+
 ---
 # Physics — Formula Sheet
 

@@ -40,6 +40,12 @@ Before generating a chapter, decide whether derivations/diagrams, a formula shee
 - When a chapter is reset or removed, update its subject index and sidebar registration in the same change.
 - Do not create empty folders to reserve future chapter paths.
 
+## Internal search tags
+
+Add a `tags` frontmatter array to every subject index, chapter overview (`index.md` / `index.mdx`), formula sheet and rule sheet. These are Pagefind metadata, not visible page labels: the site config keeps `integrations.tags.show: false`. Tag the page's real searchable content with separate, focused strings for each main heading/concept, named law, formula, reaction, definition, classification and method. For example, use separate `Henry` and `Raoult` entries rather than one combined `Henry's law and Raoult's law` tag. Prefer the actual searchable name (`Henry`, `Raoult`, `Bayes' theorem`, `integration by parts`, `Cannizzaro reaction`) rather than generic umbrella terms. Keep tags relevant to the page, avoid duplicates and use no more than 20 tags per page. Subject indexes should tag the subject and the published chapters/concepts they link to.
+
+Do **not** add these internal tags to General MCQ, Boards Questions, JEE/NEET banks, derivations, diagrams/processes, resources or blog posts. Those pages are deliberately outside this authoring rule.
+
 ## Asset organisation
 
 Store chapter-specific downloaded or authored assets inside:

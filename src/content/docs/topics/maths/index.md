@@ -1,6 +1,26 @@
 ---
 title: Maths
 description: Odisha CHSE Class XII Mathematics — Bureau's Elements of Mathematics chapter index.
+tags:
+  - "Maths"
+  - "Mathematics"
+  - "Class XII Mathematics"
+  - "Odisha CHSE"
+  - "Elements of Mathematics"
+  - "Relations"
+  - "Functions"
+  - "Inverse trigonometric functions"
+  - "Matrices"
+  - "Determinants"
+  - "Differentiation"
+  - "Applications of derivatives"
+  - "Integration"
+  - "Differential equations"
+  - "Vector algebra"
+  - "3D geometry"
+  - "Linear programming"
+  - "Probability"
+
 ---
 
 # Maths

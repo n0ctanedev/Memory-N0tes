@@ -4,6 +4,23 @@ description: "Compact Class XII integral calculus final results with unboxed ass
 sidebar:
   label: "Formula Sheet"
   order: 2
+tags:
+  - "Basic antiderivatives"
+  - "Substitution rule"
+  - "Trigonometric identities"
+  - "Standard quadratic forms"
+  - "General quadratic forms"
+  - "Partial fractions"
+  - "Integration by parts"
+  - "ILATE"
+  - "Definite integrals"
+  - "Fundamental theorem of calculus"
+  - "Even functions"
+  - "Odd functions"
+  - "Integral properties"
+  - "Logarithmic integrals"
+  - "Trigonometric integrals"
+  - "Reduction formulae"
 ---
 
 # Integrals — Formula Sheet

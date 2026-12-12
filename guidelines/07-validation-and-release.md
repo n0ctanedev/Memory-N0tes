@@ -24,6 +24,10 @@ Before a PR, confirm:
 - General MCQ and entrance pages use native Quiz components without parallel quiz UI.
 - No duplicate variants, fabricated provenance, unsupported filler, empty sections or placeholder files were added.
 - Every internal link, sidebar entry, image reference and video embed resolves.
+- Subject/chapter indexes, overview/notes pages and formula/rule sheets each have a focused, unique `tags` array of no more than 20 entries.
+- Search tags identify individual heading concepts, named laws, formulas, reactions, definitions and methods; separate items are not combined into broad multi-topic tags.
+- `integrations.tags.show` is false so internal search tags are not displayed as page chips.
+- Question banks, derivations, diagrams/processes and resources do not receive these internal concept tags.
 
 A page below its minimum is incomplete. Do not report it as finished or merge it as a completed question bank.
 

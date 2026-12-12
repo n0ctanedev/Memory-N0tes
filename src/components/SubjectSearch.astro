@@ -1,0 +1,701 @@
+---
+import type { NormalizedN0ctSearchConfig } from '@n0ctanedev/starlight-n0ct';
+
+const runtime = (Astro.locals as any).n0ctane ?? {};
+const searchConfig = runtime.search as NormalizedN0ctSearchConfig | false | undefined;
+const blogConfig = runtime.integrations?.blog as {
+  title?: string | Record<string, string>;
+  prefix?: string;
+} | false | undefined;
+const blogOptions = blogConfig && typeof blogConfig === 'object' ? blogConfig : undefined;
+const blogEnabled = Boolean(blogOptions);
+const blogTitle = blogOptions?.title;
+const blogLocale = (Astro.locals as any).starlightRoute?.lang as string | undefined;
+const localizedBlogTitle = typeof blogTitle === 'object' && blogTitle !== null
+  ? blogTitle[blogLocale ?? ''] ?? blogTitle.en ?? Object.values(blogTitle)[0]
+  : undefined;
+const blogLabel = typeof blogTitle === 'string' && blogTitle.trim()
+  ? blogTitle.trim()
+  : localizedBlogTitle?.trim() || 'Blog';
+const blogPrefix = typeof blogOptions?.prefix === 'string'
+  ? blogOptions.prefix.split('/').filter(Boolean).join('/')
+  : 'blog';
+const enabled = searchConfig !== false;
+const configLiteral = JSON.stringify(searchConfig ?? {}).replace(/</g, '\\u003c');
+const baseUrl = (import.meta.env.BASE_URL || '/').replace(/\/?$/, '/');
+const searchLabel = Astro.locals.t('search.label');
+const cancelLabel = Astro.locals.t('search.cancelLabel');
+---
+
+{enabled && (
+  <n0ct-site-search
+    data-config={configLiteral}
+    data-base-url={baseUrl}
+    data-blog-prefix={blogEnabled ? blogPrefix : undefined}
+    data-dev={import.meta.env.DEV ? 'true' : 'false'}
+  >
+    <button class="n0ct-search-trigger" type="button" data-open-search aria-haspopup="dialog" aria-label={searchLabel}>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+      </svg>
+      <span>{searchLabel}</span>
+      <kbd aria-hidden="true"><span data-platform-key>Ctrl</span><span>K</span></kbd>
+    </button>
+
+    <dialog class="n0ct-search-dialog" aria-label={searchLabel}>
+      <div class="n0ct-search-frame">
+        <div class="n0ct-search-top">
+          <label class="n0ct-search-label" for="n0ct-search-input">{searchLabel}</label>
+          <div class="n0ct-search-top-actions">
+            {blogEnabled && (
+              <label class="n0ct-search-blog-filter">
+                <span>{blogLabel}</span>
+                <input
+                  type="checkbox"
+                  data-blog-filter
+                  aria-label={'Include ' + blogLabel + ' results'}
+                  title={'Include ' + blogLabel + ' results'}
+                />
+              </label>
+            )}
+            <button class="n0ct-search-close" type="button" data-close-search>{cancelLabel}</button>
+          </div>
+        </div>
+        <div class="n0ct-search-input-wrap">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+          <input id="n0ct-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search documentation…" data-search-input />
+          <kbd class="n0ct-search-escape">Esc</kbd>
+        </div>
+        <p class="n0ct-search-status" role="status" aria-live="polite" data-search-status>Search this documentation.</p>
+        <ol class="n0ct-search-results" data-search-results aria-label="Search results"></ol>
+      </div>
+    </dialog>
+  </n0ct-site-search>
+)}
+
+<script>
+  import { rankSearchResults } from '@n0ctanedev/starlight-n0ct/search-ranking';
+  import { filterSubjectScopedResults } from '../search-scope.js';
+  import { moveSearchDialog } from '../search-dialog.js';
+  import type { NormalizedN0ctSearchConfig, RankedSearchResult } from '@n0ctanedev/starlight-n0ct';
+
+  interface PagefindSection {
+    url: string;
+    title?: string;
+    excerpt?: string;
+    plain_excerpt?: string;
+  }
+
+  interface PagefindPageData {
+    url: string;
+    excerpt?: string;
+    plain_excerpt?: string;
+    meta?: Record<string, string>;
+    sub_results?: PagefindSection[];
+  }
+
+  interface PagefindHit {
+    data: () => Promise<PagefindPageData>;
+  }
+
+  interface PagefindApi {
+    init?: () => Promise<void>;
+    options?: (options: { ranking: NonNullable<NormalizedN0ctSearchConfig['ranking']> }) => Promise<void>;
+    preload?: (query: string) => Promise<void>;
+    search: (query: string) => Promise<{ results: PagefindHit[] }>;
+  }
+
+  interface SearchEntry {
+    url: string;
+    title: string;
+    excerpt: string;
+    sub_results: PagefindSection[];
+  }
+
+  async function mapConcurrent<T, U>(
+    values: T[],
+    concurrency: number,
+    callback: (value: T, index: number) => Promise<U>,
+  ): Promise<U[]> {
+    const output = new Array<U>(values.length);
+    let cursor = 0;
+    const workers = Array.from({ length: Math.min(concurrency, values.length) }, async () => {
+      while (true) {
+        const index = cursor++;
+        if (index >= values.length) return;
+        output[index] = await callback(values[index]!, index);
+      }
+    });
+    await Promise.all(workers);
+    return output;
+  }
+
+  function appendSafeExcerpt(container: HTMLElement, excerpt: string) {
+    const parsed = new DOMParser().parseFromString(excerpt, 'text/html');
+    const appendNodes = (nodes: NodeListOf<ChildNode>, parent: Node) => {
+      nodes.forEach((node) => {
+        if (node.nodeType === Node.TEXT_NODE) {
+          parent.appendChild(document.createTextNode(node.textContent ?? ''));
+          return;
+        }
+        if (node.nodeType !== Node.ELEMENT_NODE) return;
+        const source = node as HTMLElement;
+        if (source.tagName === 'MARK') {
+          const mark = document.createElement('mark');
+          mark.textContent = source.textContent ?? '';
+          parent.appendChild(mark);
+          return;
+        }
+        appendNodes(source.childNodes, parent);
+      });
+    };
+    appendNodes(parsed.body.childNodes, container);
+  }
+
+  class N0ctSiteSearch extends HTMLElement {
+    private pagefindPromise?: Promise<PagefindApi>;
+    private timer?: number;
+    private activeSearch = 0;
+    private config!: NormalizedN0ctSearchConfig;
+    private baseUrl = '/';
+    private trigger!: HTMLButtonElement;
+    private dialog!: HTMLDialogElement;
+    private input!: HTMLInputElement;
+    private status!: HTMLElement;
+    private results!: HTMLOListElement;
+    private blogFilter?: HTMLInputElement;
+    private initialized = false;
+
+    private readonly handleGlobalKeydown = (event: KeyboardEvent) => {
+      if (!(event.metaKey || event.ctrlKey) || event.key.toLowerCase() !== 'k') return;
+      event.preventDefault();
+      if (this.dialog.open) this.dialog.close();
+      else this.open();
+    };
+
+    private readonly initializeWhenReady = () => {
+      if (!this.isConnected) return;
+      if (!this.initialized) this.initialize();
+      if (this.initialized) window.addEventListener('keydown', this.handleGlobalKeydown);
+    };
+
+    constructor() {
+      super();
+    }
+
+    connectedCallback() {
+      // Avoid reading descendants in the custom-element constructor. When an
+      // element is upgraded during parsing, its child markup may not exist yet.
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', this.initializeWhenReady, { once: true });
+      } else {
+        this.initializeWhenReady();
+      }
+    }
+
+    disconnectedCallback() {
+      document.removeEventListener('DOMContentLoaded', this.initializeWhenReady);
+      window.removeEventListener('keydown', this.handleGlobalKeydown);
+      if (this.dialog?.open) this.dialog.close();
+      if (this.dialog?.parentElement === document.body) {
+        moveSearchDialog(this.dialog, this);
+      }
+    }
+
+    private initialize() {
+      // Read host attributes only after the custom element has been connected;
+      // they are not guaranteed to be available during constructor upgrades.
+      this.config = JSON.parse(this.dataset.config || '{}') as NormalizedN0ctSearchConfig;
+      this.baseUrl = this.dataset.baseUrl || '/';
+
+      const trigger = this.querySelector<HTMLButtonElement>('[data-open-search]');
+      const dialog = this.querySelector<HTMLDialogElement>('dialog');
+      const input = this.querySelector<HTMLInputElement>('[data-search-input]');
+      const status = this.querySelector<HTMLElement>('[data-search-status]');
+      const results = this.querySelector<HTMLOListElement>('[data-search-results]');
+      const blogFilter = this.querySelector<HTMLInputElement>('[data-blog-filter]');
+      const closeButton = this.querySelector<HTMLButtonElement>('[data-close-search]');
+
+      if (!trigger || !dialog || !input || !status || !results || !closeButton) {
+        console.error('[starlight-n0ct] Search markup is incomplete; the search panel was not initialized.');
+        return;
+      }
+
+      this.trigger = trigger;
+      this.dialog = dialog;
+      this.input = input;
+      this.status = status;
+      this.results = results;
+      this.blogFilter = blogFilter ?? undefined;
+      this.initialized = true;
+
+      const platformKey = this.querySelector<HTMLElement>('[data-platform-key]');
+      if (platformKey && /(Mac|iPhone|iPad|iPod)/i.test(navigator.platform)) {
+        platformKey.textContent = '⌘';
+      }
+
+      this.trigger.setAttribute('aria-expanded', 'false');
+      this.trigger.addEventListener('click', () => this.open());
+      closeButton.addEventListener('click', () => this.dialog.close());
+      this.dialog.addEventListener('click', (event) => {
+        if (event.target === this.dialog) this.dialog.close();
+      });
+      this.dialog.addEventListener('close', () => {
+        this.trigger.setAttribute('aria-expanded', 'false');
+        // Return the dialog to its component after closing so Astro page
+        // transitions cannot leave a detached modal behind in document.body.
+        moveSearchDialog(this.dialog, this);
+      });
+      this.input.addEventListener('input', () => this.scheduleSearch());
+      this.blogFilter?.addEventListener('change', () => this.scheduleSearch());
+      this.results.addEventListener('click', (event) => {
+        if ((event.target as Element | null)?.closest('a')) this.dialog.close();
+      });
+
+      if (this.dataset.dev === 'true') {
+        this.status.textContent = 'The search index is generated during a production build. Run the site build to test search.';
+      }
+    }
+
+    private open() {
+      // A modal inside the Starlight header can inherit its clipping/stacking
+      // context. Portal it to the body before promoting it to the top layer.
+      moveSearchDialog(this.dialog, document.body);
+      if (!this.dialog.open) this.dialog.showModal();
+      this.trigger.setAttribute('aria-expanded', 'true');
+      this.input.focus();
+      if (this.dataset.dev !== 'true') {
+        void this.loadPagefind().then((pagefind) => {
+          const query = this.input.value.trim();
+          if (query) void pagefind.preload?.(query);
+        }).catch(() => {
+          this.status.textContent = 'Search index could not be loaded. Try again after rebuilding the site.';
+        });
+      }
+    }
+
+    private loadPagefind(): Promise<PagefindApi> {
+      if (!this.pagefindPromise) {
+        this.pagefindPromise = (async () => {
+          const base = new URL(this.baseUrl, window.location.origin);
+          const moduleUrl = new URL('pagefind/pagefind.js', base).href;
+          const pagefind = await import(/* @vite-ignore */ moduleUrl) as PagefindApi;
+          if (this.config.ranking && Object.keys(this.config.ranking).length && pagefind.options) {
+            await pagefind.options({ ranking: this.config.ranking });
+          }
+          await pagefind.init?.();
+          return pagefind;
+        })();
+      }
+      return this.pagefindPromise;
+    }
+
+    private scheduleSearch() {
+      if (this.timer !== undefined) window.clearTimeout(this.timer);
+      const request = ++this.activeSearch;
+      const query = this.input.value.trim();
+
+      if (query.length < this.config.minQueryLength) {
+        this.results.replaceChildren();
+        this.status.textContent = query
+          ? 'Type at least ' + this.config.minQueryLength + ' characters to search.'
+          : 'Search this documentation.';
+        return;
+      }
+
+      if (this.pagefindPromise) {
+        void this.pagefindPromise.then((pagefind) => pagefind.preload?.(query)).catch(() => undefined);
+      }
+
+      this.status.textContent = 'Searching…';
+      this.timer = window.setTimeout(() => {
+        void this.runSearch(query, request);
+      }, this.config.debounceMs);
+    }
+
+    private async runSearch(query: string, request: number) {
+      try {
+        const pagefind = await this.loadPagefind();
+        const response = await pagefind.search(query);
+        const entries = await mapConcurrent(response.results, 16, async (hit) => {
+          const data = await hit.data();
+          if (typeof data.url !== 'string' || !data.url) return undefined;
+          return {
+            url: data.url,
+            title: data.meta?.title || data.url,
+            excerpt: data.excerpt || data.plain_excerpt || '',
+            sub_results: Array.isArray(data.sub_results) ? data.sub_results : [],
+          } satisfies SearchEntry;
+        });
+        if (request !== this.activeSearch) return;
+
+        const validEntries = entries.filter((entry): entry is SearchEntry => Boolean(entry));
+        const includeBlog = this.blogFilter?.checked === true;
+        const filteredEntries = filterSubjectScopedResults(
+          validEntries,
+          window.location.pathname,
+          this.baseUrl,
+          includeBlog,
+          this.dataset.blogPrefix,
+        );
+        // N0ctane 1.6.3 owns canonical page deduplication and unique section merging.
+        const ranked = rankSearchResults(
+          filteredEntries,
+          window.location.pathname,
+          this.config,
+          this.baseUrl,
+        ) as RankedSearchResult<SearchEntry>[];
+
+        this.render(ranked);
+        this.status.textContent = ranked.length
+          ? 'Showing ' + Math.min(ranked.length, this.config.maxResults) + ' of ' + ranked.length + ' results.'
+          : 'No results for “' + query + '”.';
+      } catch (error) {
+        console.error('[starlight-n0ct] Search failed:', error);
+        if (request !== this.activeSearch) return;
+        this.results.replaceChildren();
+        this.status.textContent = 'Search is temporarily unavailable. Check that the site has a generated Pagefind index.';
+      }
+    }
+
+    private resultHref(rawUrl: string): string {
+      const base = new URL(this.baseUrl, window.location.origin);
+      const target = new URL(rawUrl, window.location.origin);
+      const basePath = base.pathname.replace(/\/?$/, '/');
+      const normalizedBase = basePath === '/' ? '' : basePath.replace(/\/$/, '');
+      if (normalizedBase && target.pathname !== normalizedBase && !target.pathname.startsWith(normalizedBase + '/')) {
+        target.pathname = normalizedBase + (target.pathname.startsWith('/') ? target.pathname : '/' + target.pathname);
+      }
+      return target.pathname + target.search + target.hash;
+    }
+
+    private render(entries: RankedSearchResult<SearchEntry>[]) {
+      const fragment = document.createDocumentFragment();
+      for (const entry of entries.slice(0, this.config.maxResults)) {
+        const data = entry.result;
+        const item = document.createElement('li');
+        item.className = 'n0ct-search-result';
+
+        // The complete primary row is one link, not a tiny title-only target.
+        const mainLink = document.createElement('a');
+        mainLink.className = 'n0ct-search-result-main';
+        mainLink.href = this.resultHref(data.url);
+        mainLink.setAttribute('aria-label', 'Open ' + data.title);
+        mainLink.setAttribute('data-search-link', '');
+
+        const header = document.createElement('div');
+        header.className = 'n0ct-search-result-heading';
+        const title = document.createElement('span');
+        title.className = 'n0ct-search-result-title';
+        title.textContent = data.title;
+        header.append(title);
+
+        if (this.config.proximity !== false) {
+          const scope = document.createElement('span');
+          scope.className = 'n0ct-search-scope';
+          scope.textContent = {
+            'same-page': 'This page',
+            'same-directory': 'Same directory',
+            'same-parent': 'Parent path',
+            global: 'Site-wide',
+          }[entry.scope];
+          header.append(scope);
+        }
+        mainLink.append(header);
+
+        if (data.excerpt) {
+          const excerpt = document.createElement('p');
+          excerpt.className = 'n0ct-search-excerpt';
+          appendSafeExcerpt(excerpt, data.excerpt);
+          mainLink.append(excerpt);
+        }
+        item.append(mainLink);
+
+        const subResults = data.sub_results.slice(0, 2);
+        if (subResults.length) {
+          const sections = document.createElement('div');
+          sections.className = 'n0ct-search-subresults';
+          for (const section of subResults) {
+            if (!section.url || !section.title) continue;
+            const sectionLink = document.createElement('a');
+            sectionLink.className = 'n0ct-search-breadcrumb';
+            sectionLink.href = this.resultHref(section.url);
+            sectionLink.setAttribute('aria-label', 'Go to ' + data.title + ' > ' + section.title);
+            sectionLink.setAttribute('data-search-link', '');
+
+            const pageTitle = document.createElement('span');
+            pageTitle.className = 'n0ct-search-breadcrumb-page';
+            pageTitle.textContent = data.title;
+            const separator = document.createElement('span');
+            separator.className = 'n0ct-search-breadcrumb-separator';
+            separator.textContent = '›';
+            separator.setAttribute('aria-hidden', 'true');
+            const sectionTitle = document.createElement('span');
+            sectionTitle.className = 'n0ct-search-breadcrumb-section';
+            sectionTitle.textContent = section.title;
+
+            sectionLink.append(pageTitle, separator, sectionTitle);
+            sections.append(sectionLink);
+          }
+          if (sections.childElementCount) item.append(sections);
+        }
+
+        fragment.append(item);
+      }
+      this.results.replaceChildren(fragment);
+    }
+  }
+
+  if (!customElements.get('n0ct-site-search')) {
+    customElements.define('n0ct-site-search', N0ctSiteSearch);
+  }
+</script>
+
+<style is:global>
+  n0ct-site-search { display: contents; }
+
+  .n0ct-search-trigger {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    width: 100%;
+    max-width: 22rem;
+    height: 2.5rem;
+    padding: 0 .65rem 0 .75rem;
+    border: 1px solid var(--n0ct-border, var(--sl-color-gray-5));
+    border-radius: .62rem;
+    background: var(--n0ct-surface-elevated, var(--sl-color-black));
+    color: var(--n0ct-text-secondary, var(--sl-color-gray-2));
+    font: inherit;
+    font-size: var(--sl-text-sm);
+    text-align: start;
+    cursor: pointer;
+  }
+
+  .n0ct-search-trigger:hover {
+    border-color: var(--n0ct-border-focus, var(--sl-color-accent));
+    color: var(--n0ct-text-primary, var(--sl-color-white));
+  }
+
+  .n0ct-search-trigger > span { flex: 1; }
+  .n0ct-search-trigger kbd,
+  .n0ct-search-escape {
+    display: inline-flex;
+    gap: .28rem;
+    padding: .12rem .38rem;
+    border: 1px solid var(--n0ct-border, var(--sl-color-gray-5));
+    border-radius: .35rem;
+    background: var(--n0ct-surface, var(--sl-color-gray-6));
+    color: var(--n0ct-text-muted, var(--sl-color-gray-3));
+    font: inherit;
+    font-size: .68rem;
+  }
+
+  .n0ct-search-dialog {
+    width: min(44rem, calc(100% - 2rem));
+    max-width: none;
+    max-height: min(42rem, calc(100% - 3rem));
+    margin: 4.5rem auto auto;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--n0ct-border-strong, var(--sl-color-gray-5));
+    border-radius: .9rem;
+    background: var(--n0ct-surface, var(--sl-color-gray-6));
+    color: var(--n0ct-text-primary, var(--sl-color-text));
+    box-shadow: var(--n0ct-shadow-popover, var(--sl-shadow-lg));
+  }
+
+  .n0ct-search-dialog::backdrop {
+    background: rgb(4 6 14 / 72%);
+    backdrop-filter: blur(5px);
+  }
+
+  .n0ct-search-frame {
+    display: flex;
+    flex-direction: column;
+    max-height: inherit;
+    padding: 1rem;
+    gap: .8rem;
+  }
+
+  .n0ct-search-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .n0ct-search-label { font-weight: 650; }
+  .n0ct-search-top-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .8rem;
+  }
+
+  .n0ct-search-blog-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: .38rem;
+    color: var(--n0ct-text-secondary, var(--sl-color-gray-2));
+    font-size: .78rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .n0ct-search-blog-filter input {
+    width: .86rem;
+    height: .86rem;
+    margin: 0;
+    accent-color: var(--n0ct-brand-primary, var(--sl-color-accent));
+    cursor: pointer;
+  }
+
+  .n0ct-search-close {
+    border: 0;
+    background: transparent;
+    color: var(--n0ct-text-accent, var(--sl-color-text-accent));
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .n0ct-search-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .75rem .85rem;
+    border: 1px solid var(--n0ct-border, var(--sl-color-gray-5));
+    border-radius: .7rem;
+    background: var(--n0ct-surface-elevated, var(--sl-color-black));
+    color: var(--n0ct-text-muted, var(--sl-color-gray-3));
+  }
+
+  .n0ct-search-input-wrap:focus-within {
+    border-color: var(--n0ct-border-focus, var(--sl-color-accent));
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--sl-color-accent) 22%, transparent);
+  }
+
+  .n0ct-search-input-wrap input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--n0ct-text-primary, var(--sl-color-white));
+    font: inherit;
+    font-size: 1rem;
+  }
+
+  .n0ct-search-input-wrap input::placeholder { color: var(--n0ct-text-muted, var(--sl-color-gray-3)); }
+  .n0ct-search-status {
+    margin: 0;
+    color: var(--n0ct-text-muted, var(--sl-color-gray-3));
+    font-size: .78rem;
+  }
+
+  .n0ct-search-results {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: min(29rem, 58vh);
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    list-style: none;
+    gap: .55rem;
+  }
+
+  .n0ct-search-result {
+    padding: .85rem .95rem;
+    border: 1px solid var(--n0ct-border, var(--sl-color-gray-5));
+    border-radius: .68rem;
+    background: var(--n0ct-surface-elevated, var(--sl-color-black));
+    transition: border-color 140ms ease, box-shadow 140ms ease;
+  }
+
+  .n0ct-search-result:hover,
+  .n0ct-search-result:focus-within {
+    border-color: var(--n0ct-border-focus, var(--sl-color-accent));
+    box-shadow: var(--n0ct-shadow-soft, 0 2px 12px rgb(0 0 0 / 12%));
+  }
+
+  .n0ct-search-result-main {
+    display: block;
+    padding: .08rem .12rem .16rem;
+    border-radius: .3rem;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .n0ct-search-result-main:focus-visible,
+  .n0ct-search-breadcrumb:focus-visible {
+    outline: 2px solid var(--n0ct-border-focus, var(--sl-color-accent));
+    outline-offset: 2px;
+  }
+
+  .n0ct-search-result-heading { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
+  .n0ct-search-result-title { color: var(--n0ct-text-primary, var(--sl-color-white)); font-weight: 700; line-height: 1.35; }
+  .n0ct-search-result-main:hover .n0ct-search-result-title { color: var(--n0ct-text-accent, var(--sl-color-text-accent)); }
+  .n0ct-search-scope {
+    flex: none;
+    padding: .15rem .42rem;
+    border-radius: 999px;
+    background: var(--n0ct-surface, var(--sl-color-gray-6));
+    color: var(--n0ct-text-muted, var(--sl-color-gray-3));
+    font-size: .66rem;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  .n0ct-search-excerpt { margin: .45rem 0 0; color: var(--n0ct-text-secondary, var(--sl-color-gray-2)); font-size: .82rem; line-height: 1.55; }
+  .n0ct-search-excerpt mark { color: var(--n0ct-text-primary, var(--sl-color-white)); background: color-mix(in srgb, var(--sl-color-accent) 24%, transparent); }
+  .n0ct-search-subresults { display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin-top: .55rem; }
+  .n0ct-search-breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    gap: .32rem;
+    padding: .16rem .45rem;
+    border: 1px solid var(--n0ct-border, var(--sl-color-gray-5));
+    border-radius: .38rem;
+    color: var(--n0ct-text-secondary, var(--sl-color-gray-2));
+    background: var(--n0ct-surface, var(--sl-color-gray-6));
+    font-size: .74rem;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+
+  .n0ct-search-breadcrumb:hover {
+    border-color: var(--n0ct-border-focus, var(--sl-color-accent));
+    color: var(--n0ct-text-primary, var(--sl-color-white));
+    background: var(--n0ct-interactive-hover, var(--sl-color-gray-5));
+  }
+
+  .n0ct-search-breadcrumb-page { color: var(--n0ct-text-muted, var(--sl-color-gray-3)); }
+  .n0ct-search-breadcrumb-separator { color: var(--n0ct-text-accent, var(--sl-color-text-accent)); font-size: .9rem; font-weight: 800; }
+  .n0ct-search-breadcrumb-section { color: var(--n0ct-text-primary, var(--sl-color-white)); font-weight: 600; }
+
+  @media (max-width: 49.999rem) {
+    .n0ct-search-trigger { width: 2.5rem; justify-content: center; padding: 0; border: 0; background: transparent; }
+    .n0ct-search-trigger > span,
+    .n0ct-search-trigger kbd { display: none; }
+    .n0ct-search-dialog {
+      width: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      height: 100%;
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+    }
+    .n0ct-search-frame { height: 100%; max-height: 100%; padding: 1rem; }
+    .n0ct-search-results { max-height: none; flex: 1; }
+    .n0ct-search-result-heading { flex-direction: column; gap: .35rem; }
+  }
+</style>
