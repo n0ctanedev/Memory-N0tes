@@ -559,8 +559,10 @@ $
 Therefore,
 
 $
-\boxed{\vec a\cdot\vec b=-10,\qquad
+\begin{gathered}
+\boxed{\vec a\cdot\vec b=-10,\qquad\\
 \theta=\cos^{-1}\left(-\frac2{\sqrt5}\right)}.
+\end{gathered}
 $
 
 ### Q26 — Angle in a triangle from position vectors
@@ -572,8 +574,10 @@ For $A(1,0,2)$, $B(0,3,1)$ and $C(5,2,0)$, find $\angle ABC$.
 **Solution**
 
 $
-\overrightarrow{BA}=A-B=(1,-3,1),\qquad
+\begin{gathered}
+\overrightarrow{BA}=A-B=(1,-3,1),\qquad\\
 \overrightarrow{BC}=C-B=(5,-1,-1).
+\end{gathered}
 $
 
 $
@@ -581,8 +585,10 @@ $
 $
 
 $
-|\overrightarrow{BA}|=\sqrt{11},\qquad
+\begin{gathered}
+|\overrightarrow{BA}|=\sqrt{11},\qquad\\
 |\overrightarrow{BC}|=\sqrt{27}=3\sqrt3.
+\end{gathered}
 $
 
 Hence,
