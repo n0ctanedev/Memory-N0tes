@@ -30,7 +30,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 - Curate notes from the correct subject source and syllabus.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
-- In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `<!-- reference-formula -->` before each boxed block in migrated notes pages.
+- In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `{/* reference-formula */}` before each boxed block in migrated notes pages.
 
 ## 4. Create optional reference pages
 
