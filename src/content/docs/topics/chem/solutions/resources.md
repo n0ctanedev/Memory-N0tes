@@ -11,11 +11,12 @@ sidebar:
 ## Board scope and references
 
 - [CHSE Odisha Class XII Chemistry syllabus (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — Unit I, Solutions: 10 periods and 7 marks. This is the syllabus baseline used for the board scope.
+- [Sikhya Jyoti CHSE question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for available CHSE papers. The current public listing did not provide a chapter-level question plus authoritative key suitable for labelling a Solutions item as a verified PYQ.
 - [CHSE Odisha Chemistry Question Bank (2023)](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official chapter-wise question bank for Solutions. It is a question-bank source, **not** a record of past examination questions. Several legacy prompts in older material address normality, viscosity or surface tension; those are excluded where they are not in the current Unit I syllabus.
 - [Government of Odisha Class XII CHSE Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — secondary CHSE-pattern practice reference. It was prepared against an earlier examination pattern and is filtered against the current syllabus before use.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — official reference for chapter explanations, standard data, examples and derivations.
 
-The 30 board questions are independently written CHSE-pattern practice based on the current syllabus and the topics represented in the official CHSE question bank / government workbook. They are labelled **Probable**, not PYQs. Their wording and numerical values are not represented as verbatim reproductions of a publisher’s exercise.
+The 30 board questions are independently written CHSE-pattern practice based on the current syllabus and the topics represented in the official CHSE question bank / government workbook. They are labelled **Probable**, not PYQs: no in-scope Solutions question with a sufficiently verifiable CHSE paper identity and authoritative answer record was selected for this bank. Their wording and numerical values are not represented as verbatim reproductions of a publisher’s exercise.
 
 ## Entrance scope and official references
 
