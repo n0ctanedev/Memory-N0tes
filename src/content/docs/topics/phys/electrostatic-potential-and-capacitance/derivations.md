@@ -75,8 +75,10 @@ On the negative axial side the potential has the opposite sign.
 For $r>R$, the field is $E=kQ/r^2$. Taking zero at infinity:
 
 $
-V(r)=-\int_\infty^r\frac{kQ}{r'^2}\,dr'
-=\frac{kQ}{r}
+\begin{aligned}
+V(r)&=-\int_\infty^r\frac{kQ}{r'^2}\,dr'\\
+&=\frac{kQ}{r}
+\end{aligned}
 $
 
 Inside the shell, the electric field is zero. Thus the potential is constant and equals the surface value $kQ/R$:
