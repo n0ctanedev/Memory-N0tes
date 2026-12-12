@@ -34,10 +34,10 @@ $
 \text{Mass \%}=\frac{w_{\text{solute}}}{w_{\text{solution}}}\times100
 $
 
-**Volume percentage**
+**Mass by volume percentage** — grams of solid solute per 100 mL final solution.
 
 $
-\text{Volume \%}=\frac{V_{\text{solute}}}{V_{\text{solution}}}\times100
+\text{Mass by volume \%}=\frac{w_{\text{solute}}(\mathrm g)}{V_{\text{solution}}(\mathrm{mL})}\times100
 $
 
 **Parts per million**
