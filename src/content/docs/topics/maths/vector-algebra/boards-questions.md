@@ -320,10 +320,10 @@ Show that the sum of the eight position vectors drawn from the centre of a regul
 Opposite vertices occur in four pairs. The position vectors in each opposite pair have equal magnitude and opposite directions:
 
 $
-\vec r_1+\vec r_5=\vec0,\quad
-\vec r_2+\vec r_6=\vec0,\quad
-\vec r_3+\vec r_7=\vec0,\quad
-\vec r_4+\vec r_8=\vec0.
+\begin{aligned}
+\vec r_1+\vec r_5&=\vec0,&\vec r_2+\vec r_6&=\vec0,\\
+\vec r_3+\vec r_7&=\vec0,&\vec r_4+\vec r_8&=\vec0.
+\end{aligned}
 $
 
 Adding the four equations,
@@ -433,8 +433,10 @@ For $P(2,-1,-1)$ and $Q(-1,-3,2)$, find $\overrightarrow{PQ}$, its magnitude and
 **Solution**
 
 $
-\overrightarrow{PQ}=(-3,-2,3),\qquad
-|\overrightarrow{PQ}|=\sqrt{9+4+9}=\sqrt{22}.
+\begin{aligned}
+\overrightarrow{PQ}&=(-3,-2,3),\\
+|\overrightarrow{PQ}|&=\sqrt{9+4+9}=\sqrt{22}.
+\end{aligned}
 $
 
 Therefore,
@@ -496,15 +498,19 @@ For $\vec a=2\hat i+4\hat j-5\hat k$ and $\vec b=\hat i+2\hat j+3\hat k$, find t
 **Solution**
 
 $
-\vec a+\vec b=3\hat i+6\hat j-2\hat k,\qquad
-|\vec a+\vec b|=\sqrt{9+36+4}=7.
+\begin{aligned}
+\vec a+\vec b&=3\hat i+6\hat j-2\hat k,\\
+|\vec a+\vec b|&=\sqrt{9+36+4}=7.
+\end{aligned}
 $
 
 Therefore,
 
 $
-\boxed{\hat u=\frac{3\hat i+6\hat j-2\hat k}{7},\qquad
-(l,m,n)=\left(\frac37,\frac67,-\frac27\right)}.
+\boxed{\begin{gathered}
+\hat u=\frac{3\hat i+6\hat j-2\hat k}{7},\\
+(l,m,n)=\left(\frac37,\frac67,-\frac27\right)
+\end{gathered}}
 $
 
 ### Q24 — Parallel line segments
