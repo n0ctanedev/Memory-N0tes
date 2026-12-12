@@ -9,7 +9,6 @@ let chapterCount = 0;
 // set only in the PR that brings every applicable bank in that chapter up to the
 // strict minimums. Never add newly authored chapters here.
 const LEGACY_QUESTION_BANK_CHAPTERS = new Set([
-  "chem/solutions",
   "phys/electric-charges-and-fields",
   "phys/electrostatic-potential-and-capacitance",
 ]);
