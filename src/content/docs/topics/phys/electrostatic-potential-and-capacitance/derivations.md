@@ -1,18 +1,18 @@
 ---
 title: "Electrostatic Potential and Capacitance — Derivations"
-description: "NCERT derivations and standard capacitor results for Class XII Physics"
+description: "Step-by-step derivations of electric potential, parallel-plate capacitance, capacitor combinations and stored energy."
 sidebar:
   label: "Derivations"
-  order: 3
+  order: 4
 ---
 
 # Electrostatic Potential and Capacitance — Derivations
 
-<small>For CHSE theory answers, note that the rationalised syllabus asks for capacitor energy formulae only and excludes their derivation. The derivations here are retained for NCERT/JEE/NEET understanding.</small>
+**CHSE reminder:** the rationalised Board outline includes the formulae for energy stored in a capacitor but does not require the energy derivation. The derivation below is retained for NCERT/JEE/NEET understanding.
 
-## Obtain the potential due to a point charge.
+## Potential due to a point charge
 
-For a source charge $q$, the radial electric field is $E= kq/r^2$. Potential at distance $r$, taking $V(\infty)=0$:
+For a point charge $q$, the electric field at radial distance $r'$ is $E_r= kq/r'^2$. Taking $V(\infty)=0$, the potential at distance $r$ is
 
 $
 \begin{aligned}
@@ -24,86 +24,153 @@ V(r)-V(\infty)
 \end{aligned}
 $
 
-Therefore:
+Therefore,
 
 $
 \boxed{V=\frac{1}{4\pi\varepsilon_0}\frac qr}
 $
 
-## Obtain the capacitance of a parallel-plate capacitor.
+The sign of $V$ is the sign of $q$.
 
-For large parallel plates of area $A$, carrying charges $+Q$ and $-Q$, neglect edge effects. Surface charge density is $\sigma=Q/A$. The field between the plates is $E=\sigma/\varepsilon_0$.
+## Potential difference in a uniform electric field
 
-Potential difference magnitude:
+Let a positive test charge move through displacement $d$ parallel to a uniform field $\vec E$. The work done by the field is $W_{\mathrm{field}}=qEd$. Potential difference is negative work per unit charge:
+
+$
+V_B-V_A=-\frac{W_{\mathrm{field}}}{q}
+$
+
+Hence,
+
+$
+\boxed{V_B-V_A=-Ed}
+$
+
+For displacement at angle $\theta$ to the field, replace $d$ by the component $d\cos\theta$.
+
+## Potential on the axial line of a short dipole
+
+Let the dipole charges $+q$ and $-q$ be at distances $a$ on either side of the centre. At an external axial point on the positive side, with $r>a$:
+
+$
+\begin{aligned}
+V
+&=k\left(\frac{q}{r-a}-\frac{q}{r+a}\right)\\
+&=kq\frac{(r+a)-(r-a)}{r^2-a^2}\\
+&=\frac{2kqa}{r^2-a^2}\\
+&=\frac{kp}{r^2-a^2}
+\end{aligned}
+$
+
+For a short dipole, $r\gg a$, so $r^2-a^2\approx r^2$:
+
+$
+\boxed{V_{\mathrm{axial}}\approx\frac{kp}{r^2}}
+$
+
+On the negative axial side the potential has the opposite sign.
+
+## Potential of a uniformly charged thin spherical shell
+
+For $r>R$, the field is $E=kQ/r^2$. Taking zero at infinity:
+
+$
+V(r)=-\int_\infty^r\frac{kQ}{r'^2}\,dr'
+=\frac{kQ}{r}
+$
+
+Inside the shell, the electric field is zero. Thus the potential is constant and equals the surface value $kQ/R$:
+
+$
+\boxed{
+V=
+\begin{cases}
+kQ/R,&r\le R\\
+kQ/r,&r>R
+\end{cases}
+}
+$
+
+## Capacitance of a parallel-plate capacitor
+
+For large parallel plates of area $A$, separated by $d$ in vacuum, the magnitude of the field between them is $E=\sigma/\varepsilon_0$. If the plates carry charges $\pm Q$, then $\sigma=Q/A$.
+
+The potential difference magnitude is
 
 $
 V=Ed=\frac{Qd}{\varepsilon_0A}
 $
 
-Therefore:
+Since $C=Q/V$:
 
 $
-\boxed{C=\frac QV=\frac{\varepsilon_0A}{d}}
+\boxed{C_0=\frac{\varepsilon_0A}{d}}
 $
 
-## Obtain the capacitance when the gap is completely filled by a dielectric.
+The result neglects fringing at the plate edges.
 
-For a dielectric of relative permittivity $K$, the capacitance is increased by a factor $K$:
+## Capacitance with a completely filling dielectric
 
-$
-\boxed{C=K\frac{\varepsilon_0A}{d}=KC_0}
-$
-
-## Obtain the equivalent capacitance for two capacitors in series.
-
-In series, each capacitor carries the same magnitude of charge $Q$. Total potential difference:
+A dielectric with relative permittivity $K$ increases capacitance by factor $K$ when it fills the entire gap:
 
 $
-V=V_1+V_2=\frac Q{C_1}+\frac Q{C_2}
+\boxed{C=K C_0=K\frac{\varepsilon_0A}{d}}
 $
 
-Since $V=Q/C_{\mathrm{eq}}$:
+## Equivalent capacitance in series
+
+For two capacitors in series, the same magnitude of charge $Q$ appears on each. Their potential differences add:
 
 $
-\frac Q{C_{\mathrm{eq}}}=Q\left(\frac1{C_1}+\frac1{C_2}\right)
+\begin{aligned}
+V&=V_1+V_2\\
+&=\frac Q{C_1}+\frac Q{C_2}\\
+&=\frac Q{C_{\mathrm{eq}}}
+\end{aligned}
 $
 
-Thus:
+Cancel $Q$:
 
 $
 \boxed{\frac1{C_{\mathrm{eq}}}=\frac1{C_1}+\frac1{C_2}}
 $
 
-## Obtain the equivalent capacitance for capacitors in parallel.
+For $n$ capacitors, add all reciprocal capacitances.
 
-In parallel, each capacitor has the same potential difference $V$. Total charge is the sum:
+## Equivalent capacitance in parallel
+
+Each parallel capacitor has the same potential difference $V$. Their charges add:
 
 $
-Q=Q_1+Q_2=C_1V+C_2V
+\begin{aligned}
+Q&=Q_1+Q_2\\
+&=C_1V+C_2V\\
+&=C_{\mathrm{eq}}V
+\end{aligned}
 $
 
-Since $Q=C_{\mathrm{eq}}V$:
+Therefore,
 
 $
 \boxed{C_{\mathrm{eq}}=C_1+C_2}
 $
 
-## Obtain the three equivalent forms of capacitor energy.
+## Energy stored in a capacitor — extended derivation
 
-The incremental work to move charge $dq$ onto a capacitor at potential $V=q/C$ is $dU=V\,dq$.
+This derivation is for NCERT/entrance understanding; it is **not required by the rationalised CHSE theory outline**.
+
+When a small charge $dq$ is transferred to an initially uncharged capacitor, the potential difference at that instant is $V=q/C$. The incremental work is $dU=V\,dq$.
 
 $
 \begin{aligned}
 U&=\int_0^Q\frac qC\,dq\\
+&=\frac1C\left[\frac{q^2}{2}\right]_0^Q\\
 &=\frac{Q^2}{2C}
 \end{aligned}
 $
 
-Using $Q=CV$:
+Using $Q=CV$ gives the equivalent forms:
 
 $
-\boxed{U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}}
+\boxed{U=\frac{Q^2}{2C}=\frac12QV=\frac12CV^2}
 $
-
-**CHSE note:** learn the three formulae for the Board syllabus; this derivation is not prescribed in the rationalised theory outline.
-

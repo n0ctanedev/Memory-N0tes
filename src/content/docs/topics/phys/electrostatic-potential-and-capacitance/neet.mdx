@@ -1,20 +1,21 @@
 ---
 title: "Electrostatic Potential and Capacitance — NEET"
-description: "NEET PYQs on dipole potential and capacitor battery conditions"
+description: "20 NEET-level questions on potential, conductors, dielectrics and capacitors, including three paraphrased 2024 PYQs."
 sidebar:
   label: "NEET"
-  order: 7
+  order: 8
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrostatic Potential and Capacitance — NEET
 
-Both PYQs below are adapted from **NEET (UG) 2024, booklet T3**. Wording and options are compactly paraphrased; question numbers and answer reasoning are retained.
+This bank contains **3 paraphrased NEET UG 2024 PYQs** from booklet T3 and **17 original Practice questions**. The PYQ booklet identity and question numbering were checked against a hosted scan; their worked answers were cross-checked against Aakash solution material. This is not represented as an official NTA final-answer-key citation. The latest published syllabus checked for this refactor is NEET UG 2026; recheck when the 2027 syllabus is released.
 
-<Quiz id="epc-neet-2024-t3-q16" title="NEET UG 2024 · Booklet T3 · Physics Q16">
-A dipole has moment magnitude $4\times10^{-6}\ \mathrm{C\,m}$. At an axial point 2 m from its centre, an assertion states that $V=\pm9\times10^3\ \mathrm V$. The reason states the axial far-field potential formula $V=\pm2kp/r^2$. Which choice is correct?
+## Verified NEET UG 2024 questions
+
+<Quiz id="epc-neet-2024-t3-q16" title="NEET UG 2024 · Booklet T3 · Physics Q16 · assertion–reason">
+A dipole has moment magnitude $4\times10^{-6}\ \mathrm{C\,m}$. At an axial point $2\ \mathrm m$ from its centre, the assertion states that the potential magnitude is $9\times10^3\ \mathrm V$. The reason states that the axial far-field potential is $V=\pm2kp/r^2$. Choose the correct statement.
 
 - [x] Assertion is true; reason is false.
 - [ ] Assertion is false; reason is true.
@@ -23,13 +24,39 @@ A dipole has moment magnitude $4\times10^{-6}\ \mathrm{C\,m}$. At an axial point
 
 ---
 
-For an axial far-field point, $V=\pm kp/r^2$, not $\pm2kp/r^2$. With $k=9\times10^9$, $p=4\times10^{-6}$ and $r=2\ \mathrm m$, $V=\pm9\times10^3\ \mathrm V$.
+For a distant axial point, $|V|=kp/r^2$, not $2kp/r^2$. Substituting $k=9\times10^9$, $p=4\times10^{-6}\ \mathrm{C\,m}$ and $r=2\ \mathrm m$:
+
+$
+|V|=\frac{9\times10^9\times4\times10^{-6}}{2^2}
+=9\times10^3\ \mathrm V
+$
+
+The assertion is true and the stated reason is false.
+</Quiz>
+
+<Quiz id="epc-neet-2024-t3-q33" title="NEET UG 2024 · Booklet T3 · Physics Q33">
+A thin uniformly charged spherical shell has radius $3\ \mathrm{cm}$ and charge $1\ \mu\mathrm C$. Find the potential difference between its centre C and a point P on its surface.
+
+- [ ] $3.0\times10^5\ \mathrm V$
+- [x] $0\ \mathrm V$
+- [ ] $-3.0\times10^5\ \mathrm V$
+- [ ] $6.0\times10^5\ \mathrm V$
+
+---
+
+The electric field inside a uniformly charged thin spherical shell is zero, so its potential is constant throughout the interior and equals the surface potential. Therefore $V_C-V_P=0$. The potential itself is not zero; it is $kQ/R=3.0\times10^5\ \mathrm V$.
 </Quiz>
 
 <Quiz id="epc-neet-2024-t3-q40" title="NEET UG 2024 · Booklet T3 · Physics Q40">
-A parallel-plate capacitor remains connected to a battery while its plates are moved closer. Which statements are correct?
+A parallel-plate capacitor remains connected to an ideal battery while its plates are moved closer. Consider the statements:
 
-A: stored charge increases. B: stored energy decreases. C: capacitance increases. D: Q/V remains unchanged. E: the product QV increases.
+A: stored charge increases.  
+B: stored energy decreases.  
+C: capacitance increases.  
+D: $Q/V$ remains unchanged.  
+E: the product $QV$ increases.
+
+Which set is correct?
 
 - [ ] B, D and E only
 - [ ] A, B and C only
@@ -38,14 +65,238 @@ A: stored charge increases. B: stored energy decreases. C: capacitance increases
 
 ---
 
-Battery connection fixes V. Reducing d increases C, so Q=CV and $U=\frac12 CV^2$ increase. Since Q/V=C, statement D is not unchanged; statement B is also false.
+The battery fixes $V$. Decreasing plate separation increases $C=\varepsilon_0A/d$. Therefore $Q=CV$ increases and $U=\frac12CV^2$ also increases, so B is false. Since $Q/V=C$, D is false. With $V$ fixed and $Q$ increased, $QV$ increases. Thus A, C and E are correct.
+</Quiz>
+
+## Potential and potential energy — Practice
+
+<Quiz id="epc-neet-01" title="Potential at an axial dipole point">
+A short dipole of moment $p$ is observed at a distant point on its positive axial side. Its potential is:
+
+- [ ] $2kp/r^3$
+- [x] $kp/r^2$
+- [ ] $kp/r^3$
+- [ ] Zero
+
+---
+
+The short-dipole potential is $V=kp\cos\theta/r^2$. On the positive axis, $\theta=0$, so $V=kp/r^2$.
+</Quiz>
+
+<Quiz id="epc-neet-02" title="Potential due to a negative point charge">
+The potential due to a charge $-q$ at distance $r$, with zero at infinity, is:
+
+- [ ] $+kq/r$
+- [x] $-kq/r$
+- [ ] $-kq/r^2$
+- [ ] Zero
+
+---
+
+$V=k(-q)/r=-kq/r$.
+</Quiz>
+
+<Quiz id="epc-neet-03" title="Work and potential energy">
+A charge $+2\ \mu\mathrm C$ moves from $V_A=10\ \mathrm V$ to $V_B=40\ \mathrm V$. The change in potential energy is:
+
+- [ ] $-60\ \mu\mathrm J$
+- [x] $+60\ \mu\mathrm J$
+- [ ] $+30\ \mu\mathrm J$
+- [ ] Zero
+
+---
+
+$\Delta U=q(V_B-V_A)=2\ \mu\mathrm C\times30\ \mathrm V=+60\ \mu\mathrm J$.
+</Quiz>
+
+<Quiz id="epc-neet-04" title="Equipotential surface">
+The electric field at a point on an equipotential surface is:
+
+- [ ] Tangential to the surface
+- [x] Normal to the surface, or zero
+- [ ] Necessarily zero
+- [ ] At $45^\circ$ to the surface
+
+---
+
+The tangential component would do work for a small displacement along the surface. Since the potential does not change along it, the electric field has no tangential component.
+</Quiz>
+
+## Conductors and dielectrics — Practice
+
+<Quiz id="epc-neet-05" title="Electrostatic equilibrium">
+For a conductor in electrostatic equilibrium, the electric field in its conducting material is:
+
+- [x] Zero
+- [ ] Uniform and non-zero
+- [ ] Proportional to depth
+- [ ] Infinite
+
+---
+
+Free charges redistribute until the internal electrostatic field vanishes.
+</Quiz>
+
+<Quiz id="epc-neet-06" title="Field at a conducting surface">
+Immediately outside a smooth conductor in vacuum, the electric field magnitude is:
+
+- [ ] $|\sigma|/(2\varepsilon_0)$
+- [x] $|\sigma|/\varepsilon_0$
+- [ ] $2|\sigma|/\varepsilon_0$
+- [ ] Zero
+
+---
+
+The conductor boundary condition gives $E_{\mathrm{outside}}=|\sigma|/\varepsilon_0$. The half-value belongs to an infinite non-conducting sheet.
+</Quiz>
+
+<Quiz id="epc-neet-07" title="Relative permittivity">
+The relative permittivity of a medium is defined as:
+
+- [ ] $\varepsilon_0/\varepsilon$
+- [x] $\varepsilon/\varepsilon_0$
+- [ ] $\varepsilon+\varepsilon_0$
+- [ ] $\varepsilon\varepsilon_0$
+
+---
+
+By definition, $K=\varepsilon/\varepsilon_0$.
+</Quiz>
+
+<Quiz id="epc-neet-08" title="Polarisation of a dielectric">
+The bound surface charges on a dielectric arise due to:
+
+- [ ] Complete electron transfer through the dielectric
+- [x] Polarisation of bound charges
+- [ ] Nuclear fission
+- [ ] A change in free-space permittivity
+
+---
+
+An external field displaces bound positive and negative charge centres slightly, producing polarisation and bound charges.
+</Quiz>
+
+## Capacitors — Practice
+
+<Quiz id="epc-neet-09" title="Capacitance calculation">
+A capacitor stores $60\ \mu\mathrm C$ at $12\ \mathrm V$. Its capacitance is:
+
+- [ ] $0.2\ \mu\mathrm F$
+- [ ] $2\ \mu\mathrm F$
+- [x] $5\ \mu\mathrm F$
+- [ ] $72\ \mu\mathrm F$
+
+---
+
+$C=Q/V=60/12=5\ \mu\mathrm F$.
+</Quiz>
+
+<Quiz id="epc-neet-10" title="Series combination">
+Two capacitors of $4\ \mu\mathrm F$ and $12\ \mu\mathrm F$ are connected in series. The equivalent capacitance is:
+
+- [ ] $16\ \mu\mathrm F$
+- [x] $3\ \mu\mathrm F$
+- [ ] $8\ \mu\mathrm F$
+- [ ] $48\ \mu\mathrm F$
+
+---
+
+$C_{\mathrm{eq}}=C_1C_2/(C_1+C_2)=48/16=3\ \mu\mathrm F$.
+</Quiz>
+
+<Quiz id="epc-neet-11" title="Parallel combination">
+Capacitors of $2\ \mu\mathrm F$ and $8\ \mu\mathrm F$ are connected in parallel. The equivalent capacitance is:
+
+- [ ] $4\ \mu\mathrm F$
+- [ ] $6\ \mu\mathrm F$
+- [x] $10\ \mu\mathrm F$
+- [ ] $16\ \mu\mathrm F$
+
+---
+
+$C_{\mathrm{eq}}=2+8=10\ \mu\mathrm F$.
+</Quiz>
+
+<Quiz id="epc-neet-12" title="Energy at fixed voltage">
+A capacitor remains connected to a battery while its capacitance increases. Its stored energy:
+
+- [ ] Decreases
+- [x] Increases
+- [ ] Remains fixed
+- [ ] Becomes zero
+
+---
+
+The voltage remains fixed and $U=\frac12CV^2$, so energy increases with capacitance.
+</Quiz>
+
+<Quiz id="epc-neet-13" title="Energy at fixed charge">
+A charged capacitor is disconnected from the battery. If its capacitance decreases to half, its energy:
+
+- [ ] Decreases to half
+- [ ] Remains the same
+- [x] Doubles
+- [ ] Becomes four times
+
+---
+
+With $Q$ fixed, $U=Q^2/(2C)$. Halving $C$ doubles the energy.
+</Quiz>
+
+<Quiz id="epc-neet-14" title="Dielectric fully inserted">
+A dielectric of relative permittivity $K=4$ completely fills a capacitor gap. The new capacitance is:
+
+- [ ] $C_0/4$
+- [ ] $2C_0$
+- [x] $4C_0$
+- [ ] $16C_0$
+
+---
+
+A completely filling dielectric multiplies capacitance by $K$, hence $C=4C_0$.
+</Quiz>
+
+<Quiz id="epc-neet-15" title="Parallel-plate spacing">
+The plate separation of a parallel-plate capacitor is doubled, with area unchanged. Its capacitance:
+
+- [ ] Doubles
+- [x] Halves
+- [ ] Becomes four times
+- [ ] Remains unchanged
+
+---
+
+$C=\varepsilon_0A/d$, so doubling $d$ halves $C$.
+</Quiz>
+
+<Quiz id="epc-neet-16" title="Capacitor energy formula">
+Which is the correct expression for energy stored in a capacitor?
+
+- [ ] $CV^2$
+- [x] $\frac12CV^2$
+- [ ] $2CV^2$
+- [ ] $C^2V/2$
+
+---
+
+The equivalent forms are $U=\frac12CV^2=\frac12QV=Q^2/(2C)$.
+</Quiz>
+
+<Quiz id="epc-neet-17" title="Series charge relation">
+In a series combination of ideal capacitors, the magnitude of charge on each capacitor is:
+
+- [x] Equal
+- [ ] Proportional to its capacitance
+- [ ] Inversely proportional to capacitance
+- [ ] Always zero
+
+---
+
+The series path has a common charge magnitude on each capacitor. Voltage division, not charge division, is inverse to capacitance.
 </Quiz>
 
 ## Results
 
 <QuizResults />
-<ExamScoreSummary schemeLabel="NEET raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is derived from native quiz results and is not a percentile or rank estimate.
-
-[NEET (UG) official portal](https://neet.nta.nic.in/)
+The three 2024 booklet T3 questions are paraphrased PYQs; the remaining 17 items are Practice. Native quiz results are not a percentile or rank estimate.
