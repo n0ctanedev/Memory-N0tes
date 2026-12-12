@@ -13,7 +13,7 @@ sidebar:
 - [Types of solutions and concentration](#types-of-solutions-and-concentration)
 - [Raoult’s law and relative lowering](#raoults-law-and-relative-lowering)
 - [Colligative properties](#colligative-properties)
-- [Osmotic pressure and integrated practice](#osmotic-pressure-and-integrated-practice)
+- [Colligative properties and osmotic pressure](#colligative-properties)
 
 ## Types of solutions and concentration
 
