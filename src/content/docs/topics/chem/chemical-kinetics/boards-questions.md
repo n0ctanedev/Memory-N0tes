@@ -66,9 +66,11 @@ $
 **Answer:** Divide the disappearance rate of each reactant and the appearance rate of product by its stoichiometric coefficient:
 
 $
-\boxed{r=-\frac{d[N_2]}{dt}
-=-\frac{1}{3}\frac{d[H_2]}{dt}
-=\frac{1}{2}\frac{d[NH_3]}{dt}}.
+\begin{aligned}
+r&=-\frac{d[N_2]}{dt}\\
+&=-\frac{1}{3}\frac{d[H_2]}{dt}\\
+&=\frac{1}{2}\frac{d[NH_3]}{dt}.
+\end{aligned}
 $
 
 The negative signs apply to reactants because their concentrations decrease.
@@ -143,8 +145,10 @@ $
 **Answer:** For a second-order rate law, $r=kC^2$. Rate has unit concentration/time, so
 
 $
-[k]=\frac{\mathrm{concentration/time}}{\mathrm{concentration}^2}
-=\mathrm{concentration^{-1}\,time^{-1}}.
+\begin{aligned}
+[k]&=\frac{\mathrm{concentration/time}}{\mathrm{concentration}^2}\\
+&=\mathrm{concentration^{-1}\,time^{-1}}.
+\end{aligned}
 $
 
 Using $\mathrm{mol\,L^{-1}}$ and seconds, the unit is $\mathrm{L\,mol^{-1}\,s^{-1}}$.
@@ -176,9 +180,10 @@ $
 At half-life, $[A]_t=[A]_0/2$, so
 
 $
-\frac{[A]_0}{2}=[A]_0-kt_{1/2}
-\quad\Longrightarrow\quad
-t_{1/2}=\frac{[A]_0}{2k}.
+\begin{aligned}
+\frac{[A]_0}{2}&=[A]_0-kt_{1/2}\\
+t_{1/2}&=\frac{[A]_0}{2k}.
+\end{aligned}
 $
 
 ### Q14 — A zero-order reaction has $[A]_0=0.60\ \mathrm{mol\,L^{-1}}$ and $k=0.015\ \mathrm{mol\,L^{-1}\,min^{-1}}$. Find its half-life.
@@ -188,8 +193,10 @@ $
 **Answer:** Use $t_{1/2}=[A]_0/(2k)$:
 
 $
-t_{1/2}=\frac{0.60}{2(0.015)}
-=\frac{0.60}{0.030}=20\ \mathrm{min}.
+\begin{aligned}
+t_{1/2}&=\frac{0.60}{2(0.015)}\\
+&=\frac{0.60}{0.030}=20\ \mathrm{min}.
+\end{aligned}
 $
 
 ### Q15 — A zero-order reaction starts at $0.90\ \mathrm{mol\,L^{-1}}$. After $20$ min, the concentration is $0.50\ \mathrm{mol\,L^{-1}}$. Calculate $k$.
@@ -235,8 +242,10 @@ $
 **Answer:**
 
 $
-t_{1/2}=\frac{0.693}{k}
-=\frac{0.693}{0.0231}=30.0\ \mathrm{min}.
+\begin{aligned}
+t_{1/2}&=\frac{0.693}{k}\\
+&=\frac{0.693}{0.0231}=30.0\ \mathrm{min}.
+\end{aligned}
 $
 
 ### Q18 — A first-order reaction is $75\%$ complete in $40$ min. Find its rate constant.
@@ -293,8 +302,11 @@ Here $k$ is the rate constant, $A$ is the frequency or pre-exponential factor, $
 **Answer:** The two-temperature Arrhenius expression is
 
 $
-\ln\frac{k_2}{k_1}=\frac{E_a}{R}
-\left(\frac{1}{T_1}-\frac{1}{T_2}\right).
+\begin{aligned}
+\ln\frac{k_2}{k_1}
+&=\frac{E_a}{R}\\
+&\quad\times\left(\frac{1}{T_1}-\frac{1}{T_2}\right).
+\end{aligned}
 $
 
 Substitute $k_2/k_1=4$, $T_1=300$ K and $T_2=320$ K:
