@@ -5,18 +5,20 @@ sidebar:
   label: "Formula Sheet"
   order: 2
 tags:
-  - "Chain rule"
-  - "Related rates"
   - "Rate of change"
-  - "Circle area"
-  - "Sphere volume"
+  - "Related rates"
+  - "Chain rule"
+  - "Implicit time differentiation"
+  - "Circle area rate"
+  - "Sphere volume rate"
   - "Increasing functions"
   - "Decreasing functions"
-  - "Stationary points"
   - "First derivative test"
   - "Second derivative test"
   - "Local maximum"
   - "Local minimum"
+  - "Absolute extrema"
+  - "Maximum product"
   - "Optimisation"
 ---
 
