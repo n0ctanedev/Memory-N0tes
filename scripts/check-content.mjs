@@ -11,7 +11,6 @@ let chapterCount = 0;
 const LEGACY_QUESTION_BANK_CHAPTERS = new Set([
   "chem/solutions",
   "maths/probability",
-  "maths/vector-algebra",
   "phys/electric-charges-and-fields",
   "phys/electrostatic-potential-and-capacitance",
 ]);
