@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — Boards Questions"
-description: "30 CHSE-scope questions with fully worked answers on charge, Coulomb force, point-charge electric fields and field lines."
+description: "31 CHSE-scope questions: one verified 2025(A) PYQ and 30 fully worked Practice questions."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -12,7 +12,7 @@ sidebar:
 
 [Charge and its properties](#charge-and-its-properties) · [Coulomb's law](#coulombs-law) · [Electric field](#electric-field) · [Electric-field lines](#electric-field-lines)
 
-The 30 questions are independently worded CHSE-syllabus practice. Their topic coverage was cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), then filtered to the rationalised CHSE 2024 theory syllabus. They are not verbatim reproductions, annual-paper PYQs or predictions. Marks shown are practice guidance.
+Q31 is a paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**. The other 30 questions are independently worded CHSE-syllabus Practice items, cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), then filtered to the rationalised CHSE 2024 theory syllabus. Marks on Practice items are guidance.
 
 ## Charge and its properties
 
@@ -436,3 +436,14 @@ In a field-line sketch, region A contains twice as many evenly spaced field line
 Describe the pattern and arrow direction of electric field lines around an isolated negative point charge.
 
 **Answer:** The lines are radial and symmetrically distributed around the charge. Their arrows point radially inward, terminating on the negative charge. A denser pattern would represent a larger field magnitude.
+
+
+## Verified CHSE PYQ
+
+### Q31 — Law governing the force between stationary charges
+
+**CHSE PYQ · 2025(A) · Group A Q1(a) · 1 mark**
+
+Which law describes the electrostatic force between two stationary point charges?
+
+**Answer:** **Coulomb's law.** It states that the magnitude of the force is directly proportional to the product of the magnitudes of the two charges and inversely proportional to the square of the separation. The force acts along the line joining the charges.

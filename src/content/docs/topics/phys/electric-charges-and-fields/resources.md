@@ -21,7 +21,7 @@ sidebar:
 
 ### Question provenance
 
-The Boards Questions page contains independently worded practice problems grounded in the concepts represented by the two official CHSE question-bank/workbook sources above. It does not claim that these practice items appeared in a CHSE annual or supplementary examination. No date, set, question number or paper code is assigned unless a specific official paper has been checked.
+The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Group A Q1(a)) and 30 independently worded CHSE-syllabus Practice problems grounded in the two official question-bank/workbook sources above. The year and item number are tied to the printed scan linked below; the scan is hosted by a third party, not by CHSE.
 
 ## Entrance-exam syllabus references
 
@@ -31,9 +31,12 @@ The Boards Questions page contains independently worded practice problems ground
 
 **Verified entrance PYQ:** JEE Main 2026, 2 April, Shift 1, Physics Q36 (perpendicular short-dipole fields). The question is paraphrased and checked against the [NTA final answer key](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) and the [official NTA question paper (Physics Q36)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf). Its dipole geometry is redrawn as an original SVG in `assets/jee-main-perpendicular-dipoles.svg`; it is not a copy of the paper image. All other JEE Main, JEE Advanced and NEET questions in this chapter are labelled original Practice.
 
-## CHSE paper cross-check
+## Verified CHSE PYQ and paper-scope audit
 
-A third-party-hosted scan of the [CHSE Physics 2024(A), Set B paper](https://media.getmyuni.com/assets/downloadables/cc35accc-7895-4fec-be4c-0dc451de6447.pdf) contains a dipole-field derivation item (printed page 14, Q8). That item falls outside the rationalised CHSE 2024 theory scope listed for this chapter, so it has deliberately not been imported into the Board bank. The scan's printed cover reads 2024(A), although the host article title describes it as a 2025 paper; the printed paper identity takes precedence. Check the [Sikhya Jyoti official CHSE question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) for the official record. No in-scope annual-paper PYQ has been verified for this chapter in this update.
+- **Included:** [CHSE Physics 2025(A) paper scan — printed first page](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/1.jpg). Group A Q1(a) asks which law governs the force between stationary electric charges. It is paraphrased as Q31; the answer is Coulomb's law. The printed paper cover identifies the annual paper as 2025(A). This is a third-party-hosted scan, not an official CHSE-hosted copy; use the [Sikhya Jyoti official question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) for the authoritative archive.
+- **Excluded as outside current Board scope:** the same 2025(A) scan has a Gauss-law/line-charge question (printed page 17, Group C Q3(b)), and a later question on dipole torque and field inside a spherical shell (printed page 21, Group D Q5). The 2024(A) Set B scan also includes a dipole-field derivation (printed Q8). Those are useful entrance/NCERT topics but are not in the rationalised CHSE 2024 theory scope listed for this chapter, so they are not presented as Board PYQs here.
+
+The included item is paraphrased rather than reproduced verbatim. The 2025(A) scan was checked directly at the printed question page; the official portal is linked for independent verification.
 
 ## Revision-video verification
 

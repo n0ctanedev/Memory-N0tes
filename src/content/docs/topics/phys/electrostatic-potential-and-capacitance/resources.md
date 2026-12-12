@@ -19,12 +19,14 @@ sidebar:
 - [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — Chapter 2 includes fill-in-the-blank and objective questions on potential, potential difference, capacitors, combinations and dielectric concepts. It is a question bank, not an annual examination paper.
 - [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter Two exercises. It follows an older examination pattern; selected concepts were checked against the rationalised 2024 syllabus before use.
 
-The Boards Questions page contains one paraphrased CHSE PYQ (2024(A), Set B, Group A Q1(d)) and 30 independently worded practice questions. The PYQ asks for the ratio of the equivalent capacitances of two equal capacitors in series and parallel; the paper identity and printed question number were checked in the scan below.
+The Boards Questions page contains two paraphrased CHSE PYQs—2024(A), Set B, Group A Q1(d), and 2025(A), Group A Q1(c)—plus 30 independently worded Practice questions. Both selected PYQs concern series/parallel combinations of capacitors and fit the chapter's CHSE theory outline.
 
 ### Verified CHSE PYQ
 
 - [Third-party scan of a CHSE Physics question paper](https://media.getmyuni.com/assets/downloadables/cc35accc-7895-4fec-be4c-0dc451de6447.pdf) — the printed cover identifies the paper as **2024(A), Set B**, code 603 R/E. Printed page 4, Group A Q1(d), asks for the ratio of the equivalent capacitance of two equal capacitors connected in series and in parallel. It is paraphrased as Q28 in the Boards Questions page; the result is $C_s/C_p=1/4$.
-- **Important source-date correction:** the host article describes the file as a 2025 paper, but the PDF's own cover reads 2024(A). The chapter records it as 2024(A), not 2025. This is a third-party mirror rather than an official-hosted copy; compare with the [Sikhya Jyoti CHSE official question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper).
+- **Important source-date correction:** the host article describes the 2024(A) Set B file as a 2025 paper, but the PDF's own cover reads 2024(A). The chapter records it as 2024(A), not 2025. This is a third-party mirror rather than an official-hosted copy; compare with the [Sikhya Jyoti CHSE official question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper).
+
+- [CHSE Physics 2025(A) paper scan — printed first page](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/1.jpg) and [scan image 2 (printed page 3)](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/2.jpg) — the cover identifies the annual paper as **2025(A)**. Group A Q1(c) gives the series equivalent of two identical capacitors as $3\ \mu\mathrm F$ and the parallel equivalent as $12\ \mu\mathrm F$; each capacitor is $6\ \mu\mathrm F$. Paraphrased as Q29 in Boards Questions. This is a third-party-hosted scan, not an official CHSE-hosted file; compare it with the [Sikhya Jyoti official CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper).
 
 ## Entrance-exam syllabus and paper references
 

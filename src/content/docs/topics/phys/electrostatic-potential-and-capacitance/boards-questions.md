@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "31 CHSE-scope questions: one verified 2024(A) PYQ and 30 practice questions with fully worked answers."
+description: "32 CHSE-scope questions: two verified PYQs from 2024(A) and 2025(A), plus 30 fully worked Practice questions."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -12,7 +12,7 @@ sidebar:
 
 [Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and dielectrics](#conductors-and-dielectrics) · [Capacitance and combinations](#capacitance-and-combinations) · [Stored energy and colour code](#stored-energy-and-colour-code)
 
-Q28 is a paraphrased **CHSE PYQ · 2024(A) · Set B · Group A Q1(d)**. The other 30 questions are independently worded practice items. Their topic coverage was cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), then filtered against the rationalised CHSE 2024 theory outline. Marks on practice items are guidance, not a claim about a specific examination year's distribution.
+Q28 and Q29 are paraphrased **CHSE PYQs** from 2024(A), Set B, Group A Q1(d), and 2025(A), Group A Q1(c), respectively. The other 30 questions are independently worded Practice items. Their topic coverage was cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), then filtered against the rationalised CHSE 2024 theory outline. Marks on Practice items are guidance.
 
 ## Potential and potential difference
 
@@ -372,7 +372,29 @@ $
 \frac{C_s}{C_p}=\frac{C/2}{2C}=\frac14
 $
 
-### Q29 — Formulae for capacitor energy
+### Q29 — Capacitance of two identical capacitors
+
+**CHSE PYQ · 2025(A) · Group A Q1(c) · 1 mark**
+
+Two identical capacitors connected in series have an equivalent capacitance of $3\ \mu\mathrm F$. When connected in parallel, their equivalent capacitance is $12\ \mu\mathrm F$. Calculate the capacitance of each capacitor.
+
+**Answer:** Let the capacitance of each capacitor be $C$.
+
+For two identical capacitors in series,
+
+$
+C_s=\frac C2=3\ \mu\mathrm F
+$
+
+Hence $C=6\ \mu\mathrm F$. Checking the parallel combination,
+
+$
+C_p=2C=12\ \mu\mathrm F
+$
+
+which agrees with the given value. Each capacitor has capacitance $6\ \mu\mathrm F$.
+
+### Q30 — Formulae for capacitor energy
 
 **Practice · 2 marks**
 
@@ -384,7 +406,7 @@ $
 U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}
 $
 
-### Q30 — Numerical capacitor energy
+### Q31 — Numerical capacitor energy
 
 **Practice · 2 marks**
 
@@ -402,7 +424,7 @@ $
 
 The stored energy is $2.0\times10^{-2}\ \mathrm J$.
 
-### Q31 — Capacitor colour code
+### Q32 — Capacitor colour code
 
 **Practice · 2 marks**
 
