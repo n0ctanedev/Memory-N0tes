@@ -140,11 +140,43 @@ async function checkFormulaSheet(file, label) {
   }
 }
 
+function checkReferenceFormulaNotes(data, label) {
+  const markers = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}/g)];
+  const markedBlocks = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
+
+  if (markers.length !== markedBlocks.length) {
+    errors.push(label + ": every reference-formula marker must immediately precede one display-math block");
+  }
+  for (const [index, match] of markedBlocks.entries()) {
+    if (!/\\boxed\s*\{/.test(match[1])) {
+      errors.push(label + ": reference formula " + (index + 1) + " is not boxed");
+    }
+  }
+
+  const boxed = [...data.matchAll(/\\boxed\s*\{/g)];
+  if (boxed.length !== markedBlocks.length) {
+    errors.push(label + ": every boxed overview formula must have a reference-formula marker");
+  }
+
+  const workedExamples = [...data.matchAll(/^\*\*Worked (?:type|example)\b[^\n]*$/gm)];
+  for (const example of workedExamples) {
+    const rest = data.slice(example.index);
+    const nextHeading = rest.slice(1).search(/^##\s+/m);
+    const section = nextHeading < 0 ? rest : rest.slice(0, nextHeading + 1);
+    if (/\\boxed\s*\{/.test(section)) {
+      errors.push(label + ": worked-example results must remain unboxed (" + example[0] + ")");
+    }
+  }
+}
+
 async function checkPage(file, subject, chapter, name) {
   const label = subject + (chapter ? "/" + chapter : "") + "/" + name;
   const data = await readFile(file, "utf8");
   pageCount++;
   checkFrontmatter(data, label);
+  if (subject === "maths" && ["integrals", "applications-of-derivatives"].includes(chapter) && name === "index.mdx") {
+    checkReferenceFormulaNotes(data, label);
+  }
 
   const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
   if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);

@@ -12,6 +12,14 @@ Keep the existing overview's content structure and presentation. The extension c
 - Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
 - PCB notes use NCERT terminology and treatment while respecting CHSE scope.
 
+## Reference formulas in chapter-overview notes
+
+- In Maths chapter-overview notes, visibly box the reusable formulas, standard integral/derivative forms, named identities, laws, theorem statements and test criteria students should recall or apply.
+- Give each important reference formula its own display-math block. Do not compress a long list of unrelated identities into one aligned block; separate them with blank lines so each formula is easy to scan.
+- Do **not** box a worked example's last line merely because it is the final answer. Keep example calculations and context-specific numerical/algebraic answers unboxed; show the reasoning normally.
+- Keep assumptions, domains, case conditions and explanatory setup outside the box unless they are inseparable from the statement. A reusable identity belongs in a reference box; a one-off calculation does not.
+- In the two migrated Maths overview pages (Integrals and Applications of Derivatives), precede every boxed reference-formula display block with `{/* reference-formula */}`. The content check verifies the marker, box and worked-example separation.
+
 ## KaTeX — strict correctness
 
 KaTeX correctness is mandatory, especially in Maths.
@@ -24,7 +32,7 @@ KaTeX correctness is mandatory, especially in Maths.
 - Use source-consistent notation. Define symbols, units, domains, sign conventions and validity conditions.
 - Chemical species and reactions use mhchem inside math, for example $\ce{2H2 + O2 -> 2H2O}$.
 - Multiline derivations use valid aligned or gathered environments. Alignment points must be correct. Do not start a row with a bare equals sign or nest math environments.
-- Use \boxed{...} for final results where helpful. Do not box every intermediate step in ordinary notes.
+- In chapter-overview notes, box reusable reference formulas and identities as described above. Do not box worked-example final answers or intermediate working merely to emphasise the last line.
 
 Visually review rendered math and run the KaTeX check. Fix syntax errors instead of replacing expressions with plain-text approximations.
 
@@ -53,7 +61,7 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 
 Create `formula-sheet.md` when a chapter or subject benefits from a dedicated formula reference.
 
-Use a consistent **setup / conditions → final result** layout:
+Use a consistent **setup / conditions → final result** layout. This is a separate rule for `formula-sheet.md`; do not apply it mechanically to the chapter-overview notes, which also box important reusable identities and criteria:
 
 - Box only the final formula or final result that the student should recall or apply. Precede each boxed display-result block with the hidden source marker `<!-- formula-result -->`; this lets the content validator check final results without mistakenly requiring setup/case expressions to be boxed.
 - Do not box definitions, substitutions, variable declarations, assumptions, domain restrictions, sign conventions, validity conditions, labels, case conditions or intermediate steps.

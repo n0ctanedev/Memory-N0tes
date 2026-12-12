@@ -30,10 +30,11 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 - Curate notes from the correct subject source and syllabus.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
+- In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `{/* reference-formula */}` before each boxed block in migrated notes pages.
 
 ## 4. Create optional reference pages
 
-Create relevant formula, rule and resources pages only when useful. Formula sheets use a setup/conditions → final-result layout: box only the final formula/result, leave conventions/cases/intermediate steps unboxed, and separate each variant with a blank line. Rule sheets use a compact table. Never create empty optional files.
+Create relevant formula, rule and resources pages only when useful. Formula sheets use their separate setup/conditions → final-result layout: box only final formula results, leave supporting identities/cases/intermediate steps unboxed where appropriate, and separate each variant with a blank line. Do not use the formula-sheet rule to strip reference-formula boxes from the chapter overview. Rule sheets use a compact table. Never create empty optional files.
 
 ## 5. Create derivations or diagrams
 
