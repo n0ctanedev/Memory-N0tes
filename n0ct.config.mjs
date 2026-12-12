@@ -239,7 +239,7 @@ const config = {
       },
     },
     pwa: {
-      appleTouchIcon: 'favicon.svg',
+      appleTouchIcon: 'pwa-192.png',
       notifications: {
         blog: { enabled: true, sender: 'Blog Updates' },
         announcements: { enabled: true, sender: 'Chapter Updates' },
