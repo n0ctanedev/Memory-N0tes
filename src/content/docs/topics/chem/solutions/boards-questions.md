@@ -37,17 +37,14 @@ The solute and solvent may each be gas, liquid or solid, subject to the physical
 
 **Answer:** Hydrogen dissolved in palladium is a solid solution with a gas as the solute and palladium as the solid solvent.
 
-### Q03 — Calculate the mass percentage of a solution made by dissolving 10 g of solute to obtain 50 g of solution.
+### Q03 — Calculate the mass percentage of a solution containing 12 g solute in 80 g total solution.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q9 (adapted)**
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q9 (independent numerical variant)**
 
 **Answer:**
 
 $
-\text{Mass percentage}
-=\frac{\text{mass of solute}}{\text{mass of solution}}\times100
-=\frac{10}{50}\times100
-=20\%.
+\text{Mass percentage}=\frac{12}{80}\times100=15\%.
 $
 
 ### Q04 — Define molarity and write its mathematical expression and unit.
@@ -62,23 +59,21 @@ $
 
 Its SI-compatible concentration unit commonly used in the chapter is $\mathrm{mol\,L^{-1}}$. The denominator is the volume of the **solution**, not the solvent.
 
-### Q05 — Calculate the molality of a solution containing 2.5 g ethanoic acid dissolved in 75 g benzene. Take the molar mass of ethanoic acid as 60 g mol⁻¹.
+### Q05 — Calculate the molality of 3.0 g benzoic acid dissolved in 100 g benzene. Take the molar mass of benzoic acid as 122 g mol⁻¹.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q10**
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q10 (independent numerical variant)**
 
 **Answer:**
 
-Moles of ethanoic acid:
-
 $
-n_2=\frac{2.5}{60}=0.04167\ \mathrm{mol}.
+n_2=\frac{3.0}{122}=0.02459\ \mathrm{mol}.
 $
 
-Mass of benzene $=75\ \mathrm g=0.075\ \mathrm{kg}$.
+Mass of benzene $=0.100\ \mathrm{kg}$.
 
 $
-m=\frac{0.04167}{0.075}
-=0.556\ \mathrm{mol\,kg^{-1}}.
+m=\frac{0.02459}{0.100}
+=0.246\ \mathrm{mol\,kg^{-1}}.
 $
 
 ### Q06 — A binary solution contains 1 mol of solute and 4 mol of solvent. Calculate the mole fraction of each component.
@@ -288,44 +283,38 @@ $
 
 The corrected relations include $\Delta T_b=iK_bm$, $\Delta T_f=iK_fm$ and $\Pi=iCRT$. Association gives $i<1$; dissociation gives $i>1$; no change in particle number gives $i=1$.
 
-### Q22 — A 5% (w/V) aqueous calcium chloride solution at 0°C has an osmotic pressure of 15 atm. Estimate its degree of dissociation. Take molar mass of $\ce{CaCl2}=111\ \mathrm{g\,mol^{-1}}$ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
+### Q22 — A 4% (w/V) aluminium chloride solution at 0°C has an osmotic pressure of 8.07 atm. Estimate its degree of dissociation. Take $M(\ce{AlCl3})=133.34\ \mathrm{g\,mol^{-1}}$ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q25 (5% concentration interpreted as w/V)**
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q25 (independent numerical variant)**
 
 **Answer:**
 
-A 5% (w/V) solution contains 5 g in 100 mL, so its concentration is:
+A 4% (w/V) solution contains 40 g solute per litre, so
 
 $
-C=\frac{50/111}{1}
-=0.4505\ \mathrm{mol\,L^{-1}}.
+C=\frac{40}{133.34}=0.3000\ \mathrm{mol\,L^{-1}}.
 $
 
-For the corresponding non-dissociated solute, the ideal osmotic pressure would be:
+For the non-dissociated solute,
 
 $
-\Pi_0=CRT
-=0.4505(0.0821)(273.15)
-\approx10.10\ \mathrm{atm}.
+\Pi_0=CRT=0.3000(0.0821)(273.15)
+\approx6.73\ \mathrm{atm}.
 $
 
 Thus,
 
 $
-i=\frac{\Pi_{\mathrm{observed}}}{\Pi_0}
-=\frac{15}{10.10}
-\approx1.485.
+i=\frac{8.07}{6.73}\approx1.20.
 $
 
-Calcium chloride dissociates into three ions: $\ce{CaCl2 -> Ca^{2+} + 2Cl-}$. Hence $i=1+2\alpha$.
+Aluminium chloride ideally dissociates into four ions: $\ce{AlCl3 -> Al^{3+} + 3Cl-}$. Therefore $i=1+3\alpha$:
 
 $
-\alpha=\frac{i-1}{2}
-\approx\frac{1.485-1}{2}
-=0.243.
+\alpha=\frac{1.20-1}{3}=0.0667.
 $
 
-The estimated degree of dissociation is **about 24.3%**. The stated 5% (w/V) convention is made explicit because the source question does not specify the percentage basis.
+The estimated degree of dissociation is **6.7%**. The concentration basis is explicitly stated as w/V.
 
 ## Long-answer practice
 
@@ -380,134 +369,112 @@ The degree of dissociation is **70%**.
 
 For dilute solutions, the changes are $\Delta T_b=K_bm$ and $\Delta T_f=K_fm$ for a non-electrolyte that does not associate or dissociate.
 
-### Q27 — Calculate the boiling point of a solution prepared by dissolving 15 g NaCl in 250 g water. Take $K_b=0.512\ \mathrm{K\,kg\,mol^{-1}}$ and molar mass of NaCl as 58.5 g mol⁻¹. Assume ideal complete dissociation.
+### Q27 — Calculate the boiling point of a solution prepared by dissolving 9.0 g KCl in 200 g water. Take $K_b=0.512\ \mathrm{K\,kg\,mol^{-1}}$ and $M(\ce{KCl})=74.5\ \mathrm{g\,mol^{-1}}$. Assume ideal complete dissociation.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q7 (complete-dissociation assumption stated)**
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q7 (independent numerical variant)**
 
 **Answer:**
 
-Moles of NaCl:
-
 $
-n=\frac{15}{58.5}=0.2564\ \mathrm{mol}.
+n=\frac{9.0}{74.5}=0.1208\ \mathrm{mol}.
 $
 
-Molality:
-
 $
-m=\frac{0.2564}{0.250}
-=1.0256\ \mathrm{mol\,kg^{-1}}.
+m=\frac{0.1208}{0.200}
+=0.6040\ \mathrm{mol\,kg^{-1}}.
 $
 
-For ideal complete dissociation of NaCl, $i=2$. Therefore,
+For ideal complete dissociation, $i=2$:
 
 $
 \Delta T_b=iK_bm
-=2(0.512)(1.0256)
-\approx1.05\ \mathrm K.
+=2(0.512)(0.6040)
+\approx0.618\ \mathrm K.
 $
 
-At 1 atm, pure water boils at approximately $100^\circ\mathrm C$. The solution boiling point is therefore about **$101.05^\circ\mathrm C$**.
+At 1 atm, pure water boils at approximately $100^\circ\mathrm C$. The solution boiling point is therefore about **$100.62^\circ\mathrm C$**.
 
-### Q28 — A non-volatile non-electrolyte solute of mass 0.50 g is dissolved in 39.0 g benzene. The vapour pressure of pure benzene is 0.850 bar and that of the solution is 0.845 bar. Calculate the molar mass of the solute. Molar mass of benzene is 78 g mol⁻¹.
+### Q28 — A 2.0 g non-volatile non-electrolyte solute is dissolved in 90 g benzene. At the same temperature, pure benzene has a vapour pressure of 0.950 bar while the solution has a vapour pressure of 0.940 bar. Calculate the solute molar mass. Take $M(\text{benzene})=78\ \mathrm{g\,mol^{-1}}$.
 
-**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q6 (adapted)**
+**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q6 (independent numerical variant)**
 
 **Answer:**
-
-Relative lowering of vapour pressure:
 
 $
 \frac{p^0-p}{p^0}
-=\frac{0.850-0.845}{0.850}
-=0.005882.
-$
-
-Moles of benzene:
-
-$
-n_1=\frac{39.0}{78}=0.500\ \mathrm{mol}.
-$
-
-For a non-volatile solute, relative lowering equals the solute mole fraction:
-
-$
-x_2=\frac{n_2}{n_1+n_2}.
-$
-
-So,
-
-$
-n_2=\frac{x_2}{1-x_2}n_1
-=\frac{0.005882}{0.994118}(0.500)
-\approx0.002959\ \mathrm{mol}.
+=\frac{0.950-0.940}{0.950}
+=0.010526.
 $
 
 $
-M_2=\frac{0.50}{0.002959}
-\approx169\ \mathrm{g\,mol^{-1}}.
+n_1=\frac{90}{78}=1.1538\ \mathrm{mol}.
 $
 
-### Q29 — Ethylene glycol is used as an automobile antifreeze. Calculate the freezing point of a solution containing 12.4 g ethylene glycol in 100 g water. Take $M=62.0\ \mathrm{g\,mol^{-1}}$ and $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$.
+For a non-volatile solute, the relative lowering is its mole fraction:
 
-**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q8 (adapted)**
+$
+x_2=\frac{n_2}{n_1+n_2}
+\quad\Longrightarrow\quad
+n_2=\frac{x_2}{1-x_2}n_1.
+$
+
+$
+n_2=\frac{0.010526}{0.989474}(1.1538)
+\approx0.01227\ \mathrm{mol}.
+$
+
+$
+M_2=\frac{2.0}{0.01227}
+\approx163\ \mathrm{g\,mol^{-1}}.
+$
+
+### Q29 — A 6.0 g urea sample is dissolved in 150 g water. Calculate the freezing point of the solution. Take $M(\text{urea})=60\ \mathrm{g\,mol^{-1}}$ and $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$.
+
+**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q8 (independent numerical variant)**
 
 **Answer:**
 
-Moles of ethylene glycol:
-
 $
-n=\frac{12.4}{62.0}=0.200\ \mathrm{mol}.
+n=\frac{6.0}{60}=0.100\ \mathrm{mol}.
 $
 
-Molality:
-
 $
-m=\frac{0.200}{0.100}
-=2.00\ \mathrm{mol\,kg^{-1}}.
+m=\frac{0.100}{0.150}
+=0.667\ \mathrm{mol\,kg^{-1}}.
 $
-
-Depression in freezing point:
 
 $
 \Delta T_f=K_fm
-=1.86(2.00)
-=3.72\ \mathrm K.
+=1.86(0.667)
+\approx1.24\ \mathrm K.
 $
 
-The freezing point of pure water is $273.15\ \mathrm K$. Hence,
+The freezing point of pure water is $273.15\ \mathrm K$:
 
 $
-T_f=273.15-3.72
-=269.43\ \mathrm K
-\approx-3.72^\circ\mathrm C.
+T_f=273.15-1.24=271.91\ \mathrm K
+\approx-1.24^\circ\mathrm C.
 $
 
-### Q30 — Calculate the osmotic pressure of a 5% (w/V) cane-sugar solution at 17°C. Take molar mass of sucrose as 342 g mol⁻¹ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
+### Q30 — A 3.42 g sucrose sample is dissolved and the final solution volume is made up to 250 mL at 27°C. Calculate its osmotic pressure. Take $M(\text{sucrose})=342\ \mathrm{g\,mol^{-1}}$ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
 
-**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q9 (5% interpreted as w/V)**
+**Probable · Government of Odisha CHSE Chemistry Workbook 2022, Solutions, Group C Q9 (independent numerical variant)**
 
 **Answer:**
 
-A 5% (w/V) solution contains 5 g sucrose per 100 mL solution. Its molar concentration is:
-
 $
-C=\frac{50/342}{1}
-=0.1462\ \mathrm{mol\,L^{-1}}.
+C=\frac{3.42/342}{0.250}
+=0.0400\ \mathrm{mol\,L^{-1}}.
 $
 
-Temperature:
-
 $
-T=17+273.15=290.15\ \mathrm K.
+T=27+273.15=300.15\ \mathrm K.
 $
 
-Sucrose is a non-electrolyte, so $i\approx1$.
+Sucrose is a non-electrolyte, so $i\approx1$:
 
 $
 \Pi=CRT
-=0.1462(0.0821)(290.15)
-\approx3.48\ \mathrm{atm}.
+=0.0400(0.0821)(300.15)
+\approx0.985\ \mathrm{atm}.
 $
-
-The estimated osmotic pressure is **3.48 atm**. The 5% (w/V) interpretation is stated because the source question does not specify the percentage basis.
