@@ -144,23 +144,29 @@ $
 For two temperatures, write the equation twice:
 
 $
-\ln k_1=\ln A-\frac{E_a}{RT_1},
-\qquad
-\ln k_2=\ln A-\frac{E_a}{RT_2}.
+\begin{aligned}
+\ln k_1&=\ln A-\frac{E_a}{RT_1},\\
+\ln k_2&=\ln A-\frac{E_a}{RT_2}.
+\end{aligned}
 $
 
 Subtract the first equation from the second:
 
 $
+\begin{aligned}
 \ln\frac{k_2}{k_1}
-=\frac{E_a}{R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right).
+&=\frac{E_a}{R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right).
+\end{aligned}
 $
 
 Thus:
 
 $
-\boxed{E_a=
-\frac{R\ln(k_2/k_1)}{(1/T_1)-(1/T_2)}}.
+\boxed{
+\begin{aligned}
+E_a&=\frac{R\ln(k_2/k_1)}{(1/T_1)-(1/T_2)}.
+\end{aligned}
+}
 $
 
 Use absolute temperatures. The result has units consistent with the chosen value of $R$.
