@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — Derivations"
-description: "NCERT derivations and standard results for Class XII electrostatics"
+description: "Reproducible derivations for electric-dipole fields, dipole torque and Gauss-law applications."
 sidebar:
   label: "Derivations"
   order: 3
@@ -8,11 +8,11 @@ sidebar:
 
 # Electric Charges and Fields — Derivations
 
-<small>Board-scope warning: the current CHSE rationalised theory outline does not list the dipole-field and Gauss-law derivations below. They are retained for complete NCERT/JEE/NEET revision.</small>
+The rationalised CHSE theory outline does not list the dipole-field or Gauss-law derivations in this chapter. They are included here for NCERT continuity and JEE/NEET preparation. Use the CHSE scope note on the overview page when planning board answers.
 
-## Obtain the far-field of a short electric dipole on its axial line.
+## Field on the axial line of a short dipole
 
-Place $+q$ and $-q$ at distances $a$ on either side of the centre. At an axial point distance $r$ from the centre, with $r\gg a$:
+Place $+q$ and $-q$ at $x=+a$ and $x=-a$, respectively. Let P lie on the positive axial side at coordinate $r$, where $r>a$. The fields due to the two charges are along opposite directions.
 
 $
 \begin{aligned}
@@ -20,34 +20,30 @@ E_{\mathrm{axial}}
 &=kq\left[\frac{1}{(r-a)^2}-\frac{1}{(r+a)^2}\right]\\
 &=kq\frac{(r+a)^2-(r-a)^2}{(r^2-a^2)^2}\\
 &=kq\frac{4ar}{(r^2-a^2)^2}\\
-&=\frac{2kpr}{(r^2-a^2)^2}
+&=k\frac{2pr}{(r^2-a^2)^2}
 \end{aligned}
 $
 
-For $r\gg a$, $(r^2-a^2)^2\approx r^4$:
+For a short dipole, $r\gg a$, so $(r^2-a^2)^2\approx r^4$.
 
 $
 \boxed{E_{\mathrm{axial}}\approx\frac{2kp}{r^3}}
 $
 
-Direction is along the dipole moment on the positive axial side.
+The field on the positive axial side points along the dipole moment.
 
-## Obtain the far-field of a short electric dipole on its equatorial line.
+## Field on the equatorial line of a short dipole
 
-At an equatorial point, horizontal components of the two charge fields add while vertical components cancel. The distance from either charge is $\sqrt{r^2+a^2}$.
+Let P lie on the perpendicular bisector at distance $r$ from the dipole centre. Its distance from either charge is $\sqrt{r^2+a^2}$. The components perpendicular to the dipole axis cancel; the components parallel to the axis add, opposite to $\vec p$.
 
 $
 \begin{aligned}
-E_{\mathrm{equatorial}} \\
-&=2\left(k\frac{q}{r^2+a^2}\right)\frac{a}{\sqrt{r^2+a^2}} \\
-&=\frac{2kqa}{(r^2+a^2)^{3/2}}
+E_{\mathrm{equatorial}}
+&=2\left(\frac{kq}{r^2+a^2}\right)
+\frac{a}{\sqrt{r^2+a^2}}\\
+&=\frac{2kqa}{(r^2+a^2)^{3/2}}\\
+&=\frac{kp}{(r^2+a^2)^{3/2}}
 \end{aligned}
-$
-
-Since $p=2qa$:
-
-$
-E_{\mathrm{equatorial}}=\frac{kp}{(r^2+a^2)^{3/2}}
 $
 
 For $r\gg a$:
@@ -58,28 +54,27 @@ $
 
 Its direction is opposite to $\vec p$.
 
-## Derive the torque on an electric dipole in a uniform electric field.
+## Torque on an electric dipole in a uniform field
 
-The forces on $+q$ and $-q$ are equal and opposite, each of magnitude $qE$. Their net force is zero, but they form a couple.
-
-The perpendicular separation of their lines of action is $2a\sin\theta$:
+A dipole with charges $+q$ and $-q$ separated by $2a$ is placed in a uniform field $\vec E$ at angle $\theta$ to $\vec p$. Each charge experiences a force of magnitude $qE$ in opposite directions. The resultant force is zero, but the perpendicular separation of the lines of action is $2a\sin\theta$.
 
 $
 \begin{aligned}
 \tau&=qE(2a\sin\theta)\\
+&=(2aq)E\sin\theta\\
 &=pE\sin\theta
 \end{aligned}
 $
 
-Thus:
+Using the right-hand rule:
 
 $
 \boxed{\vec\tau=\vec p\times\vec E}
 $
 
-## Apply Gauss's law to an infinite straight line of charge.
+## Field due to an infinitely long straight line of charge
 
-Choose a coaxial cylindrical Gaussian surface of radius $r$ and length $l$. The field is radial and constant on its curved surface; flux through the flat ends is zero.
+Take a coaxial cylindrical Gaussian surface of radius $r$ and length $l$ around a line charge of uniform density $\lambda$. By cylindrical symmetry, the electric field is radial and has constant magnitude on the curved surface. The flux through both end faces is zero.
 
 $
 \begin{aligned}
@@ -89,43 +84,53 @@ E(2\pi rl)&=\frac{\lambda l}{\varepsilon_0}
 \end{aligned}
 $
 
-Therefore:
+Therefore, the magnitude is
 
 $
 \boxed{E=\frac{|\lambda|}{2\pi\varepsilon_0r}}
 $
 
-## Apply Gauss's law to an infinite plane sheet.
+## Field due to an infinite plane sheet
 
-Use a pillbox Gaussian surface of cross-sectional area $A$ crossing the sheet. Equal flux leaves both flat faces; the curved surface contributes zero.
+Use a pillbox Gaussian surface of cross-sectional area $A$ crossing an infinite non-conducting sheet. The field is perpendicular to the sheet and has equal magnitude on both sides. The curved surface contributes zero flux.
 
 $
-2EA=\frac{|\sigma|A}{\varepsilon_0}
+\begin{aligned}
+\Phi_E&=EA+EA=2EA\\
+q_{\mathrm{enc}}&=\sigma A\\
+2EA&=\frac{\sigma A}{\varepsilon_0}
+\end{aligned}
 $
 
-Therefore:
+Hence,
 
 $
 \boxed{E=\frac{|\sigma|}{2\varepsilon_0}}
 $
 
-## Obtain the field of a uniformly charged thin spherical shell.
+Do not confuse this result with the field immediately outside a conducting surface, where the boundary condition gives $E=\sigma/\varepsilon_0$ in vacuum.
 
-For a spherical Gaussian surface of radius $r<R$, no charge is enclosed:
+## Field of a uniformly charged thin spherical shell
 
-$
-E(4\pi r^2)=0\quad\Longrightarrow\quad\boxed{E=0}
-$
-
-For $r>R$, the surface encloses the total charge $Q$:
+For a concentric Gaussian sphere of radius $r<R$, the enclosed charge is zero. Spherical symmetry makes the field magnitude constant on the Gaussian surface.
 
 $
-E(4\pi r^2)=\frac{Q}{\varepsilon_0}
+E(4\pi r^2)=0
 $
 
-Hence:
-
 $
-\boxed{E=\frac{1}{4\pi\varepsilon_0}\frac{|Q|}{r^2}}
+\boxed{E=0\quad(r<R)}
 $
 
+For $r>R$, the Gaussian sphere encloses the full charge $Q$:
+
+$
+\begin{aligned}
+E(4\pi r^2)&=\frac{Q}{\varepsilon_0}\\
+E&=\frac{1}{4\pi\varepsilon_0}\frac{|Q|}{r^2}
+\end{aligned}
+$
+
+$
+\boxed{E=k\frac{|Q|}{r^2}\quad(r>R)}
+$

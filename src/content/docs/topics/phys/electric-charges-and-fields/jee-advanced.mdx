@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Advanced"
-description: "Advanced electrostatics multi-select and reasoning practice"
+description: "20 multi-step and multi-select practice problems on electrostatic fields, dipoles, flux and Gauss-law symmetry."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,25 +10,287 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electric Charges and Fields — JEE Advanced
 
-This is an original advanced-level problem, not a PYQ. JEE Advanced marking changes by paper and section; the native quiz reports full-set correctness only and does not attempt a generic partial-credit score.
+The questions are original **Practice**, not claimed PYQs. They test multi-step reasoning, vector symmetry, approximations and Gauss-law selection. JEE Advanced 2027's syllabus page has not yet published its syllabus; recheck this bank when the official syllabus is released. The present content is based on the established electrostatics topic set.
 
-<Quiz id="ecf-adv-multi-01" title="Symmetric point charges · multi-select">
-Two identical positive point charges $+q$ are fixed at $x=-a$ and $x=+a$. Consider the origin O and a point P on the perpendicular bisector at distance $y$ from O. Select every correct statement.
+## Charge configurations and Coulomb interaction
 
-- [x] The net electric field at O is zero.
-- [x] The electric potential at O is $2kq/a$.
-- [x] The potential at P is $2kq/\sqrt{a^2+y^2}$.
-- [ ] The net electric field at P is zero for every $y>0$.
+<Quiz id="ecf-adv-01" title="Equilibrium of a third charge">
+Two identical positive charges $+Q$ are fixed at $x=-a$ and $x=+a$. A charge $q$ is placed at the origin. Which statements are correct?
+
+- [x] The net force on $q$ is zero for every value of $q$.
+- [x] The potential at the origin due to the fixed charges is $2kQ/a$.
+- [ ] The potential at the origin is zero.
+- [ ] The equilibrium is stable for every small displacement of $q$.
 
 ---
 
-At O, the fields cancel while potentials add. At P, both distances are $\sqrt{a^2+y^2}$, so the potentials add. The vertical field components at P point in the same direction, so the net field is generally non-zero.
+The fields at the origin cancel, so the force is zero for any test charge. Potentials add as scalars: $V=2kQ/a$. The zero-force location does not imply stable equilibrium in all directions.
+</Quiz>
+
+<Quiz id="ecf-adv-02" title="Stability along the line of two charges">
+Two equal positive charges are fixed at $x=\pm a$. A small positive test charge is displaced a little along the x-axis from the origin. The resulting force is:
+
+- [x] Towards the origin
+- [ ] Away from the origin
+- [ ] Zero to first order
+- [ ] Always perpendicular to the axis
+
+---
+
+For a small displacement $x>0$, the charge at $+a$ is closer and repels the test charge more strongly towards the left; the charge at $-a$ repels it towards the right with a smaller force. The net force is therefore towards the origin. The same restoring tendency holds for $x<0$.
+</Quiz>
+
+<Quiz id="ecf-adv-03" title="Maximum resultant force with constrained charge sum">
+Two positive charges have fixed sum $Q$. Which division maximises their mutual force at fixed separation?
+
+- [x] $Q/2$ and $Q/2$
+- [ ] $Q/3$ and $2Q/3$
+- [ ] $Q/4$ and $3Q/4$
+- [ ] $Q/5$ and $4Q/5$
+
+---
+
+For fixed sum, $q_1q_2=q_1(Q-q_1)$ is maximised at $q_1=Q/2$.
+</Quiz>
+
+<Quiz id="ecf-adv-04" title="Charge at the centre of a square">
+Four equal positive charges are fixed at the vertices of a square. The net electric field at the square's centre is:
+
+- [x] Zero
+- [ ] Directed towards one vertex
+- [ ] Directed away from all four vertices
+- [ ] Non-zero along a diagonal
+
+---
+
+Opposite vertices give equal and opposite field vectors at the centre. The two diagonal pairs cancel independently.
+</Quiz>
+
+## Field lines and dipoles
+
+![Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge.](./assets/field-lines.svg)
+
+<Quiz id="ecf-adv-05" title="Reading a field-line sketch">
+Use the field-line sketch above. Which statements are correct?
+
+- [x] The arrows around an isolated positive charge point outward.
+- [x] The arrows around an isolated negative charge point inward.
+- [x] Dipole field lines connect the positive and negative charges.
+- [ ] A field line can cross another field line at a point.
+
+---
+
+The field-line directions encode the local field vector. Lines start on positive charge and end on negative charge; they cannot cross because the field direction is unique.
+</Quiz>
+
+<Quiz id="ecf-adv-06" title="Axial versus equatorial dipole field">
+At the same large distance $r$ from a short dipole, the ratio of axial to equatorial field magnitudes is:
+
+- [ ] $1:1$
+- [x] $2:1$
+- [ ] $1:2$
+- [ ] $4:1$
+
+---
+
+The far-field magnitudes are $2kp/r^3$ axially and $kp/r^3$ equatorially.
+</Quiz>
+
+<Quiz id="ecf-adv-07" title="Dipole torque and energy">
+A dipole is at angle $\theta$ to a uniform field. Which statements are correct?
+
+- [x] Torque magnitude is $pE\sin\theta$.
+- [x] Potential energy is $-pE\cos\theta$.
+- [ ] The torque is maximum at $\theta=0$.
+- [x] Potential energy is minimum at $\theta=0$.
+
+---
+
+The torque is maximum at $90^\circ$, while the potential energy is minimum at parallel alignment, $\theta=0$.
+</Quiz>
+
+<Quiz id="ecf-adv-08" title="Dipole field direction">
+At a distant point on the equatorial line of an electric dipole, the electric field is:
+
+- [ ] Along the dipole moment
+- [x] Opposite to the dipole moment
+- [ ] Perpendicular to the dipole axis
+- [ ] Zero
+
+---
+
+The components along the dipole axis add in the direction from positive to negative charge; hence the field is opposite to $\vec p$.
+</Quiz>
+
+<Quiz id="ecf-adv-09" title="Torque from a vector orientation">
+A dipole has $\vec p=p\hat i$ and is placed in $\vec E=E(\hat i+\hat j)/\sqrt2$. The torque vector is:
+
+- [ ] $pE\hat i$
+- [ ] $pE\hat j$
+- [x] $(pE/\sqrt2)\hat k$
+- [ ] $-(pE/\sqrt2)\hat k$
+
+---
+
+$
+\vec\tau=\vec p\times\vec E
+=p\hat i\times\frac{E}{\sqrt2}(\hat i+\hat j)
+=\frac{pE}{\sqrt2}\hat k
+$
+</Quiz>
+
+## Flux and Gaussian surfaces
+
+<Quiz id="ecf-adv-10" title="Charge at a cube vertex">
+A point charge $q$ is placed at a vertex of a cube. The net flux through the three faces not meeting at that vertex is:
+
+- [x] $q/(8\varepsilon_0)$
+- [ ] $q/(6\varepsilon_0)$
+- [ ] $q/(4\varepsilon_0)$
+- [ ] $q/\varepsilon_0$
+
+---
+
+Eight identical cubes can be arranged around the vertex to form a larger cube with the charge at its centre. Total flux through the larger cube is $q/\varepsilon_0$; each small cube contributes $q/(8\varepsilon_0)$. The three faces meeting at the vertex have zero flux because the field is tangent to them.
+</Quiz>
+
+<Quiz id="ecf-adv-11" title="Gaussian surface with external charge">
+A closed surface encloses charge $+q$. A second charge $-3q$ is placed outside it. The net flux through the surface is:
+
+- [x] $q/\varepsilon_0$
+- [ ] $-2q/\varepsilon_0$
+- [ ] $-3q/\varepsilon_0$
+- [ ] $-2q/(3\varepsilon_0)$
+
+---
+
+Only the algebraic charge enclosed determines the net flux. The external charge changes the field on the surface but not the enclosed charge, so $\Phi_E=q/\varepsilon_0$.
+</Quiz>
+
+<Quiz id="ecf-adv-12" title="Field from a line charge">
+A uniform infinite line charge has density $\lambda$. If the distance from it is tripled and the line density is doubled, the field magnitude becomes:
+
+- [ ] $6E$
+- [ ] $E/6$
+- [x] $2E/3$
+- [ ] $3E/2$
+
+---
+
+$E\propto\lambda/r$. Hence $E'/E=(2\lambda/3r)/(\lambda/r)=2/3$.
+</Quiz>
+
+<Quiz id="ecf-adv-13" title="Sheet and conductor fields">
+A non-conducting infinite sheet with charge density $\sigma$ and a conducting plane surface with the same local density are compared in vacuum. Their immediate field magnitudes are:
+
+- [ ] Equal
+- [x] The conductor's field is twice the non-conducting sheet's field
+- [ ] The sheet's field is twice the conductor's field
+- [ ] Both are zero
+
+---
+
+The infinite non-conducting sheet gives $|\sigma|/(2\varepsilon_0)$ on either side. Immediately outside a conductor, the field is $|\sigma|/\varepsilon_0$.
+</Quiz>
+
+<Quiz id="ecf-adv-14" title="Spherical shell with a central cavity point">
+A thin spherical shell of radius $R$ carries total charge $Q$. At an interior point displaced from the centre, the electric field is:
+
+- [x] Zero
+- [ ] $kQ/r^2$
+- [ ] $kQ/R^2$
+- [ ] Dependent on the direction of displacement
+
+---
+
+For a uniformly charged spherical shell, spherical symmetry and Gauss's law give zero field everywhere inside the shell.
+</Quiz>
+
+## Integrated reasoning
+
+<Quiz id="ecf-adv-15" title="Field and potential at a symmetry point">
+Two equal positive charges are fixed at equal distances from O. At O:
+
+- [x] Net field can be zero while potential is positive.
+- [ ] Both field and potential must be zero.
+- [ ] Potential is zero but field is non-zero.
+- [x] The field contributions cancel while the potential contributions add.
+
+---
+
+Electric field is a vector and potential is a scalar. Opposite field directions cancel; positive scalar potentials add.
+</Quiz>
+
+<Quiz id="ecf-adv-16" title="Charge distribution on a conductor">
+A conductor is in electrostatic equilibrium. Which statements are necessarily true?
+
+- [x] The electric field inside its conducting material is zero.
+- [x] Its surface is an equipotential.
+- [x] The electric field just outside a smooth surface is normal to the surface.
+- [ ] The excess charge must be uniformly distributed on every conductor.
+
+---
+
+The first three are electrostatic-equilibrium properties. Uniform surface charge density requires additional symmetry, such as a sphere isolated from external influences.
+</Quiz>
+
+<Quiz id="ecf-adv-17" title="Field at the centre of an equilateral configuration">
+Three equal positive charges occupy three vertices of a square. The fourth vertex is empty. The direction of the net field at the square centre is:
+
+- [ ] Zero
+- [x] Along the diagonal towards the empty vertex
+- [ ] Along a side
+- [ ] Opposite the diagonal towards the empty vertex
+
+---
+
+The field that would be produced by the missing fourth positive charge would point from that vertex towards the centre. The sum from the other three charges must be equal and opposite, hence it points from the centre towards the empty vertex.
+</Quiz>
+
+<Quiz id="ecf-adv-18" title="Non-uniform field and dipole force">
+A dipole is placed in a non-uniform electric field. Which statement is correct?
+
+- [ ] Its net force is always zero.
+- [ ] Its torque must be zero.
+- [x] It can experience both a net force and a torque.
+- [ ] Its potential energy is always positive.
+
+---
+
+In a non-uniform field, the forces on the two charges need not cancel. Their lines of action can also produce a torque.
+</Quiz>
+
+<Quiz id="ecf-adv-19" title="Flux through a hemispherical curved surface">
+A hemisphere of radius $R$ is placed in a uniform field $\vec E$ perpendicular to its circular base. The flux through the curved hemispherical surface has magnitude:
+
+- [x] $E\pi R^2$
+- [ ] $2E\pi R^2$
+- [ ] $4E\pi R^2$
+- [ ] Zero
+
+---
+
+Close the curved hemisphere with its flat circular base. The net enclosed charge is zero, so total closed flux is zero. The base flux has magnitude $E\pi R^2$; the curved surface must have equal magnitude and opposite sign.
+</Quiz>
+
+<Quiz id="ecf-adv-20" title="Comparing fields by distance and charge">
+A point charge $Q$ produces field magnitude $E$ at distance $r$. A second point charge $4Q$ is observed at distance $2r$. The field magnitude is:
+
+- [ ] $E/4$
+- [ ] $E/2$
+- [x] $E$
+- [ ] $4E$
+
+---
+
+$
+E'=k\frac{4|Q|}{(2r)^2}
+=k\frac{|Q|}{r^2}=E
+$
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-Native results count a multi-select question as correct only when the complete correct set is selected. They do not reproduce JEE Advanced partial-credit rules.
-
-[Official JEE Advanced 2026 archive](https://jeeadv.ac.in/archive.html)
+Native results require the complete correct set for multi-select questions. They do not emulate JEE Advanced's section-specific partial-marking rules.

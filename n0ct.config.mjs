@@ -169,6 +169,17 @@ const config = {
           },
           endDate: '2027-02-01',
         },
+        {
+          id: 'chapter-physics-electric-charges-fields-2026-12-12',
+          content: 'Physics - Electric Charges and Fields has been rebuilt with CHSE-scope notes and complete entrance practice. Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/phys/electric-charges-and-fields/',
+          },
+          endDate: '2027-02-01',
+        },
       ],
     },
     kbd: {},

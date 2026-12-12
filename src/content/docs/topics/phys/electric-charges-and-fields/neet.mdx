@@ -1,42 +1,298 @@
 ---
 title: "Electric Charges and Fields — NEET"
-description: "NEET PYQ practice on spherical-shell potential"
+description: "20 NEET-level practice MCQs on charge, electric field, dipoles, flux and Gauss's law."
 sidebar:
   label: "NEET"
   order: 7
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electric Charges and Fields — NEET
 
-The question below is adapted from **NEET (UG) 2024, booklet T3, Physics Q33**. It is paraphrased for practice; its answer is checked against the worked solution accompanying the paper.
+The page has 20 independent **Practice** questions aligned to the latest officially published NEET UG 2026 physics syllabus checked for this refactor. Recheck the syllabus when the 2027 notice is published. No item below is represented as a NEET PYQ.
 
-<Quiz id="ecf-neet-2024-t3-q33" title="NEET UG 2024 · Booklet T3 · Physics Q33">
-A thin uniformly charged spherical shell has radius 3 cm and charge 1 μC. Find the potential difference between its centre C and a point P on its surface.
+## Charge and Coulomb's law
 
-- [ ] $3.0\times10^5\ \mathrm V$
-- [x] $0\ \mathrm V$
-- [ ] $-3.0\times10^5\ \mathrm V$
-- [ ] $6.0\times10^5\ \mathrm V$
+<Quiz id="ecf-neet-01" title="Net charge after electron gain">
+A body gains $2\times10^{12}$ electrons. Its charge becomes:
+
+- [ ] $+3.2\times10^{-7}\ \mathrm C$
+- [x] $-3.2\times10^{-7}\ \mathrm C$
+- [ ] $-1.6\times10^{-7}\ \mathrm C$
+- [ ] Zero
 
 ---
 
-The potential is constant throughout the interior of a thin spherical shell and equals the surface potential. Therefore $V_C-V_P=0$.
+$
+q=-Ne=-2\times10^{12}\times1.6\times10^{-19}
+=-3.2\times10^{-7}\ \mathrm C
+$
+</Quiz>
+
+<Quiz id="ecf-neet-02" title="Force between equal charges">
+Two equal charges $+q$ are separated by distance $r$. If each charge is doubled and the separation is also doubled, the force magnitude:
+
+- [ ] Doubles
+- [x] Remains unchanged
+- [ ] Becomes four times
+- [ ] Becomes one-fourth
+
+---
+
+The new force is $k(2q)(2q)/(2r)^2=kq^2/r^2$, equal to the original.
+</Quiz>
+
+<Quiz id="ecf-neet-03" title="Coulomb force in a dielectric">
+The force in vacuum is $F$. If the same charges are placed in a medium of dielectric constant $5$, the force is:
+
+- [ ] $5F$
+- [ ] $F/2$
+- [x] $F/5$
+- [ ] $F/25$
+
+---
+
+For a homogeneous dielectric, $F_m=F/K=F/5$.
+</Quiz>
+
+<Quiz id="ecf-neet-04" title="Force ratio for different charge pairs">
+At the same separation, pair A has charges $q$ and $2q$, while pair B has charges $2q$ and $3q$. The force ratio $F_A:F_B$ is:
+
+- [x] $1:3$
+- [ ] $2:3$
+- [ ] $2:5$
+- [ ] $3:1$
+
+---
+
+At fixed separation, $F\propto|q_1q_2|$. The products are $2q^2$ and $6q^2$, giving $1:3$.
+</Quiz>
+
+## Electric field and dipoles
+
+<Quiz id="ecf-neet-05" title="Electric field at a point">
+A charge $+2\ \mu\mathrm C$ produces an electric field at a point $0.30\ \mathrm m$ away. Its magnitude is:
+
+- [ ] $2\times10^4\ \mathrm{N/C}$
+- [x] $2\times10^5\ \mathrm{N/C}$
+- [ ] $6\times10^5\ \mathrm{N/C}$
+- [ ] $9\times10^5\ \mathrm{N/C}$
+
+---
+
+$
+E=9\times10^9\frac{2\times10^{-6}}{0.09}
+=2\times10^5\ \mathrm{N/C}
+$
+</Quiz>
+
+<Quiz id="ecf-neet-06" title="Force on an electron">
+An electron is placed in a uniform electric field directed east. The electric force on it is directed:
+
+- [ ] East
+- [x] West
+- [ ] North
+- [ ] Vertically downward
+
+---
+
+The electron has negative charge, so $\vec F=q\vec E$ is opposite to the field direction.
+</Quiz>
+
+<Quiz id="ecf-neet-07" title="Dipole moment">
+A dipole consists of charges $\pm3\ \mu\mathrm C$ separated by $4\ \mathrm{mm}$. Its dipole moment magnitude is:
+
+- [ ] $3\times10^{-9}\ \mathrm{C\,m}$
+- [x] $1.2\times10^{-8}\ \mathrm{C\,m}$
+- [ ] $6\times10^{-8}\ \mathrm{C\,m}$
+- [ ] $1.2\times10^{-6}\ \mathrm{C\,m}$
+
+---
+
+$
+p=q(2a)=3\times10^{-6}\times4\times10^{-3}
+=1.2\times10^{-8}\ \mathrm{C\,m}
+$
+</Quiz>
+
+<Quiz id="ecf-neet-08" title="Torque on a perpendicular dipole">
+A dipole of moment $p$ is placed perpendicular to a uniform field $E$. Its torque magnitude is:
+
+- [ ] Zero
+- [x] $pE$
+- [ ] $pE/2$
+- [ ] $2pE$
+
+---
+
+$\tau=pE\sin90^\circ=pE$.
+</Quiz>
+
+<Quiz id="ecf-neet-09" title="Potential energy of a dipole">
+A dipole is aligned parallel to a uniform electric field. Its potential energy is:
+
+- [x] $-pE$
+- [ ] $+pE$
+- [ ] Zero
+- [ ] $2pE$
+
+---
+
+$U=-pE\cos0^\circ=-pE$.
+</Quiz>
+
+<Quiz id="ecf-neet-10" title="Axial and equatorial far fields">
+At a distant point from a short dipole, the axial field magnitude is:
+
+- [ ] Half the equatorial field
+- [x] Twice the equatorial field
+- [ ] Equal to the equatorial field
+- [ ] Four times the equatorial field
+
+---
+
+$E_{\mathrm{axial}}=2kp/r^3$ and $E_{\mathrm{equatorial}}=kp/r^3$.
+</Quiz>
+
+## Flux and Gauss's law
+
+<Quiz id="ecf-neet-11" title="Flux at 90 degrees to the area vector">
+A uniform electric field lies in the plane of a flat surface. Its electric flux through the surface is:
+
+- [x] Zero
+- [ ] $EA$
+- [ ] $EA/2$
+- [ ] $2EA$
+
+---
+
+The angle between the field and the area vector is $90^\circ$, so $\Phi_E=EA\cos90^\circ=0$.
+</Quiz>
+
+<Quiz id="ecf-neet-12" title="Flux for enclosed charge">
+A closed surface encloses $-4\ \mathrm{nC}$. The net outward flux is:
+
+- [x] $-4\times10^{-9}/\varepsilon_0$
+- [ ] $+4\times10^{-9}/\varepsilon_0$
+- [ ] Zero
+- [ ] $-4\times10^{-9}\varepsilon_0$
+
+---
+
+Gauss's law gives $\Phi_E=q_{\mathrm{enc}}/\varepsilon_0$. The negative enclosed charge gives negative net outward flux.
+</Quiz>
+
+<Quiz id="ecf-neet-13" title="Field inside a spherical shell">
+The electric field inside a uniformly charged thin spherical shell is:
+
+- [x] Zero at every interior point
+- [ ] Constant and non-zero
+- [ ] Inversely proportional to $r$
+- [ ] Inversely proportional to $r^2$
+
+---
+
+The shell encloses no charge for an interior Gaussian sphere. Spherical symmetry then gives zero field.
+</Quiz>
+
+<Quiz id="ecf-neet-14" title="Field outside a spherical shell">
+At an external point a distance $r$ from the centre of a uniformly charged thin spherical shell, the field is equivalent to that of:
+
+- [x] A point charge at the centre
+- [ ] A line charge along a diameter
+- [ ] A plane sheet at the centre
+- [ ] Zero charge
+
+---
+
+For $r>R$, the spherical Gaussian surface encloses the full charge and the field is radial and uniform over that surface, so $E=k|Q|/r^2$.
+</Quiz>
+
+<Quiz id="ecf-neet-15" title="Field due to infinite line charge">
+At distance $r$ from an infinite line charge, the field is $E$. At $r/2$, its field is:
+
+- [ ] $E/2$
+- [x] $2E$
+- [ ] $4E$
+- [ ] $E/4$
+
+---
+
+For an infinite line, $E=|\lambda|/(2\pi\varepsilon_0r)$. Halving the distance doubles the field.
+</Quiz>
+
+<Quiz id="ecf-neet-16" title="Field due to infinite sheet">
+A uniform infinite non-conducting sheet has surface charge density $\sigma$. The field magnitude is:
+
+- [x] $|\sigma|/(2\varepsilon_0)$
+- [ ] $|\sigma|/\varepsilon_0$
+- [ ] $2|\sigma|/\varepsilon_0$
+- [ ] $|\sigma|/(4\varepsilon_0)$
+
+---
+
+A pillbox gives $2EA=\sigma A/\varepsilon_0$, hence $E=|\sigma|/(2\varepsilon_0)$.
+</Quiz>
+
+## Applications and conceptual checks
+
+<Quiz id="ecf-neet-17" title="Field of a conducting surface">
+Immediately outside a charged conducting surface in vacuum, the electric field magnitude is:
+
+- [ ] $|\sigma|/(2\varepsilon_0)$
+- [x] $|\sigma|/\varepsilon_0$
+- [ ] $2|\sigma|/\varepsilon_0$
+- [ ] Zero
+
+---
+
+The boundary condition for a conductor in electrostatic equilibrium gives the normal field immediately outside as $|\sigma|/\varepsilon_0$.
+</Quiz>
+
+<Quiz id="ecf-neet-18" title="Charge enclosed by a Gaussian surface">
+A Gaussian sphere encloses a dipole with charges $+q$ and $-q$. Its net flux is:
+
+- [x] Zero
+- [ ] $q/\varepsilon_0$
+- [ ] $2q/\varepsilon_0$
+- [ ] $-q/\varepsilon_0$
+
+---
+
+The total enclosed charge is zero. Gauss's law therefore gives zero net flux, even though the field on the sphere is not generally zero.
+</Quiz>
+
+<Quiz id="ecf-neet-19" title="Perpendicular field components">
+At a point, two electric-field contributions are perpendicular and have magnitudes $6\ \mathrm{N/C}$ and $8\ \mathrm{N/C}$. The resultant magnitude is:
+
+- [ ] $2\ \mathrm{N/C}$
+- [ ] $12\ \mathrm{N/C}$
+- [x] $10\ \mathrm{N/C}$
+- [ ] $14\ \mathrm{N/C}$
+
+---
+
+$
+E=\sqrt{6^2+8^2}=10\ \mathrm{N/C}
+$
+</Quiz>
+
+<Quiz id="ecf-neet-20" title="Field-line density comparison">
+The electric-field lines in region P are three times as dense as in region Q. The field-magnitude ratio represented is:
+
+- [ ] $1:3$
+- [ ] $1:9$
+- [x] $3:1$
+- [ ] $9:1$
+
+---
+
+In a field-line representation, density is proportional to field magnitude. The ratio is $E_P:E_Q=3:1$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
-<ExamScoreSummary schemeLabel="NEET raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is derived from native quiz results and is not a percentile or rank estimate.
-
-## Core NEET traps
-
-- Field inside a uniformly charged thin spherical shell is zero; potential inside is constant, not zero.
-- Potential contributions add algebraically; field contributions add vectorially.
-- A zero net field does not imply zero potential.
-
-[NEET (UG) official portal](https://neet.nta.nic.in/)
+These questions are NEET-style practice, not historical NEET questions. Native quiz correctness is not a percentile or rank estimate.

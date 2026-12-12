@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — General MCQ"
-description: "Board-level objective revision for charge, Coulomb's law and electric field"
+description: "25+ progressive objective questions on electric charge, Coulomb's law, electric fields, dipoles, flux and Gauss's law."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,79 +10,341 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electric Charges and Fields — General MCQ
 
-Normal CHSE-board level: definitions, basic properties, direct substitutions and single-step reasoning. Each item carries one practice mark; there is no negative marking.
+The questions progress from core definitions to multi-step field and symmetry problems. Each quiz item is independent practice; none is presented as a dated CHSE, JEE or NEET PYQ.
 
-<small>Question-bank attribution: selected concepts are represented in the CHSE Odisha official Physics Question Bank (2023 upload), Unit I Electrostatics. That document is a question bank, **not** an identified past examination paper; none of its items are mislabelled as a dated Board PYQ.</small>
+## Charge and Coulomb's law
 
-<Quiz id="ecf-gen-01" title="Charge quantisation">
-One coulomb of charge is approximately equal in magnitude to the charge of how many elementary charges?
+<Quiz id="ecf-gen-01" title="Quantisation of charge">
+Which of the following values can be the net charge of an isolated body?
 
-- [x] 6.25 × 10¹⁸
-- [ ] 6.25 × 10¹⁶
-- [ ] 1.60 × 10⁻¹⁹
-- [ ] 9.00 × 10⁹
-
----
-
-$N = \frac{Q}{e} = \frac{1}{1.60\times10^{-19}} \approx 6.25\times10^{18}$.
-</Quiz>
-
-<Quiz id="ecf-gen-02" title="Quantisation of charge">
-A body has a charge of −4.8 × 10⁻¹⁹ C. How many excess electrons does it carry?
-
-- [ ] 1
-- [ ] 2
-- [x] 3
-- [ ] 4
+- [ ] $2.4\times10^{-19}\ \mathrm C$
+- [x] $4.8\times10^{-19}\ \mathrm C$
+- [ ] $3.0\times10^{-19}\ \mathrm C$
+- [ ] $7.0\times10^{-20}\ \mathrm C$
 
 ---
 
-The magnitude is $3e$, because $4.8\times10^{-19}=3\times1.6\times10^{-19}$. The negative sign means the body has excess electrons.
+The magnitude of charge must be an integral multiple of $e=1.6\times10^{-19}\ \mathrm C$. Only the second value is $3e$.
 </Quiz>
 
-<Quiz id="ecf-gen-03" title="Coulomb's inverse-square law">
-If the distance between two point charges is doubled while the charges remain unchanged, the magnitude of their Coulomb force becomes:
+<Quiz id="ecf-gen-02" title="Electron transfer">
+A neutral metal sphere loses $5\times10^{12}$ electrons. What is its final charge?
 
-- [ ] Twice
-- [ ] Half
-- [x] One-fourth
+- [ ] $-8.0\times10^{-7}\ \mathrm C$
+- [x] $+8.0\times10^{-7}\ \mathrm C$
+- [ ] $+3.2\times10^{-7}\ \mathrm C$
+- [ ] Zero
+
+---
+
+Losing electrons leaves a positive charge. $q=Ne=5\times10^{12}\times1.6\times10^{-19}=+8.0\times10^{-7}\ \mathrm C$.
+</Quiz>
+
+<Quiz id="ecf-gen-03" title="Charge conservation">
+Two initially neutral bodies are rubbed together in an isolated system. One ends with charge $+6\ \mathrm{nC}$. The other has:
+
+- [ ] $+6\ \mathrm{nC}$
+- [x] $-6\ \mathrm{nC}$
+- [ ] Zero
+- [ ] A charge depending on their masses
+
+---
+
+The initial net charge is zero and charge is conserved. The second body must have $-6\ \mathrm{nC}$.
+</Quiz>
+
+<Quiz id="ecf-gen-04" title="Coulomb force and separation">
+Two point charges exert a force $F$ on one another. If their separation becomes three times as large, the new force magnitude is:
+
+- [ ] $F/3$
+- [ ] $F/6$
+- [x] $F/9$
+- [ ] $9F$
+
+---
+
+Coulomb's law gives $F\propto r^{-2}$. Thus $F'=F/3^2=F/9$.
+</Quiz>
+
+<Quiz id="ecf-gen-05" title="Effect of a dielectric">
+Two point charges are fixed in a uniform dielectric of relative permittivity $K=4$. Compared with vacuum, the force magnitude is:
+
 - [ ] Four times
+- [ ] Twice
+- [x] One-fourth
+- [ ] Unchanged
 
 ---
 
-Coulomb's law gives $F\propto\frac{1}{r^2}$. Doubling the separation changes the force to $F/2^2=F/4$.
+For a homogeneous medium, $F_m=F_0/K$. Therefore $F_m=F_0/4$.
 </Quiz>
 
-<Quiz id="ecf-gen-04" title="Direction of electric field">
-The direction of the electric field at a point is the direction of force on a:
+<Quiz id="ecf-gen-06" title="Maximum force for fixed total charge">
+Two like point charges have fixed sum $Q$ and a fixed separation. For which division of charge is the force magnitude maximum?
 
-- [ ] Negative test charge
-- [x] Positive test charge
-- [ ] Neutral test body
-- [ ] Magnetic pole
+- [ ] $Q/4$ and $3Q/4$
+- [x] $Q/2$ and $Q/2$
+- [ ] $Q/3$ and $2Q/3$
+- [ ] $Q/5$ and $4Q/5$
 
 ---
 
-The electric-field direction is defined as the direction of force on a small positive test charge.
+The force is proportional to $q_1q_2$. For fixed $q_1+q_2=Q$, the product is maximum when the charges are equal: $q_1=q_2=Q/2$.
 </Quiz>
 
-<Quiz id="ecf-gen-05" title="SI unit of electric field">
-What is the SI unit of electric-field intensity?
+<Quiz id="ecf-gen-07" title="Newton's third law for electric forces">
+Two point charges interact electrostatically. Which statement is correct?
 
-- [x] N C⁻¹
-- [ ] C
-- [ ] N
-- [ ] J
+- [ ] The larger charge experiences the larger force.
+- [ ] The positive charge always experiences the larger force.
+- [x] The forces have equal magnitude and opposite directions.
+- [ ] The forces are equal only when the charges are equal.
 
 ---
 
-$E=\frac{F}{q}$, so its SI unit is newton per coulomb, written $\mathrm{N\,C^{-1}}$.
+Coulomb's law is symmetric in the two charges. The interaction forces form an action–reaction pair with equal magnitudes and opposite directions.
+</Quiz>
+
+<Quiz id="ecf-gen-08" title="Charge of an alpha particle">
+An alpha particle contains two protons and two neutrons. Its electric charge is:
+
+- [ ] $-e$
+- [ ] $+e$
+- [x] $+2e$
+- [ ] Zero
+
+---
+
+Neutrons are neutral and each proton contributes $+e$, giving $q=+2e$.
+</Quiz>
+
+## Electric field
+
+<Quiz id="ecf-gen-09" title="Definition of electric field">
+The electric field at a point is defined as:
+
+- [ ] Potential energy per unit charge
+- [x] Force per unit positive test charge
+- [ ] Work done per unit charge
+- [ ] Charge per unit area
+
+---
+
+The field is $\vec E=\lim_{q_0\to0}\vec F/q_0$, with a positive test charge used to define direction.
+</Quiz>
+
+<Quiz id="ecf-gen-10" title="Field of a negative point charge">
+At a point to the right of an isolated negative charge, the electric field points:
+
+- [ ] To the right
+- [x] To the left
+- [ ] Vertically upward
+- [ ] It is zero
+
+---
+
+The field of a negative point charge points towards the charge. A point to its right therefore has a leftward field.
+</Quiz>
+
+<Quiz id="ecf-gen-11" title="Field magnitude at a scaled distance">
+At distance $r$ from a point charge, the field magnitude is $E$. At distance $2r$, it is:
+
+- [ ] $2E$
+- [ ] $E/2$
+- [x] $E/4$
+- [ ] $E/8$
+
+---
+
+For a point charge, $E=k|q|/r^2$. Doubling $r$ reduces the field to $E/4$.
+</Quiz>
+
+<Quiz id="ecf-gen-12" title="Field due to a charge in an external field">
+A charge $-3\ \mu\mathrm C$ is placed in a uniform electric field of magnitude $2\times10^4\ \mathrm{N\,C^{-1}}$. The force magnitude is:
+
+- [ ] $3\times10^{-2}\ \mathrm N$
+- [x] $6\times10^{-2}\ \mathrm N$
+- [ ] $1.5\times10^{-10}\ \mathrm N$
+- [ ] $6\times10^{4}\ \mathrm N$
+
+---
+
+The force magnitude is $|q|E=3\times10^{-6}\times2\times10^4=6\times10^{-2}\ \mathrm N$. Its direction is opposite to the field because the charge is negative.
+</Quiz>
+
+<Quiz id="ecf-gen-13" title="Field at the midpoint of equal charges">
+Two equal positive charges are placed symmetrically on either side of point O. The net electric field at O is:
+
+- [x] Zero
+- [ ] Directed towards the left charge
+- [ ] Directed towards the right charge
+- [ ] Infinite
+
+---
+
+Each charge produces a field of equal magnitude at O, but the two directions are opposite. Their vector sum is zero.
+</Quiz>
+
+<Quiz id="ecf-gen-14" title="Field-line intersection">
+Two electric field lines intersect at a point. Which conclusion follows?
+
+- [ ] The field is zero at the intersection.
+- [ ] The field is infinite at the intersection.
+- [x] Such an intersection is not physically possible.
+- [ ] The field has two perpendicular directions there.
+
+---
+
+The tangent to a field line gives the unique field direction at a point. Two intersecting lines would assign two directions to the same field.
+</Quiz>
+
+<Quiz id="ecf-gen-15" title="Field-line density">
+In a field-line diagram, region A has field lines drawn closer together than region B. The diagram represents:
+
+- [ ] A weaker field in A
+- [x] A stronger field in A
+- [ ] Equal fields in both regions
+- [ ] Zero field in A
+
+---
+
+Field-line density is used to represent field magnitude. Greater density indicates a stronger field.
+</Quiz>
+
+## Dipoles, flux and Gauss's law
+
+<Quiz id="ecf-gen-16" title="Dipole moment direction">
+The dipole moment vector points:
+
+- [ ] From positive to negative charge
+- [x] From negative to positive charge
+- [ ] Perpendicular to the dipole axis
+- [ ] Along the electric field in every situation
+
+---
+
+By definition, $\vec p$ points from the negative charge to the positive charge.
+</Quiz>
+
+<Quiz id="ecf-gen-17" title="Torque on a dipole">
+A dipole is placed parallel to a uniform electric field. The torque magnitude is:
+
+- [x] Zero
+- [ ] $pE$
+- [ ] $2pE$
+- [ ] Infinite
+
+---
+
+$\tau=pE\sin\theta$. For parallel alignment, $\theta=0$, so the torque is zero.
+</Quiz>
+
+<Quiz id="ecf-gen-18" title="Stable dipole equilibrium">
+A dipole in a uniform field is in stable equilibrium when its dipole moment is:
+
+- [ ] Antiparallel to the field
+- [x] Parallel to the field
+- [ ] Perpendicular to the field
+- [ ] At any angle
+
+---
+
+The potential energy is $U=-pE\cos\theta$, which is minimum at $\theta=0$.
+</Quiz>
+
+<Quiz id="ecf-gen-19" title="Flux through a surface">
+A uniform field of $500\ \mathrm{N/C}$ passes through a flat area of $0.2\ \mathrm{m^2}$. The area vector makes $60^\circ$ with the field. The flux is:
+
+- [ ] $100\ \mathrm{N\,m^2/C}$
+- [x] $50\ \mathrm{N\,m^2/C}$
+- [ ] $25\ \mathrm{N\,m^2/C}$
+- [ ] Zero
+
+---
+
+$\Phi_E=EA\cos\theta=500(0.2)\cos60^\circ=50\ \mathrm{N\,m^2/C}$.
+</Quiz>
+
+<Quiz id="ecf-gen-20" title="Net flux and enclosed charge">
+A closed surface encloses zero net charge. The net electric flux through it is:
+
+- [x] Zero
+- [ ] Positive
+- [ ] Negative
+- [ ] Necessarily non-zero
+
+---
+
+Gauss's law gives $\Phi_E=q_{\mathrm{enc}}/\varepsilon_0$. Zero enclosed net charge means zero net flux, even if the field is non-zero at parts of the surface.
+</Quiz>
+
+<Quiz id="ecf-gen-21" title="Charge outside a Gaussian surface">
+A point charge lies outside a closed Gaussian surface. Its contribution to the net flux through that surface is:
+
+- [ ] $q/\varepsilon_0$
+- [ ] $q/(2\varepsilon_0)$
+- [x] Zero net flux
+- [ ] Infinite
+
+---
+
+The external charge can produce a non-zero field on the surface, but its field lines enter and leave the closed surface in equal net amount. Its net flux is zero.
+</Quiz>
+
+<Quiz id="ecf-gen-22" title="Field inside a charged spherical shell">
+For a thin uniformly charged spherical shell, the electric field at an interior point is:
+
+- [x] Zero
+- [ ] $kQ/r^2$
+- [ ] $kQ/R^2$
+- [ ] Infinite
+
+---
+
+A concentric Gaussian sphere inside the shell encloses no charge. Spherical symmetry and Gauss's law give $E=0$.
+</Quiz>
+
+<Quiz id="ecf-gen-23" title="Infinite line charge">
+The magnitude of the electric field at distance $r$ from a uniformly charged infinite straight line is proportional to:
+
+- [ ] $r$
+- [x] $1/r$
+- [ ] $1/r^2$
+- [ ] $r^2$
+
+---
+
+Using a cylindrical Gaussian surface gives $E=|\lambda|/(2\pi\varepsilon_0r)$, so the field varies inversely with $r$.
+</Quiz>
+
+<Quiz id="ecf-gen-24" title="Infinite non-conducting sheet">
+The magnitude of the field due to an infinite uniformly charged non-conducting plane sheet is:
+
+- [ ] Proportional to distance from the sheet
+- [ ] Inversely proportional to distance
+- [x] Independent of distance
+- [ ] Inversely proportional to distance squared
+
+---
+
+Gauss's law gives $E=|\sigma|/(2\varepsilon_0)$, independent of the distance from the ideal infinite sheet.
+</Quiz>
+
+<Quiz id="ecf-gen-25" title="Field immediately outside a conductor">
+A conductor in electrostatic equilibrium is in vacuum. At a smooth surface point with surface charge density $\sigma$, the magnitude of the field immediately outside is:
+
+- [ ] $\sigma/(2\varepsilon_0)$
+- [x] $|\sigma|/\varepsilon_0$
+- [ ] $2|\sigma|/\varepsilon_0$
+- [ ] Zero for every charged conductor
+
+---
+
+The normal-field boundary condition for a conductor gives $E_{\mathrm{outside}}=|\sigma|/\varepsilon_0$. The $\sigma/(2\varepsilon_0)$ result is for an infinite non-conducting sheet.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-Native quiz results show the number of correct answers. Each question is worth one practice mark, and explanations appear only after that question is submitted.
-
-**Source note:** Selected concepts are adapted from the CHSE Odisha Physics Question Bank (2023 upload), Unit I Electrostatics; other questions are original CHSE-level practice.
+Each question is independent practice. The quiz reports native answer correctness; it is not a board or entrance-exam score prediction.
