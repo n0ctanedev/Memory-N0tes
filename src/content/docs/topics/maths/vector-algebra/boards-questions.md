@@ -56,8 +56,7 @@ The position vectors of $A$ and $B$ are $3\hat i+\hat k$ and $2\hat i+\hat j-\ha
 
 $
 \begin{aligned}
-\overrightarrow{BA}
-&=\overrightarrow{OA}-\overrightarrow{OB}\\
+\overrightarrow{BA}&=\overrightarrow{OA}-\overrightarrow{OB}\\
 &=(3\hat i+\hat k)-(2\hat i+\hat j-\hat k)\\
 &=\boxed{\hat i-\hat j+2\hat k}.
 \end{aligned}
@@ -155,8 +154,7 @@ For $\vec a=(2,1)$ and $\vec b=(-1,0)$, evaluate $3\vec a+2\vec b$.
 
 $
 \begin{aligned}
-3\vec a+2\vec b
-&=3(2,1)+2(-1,0)\\
+3\vec a+2\vec b&=3(2,1)+2(-1,0)\\
 &=(6,3)+(-2,0)\\
 &=\boxed{(4,3)}.
 \end{aligned}
@@ -172,8 +170,7 @@ For $\vec a=(1,1,1)$, $\vec b=(-1,3,0)$ and $\vec c=(2,0,2)$, find $\vec a+2\vec
 
 $
 \begin{aligned}
-\vec a+2\vec b-\frac12\vec c
-&=(1,1,1)+(-2,6,0)-(1,0,1)\\
+\vec a+2\vec b-\frac12\vec c&=(1,1,1)+(-2,6,0)-(1,0,1)\\
 &=\boxed{(-2,7,0)}.
 \end{aligned}
 $
@@ -190,12 +187,9 @@ Use head-to-tail addition:
 
 $
 \begin{aligned}
-\overrightarrow{AB}+\overrightarrow{BC}
-&=\overrightarrow{AC},\\
-\overrightarrow{AC}+\overrightarrow{CD}
-&=\overrightarrow{AD},\\
-\overrightarrow{AD}+\overrightarrow{DA}
-&=\vec0.
+\overrightarrow{AB}+\overrightarrow{BC}&=\overrightarrow{AC},\\
+\overrightarrow{AC}+\overrightarrow{CD}&=\overrightarrow{AD},\\
+\overrightarrow{AD}+\overrightarrow{DA}&=\vec0.
 \end{aligned}
 $
 
@@ -345,8 +339,7 @@ For a closed polygon $A_1A_2\ldots A_nA_1$,
 $
 \begin{aligned}
 &\overrightarrow{A_1A_2}+\overrightarrow{A_2A_3}
-+\cdots+\overrightarrow{A_nA_1}\\
-&=(\vec a_2-\vec a_1)+(\vec a_3-\vec a_2)+\cdots
++\cdots+\overrightarrow{A_nA_1}&=(\vec a_2-\vec a_1)+(\vec a_3-\vec a_2)+\cdots
 +(\vec a_1-\vec a_n).
 \end{aligned}
 $
@@ -367,8 +360,7 @@ Prove $|\vec a+\vec b|\le|\vec a|+|\vec b|$ and state the equality condition.
 
 $
 \begin{aligned}
-|\vec a+\vec b|^2
-&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b\\
+|\vec a+\vec b|^2&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b\\
 &\le|\vec a|^2+|\vec b|^2+2|\vec a||\vec b|\\
 &=(|\vec a|+|\vec b|)^2.
 \end{aligned}
@@ -394,8 +386,7 @@ Square both sides:
 
 $
 \begin{aligned}
-|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b
-&=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b,\\
+|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b&=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b,\\
 4\vec a\cdot\vec b&=0.
 \end{aligned}
 $
@@ -455,8 +446,7 @@ For $\vec a=(2,-2,1)$, $\vec b=(2,3,6)$ and $\vec c=(-1,0,2)$, find the magnitud
 
 $
 \begin{aligned}
-\vec a-\vec b+2\vec c
-&=(2,-2,1)-(2,3,6)+2(-1,0,2)\\
+\vec a-\vec b+2\vec c&=(2,-2,1)-(2,3,6)+2(-1,0,2)\\
 &=(-2,-5,-1).
 \end{aligned}
 $
@@ -683,13 +673,11 @@ Find the area of the parallelogram with adjacent side vectors $\vec a=\hat i+\ha
 
 $
 \begin{aligned}
-\vec a\times\vec b
-&=\begin{vmatrix}
+\vec a\times\vec b&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 1&1&0\\
 -1&2&0
-\end{vmatrix}\\
-&=(1\cdot2-1\cdot(-1))\hat k\\
+\end{vmatrix}&=(1\cdot2-1\cdot(-1))\hat k\\
 &=3\hat k.
 \end{aligned}
 $
