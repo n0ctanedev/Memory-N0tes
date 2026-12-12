@@ -169,17 +169,6 @@ const config = {
           },
           endDate: '2027-02-01',
         },
-        {
-          id: 'subject-scoped-search-2026-12-12',
-          content: 'Search is now advanced and subject-scoped. Change the selected subject to search within its notes.',
-          variant: 'tip',
-          dismissible: true,
-          link: {
-            text: 'Browse subjects',
-            href: '/topics/maths/',
-          },
-          endDate: '2027-01-12',
-        },
       ],
     },
     kbd: {},
@@ -202,6 +191,7 @@ const config = {
         },
       },
     },
+    // Enable Starlight-N0ct's built-in Starlight Image Zoom integration.
     imageZoom: {},
     codeblocks: {},
     katex: { strict: 'warn' },
@@ -282,7 +272,6 @@ const config = {
 
   starlight: {
     lastUpdated: true,
-    components: { Search: './src/components/SubjectSearch.astro' },
     editLink: { baseUrl: 'https://github.com/n0ctanedev/memory-n0tes/edit/main/src/content/docs/' },
     customCss: ['./src/styles/custom.css'],
   },
