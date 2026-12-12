@@ -1,0 +1,324 @@
+---
+title: "Probability"
+description: "Odisha CHSE Class XII Mathematics notes on conditional probability, independence, Bayes' theorem, random variables and expectation."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Probability"
+  - "Sample space"
+  - "Events"
+  - "Conditional probability"
+  - "Complementary events"
+  - "Multiplication theorem"
+  - "Independent events"
+  - "Mutually exclusive events"
+  - "Partition of sample space"
+  - "Total probability theorem"
+  - "Bayes' theorem"
+  - "Random variable"
+  - "Probability distribution"
+  - "Probability mass function"
+  - "Expected value"
+  - "Mathematical expectation"
+  - "Addition theorem"
+  - "Variance"
+  - "Bernoulli trials"
+  - "Binomial distribution"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Probability
+
+<small>Elements of Mathematics · Class XII · Part II · Chapter 6 · Odisha CHSE</small>
+
+<div class="revision-video-tabs revision-video-tabs--probability">
+  <Tabs syncKey="probability-revision-video">
+    <TabItem label="Next Toppers">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/SRJ1B8XOP4Y" title="Probability Class 12 Rapid Revision by Kuldeep Sir" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Required rapid chapter recap · Kuldeep Sir · official Next Toppers 12th Science · approximately 21 min. This is a compressed CBSE/Class XII recap; use the CHSE scope notes below for syllabus alignment.</small>
+      [Watch on YouTube](https://www.youtube.com/watch?v=SRJ1B8XOP4Y)
+    </TabItem>
+    <TabItem label="Science and Fun">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/I4WvS7_rk8k" title="Probability One Shot by Ushank Sir" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Optional extended one-shot · Ushank Sir · official Science and Fun Education · 135 min (2 h 15 min). NCERT-focused chapter lesson with worked examples; cross-check CHSE scope below.</small>
+      [Watch on YouTube](https://www.youtube.com/watch?v=I4WvS7_rk8k)
+    </TabItem>
+  </Tabs>
+</div>
+<small><strong>Outstanding mandatory resource:</strong> no verified 60–90-minute full Probability one-shot by a currently approved Mathematics teacher/channel was found. The optional 15–20-minute focused micro-revision slot is also unfilled; the 21-minute video above is a complete compressed recap, not a subtopic-only lesson.</small>
+
+[Formula sheet](/topics/maths/probability/formula-sheet/) · [Boards Questions](/topics/maths/probability/boards-questions/) · [General MCQ](/topics/maths/probability/general-mcq/)
+
+## Chapter map
+
+- [CHSE scope and notation](#chse-scope-and-notation)
+- [Events and basic rules](#events-and-basic-rules)
+- [Conditional probability](#conditional-probability)
+- [Multiplication theorem](#multiplication-theorem)
+- [Independent events](#independent-events)
+- [Total probability](#total-probability)
+- [Bayes' theorem](#bayes-theorem)
+- [Random variables and distributions](#random-variables-and-distributions)
+- [Mean of a random variable](#mean-of-a-random-variable)
+- [Textbook and entrance extensions](#textbook-and-entrance-extensions)
+- [Method selection and common traps](#method-selection-and-common-traps)
+- [Rapid revision](#rapid-revision)
+
+## CHSE scope and notation
+
+The published CHSE Odisha Class XII Probability unit includes **conditional probability, the multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and the mean of a random variable**. These are the board-core topics here.
+
+Let $S$ be the sample space; $A,B,E,F$ denote events; $A'$ is the complement of $A$; and $A\cap B$ means both events occur. The expression $P(A\mid B)$ means the probability of $A$ after restricting attention to outcomes in $B$.
+
+**Keep extensions separate:** the addition theorem appears in the JEE Main and JEE Advanced probability syllabi, but is not listed in the CHSE Probability unit. Variance and standard deviation of a random variable are covered by Elements and the JEE Advanced syllabus, but are not part of the listed CHSE Probability core. Bernoulli trials and the binomial distribution appear in the Elements textbook extension; they are not listed in the CHSE, JEE Main 2027 or JEE Advanced 2026 Probability syllabi.
+
+## Events and basic rules
+
+An event is a subset of the sample space. The sure event is $S$, the impossible event is $\varnothing$, and the complement $A'$ contains all outcomes in $S$ that are not in $A$.
+
+{/* reference-formula */}
+$
+\boxed{P(S)=1,\qquad P(\varnothing)=0,\qquad 0\leq P(A)\leq1}
+$
+
+{/* reference-formula */}
+$
+\boxed{P(A')=1-P(A)}
+$
+
+For equally likely outcomes, probability is the number of favourable outcomes divided by the total number of outcomes. Use this classical ratio only when the outcomes are genuinely equally likely.
+
+Events $A$ and $B$ are **mutually exclusive** when $A\cap B=\varnothing$. A collection $E_1,\ldots,E_n$ is a **partition** of $S$ when its members are pairwise disjoint and their union is $S$.
+
+Do not confuse mutually exclusive events with independent events. If two mutually exclusive events both have positive probability, they cannot be independent.
+
+## Conditional probability
+
+When $B$ is known to have occurred, outcomes outside $B$ are removed from consideration. The effective sample space is now $B$. The condition $P(B)>0$ is essential.
+
+{/* reference-formula */}
+$
+\boxed{P(A\mid B)=\frac{P(A\cap B)}{P(B)}}
+$
+
+For equally likely outcomes within $B$, $P(A\mid B)=n(A\cap B)/n(B)$. The order matters: in general, $P(A\mid B)\ne P(B\mid A)$. The event after the vertical bar supplies the denominator.
+
+Since $A\cap B$ and $A'\cap B$ are complementary within $B$:
+
+{/* reference-formula */}
+$
+\boxed{P(A'\mid B)=1-P(A\mid B)}
+$
+
+Also, $P(S\mid B)=1$, $P(\varnothing\mid B)=0$ and $P(B\mid B)=1$.
+
+**Worked example.** A card is chosen from a standard deck. Given that it is a face card, the probability that it is a king is $4/12=1/3$. The denominator is the twelve face cards, not all 52 cards.
+
+## Multiplication theorem
+
+The probability that both $A$ and $B$ occur is the probability of $A$ multiplied by the probability of $B$ under the condition that $A$ has occurred:
+
+{/* reference-formula */}
+$
+\boxed{P(A\cap B)=P(A)P(B\mid A)}
+$
+
+Equivalently, $P(A\cap B)=P(B)P(A\mid B)$. For three successive events:
+
+$
+P(A\cap B\cap C)=P(A)P(B\mid A)P(C\mid A\cap B).
+$
+
+Use the theorem for successive draws and staged experiments. For drawing **without replacement**, update favourable count and total count after every draw. For drawing **with replacement**, restore the original composition before the next draw.
+
+**Worked example.** An urn has 4 red and 5 blue balls. Two are drawn without replacement. The probability both are red is
+
+$
+P(R_1\cap R_2)=\frac49\times\frac38=\frac16.
+$
+
+The second denominator is 8, not 9, because the first ball is not replaced.
+
+## Independent events
+
+Events $A$ and $B$ are independent when occurrence of one does not change the probability of the other. The defining test is:
+
+{/* reference-formula */}
+$
+\boxed{P(A\cap B)=P(A)P(B)}
+$
+
+When the conditioning probabilities exist, independence is equivalently expressed as $P(A\mid B)=P(A)$ and $P(B\mid A)=P(B)$.
+
+- **With replacement:** successive draws from an unchanged collection are independent.
+- **Without replacement:** successive draws are generally dependent.
+- **Mutually exclusive:** both events cannot occur.
+- **Independent:** occurrence of one does not change the probability of the other.
+
+If $P(A)>0$ and $P(B)>0$ while $A\cap B=\varnothing$, then $P(A\cap B)=0$ but $P(A)P(B)>0$. These events cannot be independent.
+
+## Total probability
+
+### Partition of the sample space
+
+A collection $E_1,\ldots,E_n$ is a partition when
+
+$
+\begin{gathered}
+E_i\cap E_j=\varnothing\quad(i\ne j),\\
+\bigcup_{i=1}^{n}E_i=S.
+\end{gathered}
+$
+
+Every outcome belongs to exactly one alternative. The events need not have equal probabilities.
+
+### Theorem of total probability
+
+For an event $A$ and a partition $E_1,\ldots,E_n$, split $A$ according to the alternative that occurred:
+
+{/* reference-formula */}
+$
+\boxed{P(A)=\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}
+$
+
+This is the method to use when a source or route is chosen first and an observed result can arise through several alternatives.
+
+**Worked example.** Machine $M_1$ supplies 60% of a factory's output and has a 2% defect rate. Machine $M_2$ supplies 40% and has a 5% defect rate:
+
+$
+P(D)=0.6(0.02)+0.4(0.05)=0.032.
+$
+
+## Bayes' theorem
+
+Bayes' theorem reverses a conditional probability. If $E_1,\ldots,E_n$ form a partition and $P(A)>0$, then
+
+{/* reference-formula */}
+$
+\boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
+$
+
+- $P(E_k)$ is the prior probability of the alternative.
+- $P(A\mid E_k)$ is the probability of the observation under that alternative.
+- $P(E_k\mid A)$ is the revised probability after observing $A$.
+
+For the machine example, given that an item is defective:
+
+$
+P(M_2\mid D)=\frac{0.4(0.05)}{0.032}=0.625.
+$
+
+The denominator includes defective output from every machine, not only $M_2$.
+
+## Random variables and distributions
+
+A **random variable** $X$ assigns a real number to each outcome of a random experiment. Its possible values and their probabilities form a probability distribution.
+
+For possible values $x_1,\ldots,x_n$, write $p_i=P(X=x_i)$. A valid discrete distribution must satisfy:
+
+{/* reference-formula */}
+$
+\boxed{p_i\geq0\quad\text{for every }i,\qquad \sum_{i=1}^{n}p_i=1}
+$
+
+| Wording | Values to include |
+|---|---|
+| $P(X<a)$ | Values strictly below $a$ |
+| $P(X\leq a)$ | Values below $a$ and $a$ itself |
+| $P(X>a)$ | Values strictly above $a$ |
+| $P(X\geq a)$ | Values at least $a$, including $a$ |
+
+**Worked example.** If $X$ takes $0,1,2$ with probabilities $1/4,1/2,1/4$, then $P(X\geq1)=1/2+1/4=3/4$.
+
+## Mean of a random variable
+
+The mean or mathematical expectation is the probability-weighted average of the values. For a discrete variable:
+
+{/* reference-formula */}
+$
+\boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
+$
+
+Calculate $x_i p_i$ for every row and add the products. Do not take the unweighted average unless all outcomes are equally likely.
+
+For the previous distribution, $E(X)=0(1/4)+1(1/2)+2(1/4)=1$. The mean is a long-run average; it does not need to be one of the possible values of $X$.
+
+## Textbook and entrance extensions
+
+### JEE Main and JEE Advanced: addition theorem
+
+The current JEE Main syllabus includes the addition theorem. It is useful for the probability of at least one of two events:
+
+{/* reference-formula */}
+$
+\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}
+$
+
+For mutually exclusive events, $P(A\cap B)=0$, so the sum of the two probabilities is the union probability. This is an entrance-syllabus extension here, not a listed CHSE Probability unit heading.
+
+### Elements / JEE Advanced: variance
+
+Variance measures the probability-weighted squared spread around the mean:
+
+$
+\operatorname{Var}(X)=E[(X-\mu)^2].
+$
+
+The computational identity is $\operatorname{Var}(X)=E(X^2)-[E(X)]^2$, with $E(X^2)=\sum_i x_i^2p_i$. Standard deviation is the non-negative square root of variance. This is useful textbook/entrance extension content, not part of the CHSE Probability unit's listed requirements.
+
+### Elements textbook extension: Bernoulli trials and binomial distribution
+
+A Bernoulli trial has two outcomes: success and failure. For a binomial model, the number of trials $n$ is fixed, trials are independent and success probability $p$ is constant. Let $q=1-p$. Then
+
+$
+P(X=r)=\binom{n}{r}p^rq^{n-r},\qquad r=0,1,\ldots,n.
+$
+
+For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Elements textbook extension only; do not label it as part of the CHSE, JEE Main or JEE Advanced Probability syllabus.
+
+## Method selection and common traps
+
+| Question structure | First method to consider |
+|---|---|
+| “Given that $B$ has occurred” | Conditional probability |
+| “Both $A$ and $B$” or successive stages | Multiplication theorem |
+| Does one event change the other? | Independence test |
+| Several disjoint and exhaustive alternatives | Total probability |
+| Source unknown after observing an outcome | Bayes' theorem |
+| Values of $X$ with listed probabilities | Validate distribution, then calculate expectation |
+| “At least one of two events” in JEE Main / Advanced | Addition theorem |
+
+- **Conditioning direction:** $P(A\mid B)$ has denominator $P(B)$.
+- **Replacement:** update the denominator only for a draw without replacement.
+- **Independence:** test $P(A\cap B)=P(A)P(B)$.
+- **Partition:** alternatives must be disjoint and exhaustive.
+- **Bayes denominator:** add contributions from every possible source.
+- **Distribution:** all probabilities must be non-negative and sum to one.
+- **Expectation:** multiply each value by its probability before adding.
+
+## Rapid revision
+
+| Result | Recall |
+|---|---|
+| Conditional probability | $P(A\mid B)=P(A\cap B)/P(B)$ |
+| Conditional complement | $P(A'\mid B)=1-P(A\mid B)$ |
+| Multiplication | $P(A\cap B)=P(A)P(B\mid A)$ |
+| Independence | $P(A\cap B)=P(A)P(B)$ |
+| Total probability | $P(A)=\sum_iP(E_i)P(A\mid E_i)$ |
+| Bayes | Prior × likelihood divided by total evidence |
+| Valid distribution | $p_i\geq0$ and $\sum_i p_i=1$ |
+| Mean | $E(X)=\sum_i x_i p_i$ |
+| JEE Main / Advanced addition theorem | $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ |
+| Extension: variance | $E(X^2)-[E(X)]^2$ |
+
+**Last check:** identify the conditioning event first; write the partition before total probability/Bayes; update counts after a non-replacement draw; and validate the distribution before calculating its mean.
+
+<small>Primary syllabus source: [CHSE Odisha Class XII Mathematics syllabus, Unit VI — Probability](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf). Entrance-only and textbook extensions are explicitly separated above.</small>
+
+[Formula sheet](/topics/maths/probability/formula-sheet/) · [Derivations](/topics/maths/probability/derivations/) · [Boards Questions](/topics/maths/probability/boards-questions/) · [General MCQ](/topics/maths/probability/general-mcq/) · [JEE Main](/topics/maths/probability/jee-mains/) · [JEE Advanced](/topics/maths/probability/jee-advanced/) · [Resources](/topics/maths/probability/resources/)

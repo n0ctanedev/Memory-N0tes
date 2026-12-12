@@ -13,7 +13,7 @@ Before a PR, confirm:
 - Derivations show reproducible steps and assumptions.
 - Diagrams are accurate, labelled, legible, use meaningful alt text and are stored in the chapter's assets/ directory when external SVG assets are used.
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
-- Each chapter has quick (~10 min), mid-length (~30 min) and full (>1 hour) videos from three different YouTube channels; the actual runtime is shown on the right of each tab label in minutes.
+- Each chapter has a distinct required rapid chapter recap under 30 minutes and a distinct required 60–90-minute full chapter one-shot. Optional slots are a focused 15–20-minute subtopic recap and a 120–150-minute extended one-shot. The actual runtime is shown on the right of each tab label in minutes. Missing required slots are reported as outstanding; duration bands and the source/teacher whitelist are never relaxed.
 - Video titles, channels, teachers, language, accessibility and chapter scope are verified. Any unavailable duration tier or curriculum mismatch is disclosed, not hidden.
 - Boards Questions begins with a section index, contains at least **30 distinct numbered questions**, and supplies complete, checked worked answers.
 - General MCQ contains at least **25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.

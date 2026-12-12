@@ -149,12 +149,23 @@ const config = {
         },
         {
           id: 'chapter-maths-vector-algebra-2026-12-12',
-          content: 'Maths - Vector Algebra has been added... Check it out..',
+          content: 'Maths - Vector Algebra now has rapid revision notes and verified short/extended recaps. Check it out..',
           variant: 'tip',
           dismissible: true,
           link: {
             text: 'Open chapter',
             href: '/topics/maths/vector-algebra/',
+          },
+          endDate: '2027-02-01',
+        },
+        {
+          id: 'chapter-maths-probability-2026-12-12',
+          content: 'Maths - Probability has been rebuilt with CHSE-core notes and complete practice banks. Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/probability/',
           },
           endDate: '2027-02-01',
         },

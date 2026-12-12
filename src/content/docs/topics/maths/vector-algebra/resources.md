@@ -43,8 +43,11 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 - [JEE Main Vector Algebra PYQ locator](https://www.molsynapse.com/maths/jee-main/vector-algebra/) — secondary chapter-wise locator for the historical JEE Main questions included in the bank; the original NTA paper and answer record remain authoritative.
 - [JEE Advanced Vector Algebra PYQ locator](https://pyqside.com/pyq/jee-advanced/mathematics/vector-algebra) — secondary locator for the 2024 and 2026 items; use the official JEE Advanced archive as the source of record.
 
-## Approved revision video
+## Revision videos
 
-- [Vector Algebra Class 12 — Complete JEE Maths One Shot in Pure English](https://www.youtube.com/watch?v=9b1CiCUpW5U) — Deependra Sir, official PW JEE English channel. Approximately 282 minutes based on the final chapter timestamp (04:41:49). The session includes JEE extensions beyond CHSE core; follow the scope labels in the chapter notes.
+- **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap.
+- **Required full one-shot (60–90 min):** not yet sourced. No verified video in this runtime band by the currently approved Mathematics teachers/channels was identified for this release.
+- **Optional focused micro-revision (15–20 min):** not yet sourced. The 18-minute resource above is chapter-wide, not a focused subtopic lesson.
+- **Optional extended one-shot:** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session.
 
-No verified quick (~10 min) or mid-length (~30 min) Vector Algebra video from the approved channel and teacher list was found for this release. Those slots are left unfilled rather than filled with an unapproved source.
+The former PW JEE English session is approximately 282 minutes, so it does not meet the required 60–90-minute slot or the optional 120–150-minute extended slot and is not presented as a qualifying revision resource.
