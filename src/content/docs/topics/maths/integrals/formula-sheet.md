@@ -23,7 +23,6 @@ tags:
   - "Even integrands"
   - "Odd integrands"
   - "Reduction formulae"
-  - "Reduction formulae"
 ---
 
 # Integrals — Formula Sheet
