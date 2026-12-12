@@ -1,6 +1,6 @@
 ---
 title: "Probability — JEE Main"
-description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
+description: "One verified JEE Main Probability PYQ and nineteen original syllabus-aligned practice questions."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -11,98 +11,288 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Probability — JEE Main
 
-PYQs from recent JEE Main papers and original probable practice. The native QuizResults panel is followed by the +4/−1/0 raw score. Explanations remain hidden until submission.
+This bank contains **20 distinct questions**: one verified PYQ and nineteen original practice problems. The scope follows the NTA JEE Main 2027 Probability unit: event probability, addition and multiplication theorems, Bayes' theorem and probability distributions of random variables.
 
-## Verified previous-year questions
+## Verified previous-year question
 
-<Quiz id="math-main-pyq-01" title="JEE Main 2026 · 08 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/probability/)**
+<Quiz id="math-main-prob-pyq-2026-apr08-shift2-q06" title="JEE Main 2026 · 08 Apr · Shift 2 · Q6">
+**Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2 · Restated**
 
-A candidate travels by exactly one of bus, scooter or car with probabilities 2/5, 1/5 and 2/5. Their respective probabilities of arriving late are 1/5, 1/3 and 1/4. Given that the candidate arrived late, find the probability that they travelled by bus.
+A candidate chooses exactly one mode of transport: bus, scooter or car, with respective probabilities $2/5$, $1/5$ and $2/5$. The respective probabilities of arriving late are $1/5$, $1/3$ and $1/4$. Given that the candidate arrived late, find the probability that the bus was used.
 
-- [x] 12/37
-- [ ] 8/25
-- [ ] 3/10
-- [ ] 2/7
+- [ ] $11/37$
+- [x] $12/37$
+- [ ] $13/37$
+- [ ] $14/37$
 
 ---
 
-By Bayes' theorem, P(bus|late)=(2/5·1/5)/[(2/5·1/5)+(1/5·1/3)+(2/5·1/4)]=(2/25)/(2/25+1/15+1/10)=12/37.
+Let $L$ denote arriving late. By total probability,
+
+$
+P(L)=\frac25\frac15+\frac15\frac13+\frac25\frac14
+=\frac{2}{25}+\frac1{15}+\frac1{10}
+=\frac{37}{150}.
+$
+
+Bayes' theorem gives
+
+$
+P(B\mid L)=\frac{(2/5)(1/5)}{37/150}
+=\frac{2/25}{37/150}
+=\boxed{\frac{12}{37}}.
+$
+
+**Source locator and NTA final-key record:** [JEE Main 2026 · 08 April · Shift 2 · Probability](https://www.lumineet.com/past-papers/jee-main/2026/apr-08-shift-2/q6).
 </Quiz>
 
-<Quiz id="math-main-pyq-02" title="JEE Main 2026 · 06 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/probability/)**
+## Original practice — not PYQs
 
-A bag contains 6 blue and 6 green balls. Balls are drawn in pairs without replacement until the bag is empty. Find the probability that every pair contains one blue and one green ball.
+<Quiz id="math-main-prob-practice-02" title="Addition theorem">
+Two events have $P(A)=0.55$, $P(B)=0.40$ and $P(A\cap B)=0.15$. Find $P(A\cup B)$.
 
-
-[[16/231]]
+- [ ] $0.65$
+- [x] $0.80$
+- [ ] $0.95$
+- [ ] $1.10$
 
 ---
 
-When k balls of each colour remain, the probability that the next pair is mixed is k/(2k−1). Multiplying for k=6,5,4,3,2,1 gives (6/11)(5/9)(4/7)(3/5)(2/3)(1)=16/231.
+$P(A\cup B)=0.55+0.40-0.15=0.80$.
 </Quiz>
 
-<Quiz id="math-main-pyq-03" title="JEE Main 2026 · 06 Apr · Shift 1">
-**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/probability/)**
+<Quiz id="math-main-prob-practice-03" title="Mutually exclusive union">
+Events $A$ and $B$ are mutually exclusive with probabilities $0.28$ and $0.37$. Find the probability that at least one occurs.
 
-A box contains N fair coins and one double-headed coin. A coin is selected uniformly and tossed. If P(head)=9/16, find N.
-
-- [ ] 5
-- [x] 7
-- [ ] 8
-- [ ] 9
+- [ ] $0.09$
+- [x] $0.65$
+- [ ] $0.1036$
+- [ ] $0.72$
 
 ---
 
-P(H)=N/(N+1)·1/2+1/(N+1)= (N+2)/(2N+2). Equating to 9/16 gives 16N+32=18N+18, so N=7.
+Their intersection is zero, so $P(A\cup B)=0.28+0.37=0.65$.
 </Quiz>
 
-## Original probable practice — not PYQs
+<Quiz id="math-main-prob-practice-04" title="Conditional probability">
+If $P(A\cap B)=0.21$ and $P(B)=0.7$, calculate $P(A\mid B)$.
 
-<Quiz id="math-main-probable-04" title="Two dice">
-**Original probable practice — not a PYQ.**
-
-Two fair dice are thrown together. Find the probability that their sum is 7.
-
-- [ ] 1/12
-- [ ] 1/9
-- [x] 1/6
-- [ ] 1/3
+- [ ] $0.21$
+- [ ] $0.49$
+- [x] $0.30$
+- [ ] $0.70$
 
 ---
 
-There are 36 equally likely outcomes and six give a sum of 7. The probability is 6/36=1/6.
+$P(A\mid B)=0.21/0.7=0.30$.
 </Quiz>
 
-<Quiz id="math-main-probable-05" title="Independent events">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-main-prob-practice-05" title="Multiplication without replacement">
+A container has 5 red and 4 blue balls. Two balls are drawn without replacement. Find the probability that both are blue.
 
-Events A and B are independent with P(A)=1/2 and P(B)=1/3. Find P(A∩B).
-
-- [ ] 1/12
-- [x] 1/6
-- [ ] 1/3
-- [ ] 5/6
+- [ ] $1/9$
+- [x] $1/6$
+- [ ] $2/9$
+- [ ] $1/4$
 
 ---
 
-For independent events, P(A∩B)=P(A)P(B)=1/6.
+$P(B_1\cap B_2)=(4/9)(3/8)=1/6$.
 </Quiz>
 
-<Quiz id="math-main-probable-06" title="Conditional probability">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-main-prob-practice-06" title="Independent events and union">
+Events $A$ and $B$ are independent, with $P(A)=0.6$ and $P(B)=0.25$. Find $P(A\cup B)$.
 
-A card is drawn from a standard 52-card deck. Given that it is a face card, what is the probability that it is a king?
-
-- [x] 1/3
-- [ ] 1/4
-- [ ] 1/2
-- [ ] 1/13
+- [ ] $0.15$
+- [x] $0.70$
+- [ ] $0.75$
+- [ ] $0.85$
 
 ---
 
-There are 12 face cards and 4 kings. P(king|face)=4/12=1/3.
+$P(A\cap B)=0.6(0.25)=0.15$. Hence $P(A\cup B)=0.6+0.25-0.15=0.70$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-07" title="Total probability">
+A device is supplied by factories $F_1,F_2$ with probabilities $0.7,0.3$. Their failure probabilities are $0.02,0.06$. Find the overall probability of failure.
+
+- [ ] $0.02$
+- [ ] $0.06$
+- [x] $0.032$
+- [ ] $0.08$
+
+---
+
+$P(D)=0.7(0.02)+0.3(0.06)=0.014+0.018=0.032$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-08" title="Bayes' theorem">
+Using the previous data, given that a device failed, find the probability it came from $F_2$.
+
+- [ ] $0.3$
+- [x] $\frac{9}{16}$
+- [ ] $\frac38$
+- [ ] $\frac{7}{16}$
+
+---
+
+$P(F_2\mid D)=0.3(0.06)/0.032=0.018/0.032=9/16$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-09" title="Bayes from two bags">
+A bag is chosen with $P(A)=1/3$ and $P(B)=2/3$. Bag $A$ has red probability $1/2$; bag $B$ has red probability $1/4$. Given a red ball, find $P(A\mid R)$.
+
+- [ ] $2/3$
+- [ ] $1/3$
+- [x] $1/2$
+- [ ] $3/4$
+
+---
+
+$P(R)=(1/3)(1/2)+(2/3)(1/4)=1/3$. Thus $P(A\mid R)=(1/6)/(1/3)=1/2$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-10" title="Conditional complement">
+If $P(A\mid B)=0.72$, find $P(A'\mid B)$.
+
+- [ ] $0.72$
+- [ ] $0.72P(B)$
+- [x] $0.28$
+- [ ] $1.28$
+
+---
+
+$P(A'\mid B)=1-0.72=0.28$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-11" title="Conditional card selection">
+A card is drawn from a standard deck. Given that it is a face card, what is the probability that it is a queen?
+
+- [ ] $1/13$
+- [x] $1/3$
+- [ ] $1/4$
+- [ ] $1/2$
+
+---
+
+There are 12 face cards and 4 queens. The conditional probability is $4/12=1/3$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-12" title="Two dice conditional">
+Two fair dice are rolled. Given that the sum is even, find the probability that both dice show even numbers.
+
+- [ ] $1/4$
+- [x] $1/2$
+- [ ] $1/3$
+- [ ] $2/3$
+
+---
+
+There are 18 even-sum ordered outcomes. Nine have both dice even, so the probability is $9/18=1/2$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-13" title="Validate a distribution">
+A variable takes values $-1,0,2$ with probabilities $0.2,0.5,0.3$. Is the table a valid probability distribution?
+
+- [x] Yes
+- [ ] No, because a value is negative
+- [ ] No, because one probability is zero
+- [ ] No, because the probabilities sum to 2
+
+---
+
+The variable values may be negative. All probabilities are non-negative and $0.2+0.5+0.3=1$, so the distribution is valid.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-14" title="Expected value">
+A random variable takes $-1,0,2$ with probabilities $0.2,0.5,0.3$. Find its mean.
+
+- [ ] $0.2$
+- [x] $0.4$
+- [ ] $0.6$
+- [ ] $0.8$
+
+---
+
+$E(X)=(-1)(0.2)+0(0.5)+2(0.3)=-0.2+0.6=0.4$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-15" title="Normalise a distribution">
+A random variable takes values $0,1,2$ with probabilities $k,2k,5k$. Find $k$.
+
+- [ ] $1/6$
+- [x] $1/8$
+- [ ] $1/5$
+- [ ] $1/4$
+
+---
+
+$k+2k+5k=1$, so $8k=1$ and $k=1/8$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-16" title="Cumulative probability">
+For the distribution $P(X=0)=0.1$, $P(X=1)=0.2$, $P(X=2)=0.4$, $P(X=3)=0.3$, find $P(X>1)$.
+
+- [ ] $0.3$
+- [ ] $0.4$
+- [x] $0.7$
+- [ ] $0.9$
+
+---
+
+Values greater than 1 are 2 and 3. Their probabilities add to $0.4+0.3=0.7$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-17" title="At least one head">
+Two fair coins are tossed. Given that at least one head occurs, what is the probability of two heads?
+
+- [ ] $1/4$
+- [x] $1/3$
+- [ ] $1/2$
+- [ ] $2/3$
+
+---
+
+The restricted outcomes are $HH,HT,TH$. Only one of the three is $HH$, so the conditional probability is $1/3$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-18" title="Successive conditional draw">
+A box has 3 green and 5 yellow balls. Two are drawn without replacement. Given that the first is green, find the probability that the second is yellow.
+
+- [ ] $3/8$
+- [ ] $4/7$
+- [x] $5/7$
+- [ ] $5/8$
+
+---
+
+After a green draw, 5 yellow balls remain among 7 balls, so the probability is $5/7$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-19" title="Partition and Bayes">
+A source $A$ supplies 25% of items with a 4% defect rate. Source $B$ supplies the rest with a 2% defect rate. Given a defective item, find the probability it came from $A$.
+
+- [ ] $1/4$
+- [x] $\frac25$
+- [ ] $1/2$
+- [ ] $3/5$
+
+---
+
+$P(D)=0.25(0.04)+0.75(0.02)=0.025$. Thus $P(A\mid D)=0.01/0.025=2/5$.
+</Quiz>
+
+<Quiz id="math-main-prob-practice-20" title="Expected value from a table">
+A random variable $X$ takes values $1,2,4$ with probabilities $0.2,0.5,0.3$. Find $E(X)$.
+
+- [ ] $2.0$
+- [ ] $2.2$
+- [x] $2.4$
+- [ ] $2.6$
+
+---
+
+$E(X)=1(0.2)+2(0.5)+4(0.3)=0.2+1+1.2=2.4$.
 </Quiz>
 
 ## Results and marking
@@ -110,6 +300,4 @@ There are 12 face cards and 4 kings. P(king|face)=4/12=1/3.
 <QuizResults />
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-Raw marks are calculated from the native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
-
-**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/probability/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+The raw score is derived from native quiz progress. It is not a percentile, rank or normalisation estimate.

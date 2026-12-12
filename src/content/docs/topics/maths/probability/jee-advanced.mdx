@@ -1,6 +1,6 @@
 ---
 title: "Probability — JEE Advanced"
-description: "Verified JEE Advanced PYQs and original probable practice in native interactive quizzes"
+description: "Two verified JEE Advanced Probability PYQs and eighteen original multi-step practice questions."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,103 +10,288 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Probability — JEE Advanced
 
-This bank combines recent paper questions with original probable practice. Multi-select questions use the native quiz's all-or-nothing correctness display; no generic partial-credit score is claimed.
+This bank contains **20 distinct questions**: two source-verified PYQs and eighteen original practice problems. The practice section extends to distributions, expectation, variance and Bernoulli/binomial models. The 2027 detailed JEE Advanced syllabus had not yet been published when this chapter was reviewed; the extension scope therefore follows the latest complete published 2026 syllabus. Multi-select items use native all-or-nothing correctness display; no generic partial-credit score is claimed.
 
 ## Verified previous-year questions
 
-<Quiz id="math-probability-adv-pyq-2026-p1" title="JEE Advanced 2026 · Paper 1">
-**[Verified PYQ · JEE Advanced 2026 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/probability/)**
+<Quiz id="math-adv-prob-pyq-2026-p1-q05" title="JEE Advanced 2026 · Paper 1 · Q5">
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q5 · Restated**
 
-Box I contains 6 red and 9 green balls; Box II contains 8 red and 12 green balls. All balls are mixed and one is chosen. Let E₁/E₂ denote the event that the selected ball came from Box I/II, and F₁/F₂ denote that it is red/green. Which statements are true?
+Box I contains 6 red and 9 green balls, while Box II contains 8 red and 12 green balls. All 35 balls are mixed and one is selected. Let $E_1,E_2$ denote selection from Box I and Box II, and $F_1,F_2$ denote selecting red and green. Which statements are true?
 
-- [x] E₁ and F₁ are independent.
-- [ ] E₂ and F₂ are dependent.
+- [x] $E_1$ and $F_1$ are independent.
+- [ ] $E_2$ and $F_2$ are dependent.
 - [x] $P(F_1\mid E_1)=P(F_1\mid E_2)$.
 - [ ] $P(F_1\mid E_1)>P(F_2\mid E_2)$.
 
 ---
 
-Each box has the same red fraction, $2/5$. Thus $P(F_1\mid E_1)=P(F_1\mid E_2)=2/5$, which makes E₁ and F₁ independent. E₂ and F₂ are also independent, so the second statement is false. The green fraction is $3/5$, which is greater than $2/5$, so the final statement is false.
+Each box has red fraction $2/5$ and green fraction $3/5$. Therefore, the conditional red probabilities are equal. The overall red probability is $14/35=2/5$, so red selection is independent of the box-selection event. Both the first and third statements are true.
+
+**Official source:** [JEE Advanced 2026 Paper 1 final solutions, Q5](https://jeeadv.ac.in/documents/p1_solutions_final.pdf#page=3).
 </Quiz>
 
-<Quiz id="math-probability-adv-pyq-2025-p2" title="JEE Advanced 2025 · Paper 2">
-**[Verified PYQ · JEE Advanced 2025 · Paper 2](https://www.molsynapse.com/maths/jee-advanced/probability/)**
+<Quiz id="math-adv-prob-pyq-2025-p2-q11" title="JEE Advanced 2025 · Paper 2 · Q11">
+**Verified PYQ · JEE Advanced 2025 · Paper 2 · Q11 · Restated**
 
-Three independent manufacturing units M₁, M₂ and M₃ produce bulbs in the ratio 2:2:1. Overall, 20% of bulbs are defective; 15% of M₁'s bulbs are defective; and $P(M_2\mid D)=2/5$, where D denotes a defective bulb. Find the probability that a bulb produced by M₃ is defective.
+Three independent manufacturing units produce bulbs in the ratio $2:2:1$. Overall, 20% of bulbs are defective; 15% of unit $M_1$'s bulbs are defective; and $P(M_2\mid D)=2/5$, where $D$ means a defective bulb. Find the defect probability for a bulb chosen from unit $M_3$.
 
-[[0.3]]
+[[0.30]]
 
 ---
 
-Take 100 bulbs: 40, 40 and 20 from M₁, M₂ and M₃. There are 20 defective; M₁ contributes 6 and M₂ contributes 8. Therefore M₃ contributes 6 defective out of 20, giving probability $6/20=0.3$.
+The production proportions give $P(M_1)=2/5$, $P(M_2)=2/5$ and $P(M_3)=1/5$. From Bayes' theorem,
+
+$
+P(M_2\cap D)=P(M_2\mid D)P(D)=\frac25(0.20)=0.08.
+$
+
+Since $P(M_2)=2/5$, its defect rate is $0.08/(2/5)=0.20$. Unit $M_1$ contributes $(2/5)(0.15)=0.06$ to the overall defect probability. Therefore,
+
+$
+0.20=0.06+0.08+\frac15P(D\mid M_3),
+$
+
+so $P(D\mid M_3)=0.30$.
+
+**Official sources:** [JEE Advanced 2025 Paper 2 question paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) · [official Paper 2 solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf).
 </Quiz>
 
-<Quiz id="math-probability-adv-pyq-2025-p1" title="JEE Advanced 2025 · Paper 1">
-**[Verified PYQ · JEE Advanced 2025 · Paper 1](https://www.molsynapse.com/maths/jee-advanced/probability/)**
+## Original advanced practice — not PYQs
 
-Three students S₁,S₂,S₃ work independently. U: at least one can solve a problem; V: S₁ can solve, given neither S₂ nor S₃ can; W: S₂ can solve and S₃ cannot; T: S₃ can solve. Given $P(U)=1/2$, $P(V)=1/10$ and $P(W)=1/12$, find $P(T)$.
+<Quiz id="math-adv-prob-practice-03" title="Independent problem solvers">
+Three students work independently. The probability that at least one solves a problem is $1/2$. Given that students 2 and 3 both fail, the probability student 1 succeeds is $1/10$. The probability that student 2 succeeds and student 3 fails is $1/12$. Find the probability that student 3 succeeds.
 
-- [x] $13/36$
-- [ ] $1/3$
-- [ ] $19/60$
+[[13/36]]
+
+---
+
+Let $p_i$ be the success probability and $q_i=1-p_i$. Independence gives $p_1=1/10$, so $q_1=9/10$. The probability all three fail is $1/2$, hence $q_1q_2q_3=1/2$ and $q_2q_3=5/9$. Also $p_2q_3=1/12$. Adding gives $q_3=5/9+1/12=23/36$, so $p_3=13/36$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-04" title="Conditional counting">
+Two distinct integers are chosen uniformly from $1,2,\ldots,10$. Given that their sum is even, find the probability that both are even.
+
 - [ ] $1/4$
+- [x] $1/2$
+- [ ] $2/5$
+- [ ] $3/5$
 
 ---
 
-Let pᵢ be the probability that Sᵢ solves it. $P(V)=p_1=1/10$. From $P(U)=1/2$, $(1-p_2)(1-p_3)=5/9$. Also $p_2(1-p_3)=1/12$. Adding gives $1-p_3=5/9+1/12=23/36$, so $p_3=13/36$.
+An even sum requires both numbers even or both odd. There are $\binom52=10$ even-even pairs and 10 odd-odd pairs. Half of the even-sum pairs are even-even, giving $1/2$.
 </Quiz>
 
-## Original probable practice — not PYQs
+<Quiz id="math-adv-prob-practice-05" title="Three-event inclusion exclusion">
+Events $A,B,C$ satisfy $P(A)=0.5$, $P(B)=0.4$, $P(C)=0.3$, each pairwise intersection has probability $0.1$, and $P(A\cap B\cap C)=0.05$. Find $P(A\cup B\cup C)$.
 
-<Quiz id="math-probability-adv-prob-01" title="Bayes' theorem">
-**Original probable practice — not a PYQ.**
-
-A test detects a condition with 90% sensitivity and has a 5% false-positive rate. The condition occurs in 1% of a population. Given a positive test, what is the probability that the person has the condition?
-
-- [ ] $0.01$
-- [ ] $0.05$
-- [x] $\frac{2}{13}$
-- [ ] $0.90$
+- [ ] $0.75$
+- [ ] $0.85$
+- [x] $0.95$
+- [ ] $1.00$
 
 ---
 
-By Bayes' theorem, $P(C\mid +)=\frac{0.90(0.01)}{0.90(0.01)+0.05(0.99)}=\frac{0.009}{0.0585}=\frac{2}{13}$.
+Inclusion-exclusion gives $0.5+0.4+0.3-0.1-0.1-0.1+0.05=0.95$.
 </Quiz>
 
-<Quiz id="math-probability-adv-prob-02" title="Binomial distribution">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-adv-prob-practice-06" title="Total probability">
+A partition has probabilities $1/2$, $1/3$, $1/6$. The conditional probabilities of event $A$ under these alternatives are $0.2$, $0.3$, $0.4$. Find $P(A)$.
 
-A fair coin is tossed 5 times. Find the probability of getting exactly 3 heads.
+- [ ] $1/5$
+- [ ] $1/4$
+- [x] $\frac4{15}$
+- [ ] $1/3$
 
-- [ ] $1/8$
-- [x] $5/16$
-- [ ] $3/8$
+---
+
+$P(A)=(1/2)(0.2)+(1/3)(0.3)+(1/6)(0.4)=0.1+0.1+0.0666\ldots=4/15$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-07" title="Bayes with two causes">
+Alternative $A$ occurs with probability $0.3$ and produces an observation with probability $0.8$. Alternative $B$ occurs otherwise and produces the same observation with probability $0.2$. Given the observation, find $P(A\mid O)$.
+
+- [ ] $0.6$
+- [x] $\frac{12}{19}$
+- [ ] $\frac35$
+- [ ] $\frac47$
+
+---
+
+$P(O)=0.3(0.8)+0.7(0.2)=0.38$. Thus $P(A\mid O)=0.24/0.38=12/19$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-08" title="Normalising a probability law">
+A random variable takes values $-1,0,2$ with probabilities $k,2k,3k$. Find the mean.
+
 - [ ] $1/2$
+- [ ] $2/3$
+- [x] $\frac56$
+- [ ] $1$
 
 ---
 
-There are $\binom53=10$ arrangements with 3 heads. Each sequence has probability $1/32$, so the result is $10/32=5/16$.
+$6k=1$, so $k=1/6$. The mean is $(-1)k+0(2k)+2(3k)=5k=5/6$.
 </Quiz>
 
-<Quiz id="math-probability-adv-prob-03" title="Expectation">
-**Original probable practice — not a PYQ.**
-
-A discrete random variable X takes values 0, 1 and 2 with probabilities 1/4, 1/2 and 1/4, respectively. Find $E(X)$.
+<Quiz id="math-adv-prob-practice-09" title="Expectation and variance">
+A random variable takes values $0,1,2,3$ with probabilities $1/8,3/8,3/8,1/8$. Find its variance.
 
 - [ ] $1/2$
-- [x] $1$
+- [x] $3/4$
+- [ ] $1$
 - [ ] $3/2$
+
+---
+
+$E(X)=0+3/8+6/8+3/8=3/2$. Also $E(X^2)=3/8+12/8+9/8=3$. Hence $\operatorname{Var}(X)=3-(3/2)^2=3/4$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-10" title="Linear transformation of a random variable">
+If $E(X)=3/2$ and $\operatorname{Var}(X)=3/4$, define $Y=2X+3$. Find $E(Y)$ and $\operatorname{Var}(Y)$.
+
+- [ ] $3,\ 3/4$
+- [x] $6,\ 3$
+- [ ] $6,\ 12$
+- [ ] $9,\ 3$
+
+---
+
+$E(aX+b)=aE(X)+b$, so $E(Y)=2(3/2)+3=6$. Variance is unaffected by adding a constant and scales by the square: $\operatorname{Var}(Y)=2^2(3/4)=3$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-11" title="Binomial exact probability">
+Eight independent trials each have success probability $1/4$. Find the probability of exactly two successes.
+
+- [ ] $729/16384$
+- [x] $5103/16384$
+- [ ] $5103/8192$
+- [ ] $7/16$
+
+---
+
+$P(X=2)=\binom82(1/4)^2(3/4)^6=28(1/16)(729/4096)=5103/16384$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-12" title="Binomial complement">
+Five independent trials have success probability $1/5$. Find the probability of at least one success.
+
+- [ ] $1024/3125$
+- [x] $2101/3125$
+- [ ] $4/5$
+- [ ] $1/5$
+
+---
+
+Use the complement of zero successes: $1-(4/5)^5=1-1024/3125=2101/3125$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-13" title="Distribution from sampling">
+A bag contains 3 red and 2 blue balls. Two balls are selected without replacement. Let $X$ be the number of red balls selected. Find $E(X)$.
+
+- [ ] $1$
+- [x] $\frac65$
+- [ ] $\frac32$
 - [ ] $2$
 
 ---
 
-$E(X)=0(1/4)+1(1/2)+2(1/4)=1$.
+$P(X=0)=1/10$, $P(X=1)=6/10$ and $P(X=2)=3/10$. Thus $E(X)=0+0.6+0.6=1.2=6/5$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-14" title="Two dice with a condition">
+Two fair dice are rolled. Given that at least one die shows 6, find the probability that both show 6.
+
+- [ ] $1/6$
+- [ ] $1/12$
+- [x] $1/11$
+- [ ] $1/36$
+
+---
+
+There are 11 ordered outcomes with at least one 6. Only $(6,6)$ has two sixes, so the conditional probability is $1/11$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-15" title="Expectation with a negative value">
+A random variable takes $-1,0,2$ with probabilities $0.2,0.5,0.3$. Find its expectation.
+
+- [ ] $0.2$
+- [x] $0.4$
+- [ ] $0.6$
+- [ ] $0.8$
+
+---
+
+$E(X)=(-1)(0.2)+0(0.5)+2(0.3)=-0.2+0.6=0.4$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-16" title="Variance of a three-value distribution">
+A random variable takes $1,2,3$ with equal probabilities. Find its variance.
+
+- [ ] $1/3$
+- [ ] $1/2$
+- [x] $2/3$
+- [ ] $1$
+
+---
+
+The mean is 2. Therefore $\operatorname{Var}(X)=((1-2)^2+(2-2)^2+(3-2)^2)/3=2/3$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-17" title="Independence and union">
+Independent events have probabilities $3/5$ and $1/2$. Find the probability of their union.
+
+- [ ] $3/10$
+- [ ] $7/10$
+- [x] $4/5$
+- [ ] $9/10$
+
+---
+
+Their intersection is $(3/5)(1/2)=3/10$. Thus the union is $3/5+1/2-3/10=4/5$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-18" title="Rare-event test">
+A condition has prevalence $1\%$. A test is positive for 99% of affected people and is falsely positive for 5% of unaffected people. Given a positive result, find the probability that the person is affected.
+
+- [ ] $1/2$
+- [x] $1/6$
+- [ ] $1/10$
+- [ ] $1/20$
+
+---
+
+$P(C\mid +)=0.01(0.99)/[0.01(0.99)+0.99(0.05)]=0.0099/0.0594=1/6$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-19" title="Conditional sampling">
+A bag has 4 white and 3 black balls. Two are drawn without replacement. Given that at least one black ball is drawn, find the probability that both are black.
+
+- [ ] $1/7$
+- [ ] $1/4$
+- [x] $1/5$
+- [ ] $2/7$
+
+---
+
+$P(BB)=(3/7)(2/6)=1/7$. The probability of at least one black is $1-P(WW)=1-(4/7)(3/6)=5/7$. The required conditional probability is $(1/7)/(5/7)=1/5$.
+</Quiz>
+
+<Quiz id="math-adv-prob-practice-20" title="Posterior probability">
+A source $A$ is selected with probability $0.4$ and source $B$ with $0.6$. The probability of event $E$ is $0.7$ under $A$ and $0.2$ under $B$. Find $P(B\mid E)$.
+
+- [ ] $0.2$
+- [ ] $0.4$
+- [x] $0.3$
+- [ ] $0.6$
+
+---
+
+$P(E)=0.4(0.7)+0.6(0.2)=0.4$. Therefore $P(B\mid E)=0.6(0.2)/0.4=0.3$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-JEE Advanced marking is paper- and question-specific. These native results show correctness, not an official total or partial-credit score.
-
-**PYQ source:** [Chapter-wise JEE Advanced probability archive](https://www.molsynapse.com/maths/jee-advanced/probability/) · [Official JEE Advanced portal](https://jeeadv.ac.in/).
+JEE Advanced marking varies by question and section. These results indicate correctness only; they do not claim official partial-credit marks or a paper-wide score.
