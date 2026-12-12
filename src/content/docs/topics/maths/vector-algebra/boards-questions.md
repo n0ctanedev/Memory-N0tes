@@ -227,9 +227,7 @@ $
 Hence,
 
 $
-\boxed{\overrightarrow{AB}=(-1,-2,-2),\quad
-\overrightarrow{BC}=(-2,-1,2),\quad
-\overrightarrow{CA}=(3,3,0)}
+\boxed{\overrightarrow{AB}=(-1,-2,-2),\quad \overrightarrow{BC}=(-2,-1,2),\quad \overrightarrow{CA}=(3,3,0)}
 $
 
 with lengths $3,3,3\sqrt2$, respectively.
@@ -267,15 +265,19 @@ $
 The first trisection point is
 
 $
-P_1+\frac13\overrightarrow{P_1P_2}
-=(-4,3)+(3,-5)=(-1,-2).
+\begin{aligned}
+P_1+\frac13\overrightarrow{P_1P_2}&=(-4,3)+(3,-5)\\
+&=(-1,-2).
+\end{aligned}
 $
 
 The second is
 
 $
-P_1+\frac23\overrightarrow{P_1P_2}
-=(-4,3)+(6,-10)=(2,-7).
+\begin{aligned}
+P_1+\frac23\overrightarrow{P_1P_2}&=(-4,3)+(6,-10)\\
+&=(2,-7).
+\end{aligned}
 $
 
 Hence the position vectors are
