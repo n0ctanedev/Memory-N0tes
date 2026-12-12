@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — Boards Questions"
-description: "Thirty CHSE-syllabus vector questions with complete worked answers; practice items are clearly distinguished from verified PYQs."
+description: "Thirty worked problems mapped directly to Elements of Mathematics Part II, Chapter 12, Exercises 12(a)–12(c)."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -8,261 +8,358 @@ sidebar:
 
 # Vector Algebra — Boards Questions
 
-<small>30 worked questions · CHSE core scope · source-grounded probable practice · no unverified PYQs</small>
+<small>30 textbook-exercise questions · Elements of Mathematics, Part II, Chapter 12 · Exercises 12(a)–12(c)</small>
 
 ## Sections
 
-- [Magnitude, direction and components](#magnitude-direction-and-components)
+- [Direction, position and components](#direction-position-and-components)
 - [Operations and section formula](#operations-and-section-formula)
 - [Scalar product and projections](#scalar-product-and-projections)
-- [Vector product and geometry](#vector-product-and-geometry)
-- [Mixed applications and reasoning](#mixed-applications-and-reasoning)
+- [Vector product and area](#vector-product-and-area)
 
-The questions below are independently worded practice based on the published CHSE vector syllabus, the Odisha CHSE Mathematics Question Bank and the Odisha Government Class XII Mathematics workbook. They are labelled **Probable** rather than PYQ; no past-paper year or shift is invented. Source notes and links are in [Resources](/topics/maths/vector-algebra/resources/).
+**Source rule:** every question below maps to a numbered exercise item in *Elements of Mathematics*, Part II, Chapter 12. The wording is condensed for the web page, but the exercise reference and mathematical data are retained. The solutions are worked afresh. No independently invented “probable” questions are included.
 
-## Magnitude, direction and components
+The textbook's Exercise 12(d) covers scalar/vector triple products. That material is kept in the Elements/JEE Advanced extension notes because it is not in the current CHSE Vector syllabus.
 
-### Q01 — Magnitude of a vector
+## Direction, position and components
 
-**Probable · 1 mark**
+### Q01 — Direction comparison
 
-Find the magnitude of $\vec a=2\hat i-3\hat j+6\hat k$.
+<small>Elements · Exercise 12(a), Q1(i)</small>
+
+For $\vec a=\hat i+2\hat j+\hat k$, $\vec b=2\hat i-2\hat j+2\hat k$ and $\vec c=-\hat i+2\hat j+\hat k$, check whether any pair points in the same or opposite direction.
+
+**Solution**
+
+Vectors point in the same or opposite direction only when one is a scalar multiple of the other.
+
+$
+\begin{aligned}
+\vec b&\ne\lambda\vec a
+&&\text{(component ratios are not equal)},\\
+\vec c&\ne\lambda\vec a
+&&\text{(the first component would require }\lambda=-1,\text{ but }2\ne-2),\\
+\vec c&\ne\lambda\vec b
+&&\text{(the component ratios are not equal).}
+\end{aligned}
+$
+
+No pair is parallel or anti-parallel.
+
+### Q02 — Vector joining two position vectors
+
+<small>Elements · Exercise 12(a), Q1(iii)</small>
+
+The position vectors of $A$ and $B$ are $3\hat i+\hat k$ and $2\hat i+\hat j-\hat k$. Find $\overrightarrow{BA}$.
 
 **Solution**
 
 $
 \begin{aligned}
-|\vec a|
-&=\sqrt{2^2+(-3)^2+6^2}\\
-&=\sqrt{4+9+36}\\
-&=\boxed{7}.
+\overrightarrow{BA}
+&=\overrightarrow{OA}-\overrightarrow{OB}\\
+&=(3\hat i+\hat k)-(2\hat i+\hat j-\hat k)\\
+&=\boxed{\hat i-\hat j+2\hat k}.
 \end{aligned}
 $
 
-### Q02 — Unit vector
+### Q03 — Direction cosines of a joining vector
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q1(v)</small>
 
-Find the unit vector in the direction of $-2\hat i+2\hat j+\hat k$.
+Let $\overrightarrow{OP}=(1,0,-2)$ and $\overrightarrow{OQ}=(3,-2,0)$. Find the direction cosines of $\overrightarrow{PQ}$.
 
 **Solution**
 
-First find the magnitude:
+$
+\overrightarrow{PQ}=(3-1,-2-0,0+2)=(2,-2,2).
+$
 
 $
-|\vec a|=\sqrt{(-2)^2+2^2+1^2}=3.
+|\overrightarrow{PQ}|=\sqrt{4+4+4}=2\sqrt3.
 $
 
 Therefore,
 
 $
-\boxed{\hat a=\frac{-2\hat i+2\hat j+\hat k}{3}}.
+\boxed{(l,m,n)=\left(\frac1{\sqrt3},-\frac1{\sqrt3},\frac1{\sqrt3}\right)}.
 $
 
-### Q03 — Direction cosines
+### Q04 — Zero vector
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q2(ii)</small>
 
-Find the direction cosines of the vector $3\hat i-4\hat j+12\hat k$.
+Correct the claim that the zero vector has a unique direction.
 
 **Solution**
 
-$
-|\vec a|=\sqrt{9+16+144}=13.
-$
-
-Hence,
+The zero vector has magnitude zero. Since it has no non-zero direction, no direction can be uniquely assigned to it.
 
 $
-\boxed{(l,m,n)=\left(\frac3{13},-\frac4{13},\frac{12}{13}\right)}.
+\boxed{|\vec0|=0,\qquad \text{direction of }\vec0\text{ is undefined}.}
 $
 
-Check:
+### Q05 — Unit vectors
 
-$
-l^2+m^2+n^2=\frac{9+16+144}{169}=1.
-$
+<small>Elements · Exercise 12(a), Q2(iii)</small>
 
-### Q04 — Direction ratios
-
-**Probable · 1 mark**
-
-Write one set of direction ratios of the vector $-5\hat i+2\hat j+7\hat k$.
+Correct the claim that all unit vectors are equal.
 
 **Solution**
 
-Direction ratios are any three numbers proportional to the components. One valid set is
+A unit vector is any vector whose magnitude is $1$. Unit vectors may point in different directions, so they need not be equal.
 
 $
-\boxed{(-5,2,7)}.
+\boxed{|\hat a|=1\text{ for every unit vector }\hat a.}
 $
 
-Any non-zero common multiple is also valid.
+### Q06 — Equality and magnitude
 
-### Q05 — Position vector of a point
+<small>Elements · Exercise 12(a), Q2(iv)</small>
 
-**Probable · 1 mark**
-
-Write the position vector of $P(-2,3,1)$.
+Is the implication $|\vec a|=|\vec b|\Rightarrow\vec a=\vec b$ valid? State the valid implication.
 
 **Solution**
 
+Equal magnitudes do not ensure equal directions. For example, $\hat i$ and $-\hat i$ have the same magnitude but are unequal.
+
+The valid implication is
+
 $
-\boxed{\overrightarrow{OP}=-2\hat i+3\hat j+\hat k}.
+\boxed{\vec a=\vec b\ \Longrightarrow\ |\vec a|=|\vec b|.}
 $
 
-### Q06 — Vector joining two points
+### Q07 — Subtraction of vectors
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q2(v)</small>
 
-Find $\overrightarrow{AB}$ and its magnitude for $A(1,-1,2)$ and $B(4,2,-2)$.
+Is vector subtraction commutative?
+
+**Solution**
+
+In general,
+
+$
+\vec a-\vec b\ne\vec b-\vec a,
+$
+
+because $\vec b-\vec a=-(\vec a-\vec b)$. Equality is possible only when both differences are the zero vector, i.e. $\vec a=\vec b$.
+
+### Q08 — Linear combination in two dimensions
+
+<small>Elements · Exercise 12(a), Q3(i)</small>
+
+For $\vec a=(2,1)$ and $\vec b=(-1,0)$, evaluate $3\vec a+2\vec b$.
 
 **Solution**
 
 $
 \begin{aligned}
-\overrightarrow{AB}
-&=(4-1)\hat i+(2+1)\hat j+(-2-2)\hat k\\
-&=3\hat i+3\hat j-4\hat k.
+3\vec a+2\vec b
+&=3(2,1)+2(-1,0)\\
+&=(6,3)+(-2,0)\\
+&=\boxed{(4,3)}.
 \end{aligned}
 $
 
-Its magnitude is
+### Q09 — Linear combination in three dimensions
 
-$
-\boxed{AB=\sqrt{3^2+3^2+(-4)^2}=\sqrt{34}}.
-$
+<small>Elements · Exercise 12(a), Q3(ii)</small>
 
-### Q07 — Negative of a vector
-
-**Probable · 1 mark**
-
-If $\vec a=4\hat i-\hat j+2\hat k$, write $-\vec a$ and state its magnitude.
+For $\vec a=(1,1,1)$, $\vec b=(-1,3,0)$ and $\vec c=(2,0,2)$, find $\vec a+2\vec b-\frac12\vec c$.
 
 **Solution**
-
-$
--\vec a=-4\hat i+\hat j-2\hat k.
-$
-
-Changing the sign reverses direction but does not change magnitude:
-
-$
-\boxed{|-\vec a|=|\vec a|=\sqrt{16+1+4}=\sqrt{21}}.
-$
-
-## Operations and section formula
-
-### Q08 — Addition by components
-
-**Probable · 2 marks**
-
-Given $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=-\hat i+4\hat j+2\hat k$, find $\vec a+\vec b$.
-
-**Solution**
-
-Add corresponding components:
 
 $
 \begin{aligned}
-\vec a+\vec b
-&=(2-1)\hat i+(-1+4)\hat j+(3+2)\hat k\\
-&=\boxed{\hat i+3\hat j+5\hat k}.
+\vec a+2\vec b-\frac12\vec c
+&=(1,1,1)+(-2,6,0)-(1,0,1)\\
+&=\boxed{(-2,7,0)}.
 \end{aligned}
 $
 
-### Q09 — Difference of two vectors
+### Q10 — Vector sum around a square
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q4</small>
 
-For $\vec a=3\hat i+2\hat j-\hat k$ and $\vec b=\hat i-4\hat j+2\hat k$, find $\vec a-\vec b$.
+For the consecutive vertices $A,B,C,D$ of a square, evaluate $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrightarrow{DA}$.
 
 **Solution**
 
+Use head-to-tail addition:
+
 $
 \begin{aligned}
-\vec a-\vec b
-&=(3-1)\hat i+(2+4)\hat j+(-1-2)\hat k\\
-&=\boxed{2\hat i+6\hat j-3\hat k}.
+\overrightarrow{AB}+\overrightarrow{BC}
+&=\overrightarrow{AC},\\
+\overrightarrow{AC}+\overrightarrow{CD}
+&=\overrightarrow{AD},\\
+\overrightarrow{AD}+\overrightarrow{DA}
+&=\vec0.
 \end{aligned}
 $
 
-### Q10 — Parallel vectors
+Thus,
 
-**Probable · 2 marks**
+$
+\boxed{\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrightarrow{DA}=\vec0}.
+$
 
-Show that $\vec a=2\hat i+4\hat j-6\hat k$ and $\vec b=-\hat i-2\hat j+3\hat k$ are parallel.
+### Q11 — Sides of a triangle
+
+<small>Elements · Exercise 12(a), Q5(i)</small>
+
+For $A(4,5,5)$, $B(3,3,3)$ and $C(1,2,5)$, find $\overrightarrow{AB},\overrightarrow{BC},\overrightarrow{CA}$ and their lengths.
 
 **Solution**
-
-$
-\vec a=-2(-\hat i-2\hat j+3\hat k)=-2\vec b.
-$
-
-One vector is a scalar multiple of the other. Therefore,
-
-$
-\boxed{\vec a\parallel\vec b}.
-$
-
-### Q11 — Internal section formula
-
-**Probable · 3 marks**
-
-$P$ divides the line segment joining $A(1,2,0)$ and $B(4,-1,3)$ internally in the ratio $AP:PB=2:1$. Find the coordinates of $P$.
-
-**Solution**
-
-Let the position vectors be $\vec a=\hat i+2\hat j$ and $\vec b=4\hat i-\hat j+3\hat k$.
-
-For $m:n=2:1$,
 
 $
 \begin{aligned}
-\vec p
-&=\frac{n\vec a+m\vec b}{m+n}\\
-&=\frac{\vec a+2\vec b}{3}\\
-&=\frac{(1+8)\hat i+(2-2)\hat j+6\hat k}{3}\\
-&=3\hat i+2\hat k.
-\end{aligned}
-$
-
-Therefore,
-
-$
-\boxed{P=(3,0,2)}.
-$
-
-### Q12 — External section formula
-
-**Probable · 3 marks**
-
-Find the position vector of the point dividing the join of $A(1,2,0)$ and $B(5,0,4)$ externally in the ratio $AP:PB=3:1$.
-
-**Solution**
-
-For external division,
-
-$
-\begin{aligned}
-\vec p
-&=\frac{m\vec b-n\vec a}{m-n}\\
-&=\frac{3(5\hat i+4\hat k)-(\hat i+2\hat j)}{2}\\
-&=\frac{14\hat i-2\hat j+12\hat k}{2}.
+\overrightarrow{AB}&=B-A=(-1,-2,-2),&
+|\overrightarrow{AB}|&=\sqrt{1+4+4}=3,\\
+\overrightarrow{BC}&=C-B=(-2,-1,2),&
+|\overrightarrow{BC}|&=\sqrt{4+1+4}=3,\\
+\overrightarrow{CA}&=A-C=(3,3,0),&
+|\overrightarrow{CA}|&=\sqrt{9+9}=3\sqrt2.
 \end{aligned}
 $
 
 Hence,
 
 $
-\boxed{\vec p=7\hat i-\hat j+6\hat k}.
+\boxed{\overrightarrow{AB}=(-1,-2,-2),\quad
+\overrightarrow{BC}=(-2,-1,2),\quad
+\overrightarrow{CA}=(3,3,0)}
 $
 
-### Q13 — Magnitude of a resultant
+with lengths $3,3,3\sqrt2$, respectively.
 
-**Probable · 2 marks**
+### Q12 — Midpoint position vector
 
-Two vectors have magnitudes $2$ and $3$, with an angle of $60^\circ$ between them. Find the magnitude of their sum.
+<small>Elements · Exercise 12(a), Q6</small>
+
+Find the position vector of the midpoint of the segment joining $P_1(4,3)$ and $P_2(8,-5)$.
+
+**Solution**
+
+$
+M=\left(\frac{4+8}{2},\frac{3-5}{2}\right)=(6,-1).
+$
+
+Therefore,
+
+$
+\boxed{\overrightarrow{OM}=6\hat i-\hat j}.
+$
+
+### Q13 — Points of trisection
+
+<small>Elements · Exercise 12(a), Q7</small>
+
+Find the position vectors of the two trisection points of the segment joining $P_1(-4,3)$ and $P_2(5,-12)$.
+
+**Solution**
+
+$
+\overrightarrow{P_1P_2}=(9,-15).
+$
+
+The first trisection point is
+
+$
+P_1+\frac13\overrightarrow{P_1P_2}
+=(-4,3)+(3,-5)=(-1,-2).
+$
+
+The second is
+
+$
+P_1+\frac23\overrightarrow{P_1P_2}
+=(-4,3)+(6,-10)=(2,-7).
+$
+
+Hence the position vectors are
+
+$
+\boxed{-\hat i-2\hat j\quad\text{and}\quad2\hat i-7\hat j}.
+$
+
+### Q14 — Intersection of medians
+
+<small>Elements · Exercise 12(a), Q8</small>
+
+Find the position vector of the intersection of the medians of the triangle with vertices $A(5,2,1)$, $B(-4,7,0)$ and $C(5,-3,5)$.
+
+**Solution**
+
+The median intersection is the centroid:
+
+$
+\begin{aligned}
+G&=\left(\frac{5-4+5}{3},\frac{2+7-3}{3},\frac{1+0+5}{3}\right)\\
+&=(2,2,2).
+\end{aligned}
+$
+
+Therefore,
+
+$
+\boxed{\overrightarrow{OG}=2\hat i+2\hat j+2\hat k}.
+$
+
+### Q15 — Sum of vectors to the vertices of a regular octagon
+
+<small>Elements · Exercise 12(a), Q9</small>
+
+Show that the sum of the eight position vectors drawn from the centre of a regular octagon to its vertices is zero.
+
+**Solution**
+
+Opposite vertices occur in four pairs. The position vectors in each opposite pair have equal magnitude and opposite directions:
+
+$
+\vec r_1+\vec r_5=\vec0,\quad
+\vec r_2+\vec r_6=\vec0,\quad
+\vec r_3+\vec r_7=\vec0,\quad
+\vec r_4+\vec r_8=\vec0.
+$
+
+Adding the four equations,
+
+$
+\boxed{\vec r_1+\vec r_2+\cdots+\vec r_8=\vec0}.
+$
+
+### Q16 — Closed polygon
+
+<small>Elements · Exercise 12(a), Q10</small>
+
+Prove that the sum of the directed side vectors of any closed polygon, taken consecutively, is zero.
+
+**Solution**
+
+For a closed polygon $A_1A_2\ldots A_nA_1$,
+
+$
+\begin{aligned}
+&\overrightarrow{A_1A_2}+\overrightarrow{A_2A_3}
++\cdots+\overrightarrow{A_nA_1}\\
+&=(\vec a_2-\vec a_1)+(\vec a_3-\vec a_2)+\cdots
++(\vec a_1-\vec a_n).
+\end{aligned}
+$
+
+All intermediate position vectors cancel:
+
+$
+\boxed{\overrightarrow{A_1A_2}+\cdots+\overrightarrow{A_nA_1}=\vec0}.
+$
+
+### Q17 — Triangle inequality
+
+<small>Elements · Exercise 12(a), Q11(a)(i)</small>
+
+Prove $|\vec a+\vec b|\le|\vec a|+|\vec b|$ and state the equality condition.
 
 **Solution**
 
@@ -270,396 +367,325 @@ $
 \begin{aligned}
 |\vec a+\vec b|^2
 &=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b\\
-&=2^2+3^2+2(2)(3)\cos60^\circ\\
-&=4+9+6=19.
+&\le|\vec a|^2+|\vec b|^2+2|\vec a||\vec b|\\
+&=(|\vec a|+|\vec b|)^2.
 \end{aligned}
+$
+
+Both sides are non-negative, so taking square roots gives
+
+$
+\boxed{|\vec a+\vec b|\le|\vec a|+|\vec b|}.
+$
+
+Equality holds when the vectors point in the same direction, including the case that either vector is zero.
+
+### Q18 — Geometric meaning of equal sum/difference magnitudes
+
+<small>Elements · Exercise 12(a), Q11(b)</small>
+
+Interpret geometrically the condition $|\vec a+\vec b|=|\vec a-\vec b|$.
+
+**Solution**
+
+Square both sides:
+
+$
+\begin{aligned}
+|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b
+&=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b,\\
+4\vec a\cdot\vec b&=0.
+\end{aligned}
+$
+
+Thus $\vec a\cdot\vec b=0$, so the vectors are perpendicular (or one is zero).
+
+$
+\boxed{\vec a\perp\vec b\quad\text{for non-zero }\vec a,\vec b}.
+$
+
+### Q19 — Vector between two points and its magnitude
+
+<small>Elements · Exercise 12(a), Q12(iii)</small>
+
+For $P(1,4,-3)$ and $Q(2,-2,-1)$, find $\overrightarrow{PQ}$, its scalar components and its magnitude.
+
+**Solution**
+
+$
+\overrightarrow{PQ}=Q-P=(1,-6,2).
+$
+
+The scalar components are $1,-6,2$, and the component vectors are $\hat i,-6\hat j,2\hat k$.
+
+$
+\boxed{|\overrightarrow{PQ}|=\sqrt{1+36+4}=\sqrt{41}}.
+$
+
+### Q20 — Direction cosines of a joining vector
+
+<small>Elements · Exercise 12(a), Q13(i)</small>
+
+For $P(2,-1,-1)$ and $Q(-1,-3,2)$, find $\overrightarrow{PQ}$, its magnitude and direction cosines.
+
+**Solution**
+
+$
+\overrightarrow{PQ}=(-3,-2,3),\qquad
+|\overrightarrow{PQ}|=\sqrt{9+4+9}=\sqrt{22}.
 $
 
 Therefore,
 
 $
-\boxed{|\vec a+\vec b|=\sqrt{19}}.
+\boxed{(l,m,n)=\left(-\frac3{\sqrt{22}},-\frac2{\sqrt{22}},\frac3{\sqrt{22}}\right)}.
 $
 
-### Q14 — Geometrical rule of addition
+### Q21 — Magnitude and direction of a linear combination
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q14</small>
 
-State the parallelogram law of vector addition and identify the resultant.
-
-**Solution**
-
-If two vectors are represented by the two adjacent sides of a parallelogram drawn from the same initial point, their sum is represented by the diagonal through that common initial point.
-
-For adjacent vectors $\vec a,\vec b$, the diagonal is the resultant
-
-$
-\boxed{\vec R=\vec a+\vec b}.
-$
-
-## Scalar product and projections
-
-### Q15 — Dot product in components
-
-**Probable · 2 marks**
-
-Find the scalar product of $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=\hat i+4\hat j-2\hat k$.
+For $\vec a=(2,-2,1)$, $\vec b=(2,3,6)$ and $\vec c=(-1,0,2)$, find the magnitude and direction cosines of $\vec a-\vec b+2\vec c$.
 
 **Solution**
 
 $
 \begin{aligned}
-\vec a\cdot\vec b
-&=2(1)+(-1)(4)+3(-2)\\
-&=2-4-6.
+\vec a-\vec b+2\vec c
+&=(2,-2,1)-(2,3,6)+2(-1,0,2)\\
+&=(-2,-5,-1).
 \end{aligned}
+$
+
+$
+|\vec a-\vec b+2\vec c|=\sqrt{4+25+1}=\sqrt{30}.
 $
 
 Thus,
 
 $
-\boxed{\vec a\cdot\vec b=-8}.
+\boxed{(l,m,n)=\left(-\frac2{\sqrt{30}},-\frac5{\sqrt{30}},-\frac1{\sqrt{30}}\right)}.
 $
 
-### Q16 — Angle between two vectors
+### Q22 — Unit vector in a specified direction
 
-**Probable · 3 marks**
+<small>Elements · Exercise 12(a), Q15(iii)</small>
 
-Find the angle between $\vec a=\hat i+\hat j$ and $\vec b=\hat i+\hat k$.
+Find the unit vector in the direction of $3\hat i+6\hat j-\hat k$.
 
 **Solution**
 
 $
-\vec a\cdot\vec b=1,\qquad
-|\vec a|=\sqrt2,\qquad
-|\vec b|=\sqrt2.
-$
-
-$
-\cos\theta=\frac{1}{\sqrt2\sqrt2}=\frac12.
-$
-
-Therefore,
-
-$
-\boxed{\theta=60^\circ}.
-$
-
-### Q17 — Perpendicularity with an unknown
-
-**Probable · 2 marks**
-
-Find $t$ if $\vec a=2\hat i+t\hat j-\hat k$ is perpendicular to $\vec b=\hat i+2\hat j+3\hat k$.
-
-**Solution**
-
-Perpendicular non-zero vectors have zero dot product:
-
-$
-\begin{aligned}
-\vec a\cdot\vec b&=0,\\
-2+2t-3&=0,\\
-2t&=1.
-\end{aligned}
+|3\hat i+6\hat j-\hat k|=\sqrt{9+36+1}=\sqrt{46}.
 $
 
 Hence,
 
 $
-\boxed{t=\frac12}.
+\boxed{\hat u=\frac{3\hat i+6\hat j-\hat k}{\sqrt{46}}}.
 $
 
-### Q18 — Scalar projection
+### Q23 — Unit vector along a sum
 
-**Probable · 2 marks**
+<small>Elements · Exercise 12(a), Q17</small>
 
-Find the scalar projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$.
+For $\vec a=2\hat i+4\hat j-5\hat k$ and $\vec b=\hat i+2\hat j+3\hat k$, find the unit vector along their sum and its direction cosines.
 
 **Solution**
 
 $
-\vec a\cdot\vec b=2+2+4=8,\qquad |\vec b|=3.
+\vec a+\vec b=3\hat i+6\hat j-2\hat k,\qquad
+|\vec a+\vec b|=\sqrt{9+36+4}=7.
 $
 
 Therefore,
 
 $
-\boxed{\operatorname{comp}_{\vec b}\vec a=\frac83}.
+\boxed{\hat u=\frac{3\hat i+6\hat j-2\hat k}{7},\qquad
+(l,m,n)=\left(\frac37,\frac67,-\frac27\right)}.
 $
 
-### Q19 — Vector projection
+### Q24 — Parallel line segments
 
-**Probable · 3 marks**
+<small>Elements · Exercise 12(a), Q19</small>
 
-Find the vector projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$.
-
-**Solution**
-
-Use
-
-$
-\operatorname{proj}_{\vec b}\vec a
-=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b.
-$
-
-Here $\vec a\cdot\vec b=8$ and $|\vec b|^2=9$. Hence,
-
-$
-\boxed{
-\operatorname{proj}_{\vec b}\vec a
-=\frac89(2\hat i+\hat j+2\hat k)
-}.
-$
-
-### Q20 — Dot product and angle
-
-**Probable · 2 marks**
-
-If $|\vec a|=3$, $|\vec b|=4$ and $\vec a\cdot\vec b=6$, find the angle between the vectors.
-
-**Solution**
-
-$
-\cos\theta=\frac{\vec a\cdot\vec b}{|\vec a||\vec b|}
-=\frac6{12}=\frac12.
-$
-
-Thus,
-
-$
-\boxed{\theta=60^\circ}.
-$
-
-## Vector product and geometry
-
-### Q21 — Cross product in components
-
-**Probable · 3 marks**
-
-Find $(\hat i+2\hat j)\times(\hat j+3\hat k)$.
+The position vectors of $A,B,C,D$ are $(4,3,-1)$, $(5,2,2)$, $(2,-2,-3)$ and $(4,-4,3)$. Show that $AB$ and $CD$ are parallel.
 
 **Solution**
 
 $
 \begin{aligned}
-(\hat i+2\hat j)\times(\hat j+3\hat k)
-&=\hat i\times\hat j+3\hat i\times\hat k
-+2\hat j\times\hat j+6\hat j\times\hat k\\
-&=\hat k-3\hat j+6\hat i.
+\overrightarrow{AB}&=(5-4,2-3,2+1)=(1,-1,3),\\
+\overrightarrow{CD}&=(4-2,-4+2,3+3)=(2,-2,6).
+\end{aligned}
+$
+
+Since $\overrightarrow{CD}=2\overrightarrow{AB}$,
+
+$
+\boxed{AB\parallel CD}.
+$
+
+## Scalar product and projections
+
+### Q25 — Scalar product and angle
+
+<small>Elements · Exercise 12(b), Q2(i)</small>
+
+For $\vec a=3\hat i-4\hat j$ and $\vec b=-2\hat i+\hat j$, find the dot product and the angle between the vectors.
+
+**Solution**
+
+$
+\vec a\cdot\vec b=3(-2)+(-4)(1)=-10.
+$
+
+$
+|\vec a|=5,\qquad |\vec b|=\sqrt5.
+$
+
+$
+\cos\theta=\frac{-10}{5\sqrt5}=-\frac2{\sqrt5}.
+$
+
+Therefore,
+
+$
+\boxed{\vec a\cdot\vec b=-10,\qquad
+\theta=\cos^{-1}\left(-\frac2{\sqrt5}\right)}.
+$
+
+### Q26 — Angle in a triangle from position vectors
+
+<small>Elements · Exercise 12(b), Q3</small>
+
+For $A(1,0,2)$, $B(0,3,1)$ and $C(5,2,0)$, find $\angle ABC$.
+
+**Solution**
+
+$
+\overrightarrow{BA}=A-B=(1,-3,1),\qquad
+\overrightarrow{BC}=C-B=(5,-1,-1).
+$
+
+$
+\overrightarrow{BA}\cdot\overrightarrow{BC}=5+3-1=7.
+$
+
+$
+|\overrightarrow{BA}|=\sqrt{11},\qquad
+|\overrightarrow{BC}|=\sqrt{27}=3\sqrt3.
+$
+
+Hence,
+
+$
+\boxed{\angle ABC=\cos^{-1}\left(\frac7{3\sqrt{33}}\right)}.
+$
+
+### Q27 — Perpendicularity parameter
+
+<small>Elements · Exercise 12(b), Q4(i)</small>
+
+Find $\lambda$ so that $\vec a=3\hat i+4\hat j$ and $\vec b=-5\hat i+\lambda\hat j$ are perpendicular.
+
+**Solution**
+
+$
+\begin{aligned}
+\vec a\cdot\vec b&=0,\\
+3(-5)+4\lambda&=0,\\
+4\lambda&=15.
+\end{aligned}
+$
+
+Thus,
+
+$
+\boxed{\lambda=\frac{15}{4}}.
+$
+
+### Q28 — Scalar and vector projections
+
+<small>Elements · Exercise 12(b), Q5(ii)</small>
+
+Find both projections of $\vec a=\hat i+\hat j$ on $\vec b=\hat j+\hat k$.
+
+**Solution**
+
+$
+\vec a\cdot\vec b=1,\qquad |\vec b|=\sqrt2,\qquad |\vec b|^2=2.
+$
+
+Scalar projection:
+
+$
+\boxed{\operatorname{comp}_{\vec b}\vec a=\frac1{\sqrt2}}.
+$
+
+Vector projection:
+
+$
+\boxed{\operatorname{proj}_{\vec b}\vec a=\frac12(\hat j+\hat k)}.
+$
+
+### Q29 — Work done by a constant force
+
+<small>Elements · Exercise 12(b), Q6(i)</small>
+
+A force $\vec F=4\hat i+2\hat j+3\hat k$ moves a particle from $A(1,2,0)$ to $B(2,-1,3)$. Find the work done.
+
+**Solution**
+
+$
+\overrightarrow{AB}=(1,-3,3).
+$
+
+Work is the scalar product of force and displacement:
+
+$
+\begin{aligned}
+W&=\vec F\cdot\overrightarrow{AB}\\
+&=4(1)+2(-3)+3(3)\\
+&=4-6+9.
 \end{aligned}
 $
 
 Therefore,
 
 $
-\boxed{6\hat i-3\hat j+\hat k}.
+\boxed{W=7\text{ units of work}}.
 $
 
-### Q22 — Area of a parallelogram
+## Vector product and area
 
-**Probable · 3 marks**
+### Q30 — Area of a parallelogram
 
-Find the area of the parallelogram formed by $\vec a=2\hat i+\hat j$ and $\vec b=\hat i+3\hat j$.
+<small>Elements · Exercise 12(c), Q4(ii)</small>
+
+Find the area of the parallelogram with adjacent side vectors $\vec a=\hat i+\hat j$ and $\vec b=-\hat i+2\hat j$.
 
 **Solution**
 
 $
 \begin{aligned}
 \vec a\times\vec b
-&=(2\hat i+\hat j)\times(\hat i+3\hat j)\\
-&=6\hat k-\hat k=5\hat k.
-\end{aligned}
-$
-
-The area is the magnitude of the cross product:
-
-$
-\boxed{A=|\vec a\times\vec b|=5}.
-$
-
-### Q23 — Area of a triangle from vertices
-
-**Probable · 3 marks**
-
-Find the area of the triangle with vertices $A(1,0,0)$, $B(0,2,0)$ and $C(0,0,3)$.
-
-**Solution**
-
-$
-\overrightarrow{AB}=(-1,2,0),\qquad
-\overrightarrow{AC}=(-1,0,3).
-$
-
-$
-\begin{aligned}
-\overrightarrow{AB}\times\overrightarrow{AC}
 &=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
--1&2&0\\
--1&0&3
+1&1&0\\
+-1&2&0
 \end{vmatrix}\\
-&=6\hat i+3\hat j+2\hat k.
+&=(1\cdot2-1\cdot(-1))\hat k\\
+&=3\hat k.
 \end{aligned}
 $
 
-Its magnitude is $\sqrt{36+9+4}=7$. Hence,
+The parallelogram area is the magnitude of the cross product:
 
 $
-\boxed{A_{\triangle ABC}=\frac72}.
+\boxed{A=|\vec a\times\vec b|=3}.
 $
 
-### Q24 — Unit-vector cross product
+---
 
-**Probable · 1 mark**
-
-Evaluate $\hat k\times\hat i$.
-
-**Solution**
-
-The positive cyclic products are $\hat i\times\hat j=\hat k$, $\hat j\times\hat k=\hat i$ and $\hat k\times\hat i=\hat j$. Therefore,
-
-$
-\boxed{\hat k\times\hat i=\hat j}.
-$
-
-### Q25 — Area from two perpendicular vectors
-
-**Probable · 2 marks**
-
-Two perpendicular vectors have magnitudes $5$ and $7$. Find the area of the triangle formed by them as adjacent sides.
-
-**Solution**
-
-$
-A=\frac12|\vec a\times\vec b|
-=\frac12|\vec a||\vec b|\sin90^\circ.
-$
-
-Thus,
-
-$
-\boxed{A=\frac12(5)(7)=\frac{35}{2}}.
-$
-
-## Mixed applications and reasoning
-
-### Q26 — Resultant of perpendicular forces
-
-**Probable · 2 marks**
-
-Two forces of magnitudes $5\,\mathrm N$ and $12\,\mathrm N$ act at right angles. Find the magnitude of their resultant.
-
-**Solution**
-
-Treat the forces as perpendicular vectors:
-
-$
-\begin{aligned}
-|\vec F_1+\vec F_2|^2
-&=|\vec F_1|^2+|\vec F_2|^2\\
-&=25+144=169.
-\end{aligned}
-$
-
-Therefore,
-
-$
-\boxed{|\vec F_1+\vec F_2|=13\,\mathrm N}.
-$
-
-### Q27 — Find an unknown from a dot product
-
-**Probable · 2 marks**
-
-If $(2\hat i+\lambda\hat j-\hat k)\cdot(\hat i+2\hat j+3\hat k)=5$, find $\lambda$.
-
-**Solution**
-
-$
-2+2\lambda-3=5
-\quad\Longrightarrow\quad
-2\lambda=6.
-$
-
-Hence,
-
-$
-\boxed{\lambda=3}.
-$
-
-### Q28 — Cross-product magnitude
-
-**Probable · 2 marks**
-
-If $|\vec a|=4$, $|\vec b|=3$ and the angle between them is $30^\circ$, find $|\vec a\times\vec b|$.
-
-**Solution**
-
-$
-|\vec a\times\vec b|
-=|\vec a||\vec b|\sin30^\circ
-=4\cdot3\cdot\frac12.
-$
-
-Therefore,
-
-$
-\boxed{|\vec a\times\vec b|=6}.
-$
-
-### Q29 — Determine a scalar for perpendicularity
-
-**Probable · 3 marks**
-
-Find $t$ such that $\vec a+t\vec b$ is perpendicular to $\vec c$, where
-$\vec a=2\hat i+\hat j-\hat k$,
-$\vec b=\hat i-\hat j+2\hat k$ and
-$\vec c=3\hat i+\hat j+\hat k$.
-
-**Solution**
-
-The condition is
-
-$
-(\vec a+t\vec b)\cdot\vec c=0.
-$
-
-Calculate the two dot products:
-
-$
-\vec a\cdot\vec c=6+1-1=6,\qquad
-\vec b\cdot\vec c=3-1+2=4.
-$
-
-Thus $6+4t=0$, giving
-
-$
-\boxed{t=-\frac32}.
-$
-
-### Q30 — Identity involving the sum and difference
-
-**Probable · 3 marks**
-
-Show that $|\vec a+\vec b|^2-|\vec a-\vec b|^2=4\vec a\cdot\vec b$.
-
-**Solution**
-
-Expand using the dot product:
-
-$
-\begin{aligned}
-|\vec a+\vec b|^2
-&=(\vec a+\vec b)\cdot(\vec a+\vec b)\\
-&=|\vec a|^2+2\vec a\cdot\vec b+|\vec b|^2,\\[4pt]
-|\vec a-\vec b|^2
-&=(\vec a-\vec b)\cdot(\vec a-\vec b)\\
-&=|\vec a|^2-2\vec a\cdot\vec b+|\vec b|^2.
-\end{aligned}
-$
-
-Subtracting the second expression from the first,
-
-$
-\boxed{|\vec a+\vec b|^2-|\vec a-\vec b|^2=4\vec a\cdot\vec b}.
-$
+**Textbook exercise coverage:** Exercises 12(a), 12(b) and 12(c). Exercise 12(d) is linked in [Resources](/topics/maths/vector-algebra/resources/) as an Elements extension, not included in this CHSE-core board bank.
