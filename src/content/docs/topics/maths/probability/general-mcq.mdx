@@ -1,306 +1,300 @@
 ---
 title: "Probability — General MCQ"
-description: "Board-level interactive practice for Probability"
+description: "Twenty-five interactive concept and calculation questions across the full CHSE Probability core."
 sidebar:
   label: "General MCQ"
   order: 2
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Probability — General MCQ
 
-## Conditional probability
+Twenty-five distinct questions progress from definitions and conditional probability to independence, Bayes' theorem, probability distributions and expectation.
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q01" autoNumber={true} autoSubmit={true}>
-    If $P(E\cap F)=0.18$ and $P(F)=0.6$, find $P(E\mid F)$.
+## Foundations and conditional probability
 
-    - [ ] $0.18$
-    - [x] $0.3$
-    - [ ] $0.42$
-    - [ ] $0.6$
+<Quiz id="math-prob-general-01" title="Conditional probability definition">
+For $P(B)>0$, which expression defines $P(A\mid B)$?
 
-    $P(E\mid F)=0.18/0.6=0.3$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+- [ ] $P(A\cap B)/P(A)$
+- [x] $P(A\cap B)/P(B)$
+- [ ] $P(A)P(B)$
+- [ ] $P(A\cup B)/P(B)$
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q02" autoNumber={true} autoSubmit={true}>
-    Which condition is required for $P(E\mid F)$ to be defined by the conditional-probability formula?
+The event after the bar is the known event and supplies the denominator.
+</Quiz>
 
-    - [ ] $P(E)=1$
-    - [x] $P(F)>0$
-    - [ ] $P(E\cap F)=0$
-    - [ ] $E$ and $F$ must be independent
+<Quiz id="math-prob-general-02" title="Conditioning event">
+Which condition is required for the ratio formula for $P(A\mid B)$?
 
-    The conditioning event is $F$, so its probability must be non-zero.
-    </Quiz>
-  </TabItem>
-</Tabs>
+- [x] $P(B)>0$
+- [ ] $P(A)>0$
+- [ ] $P(A\cap B)=1$
+- [ ] $A$ and $B$ must be independent
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q03" autoNumber={true} autoSubmit={true}>
-    If $P(E\mid F)=0.7$, what is $P(E'\mid F)$?
+The denominator $P(B)$ must be non-zero.
+</Quiz>
 
-    - [ ] $0.7$
-    - [ ] $0.7P(F)$
-    - [x] $0.3$
-    - [ ] $1.7$
+<Quiz id="math-prob-general-03" title="Conditional complement">
+If $P(A\mid B)=0.37$, find $P(A'\mid B)$.
 
-    The conditional complement rule gives $1-0.7=0.3$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+- [ ] $0.37$
+- [ ] $0.37P(B)$
+- [x] $0.63$
+- [ ] $1.37$
+
+Use $P(A'\mid B)=1-P(A\mid B)=0.63$.
+</Quiz>
+
+<Quiz id="math-prob-general-04" title="Conditioning direction">
+If $P(A\cap B)=0.12$, $P(A)=0.3$ and $P(B)=0.4$, what is $P(A\mid B)$?
+
+- [ ] $0.25$
+- [x] $0.30$
+- [ ] $0.40$
+- [ ] $0.60$
+
+The ratio is $0.12/0.4=0.3$. This equals $P(A)$ because the events are independent.
+</Quiz>
 
 ## Multiplication and independence
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q04" autoNumber={true} autoSubmit={true}>
-    Which expression is the multiplication theorem for two events?
+<Quiz id="math-prob-general-05" title="Multiplication theorem">
+Which expression is valid when the conditional probability is defined?
 
-    - [ ] $P(E\cup F)=P(E)P(F)$
-    - [x] $P(E\cap F)=P(E)P(F\mid E)$
-    - [ ] $P(E\mid F)=P(E)P(F)$
-    - [ ] $P(E\cap F)=P(E)+P(F)$
+- [ ] $P(A\cup B)=P(A)P(B\mid A)$
+- [x] $P(A\cap B)=P(A)P(B\mid A)$
+- [ ] $P(A\mid B)=P(A)P(B)$
+- [ ] $P(A\cap B)=P(A)+P(B)$
 
-    The joint occurrence is obtained by multiplying the first-event probability by the second-event conditional probability.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The product combines the probability of $A$ with the chance of $B$ after $A$ has occurred.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q05" autoNumber={true} autoSubmit={true}>
-    Events $E$ and $F$ have $P(E)=0.4$, $P(F)=0.5$ and $P(E\cap F)=0.2$. Which statement is correct?
+<Quiz id="math-prob-general-06" title="Independence test">
+If $P(A)=0.2$, $P(B)=0.7$ and $P(A\cap B)=0.14$, what follows?
 
-    - [x] $E$ and $F$ are independent.
-    - [ ] $E$ and $F$ are mutually exclusive.
-    - [ ] $E$ and $F$ are complementary.
-    - [ ] $E$ and $F$ cannot occur together.
+- [x] $A$ and $B$ are independent.
+- [ ] $A$ and $B$ are mutually exclusive.
+- [ ] $A$ and $B$ are complementary.
+- [ ] $A$ and $B$ are exhaustive.
 
-    Since $P(E)P(F)=0.4(0.5)=0.2=P(E\cap F)$, they are independent.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Independence is tested by the product rule, not by whether the events can occur together. Here their intersection has positive probability.
-  </TabItem>
-</Tabs>
+Since $P(A)P(B)=0.2(0.7)=0.14$, the independence criterion is satisfied.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q06" autoNumber={true} autoSubmit={true}>
-    Two events are mutually exclusive and each has positive probability. Which conclusion follows?
+<Quiz id="math-prob-general-07" title="Mutually exclusive events">
+Two events are mutually exclusive and each has positive probability. Which statement is true?
 
-    - [ ] They are independent.
-    - [x] They are not independent.
-    - [ ] Their probabilities must be equal.
-    - [ ] Their union is impossible.
+- [ ] They must be independent.
+- [x] They cannot be independent.
+- [ ] They must have equal probabilities.
+- [ ] Their union has probability zero.
 
-    Mutual exclusivity gives $P(E\cap F)=0$, while independence would require $P(E)P(F)>0$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Mutually exclusive events cannot occur together. Independent events do not affect one another's probability. These are different ideas.
-  </TabItem>
-</Tabs>
+Their intersection is zero, whereas the product of their positive probabilities is positive.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q07" autoNumber={true} autoSubmit={true}>
-    An urn contains 5 red and 3 blue balls. Two balls are drawn successively without replacement. What is the probability that both are red?
+<Quiz id="math-prob-general-08" title="Sampling with replacement">
+A ball is drawn from an urn, replaced, and a second ball is drawn. Which statement best describes the two draws?
 
-    - [ ] $5/8$
-    - [ ] $1/4$
-    - [x] $5/14$
-    - [ ] $25/64$
+- [ ] They are always mutually exclusive.
+- [x] They are independent when the same random selection procedure is used.
+- [ ] They are always dependent.
+- [ ] The second draw has no probability.
 
-    $P(R_1\cap R_2)=\dfrac58\times\dfrac47=\dfrac5{14}$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q08" autoNumber={true} autoSubmit={true}>
-    If $E$ and $F$ are independent and $P(E)=0.3$, what is $P(E\cap F)$ when $P(F)=0.6$?
-
-    - [ ] $0.9$
-    - [x] $0.18$
-    - [ ] $0.3$
-    - [ ] $0.6$
-
-    For independent events, $P(E\cap F)=P(E)P(F)=0.3(0.6)=0.18$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Replacement restores the original composition, so the first result does not change the second-draw probabilities.
+</Quiz>
 
 ## Total probability and Bayes' theorem
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q09" autoNumber={true} autoSubmit={true}>
-    Events $E_1,E_2,E_3$ form a partition of $S$. Which condition must hold?
+<Quiz id="math-prob-general-09" title="Partition">
+Which condition makes $E_1,\ldots,E_n$ a partition of the sample space?
 
-    - [ ] They are pairwise independent.
-    - [x] They are pairwise disjoint and their union is $S$.
-    - [ ] Their probabilities are equal.
-    - [ ] Each event has probability $1/3$.
+- [ ] Pairwise independent and equally likely
+- [x] Pairwise disjoint and exhaustive
+- [ ] Pairwise overlapping and exhaustive
+- [ ] Their probabilities are all zero
 
-    A partition is mutually exclusive and exhaustive; equal probabilities are not required.
-    </Quiz>
-  </TabItem>
-</Tabs>
+A partition contains every possible outcome exactly once.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q10" autoNumber={true} autoSubmit={true}>
-    Two machines $M_1,M_2$ produce $60\%$ and $40\%$ of a factory's items. Their defect rates are $2\%$ and $5\%$. What is the probability that a randomly selected item is defective?
+<Quiz id="math-prob-general-10" title="Total probability">
+Two alternatives form a partition. Their probabilities are $0.3$ and $0.7$, while $P(A\mid E_1)=0.6$ and $P(A\mid E_2)=0.2$. Find $P(A)$.
 
-    - [ ] $0.02$
-    - [ ] $0.05$
-    - [x] $0.032$
-    - [ ] $0.07$
+- [ ] $0.20$
+- [ ] $0.30$
+- [x] $0.32$
+- [ ] $0.42$
 
-    By total probability, $0.6(0.02)+0.4(0.05)=0.032$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$P(A)=0.3(0.6)+0.7(0.2)=0.18+0.14=0.32$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q11" autoNumber={true} autoSubmit={true}>
-    Using the machine data from the previous question, given that an item is defective, what is the probability it came from $M_2$?
+<Quiz id="math-prob-general-11" title="Bayes' theorem numerator">
+In Bayes' theorem for $P(E_k\mid A)$, what does the numerator represent?
 
-    - [ ] $0.375$
-    - [ ] $0.4$
-    - [x] $0.625$
-    - [ ] $0.8$
+- [ ] $P(A)$ only
+- [ ] $P(E_k)+P(A)$
+- [x] $P(E_k)P(A\mid E_k)$
+- [ ] $P(A\mid E_k)/P(E_k)$
 
-    By Bayes' theorem, $\dfrac{0.4(0.05)}{0.032}=0.625$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The numerator is the probability of “from $M_2$ and defective”; the denominator is the total probability of a defective item from every machine.
-  </TabItem>
-</Tabs>
+It is the joint probability of selecting alternative $E_k$ and observing $A$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q12" autoNumber={true} autoSubmit={true}>
-    If $P(E_1)=0.4$, $P(E_2)=0.6$, $P(A\mid E_1)=0.2$ and $P(A\mid E_2)=0.8$, where $E_1,E_2$ form a partition, find $P(A)$.
+<Quiz id="math-prob-general-12" title="Bayes calculation">
+A source $A$ supplies 40% of items and has a 3% defect rate. Source $B$ supplies 60% and has a 1% defect rate. Given a defective item, find the probability that it came from $A$.
 
-    - [ ] $0.2$
-    - [ ] $0.4$
-    - [x] $0.56$
-    - [ ] $0.64$
+- [ ] $0.4$
+- [x] $\frac23$
+- [ ] $\frac13$
+- [ ] $0.6$
 
-    $P(A)=0.4(0.2)+0.6(0.8)=0.56$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+$P(D)=0.4(0.03)+0.6(0.01)=0.018$. Thus $P(A\mid D)=0.012/0.018=2/3$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q13" autoNumber={true} autoSubmit={true}>
-    If $E$ and $F$ are independent, which statement is always true?
+<Quiz id="math-prob-general-13" title="Total probability denominator">
+A partition contains three events. When using Bayes' theorem, what belongs in the denominator?
 
-    - [ ] $P(E\mid F)=P(F)$
-    - [x] $P(E\cap F)=P(E)P(F)$
-    - [ ] $P(E\cup F)=P(E)P(F)$
-    - [ ] $P(E\mid F)=P(F\mid E)$
+- [ ] Only the probability of the requested source
+- [ ] Only the largest conditional probability
+- [x] The total probability of the observed event across all partition members
+- [ ] The sum of the prior probabilities multiplied by each other
 
-    Independence is characterised by the product of the individual probabilities.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The denominator is $\sum_iP(E_i)P(A\mid E_i)$, accounting for every possible source.
+</Quiz>
 
-## Random variables and distribution
+## Random variables and expectation
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q14" autoNumber={true} autoSubmit={true}>
-    Which condition must a discrete probability distribution satisfy?
+<Quiz id="math-prob-general-14" title="Valid distribution">
+Which property must every discrete probability distribution satisfy?
 
-    - [ ] Every probability is strictly positive.
-    - [x] Each probability is non-negative and all probabilities sum to $1$.
-    - [ ] All possible values of the random variable are positive.
-    - [ ] All probabilities are equal.
+- [ ] Every probability must be strictly greater than zero.
+- [x] Every probability is non-negative and the total is one.
+- [ ] Every possible value must be positive.
+- [ ] All possible values must be equally likely.
 
-    A valid distribution satisfies $p_i\geq0$ and $\sum_i p_i=1$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Some values may have probability zero; the essential requirements are non-negativity and total probability one.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q15" autoNumber={true} autoSubmit={true}>
-    A random variable $X$ takes values $0,1,2$ with probabilities $0.2,0.5,0.3$. Find $E(X)$.
+<Quiz id="math-prob-general-15" title="Find missing probability">
+A random variable has probabilities $0.1$, $0.25$, $k$ and $0.4$. Find $k$.
 
-    - [ ] $0.5$
-    - [x] $1.1$
-    - [ ] $1.5$
-    - [ ] $2$
+- [ ] $0.10$
+- [x] $0.25$
+- [ ] $0.40$
+- [ ] $0.75$
 
-    $E(X)=0(0.2)+1(0.5)+2(0.3)=1.1$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The probabilities sum to one: $k=1-(0.1+0.25+0.4)=0.25$.
+</Quiz>
 
-<small>Elements extension — Bernoulli/binomial distribution; outside current CHSE core scope.</small>
+<Quiz id="math-prob-general-16" title="Probability range">
+A random variable has $P(X=0)=1/5$, $P(X=1)=1/2$ and $P(X=2)=3/10$. Find $P(X\geq1)$.
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q16" autoNumber={true} autoSubmit={true}>
-    A pair of fair dice is thrown four times. What is the probability of getting exactly two doublets?
+- [ ] $1/5$
+- [ ] $1/2$
+- [x] $4/5$
+- [ ] $3/10$
 
-    - [ ] $5/36$
-    - [x] $25/216$
-    - [ ] $1/6$
-    - [ ] $125/1296$
+Add the probabilities of 1 and 2: $1/2+3/10=4/5$.
+</Quiz>
 
-    A doublet has probability $p=6/36=1/6$. Thus $\binom42(1/6)^2(5/6)^2=25/216$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="math-prob-general-17" title="Expected value">
+A random variable takes values $0,1,3$ with probabilities $1/4,1/2,1/4$. Find its expectation.
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q17" autoNumber={true} autoSubmit={true}>
-    A coin has $P(H)=2P(T)$. It is tossed independently five times. What is the probability of exactly three heads?
+- [ ] $1$
+- [x] $\frac54$
+- [ ] $\frac32$
+- [ ] $2$
 
-    - [ ] $\binom53(1/2)^5$
-    - [x] $\binom53(2/3)^3(1/3)^2$
-    - [ ] $(2/3)^5$
-    - [ ] $\binom52(2/3)^2(1/3)^3$
+$E(X)=0(1/4)+1(1/2)+3(1/4)=5/4$.
+</Quiz>
 
-    Since $P(H)+P(T)=1$ and $P(H)=2P(T)$, $p=2/3$ and $q=1/3$. Apply the binomial formula.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    First normalise the two probabilities. A ratio of two-to-one is not itself a probability until the total is set to $1$.
-  </TabItem>
-</Tabs>
+<Quiz id="math-prob-general-18" title="Mean need not be an outcome">
+A random variable takes only the values 0 and 2, each with probability $1/2$. What is its mean?
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-probability-q18" autoNumber={true} autoSubmit={true}>
-    If $X$ has a binomial distribution with $n=8$ and $p=1/4$, what are its mean and variance?
+- [ ] $0$
+- [ ] $2$
+- [x] $1$
+- [ ] $1/2$
 
-    - [ ] $8,\ 2$
-    - [ ] $2,\ 2$
-    - [x] $2,\ 3/2$
-    - [ ] $1/4,\ 3/16$
+$E(X)=0(1/2)+2(1/2)=1$. The mean need not be a possible value.
+</Quiz>
 
-    $E(X)=np=2$ and $\operatorname{Var}(X)=npq=8(1/4)(3/4)=3/2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+## Mixed applications
+
+<Quiz id="math-prob-general-19" title="Condition on an odd sum">
+Two fair dice are rolled. Given that the sum is odd, what is the probability that the sum is 7?
+
+- [ ] $1/6$
+- [ ] $1/2$
+- [x] $1/3$
+- [ ] $2/3$
+
+There are 18 outcomes with an odd sum and six with sum 7, giving $6/18=1/3$.
+</Quiz>
+
+<Quiz id="math-prob-general-20" title="Conditional card selection">
+A card is selected from a standard deck. Given that it is red, find the probability that it is an ace.
+
+- [ ] $1/52$
+- [ ] $1/26$
+- [x] $1/13$
+- [ ] $1/4$
+
+There are 26 red cards, including two red aces: $2/26=1/13$.
+</Quiz>
+
+<Quiz id="math-prob-general-21" title="Without replacement">
+An urn contains 5 white and 3 black balls. Two are drawn without replacement. Find the probability both are white.
+
+- [ ] $5/8$
+- [x] $5/14$
+- [ ] $25/64$
+- [ ] $3/14$
+
+The probability is $(5/8)(4/7)=5/14$.
+</Quiz>
+
+<Quiz id="math-prob-general-22" title="Partition source">
+A product comes from $A$ with probability $1/3$ or $B$ with probability $2/3$. Its defect probabilities are $1/10$ and $1/20$, respectively. Find the overall defect probability.
+
+- [ ] $1/30$
+- [x] $1/15$
+- [ ] $1/10$
+- [ ] $1/12$
+
+$P(D)=(1/3)(1/10)+(2/3)(1/20)=1/30+1/30=1/15$.
+</Quiz>
+
+<Quiz id="math-prob-general-23" title="Union of independent events">
+Events $A$ and $B$ are independent, with $P(A)=0.3$ and $P(B)=0.2$. Find $P(A\cup B)$.
+
+- [ ] $0.06$
+- [x] $0.44$
+- [ ] $0.50$
+- [ ] $0.56$
+
+$P(A\cap B)=0.06$, so $P(A\cup B)=0.3+0.2-0.06=0.44$.
+</Quiz>
+
+<Quiz id="math-prob-general-24" title="Expected value from outcomes">
+A fair die is rolled. Let $X=1$ if the result is a multiple of 3 and $X=0$ otherwise. What is $E(X)$?
+
+- [ ] $1$
+- [ ] $1/6$
+- [x] $1/3$
+- [ ] $2/3$
+
+There are two multiples of 3, so $P(X=1)=2/6=1/3$ and $E(X)=1(1/3)+0(2/3)=1/3$.
+</Quiz>
+
+<Quiz id="math-prob-general-25" title="Distribution of heads">
+Three fair coins are tossed. Let $X$ be the number of heads. Find $E(X)$.
+
+- [ ] $1$
+- [x] $3/2$
+- [ ] $2$
+- [ ] $3$
+
+The distribution for $X=0,1,2,3$ is $1/8,3/8,3/8,1/8$. Thus $E(X)=0+3/8+6/8+3/8=12/8=3/2$.
+</Quiz>
 
 <QuizResults />
