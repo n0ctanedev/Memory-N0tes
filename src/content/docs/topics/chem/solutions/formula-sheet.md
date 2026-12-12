@@ -24,7 +24,7 @@ tags:
 
 The first sections cover the current CHSE Rationalised 2024 core. Henry’s law and abnormal-molar-mass corrections are retained in a separate NCERT / entrance extension section.
 
-## Concentration
+## Concentration — CHSE core
 
 For component $i$, $w_i$ is its mass, $n_i$ its amount and $M_i$ its molar mass.
 
@@ -83,15 +83,6 @@ $
 
 ## Raoult’s law and relative vapour pressure lowering — CHSE core
 
-## Henry’s law — NCERT / entrance extension
-
-**Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
-
-<!-- formula-result -->
-$
-\boxed{p=K_Hx}
-$
-
 **Raoult’s law** — each volatile component in an ideal solution:
 
 <!-- formula-result -->
@@ -127,7 +118,18 @@ $
 \boxed{\frac{p_1^0-p_1}{p_1^0}\approx\frac{w_2M_1}{M_2w_1}}
 $
 
-## Colligative properties
+## Henry’s law — NCERT / entrance extension
+
+## Henry’s law — NCERT / entrance extension
+
+**Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
+
+<!-- formula-result -->
+$
+\boxed{p=K_Hx}
+$
+
+## Colligative properties — CHSE core
 
 **Elevation in boiling point**
 
