@@ -1,47 +1,339 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Advanced"
-description: "Advanced potential and capacitor multi-select practice"
+description: "21 multi-step JEE Advanced problems on potential, conductors, dielectric capacitors and energy changes."
 sidebar:
   label: "JEE Advanced"
-  order: 6
+  order: 7
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — JEE Advanced
 
-The first problem is adapted from **JEE (Advanced) 2026, Paper 2, Q7**. It is paraphrased; the correct option set (A, B, C) follows the official final solution. The second item is original capacitor reasoning practice. JEE Advanced marking changes by paper and section, so native results report full-set correctness only, not a generic partial-credit score.
+This bank contains one paraphrased, verified **JEE Advanced 2026 Paper 2 Q7** and 20 independently authored Practice questions. The official JEE Advanced 2027 syllabus page has not yet published its syllabus; recheck this page when it is released. The current topics follow the established electrostatics and capacitance scope.
 
-<Quiz id="epc-adv-2026-p2-q7" title="JEE Advanced 2026 · Paper 2 · Q7 · multi-select">
-Charges q and mq are at $P_1(a,b)$ and $P_2(ma,mb)$, respectively, with $a,b\ne0$ and $m\ne0,1$. Let $V_1$ and $V_2$ be their individual potentials at a point $(x,y)$. Select the statements that correctly describe the locus $|V_1|=|V_2|$ for the stated m values.
+## Verified JEE Advanced PYQ
+
+<Quiz id="epc-adv-2026-p2-q07" title="JEE Advanced 2026 · Paper 2 · Q7 · multi-select">
+Charges $q$ and $mq$ are located at $P_1(a,b)$ and $P_2(ma,mb)$ respectively, where $a,b\ne0$ and $m\ne0,1$. Let $V_1$ and $V_2$ be their individual electric potentials at a point $(x,y)$. For the stated values of $m$, select every correct locus for which $|V_1|=|V_2|$.
 
 - [x] For $m=-1$, the locus is $ax+by=0$.
 - [x] For $m=2$, the locus is a circle centred at $(2a/3,2b/3)$ with radius $(2/3)\sqrt{a^2+b^2}$.
 - [x] For $m=-2$, the locus is a circle centred at $(2a,2b)$ with radius $2\sqrt{a^2+b^2}$.
-- [ ] For $m=-3$, the locus is $3bx+3ay=0$.
+- [ ] For $m=-3$, the locus is the straight line $3bx+3ay=0$.
 
 ---
 
-The equipotential-magnitude condition reduces to a distance-ratio locus. Check each m by squaring the distance equation and completing the square.
+The condition $|V_1|=|V_2|$ becomes $1/r_1=|m|/r_2$, or $r_2=|m|r_1$, where $r_1$ and $r_2$ are distances from $P_1$ and $P_2$.
+
+For $m=-1$, the distances from $(x,y)$ to $(a,b)$ and $(-a,-b)$ are equal. Their perpendicular bisector is $ax+by=0$.
+
+For $m=2$:
+
+$
+(x-2a)^2+(y-2b)^2=4[(x-a)^2+(y-b)^2]
+$
+
+On expansion and division by 3:
+
+$
+x^2+y^2-\frac{4a}{3}x-\frac{4b}{3}y=0
+$
+
+This is a circle with centre $(2a/3,2b/3)$ and radius $(2/3)\sqrt{a^2+b^2}$.
+
+For $m=-2$:
+
+$
+(x+2a)^2+(y+2b)^2=4[(x-a)^2+(y-b)^2]
+$
+
+which reduces to $x^2+y^2-4ax-4by=0$, a circle with centre $(2a,2b)$ and radius $2\sqrt{a^2+b^2}$.
+
+For $m=-3$, the locus is a circle, not the stated straight line. The official 2026 Paper 2 final solutions give the correct set A, B and C.
 </Quiz>
 
-<Quiz id="epc-adv-original-multi-02" title="Ideal capacitor behaviour · multi-select">
-A capacitor is initially charged. Select all correct statements for ideal capacitors.
+## Potential and energy — Practice
 
-- [x] For an isolated capacitor, inserting a dielectric increases C and decreases stored energy.
-- [x] With the battery connected, inserting a dielectric increases C and increases stored energy.
-- [x] For an isolated capacitor, charge magnitude remains constant when plate separation changes.
-- [x] With the battery connected, potential difference remains constant when plate separation changes.
+<Quiz id="epc-adv-01" title="Field at a point of zero potential">
+Two identical positive point charges are fixed symmetrically about O. Which statements about O are correct?
+
+- [x] The electric field is zero.
+- [ ] The electric potential is zero.
+- [x] The electric potential is positive.
+- [ ] Both potential and field are necessarily zero.
 
 ---
 
-Inserting a dielectric raises C. With fixed Q, $U=Q^2/(2C)$ falls; with fixed V, $U=\frac12 CV^2$ rises. Battery-connected capacitors keep V fixed; isolated capacitors keep Q fixed.
+The field vectors cancel by symmetry, but scalar potentials add: $V=2kq/a>0$.
+</Quiz>
+
+<Quiz id="epc-adv-02" title="Zero potential does not imply zero field">
+Two equal and opposite charges are placed at equal distances from a point P. Which conclusion is necessarily correct?
+
+- [x] Potential at P is zero.
+- [ ] Electric field at P is zero.
+- [ ] Both potential and field are zero.
+- [ ] Electric field is necessarily perpendicular to the line joining the charges.
+
+---
+
+Equal and opposite scalar potential contributions cancel. The electric-field vectors generally point in the same direction between the charges and do not cancel.
+</Quiz>
+
+<Quiz id="epc-adv-03" title="Dipole potential versus dipole field">
+For a short electric dipole at a distant axial point, the magnitudes of potential and electric field vary with distance as:
+
+- [ ] $V\propto r^{-3}$ and $E\propto r^{-2}$
+- [x] $V\propto r^{-2}$ and $E\propto r^{-3}$
+- [ ] Both vary as $r^{-2}$
+- [ ] Both vary as $r^{-3}$
+
+---
+
+The axial far-potential is $kp/r^2$ and the axial far-field magnitude is $2kp/r^3$.
+</Quiz>
+
+<Quiz id="epc-adv-04" title="Potential gradient from a graph">
+![Potential-versus-position graph with a straight rising line and point P at x = 2 m, V = 80 V.](./assets/potential-vs-position.svg)
+
+The graph gives electric potential $V$ as a function of position $x$. At point P, determine the electric-field component $E_x$.
+
+- [ ] $+40\ \mathrm{N/C}$
+- [x] $-40\ \mathrm{N/C}$
+- [ ] Zero
+- [ ] $+1/40\ \mathrm{N/C}$
+
+---
+
+The field is the negative potential gradient: $E_x=-dV/dx=-40\ \mathrm{N/C}$.
+</Quiz>
+
+<Quiz id="epc-adv-05" title="Work along an equipotential">
+A charge is moved along an equipotential surface. Which statements are correct?
+
+- [x] The work done by the electrostatic field is zero.
+- [x] The potential difference between the endpoints is zero.
+- [ ] The electric field must vanish at every point on the path.
+- [ ] The charge must be stationary.
+
+---
+
+Since the endpoints have equal potential, $\Delta U=q\Delta V=0$ and work by the conservative electrostatic field is zero. The field can be non-zero and normal to the equipotential surface.
+</Quiz>
+
+<Quiz id="epc-adv-06" title="Dipole orientation and energy">
+A dipole of moment $p$ is rotated slowly in a uniform field from parallel to perpendicular orientation. The external work is:
+
+- [ ] $-pE$
+- [x] $+pE$
+- [ ] Zero
+- [ ] $+2pE$
+
+---
+
+Initial energy is $-pE$ and final energy is zero. The external work in a slow rotation is $\Delta U=0-(-pE)=pE$.
+</Quiz>
+
+## Conductors and dielectrics — Practice
+
+<Quiz id="epc-adv-07" title="Conducting spheres connected by a wire">
+Two isolated conducting spheres of radii $R$ and $2R$ are connected by a thin wire. After equilibrium, the ratio of their surface charge densities $\sigma_R/\sigma_{2R}$ is:
+
+- [ ] $1/2$
+- [ ] $1$
+- [x] $2$
+- [ ] $4$
+
+---
+
+Their potentials are equal: $kQ_R/R=kQ_{2R}/(2R)$, so $Q_R/Q_{2R}=1/2$. Surface density ratio is $(Q_R/4\pi R^2)/(Q_{2R}/16\pi R^2)=2$.
+</Quiz>
+
+<Quiz id="epc-adv-08" title="Charge redistribution between connected spheres">
+Two conducting spheres of radii $R$ and $3R$ are connected by a wire. Their final charges have ratio $Q_R:Q_{3R}$ equal to:
+
+- [x] $1:3$
+- [ ] $3:1$
+- [ ] $1:9$
+- [ ] $9:1$
+
+---
+
+At equilibrium their potentials are equal, $kQ_R/R=kQ_{3R}/(3R)$, hence $Q_R:Q_{3R}=1:3$.
+</Quiz>
+
+<Quiz id="epc-adv-09" title="Potential of a conductor">
+A conductor in electrostatic equilibrium has net charge $Q$. Which statements are correct?
+
+- [x] Its entire body is at one potential.
+- [x] The electric field inside its conducting material is zero.
+- [ ] Its charge density must be uniform for every shape.
+- [x] Its external field is normal to a smooth surface.
+
+---
+
+Electrostatic equilibrium makes the conductor equipotential, field-free internally, and gives a normal surface field. Uniform charge density is not guaranteed for arbitrary shapes.
+</Quiz>
+
+<Quiz id="epc-adv-10" title="Dielectric inserted into an isolated capacitor">
+An isolated charged capacitor is completely filled with a dielectric of relative permittivity $K$. Which statements are correct?
+
+- [x] Its capacitance increases by factor $K$.
+- [x] Its charge remains constant.
+- [x] Its potential difference decreases by factor $K$.
+- [x] Its stored energy decreases by factor $K$.
+
+---
+
+With the battery disconnected, $Q$ is fixed. Since $C'=KC$, $V'=Q/C'=V/K$ and $U'=Q^2/(2KC)=U/K$.
+</Quiz>
+
+<Quiz id="epc-adv-11" title="Dielectric inserted with battery connected">
+A dielectric of relative permittivity $K$ completely fills a capacitor while it remains connected to an ideal battery. Which statements are correct?
+
+- [x] The capacitance becomes $KC$.
+- [x] The potential difference remains constant.
+- [x] The stored charge becomes $KQ$.
+- [x] The stored energy becomes $KU$.
+
+---
+
+The battery fixes $V$. With $C'=KC$, we obtain $Q'=C'V=KQ$ and $U'=\frac12C'V^2=KU$.
+</Quiz>
+
+## Capacitor networks and energy — Practice
+
+<Quiz id="epc-adv-12" title="Two capacitors in series">
+Two capacitors $C$ and $2C$ are connected in series across voltage $V$. The ratio of potential differences across $C$ and $2C$ is:
+
+- [x] $2:1$
+- [ ] $1:2$
+- [ ] $1:1$
+- [ ] $4:1$
+
+---
+
+The charge magnitudes are equal. Since $V_i=Q/C_i$, the smaller capacitor has twice the voltage: $V_C:V_{2C}=2:1$.
+</Quiz>
+
+<Quiz id="epc-adv-13" title="Energy redistribution after parallel connection">
+An uncharged capacitor $C$ is connected in parallel, with the same-polarity plates joined, to an identical capacitor initially charged to voltage $V$. Use ideal wires and no battery. The final common voltage is:
+
+- [ ] $V$
+- [ ] $V/4$
+- [x] $V/2$
+- [ ] $2V$
+
+---
+
+Initial charge is $Q=CV$. Total capacitance after connection is $2C$ and charge is conserved, so $V_f=Q/(2C)=V/2$.
+</Quiz>
+
+<Quiz id="epc-adv-14" title="Energy lost after sharing charge">
+For the two identical capacitors in the preceding charge-sharing situation, the fraction of initial electrostatic energy lost is:
+
+- [ ] $1/4$
+- [x] $1/2$
+- [ ] $3/4$
+- [ ] Zero
+
+---
+
+Initial energy is $U_i=\frac12CV^2$. Final energy is $\frac12(2C)(V/2)^2=CV^2/4=U_i/2$. Half the initial energy is dissipated in the idealised circuit's transient process.
+</Quiz>
+
+<Quiz id="epc-adv-15" title="Changing plate separation at fixed charge">
+An isolated parallel-plate capacitor has plate separation doubled. Neglect fringing. Which quantities change by a factor of two?
+
+- [x] Capacitance halves.
+- [x] Potential difference doubles.
+- [x] Stored energy doubles.
+- [ ] Charge doubles.
+
+---
+
+At fixed plate area, $C\propto1/d$. With $Q$ fixed, $V=Q/C$ and $U=Q^2/(2C)$ both double; the charge remains unchanged.
+</Quiz>
+
+<Quiz id="epc-adv-16" title="Changing plate area at fixed voltage">
+A parallel-plate capacitor remains connected to a battery. Its plate area is doubled without changing the separation. Which statements are correct?
+
+- [x] Capacitance doubles.
+- [x] Charge doubles.
+- [x] Stored energy doubles.
+- [ ] Potential difference doubles.
+
+---
+
+$C=\varepsilon_0A/d$ doubles. The battery fixes $V$, so both $Q=CV$ and $U=\frac12CV^2$ double.
+</Quiz>
+
+## Integrated Practice
+
+<Quiz id="epc-adv-17" title="Potential at the centre of a charged ring">
+A uniformly charged ring of radius $R$ and total charge $Q$ has potential at its centre:
+
+- [ ] Zero
+- [ ] $kQ/R^2$
+- [x] $kQ/R$
+- [ ] $2kQ/R$
+
+---
+
+Every ring element is at distance $R$ from the centre. Potential contributions add to $k\int dq/R=kQ/R$.
+</Quiz>
+
+<Quiz id="epc-adv-18" title="Field at centre of a uniformly charged ring">
+For the same uniformly charged ring, the electric field at its centre is:
+
+- [x] Zero
+- [ ] $kQ/R^2$
+- [ ] $kQ/R$
+- [ ] Infinite
+
+---
+
+By circular symmetry, opposite charge elements produce equal and opposite field contributions at the centre. The vector sum is zero, though the potential is non-zero.
+</Quiz>
+
+<Quiz id="epc-adv-19" title="Layered dielectric capacitor">
+A capacitor has dielectric layer thickness $d/3$ and relative permittivity $K=2$, with the remaining $2d/3$ filled by air. Relative to the all-air capacitance $C_0$, its capacitance is:
+
+- [ ] $C_0$
+- [ ] $2C_0$
+- [x] $6C_0/5$
+- [ ] $3C_0/2$
+
+---
+
+The layers are series dielectric slabs:
+
+$
+\begin{aligned}
+\frac1{C}&=\frac{d/3}{2\varepsilon_0A}+\frac{2d/3}{\varepsilon_0A}\\
+&=\frac{5d}{6\varepsilon_0A}
+\end{aligned}
+$
+
+Since $C_0=\varepsilon_0A/d$, $C=6C_0/5$.
+</Quiz>
+
+<Quiz id="epc-adv-20" title="Capacitor energy density">
+A parallel-plate capacitor in vacuum has uniform field magnitude $E$. If the field is doubled while the volume remains fixed, the energy density becomes:
+
+- [ ] Double
+- [ ] Half
+- [x] Four times
+- [ ] Eight times
+
+---
+
+Energy density is $u=\frac12\varepsilon_0E^2$. Doubling $E$ multiplies $u$ by $2^2=4$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-Native results count a multi-select question as correct only when the complete correct set is selected. They do not reproduce JEE Advanced partial-credit rules.
-
-[Official JEE Advanced 2026 archive](https://jeeadv.ac.in/archive.html) · [Official 2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
+Native results require the complete correct set for multi-select questions. They do not emulate JEE Advanced section-specific partial-marking rules.

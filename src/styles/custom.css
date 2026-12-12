@@ -67,3 +67,10 @@
 .revision-video-tabs--probability [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
   content: '135 min';
 }
+
+.revision-video-tabs--electric-charges [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '26 min';
+}
+.revision-video-tabs--electrostatic-potential [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '24 min';
+}

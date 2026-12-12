@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — General MCQ"
-description: "Board-level objective revision for electric potential and capacitors"
+description: "25 progressive objective questions on electric potential, potential energy, conductors, dielectrics and capacitors."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,79 +10,343 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — General MCQ
 
-Normal CHSE-board level: potential, conductor properties, capacitance and series/parallel combinations. Each item carries one practice mark; there is no negative marking.
+These original practice items progress from definitions and direct calculations to capacitor combinations and reasoning. None is represented as a dated CHSE, JEE or NEET PYQ.
 
-<small>Source attribution: selected items are adapted from the CHSE Odisha official Physics Question Bank (2023 upload), Chapter 2. This is a question bank, not a verified annual Board examination paper.</small>
+## Potential and potential energy
 
-<Quiz id="epc-gen-01" title="Capacitors in series">
-Three identical capacitors, each of capacitance 2 μF, are connected in series. What is their equivalent capacitance?
+<Quiz id="epc-gen-01" title="SI unit of electric potential">
+The SI unit of electric potential is:
 
-- [ ] 6 μF
-- [ ] 2 μF
-- [x] 2/3 μF
-- [ ] 1/3 μF
-
----
-
-For $n$ identical capacitors in series, $C_{\mathrm{eq}}=\frac{C}{n}$. Here $C_{\mathrm{eq}}=\frac{2}{3}\,\mu\mathrm F$.
-</Quiz>
-
-<Quiz id="epc-gen-02" title="Work and potential difference">
-The work done in moving a charge of 4 C through a potential difference of 5 V is:
-
-- [ ] 0.8 J
-- [ ] 9 J
-- [x] 20 J
-- [ ] 25 J
+- [ ] Coulomb
+- [ ] Joule
+- [x] Volt
+- [ ] Newton per metre
 
 ---
 
-$W=q\Delta V=4\times5=20\ \mathrm J$.
+Potential is work per unit charge. Its SI unit is $\mathrm{J/C}$, called the volt.
 </Quiz>
 
-<Quiz id="epc-gen-03" title="Electric field inside a conductor">
-The electric field inside the material of a conductor in electrostatic equilibrium is:
+<Quiz id="epc-gen-02" title="Potential due to a point charge">
+The potential at a point a distance $r$ from a point charge $q$ is:
+
+- [ ] $kq/r^2$
+- [x] $kq/r$
+- [ ] $kq r$
+- [ ] $kq^2/r$
+
+---
+
+With zero potential at infinity, $V=kq/r$. The electric field, not potential, has inverse-square dependence.
+</Quiz>
+
+<Quiz id="epc-gen-03" title="Sign of potential">
+The electric potential due to an isolated negative point charge is:
+
+- [ ] Always positive
+- [x] Negative when zero is chosen at infinity
+- [ ] Always zero
+- [ ] Independent of the sign of charge
+
+---
+
+The expression $V=kq/r$ retains the algebraic sign of the source charge. A negative $q$ produces negative potential.
+</Quiz>
+
+<Quiz id="epc-gen-04" title="Potential and distance">
+The distance from a point charge is increased from $r$ to $3r$. The potential magnitude changes by a factor of:
+
+- [ ] 9
+- [ ] 3
+- [x] 1/3
+- [ ] 1/9
+
+---
+
+Since $|V|\propto1/r$, the new magnitude is one-third of the original.
+</Quiz>
+
+<Quiz id="epc-gen-05" title="Work and potential difference">
+A charge of $3\ \mathrm C$ moves through a potential difference of $4\ \mathrm V$. The magnitude of work is:
+
+- [ ] $1.33\ \mathrm J$
+- [ ] $7\ \mathrm J$
+- [x] $12\ \mathrm J$
+- [ ] $24\ \mathrm J$
+
+---
+
+$|W|=|q\Delta V|=3\times4=12\ \mathrm J$.
+</Quiz>
+
+<Quiz id="epc-gen-06" title="Potential due to equal and opposite charges">
+Two equal and opposite charges are placed at equal distances from point P. Their resultant potential at P is:
+
+- [x] Zero
+- [ ] Positive
+- [ ] Negative
+- [ ] Infinite
+
+---
+
+Potential is scalar. The equal positive and negative contributions cancel algebraically.
+</Quiz>
+
+<Quiz id="epc-gen-07" title="Potential energy of like charges">
+The electrostatic potential energy of two like point charges, taking zero at infinite separation, is:
+
+- [ ] Negative
+- [x] Positive
+- [ ] Always zero
+- [ ] Dependent only on their masses
+
+---
+
+$U=kq_1q_2/r$. Like charges have $q_1q_2>0$, so their interaction energy is positive.
+</Quiz>
+
+<Quiz id="epc-gen-08" title="Dipole energy at right angles">
+The potential energy of a dipole in a uniform field is zero when its dipole moment is:
+
+- [ ] Parallel to the field
+- [ ] Antiparallel to the field
+- [x] Perpendicular to the field
+- [ ] At $45^\circ$
+
+---
+
+$U=-pE\cos\theta$. At $\theta=90^\circ$, the cosine is zero.
+</Quiz>
+
+## Conductors and dielectrics
+
+<Quiz id="epc-gen-09" title="Field inside a conductor">
+The electric field inside the conducting material in electrostatic equilibrium is:
 
 - [ ] Maximum
 - [x] Zero
 - [ ] Infinite
-- [ ] Equal to the surface charge density
+- [ ] Equal to the external field
 
 ---
 
-Free charges redistribute until the internal electrostatic field vanishes in electrostatic equilibrium.
+Free charges redistribute until the field within the conducting material vanishes.
 </Quiz>
 
-<Quiz id="epc-gen-04" title="SI unit of capacitance">
+<Quiz id="epc-gen-10" title="Conductor potential">
+A conductor in electrostatic equilibrium is:
+
+- [ ] At different potentials at different surface points
+- [x] An equipotential body
+- [ ] Necessarily at zero potential
+- [ ] Always electrically neutral
+
+---
+
+If a potential difference existed within the conductor, free charges would move. Equilibrium requires a single potential throughout the conductor.
+</Quiz>
+
+<Quiz id="epc-gen-11" title="Excess charge on a conductor">
+For an isolated conductor in electrostatic equilibrium, excess charge resides:
+
+- [ ] Uniformly throughout its volume
+- [x] On its surface
+- [ ] Only at its centre
+- [ ] Only at sharp points
+
+---
+
+In electrostatic equilibrium, excess charge lies on the outer surface. Its surface density need not be uniform unless the geometry and surroundings have the required symmetry.
+</Quiz>
+
+<Quiz id="epc-gen-12" title="Dielectric polarisation">
+When a dielectric is placed in an external electric field, it becomes polarised because:
+
+- [ ] Free electrons travel through the entire dielectric
+- [x] Bound positive and negative charges are slightly displaced
+- [ ] All atoms become ions
+- [ ] The dielectric loses all bound charges
+
+---
+
+The external field shifts bound charges slightly, producing dipoles and bound surface charge.
+</Quiz>
+
+<Quiz id="epc-gen-13" title="Free and bound charge">
+Bound charges in a dielectric are associated with:
+
+- [ ] Charge carriers freely flowing through a wire
+- [x] Polarisation of the dielectric material
+- [ ] The battery terminals only
+- [ ] The vacuum permittivity
+
+---
+
+Bound charge results from the displacement of bound charge centres during polarisation, not free conduction through the dielectric.
+</Quiz>
+
+## Capacitance and combinations
+
+<Quiz id="epc-gen-14" title="Definition of capacitance">
+Capacitance of a capacitor is:
+
+- [ ] $V/Q$
+- [x] $Q/V$
+- [ ] $QV$
+- [ ] $Q+V$
+
+---
+
+By definition, $C=Q/V$ for the magnitude of charge on either plate and potential difference between them.
+</Quiz>
+
+<Quiz id="epc-gen-15" title="SI unit of capacitance">
 The SI unit of capacitance is:
 
-- [ ] Volt
-- [ ] Coulomb
+- [ ] Henry
+- [ ] Tesla
 - [x] Farad
-- [ ] Joule
+- [ ] Weber
 
 ---
 
-$C=\frac{Q}{V}$, so the SI unit is coulomb per volt, called the farad.
+One farad is one coulomb per volt.
 </Quiz>
 
-<Quiz id="epc-gen-05" title="Capacitors in parallel">
-Two capacitors are connected in parallel. Which quantity is the same across both?
+<Quiz id="epc-gen-16" title="Parallel-plate capacitance">
+For a parallel-plate capacitor in vacuum, with edge effects neglected, capacitance is:
 
-- [ ] Charge
-- [x] Potential difference
-- [ ] Energy stored
+- [x] $\varepsilon_0A/d$
+- [ ] $\varepsilon_0d/A$
+- [ ] $A/(\varepsilon_0d)$
+- [ ] $d/(\varepsilon_0A)$
+
+---
+
+The field between the plates is $E=Q/(\varepsilon_0A)$ and $V=Ed$. Therefore $C=Q/V=\varepsilon_0A/d$.
+</Quiz>
+
+<Quiz id="epc-gen-17" title="Effect of dielectric">
+A dielectric of relative permittivity $K$ completely fills a capacitor gap. Its capacitance becomes:
+
+- [ ] $C_0/K$
+- [x] $KC_0$
+- [ ] $C_0+K$
+- [ ] $C_0$
+
+---
+
+A full-gap dielectric increases capacitance by the relative permittivity factor $K$.
+</Quiz>
+
+<Quiz id="epc-gen-18" title="Capacitors in series">
+Two capacitors $C_1$ and $C_2$ are connected in series. Their equivalent capacitance is:
+
+- [ ] $C_1+C_2$
+- [x] $C_1C_2/(C_1+C_2)$
+- [ ] $C_1-C_2$
+- [ ] $C_1C_2$
+
+---
+
+For series components, $1/C_{\mathrm{eq}}=1/C_1+1/C_2$, which gives the product-over-sum expression.
+</Quiz>
+
+<Quiz id="epc-gen-19" title="Capacitors in parallel">
+Two capacitors $C_1$ and $C_2$ are connected in parallel. Their equivalent capacitance is:
+
+- [x] $C_1+C_2$
+- [ ] $C_1C_2/(C_1+C_2)$
+- [ ] $1/(C_1+C_2)$
+- [ ] $C_1-C_2$
+
+---
+
+Parallel capacitors share the same voltage and their charges add, so $C_{\mathrm{eq}}=C_1+C_2$.
+</Quiz>
+
+<Quiz id="epc-gen-20" title="Charge in a series combination">
+In an ideal series combination of capacitors, which quantity is common to each capacitor?
+
+- [x] Magnitude of charge
+- [ ] Potential difference
+- [ ] Energy
 - [ ] Capacitance
 
 ---
 
-Parallel components share the same pair of nodes and hence have the same potential difference.
+Every capacitor in series carries the same magnitude of charge; their potential differences generally differ.
+</Quiz>
+
+## Stored energy and applications
+
+<Quiz id="epc-gen-21" title="Energy stored in a capacitor">
+Which expression gives the energy stored in a capacitor?
+
+- [ ] $CV^2$
+- [x] $\frac12CV^2$
+- [ ] $2CV^2$
+- [ ] $C/V^2$
+
+---
+
+The stored energy is $U=\frac12CV^2$, equivalently $\frac12QV$ or $Q^2/(2C)$.
+</Quiz>
+
+<Quiz id="epc-gen-22" title="Energy with fixed charge">
+An isolated charged capacitor has its capacitance doubled while charge remains constant. Its stored energy:
+
+- [ ] Doubles
+- [ ] Becomes four times
+- [x] Becomes half
+- [ ] Remains unchanged
+
+---
+
+For fixed $Q$, $U=Q^2/(2C)$. Doubling $C$ halves the energy.
+</Quiz>
+
+<Quiz id="epc-gen-23" title="Energy with fixed battery voltage">
+A capacitor remains connected to a battery while its capacitance doubles. Its stored energy:
+
+- [ ] Becomes half
+- [ ] Remains unchanged
+- [x] Doubles
+- [ ] Becomes four times
+
+---
+
+The battery fixes $V$. Since $U=\frac12CV^2$, doubling $C$ doubles the stored energy.
+</Quiz>
+
+<Quiz id="epc-gen-24" title="Capacitor colour code">
+A capacitor's printed marking does not match a resistor colour-band convention. The correct action is to:
+
+- [ ] Use the resistor code anyway
+- [ ] Assume the first two digits are capacitance in farads
+- [x] Identify the capacitor type and consult its applicable code or datasheet
+- [ ] Assume every capacitor uses the same colour standard
+
+---
+
+Capacitor marking conventions vary by component type and manufacturer. A value must be decoded using the applicable standard or datasheet.
+</Quiz>
+
+<Quiz id="epc-gen-25" title="Battery-connected capacitor">
+A capacitor is connected to an ideal battery. Which quantity remains fixed while its geometry is changed?
+
+- [ ] Charge
+- [x] Potential difference
+- [ ] Capacitance
+- [ ] Stored energy
+
+---
+
+An ideal battery maintains the potential difference across its terminals. Charge, capacitance and energy can change as the geometry changes.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-Native quiz results show the number of correct answers. Each question is worth one practice mark, and explanations appear only after that question is submitted.
-
-**Source note:** Selected concepts are adapted from the CHSE Odisha Physics Question Bank (2023 upload), Chapter 2; other questions are original CHSE-level practice.
+Each item is original practice. Native quiz correctness is not a CHSE marks prediction.

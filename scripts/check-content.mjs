@@ -8,10 +8,7 @@ let chapterCount = 0;
 // Existing content is migrated one chapter at a time. Remove a chapter from this
 // set only in the PR that brings every applicable bank in that chapter up to the
 // strict minimums. Never add newly authored chapters here.
-const LEGACY_QUESTION_BANK_CHAPTERS = new Set([
-  "phys/electric-charges-and-fields",
-  "phys/electrostatic-potential-and-capacitance",
-]);
+const LEGACY_QUESTION_BANK_CHAPTERS = new Set([]);
 
 async function exists(file) {
   try { await access(file); return true; } catch { return false; }

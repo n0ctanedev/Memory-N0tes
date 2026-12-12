@@ -1,33 +1,301 @@
 ---
 title: "Electric Charges and Fields — JEE Main"
-description: "JEE Main PYQs and numerical practice for charge and electric field"
+description: "21 JEE Main questions: 20 original Practice items and one verified 2026 PYQ on perpendicular electric dipoles."
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electric Charges and Fields — JEE Main
 
-The verified questions below are adapted from the NTA **B.Tech 2 April 2026, Shift 1** question paper. They are paraphrased for practice; answer choices are reformatted, not claimed to be a verbatim transcription.
+The bank follows the published NTA JEE Main 2027 electrostatics syllabus. All items below are independently authored **Practice** questions, not claimed PYQs. The syllabus should be rechecked if NTA issues a later correction.
 
-<Quiz id="ecf-main-2026-q34" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q34">
-Two conducting spheres of radii 8 cm and 18 cm are connected by a thin wire. After electrostatic equilibrium is reached, find the ratio of the magnitudes of the electric fields at their surfaces, $E_1/E_2$, where sphere 1 has radius 8 cm.
+## Charge and Coulomb interaction
 
-- [ ] 3/2
-- [ ] 2/3
-- [ ] 4/9
-- [x] 9/4
+<Quiz id="ecf-main-01" title="Two charges and their separation">
+Two charges $+4\ \mu\mathrm C$ and $-2\ \mu\mathrm C$ are separated by $30\ \mathrm{cm}$ in vacuum. The magnitude of their mutual force is:
+
+- [ ] $0.2\ \mathrm N$
+- [x] $0.8\ \mathrm N$
+- [ ] $1.6\ \mathrm N$
+- [ ] $8.0\ \mathrm N$
 
 ---
 
-Connected spheres have equal potentials: $Q_1/R_1=Q_2/R_2$. At the surface $E=kQ/R^2=V/R$, so $E_1/E_2=R_2/R_1=18/8=9/4$.
+$
+\begin{aligned}
+F&=9\times10^9\frac{(4\times10^{-6})(2\times10^{-6})}{(0.30)^2}\\
+&=0.8\ \mathrm N
+\end{aligned}
+$
+The force is attractive because the charges have opposite signs.
 </Quiz>
 
-<Quiz id="ecf-main-2026-q36" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q36">
-Two short electric dipoles have mutually perpendicular axes. At a point on the horizontal axis, their resultant field makes 60° with that axis. If one dipole is axial to the point and the other is equatorial, find $p_2/p_1$.
+<Quiz id="ecf-main-02" title="Charge division for maximum force">
+Two charges have fixed sum $Q$ and are separated by a fixed distance. If both are positive, the product $q_1q_2$ is maximum when:
+
+- [ ] $q_1=Q/3$
+- [x] $q_1=q_2=Q/2$
+- [ ] $q_1=Q/4$
+- [ ] $q_1=0$
+
+---
+
+For $q_2=Q-q_1$, the product is $q_1(Q-q_1)$, a quadratic with maximum at $q_1=Q/2$.
+</Quiz>
+
+<Quiz id="ecf-main-03" title="Three equal charges on a circle">
+Three equal positive charges are placed at the vertices of an equilateral triangle inscribed in a circle. The net field at the centre is:
+
+- [x] Zero
+- [ ] $kq/R^2$
+- [ ] $3kq/R^2$
+- [ ] $3\sqrt3kq/R^2$
+
+---
+
+The three field vectors at the centre have equal magnitudes and are separated by $120^\circ$. Their vector sum is zero by symmetry.
+</Quiz>
+
+<Quiz id="ecf-main-04" title="Field due to two collinear sources">
+Two charges $+q$ and $+4q$ are fixed at $x=0$ and $x=d$. At what position between them is the net field zero?
+
+- [ ] $d/2$
+- [x] $d/3$
+- [ ] $2d/3$
+- [ ] $d/4$
+
+---
+
+At distance $x$ from $+q$, the opposing field magnitudes must satisfy $kq/x^2=4kq/(d-x)^2$. Thus $d-x=2x$, giving $x=d/3$.
+</Quiz>
+
+## Point charges, dipoles and field lines
+
+<Quiz id="ecf-main-05" title="Field due to an axial dipole">
+For a short electric dipole of moment $p$, the electric field at a distant point on its axial line varies with distance $r$ as:
+
+- [ ] $r^{-1}$
+- [ ] $r^{-2}$
+- [x] $r^{-3}$
+- [ ] $r^{-4}$
+
+---
+
+For $r\gg a$, $E_{\mathrm{axial}}\approx2kp/r^3$.
+</Quiz>
+
+<Quiz id="ecf-main-06" title="Equatorial dipole field">
+A short dipole has moment $p$. At a distant point on its equatorial line, the field magnitude is:
+
+- [ ] $2kp/r^3$
+- [x] $kp/r^3$
+- [ ] $kp/r^2$
+- [ ] Zero
+
+---
+
+The short-dipole approximation is $E_{\mathrm{equatorial}}\approx kp/r^3$, directed opposite to $\vec p$.
+</Quiz>
+
+<Quiz id="ecf-main-07" title="Dipole torque at 30 degrees">
+A dipole of moment $4\times10^{-8}\ \mathrm{C\,m}$ is placed in a uniform field of $5\times10^4\ \mathrm{N/C}$ at $30^\circ$. The torque magnitude is:
+
+- [ ] $0.5\times10^{-3}\ \mathrm{N\,m}$
+- [x] $1.0\times10^{-3}\ \mathrm{N\,m}$
+- [ ] $2.0\times10^{-3}\ \mathrm{N\,m}$
+- [ ] $4.0\times10^{-3}\ \mathrm{N\,m}$
+
+---
+
+$
+\begin{aligned}
+\tau&=pE\sin30^\circ\\
+&=4\times10^{-8}\times5\times10^4\times\frac12\\
+&=1.0\times10^{-3}\ \mathrm{N\,m}
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="ecf-main-08" title="Field-line geometry">
+Which statement about electrostatic field lines is correct?
+
+- [ ] They may form closed loops.
+- [ ] They intersect where the field is strongest.
+- [x] They cannot intersect.
+- [ ] They are always equally spaced.
+
+---
+
+The field direction is unique at every point with a non-zero field. Intersecting lines would imply two directions at the same point.
+</Quiz>
+
+## Flux and Gauss's law
+
+<Quiz id="ecf-main-09" title="Flux through an inclined surface">
+A uniform field $E$ makes angle $60^\circ$ with the area vector of a plane surface of area $A$. Its flux is:
+
+- [ ] $EA$
+- [x] $EA/2$
+- [ ] $\sqrt3EA/2$
+- [ ] Zero
+
+---
+
+$\Phi_E=EA\cos60^\circ=EA/2$.
+</Quiz>
+
+<Quiz id="ecf-main-10" title="Charge at the centre of a cube">
+A point charge $q$ is placed at the centre of a cube. The electric flux through one face is:
+
+- [ ] $q/\varepsilon_0$
+- [ ] $q/(4\varepsilon_0)$
+- [x] $q/(6\varepsilon_0)$
+- [ ] $6q/\varepsilon_0$
+
+---
+
+The total flux is $q/\varepsilon_0$. By cubic symmetry it is shared equally by six faces.
+</Quiz>
+
+<Quiz id="ecf-main-11" title="Two enclosed charges">
+A closed Gaussian surface encloses charges $+3q$ and $-q$. Its net outward flux is:
+
+- [ ] $q/(2\varepsilon_0)$
+- [x] $2q/\varepsilon_0$
+- [ ] $3q/\varepsilon_0$
+- [ ] Zero
+
+---
+
+The net enclosed charge is $2q$. Gauss's law gives $\Phi_E=2q/\varepsilon_0$.
+</Quiz>
+
+<Quiz id="ecf-main-12" title="Infinite line charge scaling">
+The field due to an infinitely long uniform line charge is $E$ at distance $r$. At distance $3r$, it is:
+
+- [ ] $3E$
+- [x] $E/3$
+- [ ] $E/9$
+- [ ] $9E$
+
+---
+
+$E=|\lambda|/(2\pi\varepsilon_0r)$, so the field is inversely proportional to $r$.
+</Quiz>
+
+<Quiz id="ecf-main-13" title="Infinite sheet field">
+The electric field magnitude on either side of a uniformly charged infinite non-conducting sheet is:
+
+- [ ] $|\sigma|/\varepsilon_0$
+- [x] $|\sigma|/(2\varepsilon_0)$
+- [ ] $2|\sigma|/\varepsilon_0$
+- [ ] Dependent on distance
+
+---
+
+A pillbox has flux through two faces: $2EA=\sigma A/\varepsilon_0$, giving $E=|\sigma|/(2\varepsilon_0)$.
+</Quiz>
+
+<Quiz id="ecf-main-14" title="Spherical shell field">
+A thin spherical shell carries charge $Q$. At an external point $r>R$, the field magnitude is:
+
+- [ ] Zero
+- [ ] $kQ/R^2$
+- [x] $k|Q|/r^2$
+- [ ] $k|Q|/r$
+
+---
+
+Spherical symmetry and Gauss's law make the outside field equal to that of a point charge $Q$ at the centre.
+</Quiz>
+
+## Mixed applications
+
+<Quiz id="ecf-main-15" title="Field at a point between unequal like charges">
+Charges $+q$ and $+9q$ are separated by distance $d$. The zero-field point between them is located from the smaller charge at:
+
+- [x] $d/4$
+- [ ] $d/3$
+- [ ] $d/2$
+- [ ] $3d/4$
+
+---
+
+Set $kq/x^2=9kq/(d-x)^2$. Then $d-x=3x$, so $x=d/4$.
+</Quiz>
+
+<Quiz id="ecf-main-16" title="Net field from opposite charges">
+Equal and opposite charges are separated by distance $2a$. At the midpoint, the magnitudes of their fields are equal and their directions are:
+
+- [ ] Opposite, so the net field is zero.
+- [x] The same, so the net field is non-zero.
+- [ ] Perpendicular.
+- [ ] Both zero.
+
+---
+
+At the midpoint, the field due to the positive charge points away from it and the field due to the negative charge points towards it. Both point from positive to negative, so they add.
+</Quiz>
+
+<Quiz id="ecf-main-17" title="Dipole energy">
+A dipole of moment $p$ is placed antiparallel to a uniform field $E$. Its potential energy is:
+
+- [ ] $-pE$
+- [ ] Zero
+- [x] $+pE$
+- [ ] $-pE/2$
+
+---
+
+$U=-pE\cos\theta$. For antiparallel orientation, $\theta=180^\circ$, so $U=+pE$.
+</Quiz>
+
+<Quiz id="ecf-main-18" title="Conducting spherical shell">
+A charged conducting spherical shell is in electrostatic equilibrium. The electric field within its conducting material is:
+
+- [x] Zero
+- [ ] $kQ/R^2$
+- [ ] $Q/(4\pi\varepsilon_0R)$
+- [ ] Infinite
+
+---
+
+In electrostatic equilibrium, free charges redistribute until the electric field inside the conducting material vanishes.
+</Quiz>
+
+<Quiz id="ecf-main-19" title="Dimensionally correct electric field">
+Which expression has the dimensions of electric field?
+
+- [ ] $Fq$
+- [x] $F/q$
+- [ ] $q/F$
+- [ ] $F/r$
+
+---
+
+Electric field is force per unit charge. Its SI unit is $\mathrm{N/C}$.
+</Quiz>
+
+<Quiz id="ecf-main-20" title="Resultant field from perpendicular components">
+At a point, two source charges produce mutually perpendicular electric fields of magnitudes $3E_0$ and $4E_0$. The magnitude of the resultant field is:
+
+- [ ] $E_0$
+- [ ] $6E_0$
+- [x] $5E_0$
+- [ ] $7E_0$
+
+---
+
+The components are perpendicular, so $E=\sqrt{(3E_0)^2+(4E_0)^2}=5E_0$.
+</Quiz>
+
+<Quiz id="ecf-main-2026-apr02-s1-q36" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q36">
+![Redrawn schematic of the perpendicular dipoles A and B centred at O, with point X on the axial line of A and equatorial line of B.](./assets/jee-main-perpendicular-dipoles.svg)
+
+Two short electric dipoles A and B have mutually perpendicular axes. A point X lies on the axial line of A and the equatorial line of B, at the same distance $r$ from their common centre O. The resultant electric field at X makes an angle of $60^\circ$ with the axial line of A. Find $p_B/p_A$.
 
 - [ ] $\sqrt3/2$
 - [x] $2\sqrt3$
@@ -36,14 +304,21 @@ Two short electric dipoles have mutually perpendicular axes. At a point on the h
 
 ---
 
-For $r$ much greater than the dipole size, $E_{\mathrm{axial}}=2kp_1/r^3$ and $E_{\mathrm{equatorial}}=kp_2/r^3$. Their perpendicular components give $\tan60^\circ=p_2/(2p_1)$, hence $p_2/p_1=2\sqrt3$.
+For a distant point, the axial field of A is $E_A=2kp_A/r^3$ and the equatorial field of B is $E_B=kp_B/r^3$. These fields are perpendicular, so
+
+$
+\begin{aligned}
+\tan60^\circ&=\frac{E_B}{E_A}\\
+&=\frac{kp_B/r^3}{2kp_A/r^3}\\
+&=\frac{p_B}{2p_A}
+\end{aligned}
+$
+
+Therefore $p_B/p_A=2\sqrt3$. This is a paraphrased PYQ. The illustration above is an original redrawing of the geometry in the official NTA paper, not the original paper image.
 </Quiz>
 
 ## Results
 
 <QuizResults />
-<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is derived from native quiz results. It is not a percentile or rank estimate.
-
-[Official NTA JEE Main question-paper archive](https://jeemain.nta.nic.in/sitemap/)
+The 20 non-PYQ items are independently authored Practice questions, aligned to the NTA JEE Main 2027 electrostatics syllabus. Q36 is the paraphrased 2026 PYQ identified above.

@@ -1,0 +1,332 @@
+---
+title: "Electric Charges and Fields"
+description: "Class XII Physics revision: electric charge, Coulomb's law, electric field, dipoles, flux and Gauss's law, with CHSE scope clearly separated."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Electric charges"
+  - "Properties of electric charge"
+  - "Conservation of charge"
+  - "Quantisation of charge"
+  - "Charging by induction"
+  - "Coulomb's law"
+  - "Electric force"
+  - "Electric field"
+  - "Electric field intensity"
+  - "Superposition principle"
+  - "Electric field lines"
+  - "Electric dipole"
+  - "Dipole moment"
+  - "Electric flux"
+  - "Gauss's law"
+  - "Gaussian surfaces"
+  - "Line charge"
+  - "Plane sheet"
+  - "Spherical shell"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Electric Charges and Fields
+
+## Revision videos
+
+<div class="revision-video-tabs revision-video-tabs--electric-charges">
+  <Tabs syncKey="electric-charges-and-fields-revision">
+    <TabItem label="Next Toppers">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/nDUpKE0pWJE"
+          title="Electric Charges and Fields Class 12 Rapid Revision — Ravi Sir, Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Rapid chapter revision · Ravi Sir · Next Toppers - 12th Science · Hindi/Hinglish · 25:37 (26 min). CBSE-oriented; the core charge, Coulomb-law, field and field-line ideas overlap with CHSE. Use the Board-scope note on this page as the authority for CHSE requirements.</small>
+
+      [Watch on YouTube](https://www.youtube.com/watch?v=nDUpKE0pWJE)
+    </TabItem>
+  </Tabs>
+</div>
+
+<small>**Full chapter one-shot (60–90 min): not yet sourced.** The available approved full-chapter lesson is 4:09:31, outside the mandatory band and the optional 120–150-minute band. **Focused micro-revision (15–20 min): not yet sourced. Extended one-shot (120–150 min): not yet sourced.** Longer or incomplete lessons are not mislabelled to fill these slots.</small>
+
+## Chapter map
+
+- [Electric charge and its properties](#electric-charge-and-its-properties)
+- [Coulomb's law](#coulombs-law)
+- [Electric field and superposition](#electric-field-and-superposition)
+- [Electric field lines](#electric-field-lines)
+- [Electric dipole](#electric-dipole)
+- [Electric flux](#electric-flux)
+- [Gauss's law and its applications](#gausss-law-and-its-applications)
+- [CHSE Odisha scope](#chse-odisha-board-scope)
+- [Rapid revision](#rapid-revision)
+
+## Electric charge and its properties
+
+Electric charge is a basic property of matter responsible for electric interaction. There are two kinds of charge: positive and negative. Like charges repel; unlike charges attract.
+
+### Basic properties
+
+**Additivity:** the total charge of a system is the algebraic sum of the charges on its parts.
+
+$
+Q_{\mathrm{total}}=\sum_i q_i
+$
+
+**Conservation:** the net charge of an isolated system remains constant. Charging transfers electrons between bodies; it does not create net charge.
+
+**Quantisation:** observable charge occurs in integral multiples of the elementary charge.
+
+$
+\boxed{q=ne,\qquad n\in\mathbb Z}
+$
+
+Here $e=1.602\,176\,634\times10^{-19}\ \mathrm C$ is the magnitude of the elementary charge. An electron has charge $-e$, a proton has $+e$, and a neutron has zero charge.
+
+**Conductors and insulators:** conductors contain charge carriers that can move through the material; in an insulator, charges are comparatively bound to their atoms or molecules.
+
+### Charging methods
+
+- **Friction:** electrons are transferred when suitable materials are rubbed together.
+- **Conduction:** charge is transferred by direct contact.
+- **Induction:** a nearby charged body redistributes charge in a conductor without touching it. Earthing can allow charge to enter or leave the conductor; remove the earth connection before removing the inducing body to leave a net charge.
+
+A body that has lost electrons becomes positively charged. A body that gains electrons becomes negatively charged.
+
+## Coulomb's law
+
+For two stationary point charges $q_1$ and $q_2$ separated by distance $r$ in vacuum, the magnitude of the electrostatic force is
+
+$
+\boxed{F=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2}=k\frac{|q_1q_2|}{r^2}}
+$
+
+where $k=(4\pi\varepsilon_0)^{-1}\approx8.99\times10^9\ \mathrm{N\,m^2\,C^{-2}}$.
+
+- The force acts along the line joining the two charges.
+- Like charges repel and unlike charges attract.
+- The two charges exert forces of equal magnitude and opposite direction on each other.
+- The inverse-square form applies to point charges, or to spherically symmetric charge distributions when the observation point is outside the distribution.
+- The point-charge approximation is appropriate when the dimensions of the charged bodies are negligible compared with their separation.
+
+For charges embedded in a homogeneous, isotropic medium of relative permittivity $K$:
+
+$
+\boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
+$
+
+The vector form, with $\vec r_{12}$ directed from $q_1$ to $q_2$, is
+
+$
+\boxed{\vec F_{12}=k\frac{q_1q_2}{r_{12}^{3}}\vec r_{12}}
+$
+
+The sign of $q_1q_2$ determines whether the force on $q_2$ is along or opposite to $\vec r_{12}$.
+
+## Electric field and superposition
+
+The electric field at a point is the force per unit positive test charge placed at that point. The test charge is imagined sufficiently small that it does not appreciably disturb the source distribution.
+
+$
+\boxed{\vec E=\lim_{q_0\to0}\frac{\vec F}{q_0}}
+$
+
+Its SI units are $\mathrm{N\,C^{-1}}$ and $\mathrm{V\,m^{-1}}$.
+
+For a point charge $q$ at distance $r$:
+
+$
+\boxed{\vec E=k\frac{q}{r^2}\hat r}
+$
+
+The field points radially away from a positive charge and radially towards a negative charge.
+
+**Superposition principle:** the resultant electric field due to several source charges is the vector sum of the individual fields.
+
+$
+\boxed{\vec E_{\mathrm{net}}=\sum_i\vec E_i}
+$
+
+For a continuous charge distribution, divide the distribution into small charge elements $dq$ and integrate their vector contributions:
+
+$
+d\vec E=k\frac{dq}{r^2}\hat r,\qquad \vec E=k\int\frac{\hat r}{r^2}\,dq
+$
+
+Common charge densities are linear $\lambda=dq/dl$, surface $\sigma=dq/dA$ and volume $\rho=dq/dV$.
+
+For a charge $q$ in an external field $\vec E$, the electric force is
+
+$
+\boxed{\vec F=q\vec E}
+$
+
+The force is in the field direction for a positive charge and opposite to the field for a negative charge.
+
+## Electric field lines
+
+![Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge.](./assets/field-lines.svg)
+
+An electric field line is a curve whose tangent at each point gives the direction of the electric field there.
+
+1. Lines originate on positive charges and terminate on negative charges, or extend to infinity.
+2. The tangent to a line gives the local field direction.
+3. Closer lines indicate a stronger field; field-line density is proportional to field magnitude.
+4. Two field lines never intersect because the electric field at one point cannot have two directions.
+5. Electrostatic field lines do not form closed loops.
+6. In electrostatic equilibrium, field lines meet a conductor's surface normally.
+7. The number of lines drawn is a visual convention; it is not itself a physical measurement of charge.
+
+## Electric dipole
+
+An electric dipole consists of two equal and opposite charges, $+q$ and $-q$, separated by a small distance $2a$. Its dipole moment vector points from the negative charge to the positive charge.
+
+$
+\boxed{\vec p=q(2\vec a),\qquad p=2aq}
+$
+
+Its SI unit is $\mathrm{C\,m}$.
+
+### Field on the axial line
+
+At an axial point a distance $r$ from the centre, outside the dipole ($r>a$), the exact field magnitude is
+
+$
+\boxed{E_{\mathrm{axial}}=k\frac{2pr}{(r^2-a^2)^2}}
+$
+
+For a short dipole viewed from a distant point ($r\gg a$):
+
+$
+\boxed{E_{\mathrm{axial}}\approx\frac{2kp}{r^3}}
+$
+
+On the positive axial side, the field is along $\vec p$.
+
+### Field on the equatorial line
+
+At an equatorial point a distance $r$ from the centre, the exact field magnitude is
+
+$
+\boxed{E_{\mathrm{equatorial}}=k\frac{p}{(r^2+a^2)^{3/2}}}
+$
+
+For $r\gg a$:
+
+$
+\boxed{E_{\mathrm{equatorial}}\approx\frac{kp}{r^3}}
+$
+
+The direction is opposite to $\vec p$.
+
+### Torque and potential energy
+
+A dipole in a uniform electric field experiences equal and opposite forces on its charges. The net force is zero, but the forces form a couple.
+
+$
+\boxed{\vec\tau=\vec p\times\vec E,\qquad \tau=pE\sin\theta}
+$
+
+The potential energy, taking zero at $\theta=90^\circ$, is
+
+$
+\boxed{U=-\vec p\cdot\vec E=-pE\cos\theta}
+$
+
+The parallel orientation ($\theta=0$) is stable equilibrium; the antiparallel orientation ($\theta=\pi$) is unstable equilibrium. A dipole in a non-uniform field may also experience a net force.
+
+## Electric flux
+
+For a flat surface of area $A$ in a uniform electric field, electric flux is the scalar product of the field and the area vector.
+
+$
+\boxed{\Phi_E=\vec E\cdot\vec A=EA\cos\theta}
+$
+
+The area vector is normal to the surface. For a closed surface, each area element points outward. Flux is positive when the field leaves the surface, negative when it enters, and zero when the field is tangent to the surface. Its SI unit is $\mathrm{N\,m^2\,C^{-1}}$.
+
+For a non-uniform field and an arbitrary surface:
+
+$
+\Phi_E=\int_S\vec E\cdot d\vec A
+$
+
+## Gauss's law and its applications
+
+Gauss's law states that the net electric flux through any closed surface equals the algebraic charge enclosed divided by $\varepsilon_0$.
+
+$
+\boxed{\oint_S\vec E\cdot d\vec A=\frac{q_{\mathrm{enclosed}}}{\varepsilon_0}}
+$
+
+The Gaussian surface is an imaginary closed surface chosen to exploit symmetry. Gauss's law is always valid, but it gives a simple field calculation only when the symmetry makes the field magnitude and direction sufficiently uniform over useful parts of the surface.
+
+![Gaussian surfaces matched to an infinite line charge, an infinite plane sheet and a spherically symmetric charge distribution.](./assets/gaussian-surfaces.svg)
+
+### Infinitely long straight line of charge
+
+For a uniform line charge density $\lambda$, cylindrical symmetry gives a radial field constant on a coaxial cylindrical surface of radius $r$ and length $l$. The end caps contribute zero flux.
+
+$
+\boxed{E=\frac{|\lambda|}{2\pi\varepsilon_0r}}
+$
+
+### Infinite plane sheet of charge
+
+For an infinite non-conducting sheet with uniform surface charge density $\sigma$, a pillbox Gaussian surface has equal flux through its two flat faces.
+
+$
+\boxed{E=\frac{|\sigma|}{2\varepsilon_0}}
+$
+
+The field is normal to the sheet and has equal magnitude on both sides, directed away from a positive sheet.
+
+### Thin uniformly charged spherical shell
+
+For total charge $Q$ on a thin spherical shell of radius $R$:
+
+$
+\boxed{E=0\quad(r<R)}
+$
+
+$
+\boxed{E=k\frac{|Q|}{r^2}\quad(r>R)}
+$
+
+Outside, the field is the same as that of a point charge $Q$ at the centre. Inside, the net field is zero.
+
+### Conductors in electrostatic equilibrium
+
+The electric field within the conducting material is zero. Any excess charge on an isolated conductor resides on its surface. The field immediately outside a conductor is normal to its surface. For a conductor in vacuum, the magnitude immediately outside a locally smooth surface is $E=\sigma/\varepsilon_0$.
+
+## CHSE Odisha board scope
+
+The CHSE Odisha rationalised 2024 theory outline for this chapter names: electric charges, conservation of charge, Coulomb's law for the electrostatic force between two point charges, electric-field intensity, field due to a point charge and electric-field lines.
+
+The broader NCERT treatment of dipoles, continuous charge distributions, flux, Gauss's law and its applications is retained here for conceptual continuity and entrance-exam preparation. Do not treat those extended sections as compulsory CHSE theory-board topics unless the applicable cohort's later official syllabus or notice restores them.
+
+## Rapid revision
+
+| Concept | Result to recall |
+|---|---|
+| Quantisation | $q=ne$ |
+| Coulomb force | $F=k|q_1q_2|/r^2$ |
+| Medium | $F_m=F_v/K$ |
+| Point-charge field | $\vec E=kq\hat r/r^2$ |
+| Force in an external field | $\vec F=q\vec E$ |
+| Superposition | $\vec E_{\mathrm{net}}=\sum_i\vec E_i$ |
+| Dipole moment | $\vec p=q(2\vec a)$, from $-q$ to $+q$ |
+| Dipole torque | $\vec\tau=\vec p\times\vec E$ |
+| Dipole energy | $U=-pE\cos\theta$ |
+| Flux | $\Phi_E=EA\cos\theta$ |
+| Gauss's law | $\oint\vec E\cdot d\vec A=q_{\mathrm{enc}}/\varepsilon_0$ |
+| Infinite line | $E=|\lambda|/(2\pi\varepsilon_0r)$ |
+| Infinite sheet | $E=|\sigma|/(2\varepsilon_0)$ |
+| Spherical shell | $E=0$ inside; $E=k|Q|/r^2$ outside |
