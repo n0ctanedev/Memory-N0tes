@@ -99,8 +99,10 @@ Each factor conditions on all earlier events in the sequence.
 Let $E_1,\ldots,E_n$ be a partition of $S$. Since their union is $S$,
 
 $
-A=A\cap S=A\cap\left(\bigcup_{i=1}^{n}E_i\right)
-=\bigcup_{i=1}^{n}(A\cap E_i).
+\begin{aligned}
+A&=A\cap S=A\cap\left(\bigcup_{i=1}^{n}E_i\right)\\
+&=\bigcup_{i=1}^{n}(A\cap E_i).
+\end{aligned}
 $
 
 Because the $E_i$ are pairwise disjoint, the intersections are pairwise disjoint too. Add their probabilities:
@@ -146,9 +148,7 @@ $
 Substitute both expressions:
 
 $
-\boxed{P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}.
+\boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
 The numerator is the joint probability of the selected alternative and the observed event. The denominator includes every alternative that could have produced the observation.

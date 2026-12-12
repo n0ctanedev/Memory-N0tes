@@ -56,9 +56,11 @@ If $P(A\cap B)=\frac{3}{20}$ and $P(B)=\frac14$, calculate $P(A\mid B)$.
 **Solution.**
 
 $
-P(A\mid B)=\frac{P(A\cap B)}{P(B)}
-=\frac{3/20}{1/4}
-=\boxed{\frac35}.
+\begin{aligned}
+P(A\mid B)&=\frac{P(A\cap B)}{P(B)}\\
+&=\frac{3/20}{1/4}\\
+&=\boxed{\frac35}.
+\end{aligned}
 $
 
 ### Q05 — Conditional complement
@@ -90,9 +92,11 @@ Suppose $P(A)=\frac23$ and $P(B\mid A)=\frac35$. Find $P(A\cap B)$.
 **Solution.**
 
 $
-P(A\cap B)=P(A)P(B\mid A)
-=\frac23\times\frac35
-=\boxed{\frac25}.
+\begin{aligned}
+P(A\cap B)&=P(A)P(B\mid A)\\
+&=\frac23\times\frac35\\
+&=\boxed{\frac25}.
+\end{aligned}
 $
 
 ### Q08 — Two red balls without replacement
@@ -102,8 +106,10 @@ An urn contains 4 red and 5 blue balls. Two balls are drawn successively without
 **Solution.** After a red ball is drawn, 3 red balls remain among 8 balls.
 
 $
-P(R_1\cap R_2)=\frac49\times\frac38
-=\boxed{\frac16}.
+\begin{aligned}
+P(R_1\cap R_2)&=\frac49\times\frac38\\
+&=\boxed{\frac16}.
+\end{aligned}
 $
 
 ### Q09 — One ball of each colour
@@ -114,10 +120,9 @@ An urn has 4 red and 5 blue balls. Two balls are drawn without replacement. Find
 
 $
 \begin{aligned}
-P(RB\text{ or }BR)
-&=\frac49\frac58+\frac59\frac48\\
-&=\frac{20}{72}+\frac{20}{72}
-=\boxed{\frac59}.
+P(RB\text{ or }BR)&=\frac49\frac58+\frac59\frac48\\
+&=\frac{20}{72}+\frac{20}{72}\\
+&=\boxed{\frac59}.
 \end{aligned}
 $
 
@@ -179,10 +184,9 @@ Three sections supply $\frac12$, $\frac3{10}$ and $\frac15$ of a school's studen
 
 $
 \begin{aligned}
-P(P)
-&=\frac12(0.8)+\frac3{10}(0.6)+\frac15(0.4)\\
-&=0.4+0.18+0.08
-=\boxed{0.66}.
+P(P)&=\frac12(0.8)+\frac3{10}(0.6)+\frac15(0.4)\\
+&=0.4+0.18+0.08\\
+&=\boxed{0.66}.
 \end{aligned}
 $
 
@@ -199,8 +203,10 @@ $
 Then apply Bayes' theorem:
 
 $
-P(M_2\mid D)=\frac{0.3(0.04)}{0.019}
-=\boxed{\frac{12}{19}}.
+\begin{aligned}
+P(M_2\mid D)&=\frac{0.3(0.04)}{0.019}\\
+&=\boxed{\frac{12}{19}}.
+\end{aligned}
 $
 
 ### Q17 — Bayes' theorem with two bags
@@ -216,9 +222,11 @@ $
 Hence,
 
 $
-P(A\mid R)=\frac{0.4(3/5)}{0.42}
-=\frac{0.24}{0.42}
-=\boxed{\frac47}.
+\begin{aligned}
+P(A\mid R)&=\frac{0.4(3/5)}{0.42}\\
+&=\frac{0.24}{0.42}\\
+&=\boxed{\frac47}.
+\end{aligned}
 $
 
 ### Q18 — Total probability from a partition
@@ -228,9 +236,11 @@ Events $E_1,E_2$ form a partition, with $P(E_1)=0.4$, $P(E_2)=0.6$, $P(A\mid E_1
 **Solution.**
 
 $
-P(A)=0.4(0.7)+0.6(0.2)
-=0.28+0.12
-=\boxed{0.4}.
+\begin{aligned}
+P(A)&=0.4(0.7)+0.6(0.2)\\
+&=0.28+0.12\\
+&=\boxed{0.4}.
+\end{aligned}
 $
 
 ## Random variables and mean
@@ -248,8 +258,10 @@ A random variable takes values $0,1,2,3$ with probabilities $0.2,0.3,k,0.25$. Fi
 **Solution.** The probabilities must sum to 1:
 
 $
-0.2+0.3+k+0.25=1
-\implies \boxed{k=0.25}.
+\begin{aligned}
+0.2+0.3+k+0.25&=1\\
+k&=\boxed{0.25}.
+\end{aligned}
 $
 
 ### Q21 — Probability of a range
@@ -275,9 +287,11 @@ A random variable $X$ takes values $0,1,2$ with probabilities $0.2,0.3,0.5$. Fin
 **Solution.**
 
 $
-E(X)=0(0.2)+1(0.3)+2(0.5)
-=0+0.3+1
-=\boxed{1.3}.
+\begin{aligned}
+E(X)&=0(0.2)+1(0.3)+2(0.5)\\
+&=0+0.3+1\\
+&=\boxed{1.3}.
+\end{aligned}
 $
 
 ### Q23 — Find the normalising constant and mean
@@ -303,9 +317,11 @@ Find $E(X)$.
 **Solution.**
 
 $
-E(X)=1(0.2)+3(0.5)+5(0.3)
-=0.2+1.5+1.5
-=\boxed{3.2}.
+\begin{aligned}
+E(X)&=1(0.2)+3(0.5)+5(0.3)\\
+&=0.2+1.5+1.5\\
+&=\boxed{3.2}.
+\end{aligned}
 $
 
 ### Q25 — Number of heads in two tosses
@@ -319,8 +335,10 @@ Two fair coins are tossed. Let $X$ be the number of heads. Write the probability
 | $P(X=x)$ | $1/4$ | $1/2$ | $1/4$ |
 
 $
-E(X)=0\left(\frac14\right)+1\left(\frac12\right)+2\left(\frac14\right)
-=\boxed{1}.
+\begin{aligned}
+E(X)&=0\left(\frac14\right)+1\left(\frac12\right)+2\left(\frac14\right)\\
+&=\boxed{1}.
+\end{aligned}
 $
 
 ### Q26 — Expected indicator value
@@ -340,9 +358,11 @@ A game uses one fair die. A player gains 6 points on rolling a 6 and loses 1 poi
 **Solution.**
 
 $
-E(X)=6\left(\frac16\right)+(-1)\left(\frac56\right)
-=1-\frac56
-=\boxed{\frac16}\text{ point}.
+\begin{aligned}
+E(X)&=6\left(\frac16\right)+(-1)\left(\frac56\right)\\
+&=1-\frac56\\
+&=\boxed{\frac16}\text{ point}.
+\end{aligned}
 $
 
 ### Q28 — Conditional probability after a first card
@@ -352,8 +372,9 @@ Two cards are drawn successively without replacement from a standard deck. Given
 **Solution.** After the first ace, 3 aces remain among 51 cards:
 
 $
-P(\text{second ace}\mid\text{first ace})
-=\boxed{\frac3{51}=\frac1{17}}.
+\begin{aligned}
+P(\text{second ace}\mid\text{first ace})&=\boxed{\frac3{51}=\frac1{17}}.
+\end{aligned}
 $
 
 ### Q29 — Conditional draw from an urn
@@ -379,7 +400,9 @@ $
 Bayes' theorem gives
 
 $
-P(A\mid D)=\frac{0.65(0.20)}{0.305}
-=\frac{0.13}{0.305}
-=\boxed{\frac{26}{61}}.
+\begin{aligned}
+P(A\mid D)&=\frac{0.65(0.20)}{0.305}\\
+&=\frac{0.13}{0.305}\\
+&=\boxed{\frac{26}{61}}.
+\end{aligned}
 $

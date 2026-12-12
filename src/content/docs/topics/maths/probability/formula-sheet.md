@@ -81,9 +81,7 @@ Conditions: $E_1,\ldots,E_n$ form a partition and $P(A)>0$.
 
 <!-- formula-result -->
 $
-\boxed{P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
+\boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
 ### Discrete probability distribution

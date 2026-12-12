@@ -170,9 +170,10 @@ If $P(A)>0$ and $P(B)>0$ while $A\cap B=\varnothing$, then $P(A\cap B)=0$ but $P
 A collection $E_1,\ldots,E_n$ is a partition when
 
 $
-E_i\cap E_j=\varnothing\quad(i\ne j),
-\qquad
+\begin{gathered}
+E_i\cap E_j=\varnothing\quad(i\ne j),\\
 \bigcup_{i=1}^{n}E_i=S.
+\end{gathered}
 $
 
 Every outcome belongs to exactly one alternative. The events need not have equal probabilities.
@@ -200,9 +201,7 @@ Bayes' theorem reverses a conditional probability. If $E_1,\ldots,E_n$ form a pa
 
 {/* reference-formula */}
 $
-\boxed{P(E_k\mid A)=
-\frac{P(E_k)P(A\mid E_k)}
-{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
+\boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
 - $P(E_k)$ is the prior probability of the alternative.
