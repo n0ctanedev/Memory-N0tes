@@ -44,9 +44,11 @@ The physical state of the solvent determines the overall physical state of the s
 **Answer:**
 
 $
-\text{Mass percentage}
-=\frac{12}{80}\times100
-=15\%.
+\begin{aligned}
+&\text{Mass percentage}\\
+&=\frac{12}{80}\times100\\
+&=15\%.
+\end{aligned}
 $
 
 ### Q04 — 25 mL ethanol is present in 100 mL of a final ethanol–water solution. Calculate the volume percentage of ethanol.
@@ -56,10 +58,12 @@ $
 **Answer:**
 
 $
-\text{Volume percentage}
-=\frac{V_{\text{ethanol}}}{V_{\text{solution}}}\times100
-=\frac{25}{100}\times100
-=25\%.
+\begin{aligned}
+&\text{Volume percentage}\\
+&=\frac{V_{\text{ethanol}}}{V_{\text{solution}}}\times100\\
+&=\frac{25}{100}\times100\\
+&=25\%.
+\end{aligned}
 $
 
 ### Q05 — A solution contains 3.5 mg solute in 1.0 kg solution. Express its concentration in parts per million by mass.
@@ -69,9 +73,11 @@ $
 **Answer:** The mass of solution is $1.0\ \mathrm{kg}=10^6\ \mathrm{mg}$.
 
 $
-\mathrm{ppm}
-=\frac{3.5}{10^6}\times10^6
-=3.5.
+\begin{aligned}
+&\mathrm{ppm}\\
+&=\frac{3.5}{10^6}\times10^6\\
+&=3.5.
+\end{aligned}
 $
 
 The concentration is **3.5 ppm by mass**.
@@ -98,9 +104,11 @@ Their sum is $1$, as required.
 **Answer:** Convert the solution volume to litres: $500\ \mathrm{mL}=0.500\ \mathrm L$.
 
 $
-M=\frac{n_2}{V_{\text{solution}}}
-=\frac{0.20}{0.500}
-=0.40\ \mathrm{mol\,L^{-1}}.
+\begin{aligned}
+M&=\frac{n_2}{V_{\text{solution}}}\\
+&=\frac{0.20}{0.500}\\
+&=0.40\ \mathrm{mol\,L^{-1}}.
+\end{aligned}
 $
 
 ### Q08 — Calculate the molality of a solution containing 3.0 g benzoic acid dissolved in 100 g benzene. Take the molar mass of benzoic acid as 122 g mol⁻¹.
@@ -116,8 +124,10 @@ $
 Mass of benzene $=0.100\ \mathrm{kg}$.
 
 $
-m=\frac{0.02459}{0.100}
-=0.246\ \mathrm{mol\,kg^{-1}}.
+\begin{aligned}
+m&=\frac{0.02459}{0.100}\\
+&=0.246\ \mathrm{mol\,kg^{-1}}.
+\end{aligned}
 $
 
 ### Q09 — A solution contains 10 g of a solute (molar mass 60 g mol⁻¹) in 100 g solution. Its density is 1.20 g mL⁻¹. Calculate its molarity.
@@ -133,13 +143,17 @@ $
 Volume of solution:
 
 $
-V=\frac{100}{1.20}=83.33\ \mathrm{mL}
-=0.08333\ \mathrm L.
+\begin{aligned}
+V&=\frac{100}{1.20}=83.33\ \mathrm{mL}\\
+&=0.08333\ \mathrm L.
+\end{aligned}
 $
 
 $
-M=\frac{0.1667}{0.08333}
-=2.00\ \mathrm{mol\,L^{-1}}.
+\begin{aligned}
+M&=\frac{0.1667}{0.08333}\\
+&=2.00\ \mathrm{mol\,L^{-1}}.
+\end{aligned}
 $
 
 ### Q10 — A 1.0 mol L⁻¹ solution contains a solute of molar mass 60 g mol⁻¹. The solution density is 1.10 g mL⁻¹. Calculate the molality.
@@ -155,8 +169,10 @@ $
 Mass of solvent $=1100-60=1040\ \mathrm g=1.040\ \mathrm{kg}$.
 
 $
-m=\frac{1.0}{1.040}
-=0.962\ \mathrm{mol\,kg^{-1}}.
+\begin{aligned}
+m&=\frac{1.0}{1.040}\\
+&=0.962\ \mathrm{mol\,kg^{-1}}.
+\end{aligned}
 $
 
 ## Raoult’s law and relative lowering
@@ -227,8 +243,10 @@ For a binary solution, $x_2$ is the mole fraction of the non-volatile solute.
 **Answer:** Relative lowering equals the mole fraction of solute:
 
 $
-\frac{p_1^0-p_1}{p_1^0}
-=x_2=\frac{2}{2+8}=0.20.
+\begin{aligned}
+&\frac{p_1^0-p_1}{p_1^0}\\
+&=x_2=\frac{2}{2+8}=0.20.
+\end{aligned}
 $
 
 ### Q16 — Show how relative lowering of vapour pressure can be used to determine the molar mass of a non-volatile solute in a dilute solution.
@@ -238,8 +256,10 @@ $
 **Answer:** For a non-volatile solute,
 
 $
-\frac{p_1^0-p_1}{p_1^0}
-=x_2=\frac{n_2}{n_1+n_2}.
+\begin{aligned}
+&\frac{p_1^0-p_1}{p_1^0}\\
+&=x_2=\frac{n_2}{n_1+n_2}.
+\end{aligned}
 $
 
 For a dilute solution, $n_2\ll n_1$, so:
@@ -298,9 +318,11 @@ The four are:
 **Answer:** Elevation in boiling point is $\Delta T_b=T_b-T_b^0$. For a dilute non-electrolyte solution:
 
 $
-\Delta T_b=K_bm
-=0.52(0.25)
-=0.13\ \mathrm K.
+\begin{aligned}
+\Delta T_b&=K_bm\\
+&=0.52(0.25)\\
+&=0.13\ \mathrm K.
+\end{aligned}
 $
 
 ### Q20 — A 1.0 g non-electrolyte is dissolved in 100 g solvent. The boiling point rises by 0.26 K. If $K_b=0.52$ K kg mol⁻¹, calculate the solute molar mass.
@@ -316,8 +338,10 @@ $
 Substitute $K_b=0.52$, $w_2=1.0$ g, $\Delta T_b=0.26$ K and $w_1=100$ g:
 
 $
-M_2=\frac{1000(0.52)(1.0)}{0.26(100)}
-=20\ \mathrm{g\,mol^{-1}}.
+\begin{aligned}
+M_2&=\frac{1000(0.52)(1.0)}{0.26(100)}\\
+&=20\ \mathrm{g\,mol^{-1}}.
+\end{aligned}
 $
 
 ### Q21 — Define depression in freezing point and calculate it for a solution of molality 0.10 mol kg⁻¹ in water. Take $K_f=1.86$ K kg mol⁻¹.
@@ -327,9 +351,11 @@ $
 **Answer:** Depression in freezing point is $\Delta T_f=T_f^0-T_f$. For a dilute non-electrolyte solution:
 
 $
-\Delta T_f=K_fm
-=1.86(0.10)
-=0.186\ \mathrm K.
+\begin{aligned}
+\Delta T_f&=K_fm\\
+&=1.86(0.10)\\
+&=0.186\ \mathrm K.
+\end{aligned}
 $
 
 ### Q22 — A 0.50 g non-electrolyte is dissolved in 50 g water. The freezing point falls by 0.186 K. Calculate the molar mass. Take $K_f=1.86$ K kg mol⁻¹.
@@ -343,8 +369,10 @@ M_2=\frac{1000K_fw_2}{\Delta T_fw_1}.
 $
 
 $
-M_2=\frac{1000(1.86)(0.50)}{0.186(50)}
-=100\ \mathrm{g\,mol^{-1}}.
+\begin{aligned}
+M_2&=\frac{1000(1.86)(0.50)}{0.186(50)}\\
+&=100\ \mathrm{g\,mol^{-1}}.
+\end{aligned}
 $
 
 ### Q23 — Define osmotic pressure and write its equation for a dilute solution.
@@ -366,8 +394,10 @@ Here $C$ is the molar concentration of solute, $T$ is absolute temperature and $
 **Answer:**
 
 $
-C=\frac{3.42/342}{0.250}
-=0.0400\ \mathrm{mol\,L^{-1}}.
+\begin{aligned}
+C&=\frac{3.42/342}{0.250}\\
+&=0.0400\ \mathrm{mol\,L^{-1}}.
+\end{aligned}
 $
 
 $
@@ -375,9 +405,11 @@ T=27+273.15=300.15\ \mathrm K.
 $
 
 $
-\Pi=CRT
-=0.0400(0.0821)(300.15)
-\approx0.985\ \mathrm{atm}.
+\begin{aligned}
+\Pi&=CRT\\
+&=0.0400(0.0821)(300.15)\\
+&\approx0.985\ \mathrm{atm}.
+\end{aligned}
 $
 
 ### Q25 — A 0.50 g polymer sample makes 100 mL dilute solution at 300 K. Its osmotic pressure is 0.0615 atm. Estimate its molar mass. Take $R=0.0821$ L atm mol⁻¹ K⁻¹.
@@ -391,8 +423,10 @@ M_2=\frac{w_2RT}{\Pi V}.
 $
 
 $
-M_2=\frac{0.50(0.0821)(300)}{0.0615(0.100)}
-\approx2.00\times10^3\ \mathrm{g\,mol^{-1}}.
+\begin{aligned}
+M_2&=\frac{0.50(0.0821)(300)}{0.0615(0.100)}\\
+&\approx2.00\times10^3\ \mathrm{g\,mol^{-1}}.
+\end{aligned}
 $
 
 ### Q26 — What are isotonic solutions?
@@ -408,9 +442,11 @@ $
 **Answer:** For the same solvent, $K_b$ is constant and $\Delta T_b=K_bm$. Thus,
 
 $
-\frac{\Delta T_{b,2}}{\Delta T_{b,1}}
-=\frac{m_2}{m_1}
-=\frac{0.20}{0.10}=2.
+\begin{aligned}
+&\frac{\Delta T_{b,2}}{\Delta T_{b,1}}\\
+&=\frac{m_2}{m_1}\\
+&=\frac{0.20}{0.10}=2.
+\end{aligned}
 $
 
 The second solution has twice the boiling-point elevation.
