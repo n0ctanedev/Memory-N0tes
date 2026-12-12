@@ -165,7 +165,7 @@ $
 
 The rate becomes four times as large.
 
-## Zero- and first-order reactions
+## Zero and first order reactions
 
 ### Q13 — Write the integrated rate equation and half-life expression for a zero-order reaction.
 
