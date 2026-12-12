@@ -93,9 +93,7 @@ Charge densities:
 
 <!-- formula-result -->
 $
-\boxed{\lambda=\frac{dq}{dl},\qquad
-\sigma=\frac{dq}{dA},\qquad
-\rho=\frac{dq}{dV}}
+\boxed{\lambda=\frac{dq}{dl},\qquad \sigma=\frac{dq}{dA},\qquad \rho=\frac{dq}{dV}}
 $
 
 ## Electric dipole
