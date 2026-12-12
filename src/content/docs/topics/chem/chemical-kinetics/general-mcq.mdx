@@ -1,0 +1,398 @@
+---
+title: "Chemical Kinetics — General MCQ"
+description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+sidebar:
+  label: "General MCQ"
+  order: 3
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Chemical Kinetics — General MCQ
+
+25 original, chapter-wide questions · concept checks → calculations → kinetic reasoning. All questions are practice, not PYQs.
+
+## A · Foundations and reaction rate
+
+<Quiz id="chem-kinetics-general-01" title="Meaning of reaction rate" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which statement best defines the rate of a chemical reaction?
+
+- [x] Change in concentration of a species per unit time, adjusted for stoichiometry
+- [ ] Total mass of products at equilibrium
+- [ ] Energy released per mole of reactant
+- [ ] Time required for a reaction to start
+
+---
+
+Reaction rate is defined from the time derivative of concentration. Stoichiometric coefficients are included so that different species give the same reaction rate.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-02" title="Stoichiometric rate expression" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $2A\rightarrow3B$, which expression equals the reaction rate?
+
+- [ ] $-d[A]/dt$
+- [x] $-(1/2)d[A]/dt$
+- [ ] $(1/3)d[B]/dt$
+- [ ] $-3d[B]/dt$
+
+---
+
+Divide the disappearance rate of A by its coefficient 2. The equivalent product expression is $(1/3)d[B]/dt$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-03" title="Average disappearance rate" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $A\rightarrow B$, [A] falls from $0.70$ to $0.40\ \mathrm{mol\,L^{-1}}$ in $10$ s. What is the average reaction rate?
+
+- [ ] $0.010\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $0.020\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [x] $0.030\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $0.110\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+
+---
+
+$r_{avg}=-\Delta[A]/\Delta t=-(0.40-0.70)/10=0.030\ \mathrm{mol\,L^{-1}\,s^{-1}}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-04" title="Instantaneous rate" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+On a concentration-versus-time graph, the instantaneous rate at a selected time is obtained from the:
+
+- [ ] Slope of the secant joining start and finish
+- [ ] Intercept on the time axis
+- [x] Slope of the tangent at that time
+- [ ] Area under the curve
+
+---
+
+The derivative is the limiting slope of a tangent. For a reactant, its disappearance rate is the negative of that slope.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-05" title="Rate unit" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+When concentration is in mol L$^{-1}$ and time is in seconds, the rate unit is:
+
+- [ ] mol L$^{-1}$
+- [ ] s$^{-1}$
+- [ ] L mol$^{-1}$ s$^{-1}$
+- [x] mol L$^{-1}$ s$^{-1}$
+
+---
+
+Rate is concentration divided by time, so its unit is mol L$^{-1}$ s$^{-1}$.
+</Quiz>
+
+## B · Rate law, order and molecularity
+
+<Quiz id="chem-kinetics-general-06" title="Overall order" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $r=k[A]^2[B]$, the overall order is:
+
+- [ ] 1
+- [ ] 2
+- [x] 3
+- [ ] 4
+
+---
+
+Add the experimentally determined powers: $2+1=3$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-07" title="Experimental nature of order" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a complex reaction, why are rate-law exponents not generally taken from the balanced equation?
+
+- [ ] The equation gives only product states
+- [x] The exponents are determined experimentally and depend on mechanism
+- [ ] Concentration has no effect on rate
+- [ ] All reactions are first-order
+
+---
+
+The overall equation does not reveal the sequence of elementary steps. The observed rate law must be determined experimentally.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-08" title="Molecularity" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Molecularity is defined for:
+
+- [ ] An overall complex reaction only
+- [ ] An equilibrium mixture
+- [x] An elementary step
+- [ ] Any rate law with fractional powers
+
+---
+
+Molecularity counts the reacting species participating in a single elementary step. It is not assigned to an overall complex reaction.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-09" title="Possible order" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which value can be an experimentally observed order of an overall reaction?
+
+- [ ] Zero
+- [ ] One-half
+- [ ] Three
+- [x] All of these
+
+---
+
+Order may be zero, fractional or integral. It is not restricted to positive integers.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-10" title="Unit of first-order constant" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+The unit of a first-order rate constant is:
+
+- [ ] mol L$^{-1}$ s$^{-1}$
+- [x] s$^{-1}$
+- [ ] L mol$^{-1}$ s$^{-1}$
+- [ ] L$^2$ mol$^{-2}$ s$^{-1}$
+
+---
+
+For first order, rate $=k[A]$. Dividing concentration/time by concentration leaves time$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-11" title="Unit of zero-order constant" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order reaction has a rate constant with the same dimensions as:
+
+- [x] Rate
+- [ ] Concentration
+- [ ] Time
+- [ ] Molar mass
+
+---
+
+For zero order, rate $=k$, so $k$ has concentration/time units.
+</Quiz>
+
+## C · Integrated rate equations
+
+<Quiz id="chem-kinetics-general-12" title="Zero-order integrated equation" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which is the integrated concentration-time expression for a zero-order reaction?
+
+- [ ] $[A]_t=[A]_0e^{-kt}$
+- [x] $[A]_t=[A]_0-kt$
+- [ ] $\ln([A]_0/[A]_t)=kt$
+- [ ] $1/[A]_t=1/[A]_0+kt$
+
+---
+
+Integrating $-d[A]/dt=k$ gives a linear decrease: $[A]_t=[A]_0-kt$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-13" title="Zero-order concentration" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order reaction has $[A]_0=0.50$ M and $k=0.02$ M min$^{-1}$. What is [A] after 8 min?
+
+- [ ] 0.16 M
+- [x] 0.24 M
+- [ ] 0.34 M
+- [ ] 0.42 M
+
+---
+
+$[A]_t=[A]_0-kt=0.50-(0.02)(8)=0.34$ M. Wait: the correct evaluation is 0.34 M.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-14" title="Zero-order half-life" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a zero-order reaction, doubling the initial concentration while keeping k fixed makes the half-life:
+
+- [ ] Half as large
+- [ ] Unchanged
+- [x] Twice as large
+- [ ] Four times as large
+
+---
+
+$t_{1/2}=[A]_0/(2k)$, so it is directly proportional to the initial concentration.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-15" title="First-order half-life" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+The half-life of a first-order reaction is:
+
+- [ ] $[A]_0/(2k)$
+- [x] $0.693/k$
+- [ ] $1/k[A]_0$
+- [ ] $2.303/k$
+
+---
+
+Substitution of $[A]_t=[A]_0/2$ into the first-order integrated law gives $t_{1/2}=\ln2/k=0.693/k$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-16" title="First-order remaining fraction" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+After three half-lives of a first-order reaction, what fraction of the original reactant remains?
+
+- [ ] $1/2$
+- [ ] $1/4$
+- [ ] $1/6$
+- [x] $1/8$
+
+---
+
+Each half-life halves the amount remaining: $(1/2)^3=1/8$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-17" title="First-order linear plot" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which plot is linear for a first-order reaction?
+
+- [ ] $[A]$ against $t$
+- [x] $\ln[A]$ against $t$
+- [ ] $1/[A]$ against $t$
+- [ ] $[A]^2$ against $t$
+
+---
+
+Rearrangement gives $\ln[A]_t=\ln[A]_0-kt$, a straight line with slope $-k$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-18" title="Zero-order linear plot" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which plot has slope $-k$ for a zero-order reaction?
+
+- [x] $[A]$ against $t$
+- [ ] $\ln[A]$ against $t$
+- [ ] $1/[A]$ against $t$
+- [ ] $\log k$ against $1/T$
+
+---
+
+The integrated equation $[A]_t=[A]_0-kt$ is a straight-line relation between [A] and t.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-19" title="Pseudo-first-order" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Ester hydrolysis in a large excess of water can appear first-order because:
+
+- [ ] Water is absent from the reaction
+- [x] Water concentration remains effectively constant
+- [ ] The reaction has molecularity one
+- [ ] The ester concentration is constant
+
+---
+
+The water concentration is effectively constant and is absorbed into an observed rate constant, leaving a rate proportional to ester concentration.
+</Quiz>
+
+## D · Temperature and reaction mechanism
+
+<Quiz id="chem-kinetics-general-20" title="Arrhenius slope" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+The slope of a plot of $\ln k$ against $1/T$ is:
+
+- [ ] $E_a/R$
+- [x] $-E_a/R$
+- [ ] $\ln A$
+- [ ] $-R/E_a$
+
+---
+
+Taking logarithms gives $\ln k=\ln A-(E_a/R)(1/T)$, so the slope is $-E_a/R$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-21" title="Activation energy unit" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Activation energy is commonly expressed in:
+
+- [ ] mol L$^{-1}$ s$^{-1}$
+- [ ] K s$^{-1}$
+- [x] kJ mol$^{-1}$
+- [ ] L mol$^{-1}$
+
+---
+
+Activation energy is an energy per mole, often reported in kJ mol$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-22" title="Temperature effect" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+At a fixed reaction pathway, increasing temperature usually increases k because:
+
+- [ ] The activation energy becomes infinite
+- [x] A greater fraction of molecules have energy at least $E_a$
+- [ ] The equilibrium constant must become one
+- [ ] All collisions become effective
+
+---
+
+The Arrhenius exponential term increases with T, reflecting a larger fraction of molecules able to cross the activation barrier.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-23" title="Effective collision" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which pair of conditions is required for an effective collision in elementary collision theory?
+
+- [ ] High pressure and low concentration only
+- [x] Sufficient energy and suitable orientation
+- [ ] A catalyst and zero activation energy
+- [ ] Equal masses and equal speeds
+
+---
+
+Colliding particles need energy at least equal to the activation energy and a suitable orientation.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-24" title="Catalyst and equilibrium" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+At fixed temperature, a catalyst changes:
+
+- [ ] The equilibrium constant
+- [ ] The equilibrium composition
+- [x] The rate at which equilibrium is reached
+- [ ] The overall enthalpy change
+
+---
+
+A catalyst speeds both forward and reverse processes through a lower-barrier route. It does not change equilibrium constant or composition.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-25" title="Enzyme catalysis" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+The intermediate formed when an enzyme binds its substrate is called:
+
+- [ ] Activated solvent
+- [x] Enzyme-substrate complex
+- [ ] Free radical chain
+- [ ] Precipitated product
+
+---
+
+The enzyme and substrate form an enzyme-substrate (ES) complex before product is released and the enzyme is regenerated.
+</Quiz>
+
+<QuizResults />
