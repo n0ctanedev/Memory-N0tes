@@ -72,8 +72,10 @@ $
 Mass of benzene $=0.100\ \mathrm{kg}$.
 
 $
-m=\frac{0.02459}{0.100}
-=0.246\ \mathrm{mol\,kg^{-1}}.
+\begin{aligned}
+m&=\frac{0.02459}{0.100}\\
+&=0.246\ \mathrm{mol\,kg^{-1}}.
+\end{aligned}
 $
 
 ### Q06 — A binary solution contains 1 mol of solute and 4 mol of solvent. Calculate the mole fraction of each component.
@@ -83,9 +85,10 @@ $
 **Answer:** Total amount $=1+4=5$ mol.
 
 $
-x_{\text{solute}}=\frac15=0.20,
-\qquad
-x_{\text{solvent}}=\frac45=0.80.
+\begin{aligned}
+x_{\text{solute}}&=\frac15=0.20,\\
+x_{\text{solvent}}&=\frac45=0.80.
+\end{aligned}
 $
 
 Check: the mole fractions add to unity.
@@ -97,9 +100,10 @@ Check: the mole fractions add to unity.
 **Answer:** Convert the solution mass to milligrams: $1.0\ \mathrm{kg}=10^6\ \mathrm{mg}$.
 
 $
-\mathrm{ppm}
-=\frac{3.5}{10^6}\times10^6
-=3.5.
+\begin{aligned}
+\mathrm{ppm}&=\frac{3.5}{10^6}\times10^6\\
+&=3.5.
+\end{aligned}
 $
 
 The concentration is **3.5 ppm by mass**.
@@ -264,9 +268,10 @@ Two solutions having equal osmotic pressures at the same temperature are called 
 Since $C=n_2/V$,
 
 $
-\Pi=\frac{n_2RT}{V}
-\quad\Longrightarrow\quad
-\boxed{\Pi V=n_2RT}.
+\begin{aligned}
+\Pi&=\frac{n_2RT}{V}\\
+&\Longrightarrow\boxed{\Pi V=n_2RT}.
+\end{aligned}
 $
 
 This has the same mathematical form as the ideal-gas equation $PV=nRT$, with osmotic pressure replacing gas pressure and solute amount replacing gas amount.
@@ -298,8 +303,10 @@ $
 For the non-dissociated solute,
 
 $
-\Pi_0=CRT=0.3000(0.0821)(273.15)
-\approx6.73\ \mathrm{atm}.
+\begin{aligned}
+\Pi_0&=CRT=0.3000(0.0821)(273.15)\\
+&\approx6.73\ \mathrm{atm}.
+\end{aligned}
 $
 
 Thus,
@@ -351,9 +358,10 @@ $
 Here $\nu=3$ and $i=2.4$:
 
 $
-2.4=1+2\alpha
-\quad\Longrightarrow\quad
-\alpha=0.70.
+\begin{aligned}
+2.4&=1+2\alpha\\
+\Longrightarrow\quad\alpha&=0.70.
+\end{aligned}
 $
 
 The degree of dissociation is **70%**.
@@ -380,16 +388,19 @@ n=\frac{9.0}{74.5}=0.1208\ \mathrm{mol}.
 $
 
 $
-m=\frac{0.1208}{0.200}
-=0.6040\ \mathrm{mol\,kg^{-1}}.
+\begin{aligned}
+m&=\frac{0.1208}{0.200}\\
+&=0.6040\ \mathrm{mol\,kg^{-1}}.
+\end{aligned}
 $
 
 For ideal complete dissociation, $i=2$:
 
 $
-\Delta T_b=iK_bm
-=2(0.512)(0.6040)
-\approx0.618\ \mathrm K.
+\begin{aligned}
+\Delta T_b&=iK_bm=2(0.512)(0.6040)\\
+&\approx0.618\ \mathrm K.
+\end{aligned}
 $
 
 At 1 atm, pure water boils at approximately $100^\circ\mathrm C$. The solution boiling point is therefore about **$100.62^\circ\mathrm C$**.
@@ -401,9 +412,10 @@ At 1 atm, pure water boils at approximately $100^\circ\mathrm C$. The solution b
 **Answer:**
 
 $
-\frac{p^0-p}{p^0}
-=\frac{0.950-0.940}{0.950}
-=0.010526.
+\begin{aligned}
+\frac{p^0-p}{p^0}&=\frac{0.950-0.940}{0.950}\\
+&=0.010526.
+\end{aligned}
 $
 
 $
@@ -413,19 +425,24 @@ $
 For a non-volatile solute, the relative lowering is its mole fraction:
 
 $
-x_2=\frac{n_2}{n_1+n_2}
-\quad\Longrightarrow\quad
-n_2=\frac{x_2}{1-x_2}n_1.
+\begin{aligned}
+x_2&=\frac{n_2}{n_1+n_2}\\
+&\Longrightarrow\quad n_2=\frac{x_2}{1-x_2}n_1.
+\end{aligned}
 $
 
 $
-n_2=\frac{0.010526}{0.989474}(1.1538)
-\approx0.01227\ \mathrm{mol}.
+\begin{aligned}
+n_2&=\frac{0.010526}{0.989474}(1.1538)\\
+&\approx0.01227\ \mathrm{mol}.
+\end{aligned}
 $
 
 $
-M_2=\frac{2.0}{0.01227}
-\approx163\ \mathrm{g\,mol^{-1}}.
+\begin{aligned}
+M_2&=\frac{2.0}{0.01227}\\
+&\approx163\ \mathrm{g\,mol^{-1}}.
+\end{aligned}
 $
 
 ### Q29 — A 6.0 g urea sample is dissolved in 150 g water. Calculate the freezing point of the solution. Take $M(\text{urea})=60\ \mathrm{g\,mol^{-1}}$ and $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$.
@@ -439,21 +456,26 @@ n=\frac{6.0}{60}=0.100\ \mathrm{mol}.
 $
 
 $
-m=\frac{0.100}{0.150}
-=0.667\ \mathrm{mol\,kg^{-1}}.
+\begin{aligned}
+m&=\frac{0.100}{0.150}\\
+&=0.667\ \mathrm{mol\,kg^{-1}}.
+\end{aligned}
 $
 
 $
-\Delta T_f=K_fm
-=1.86(0.667)
-\approx1.24\ \mathrm K.
+\begin{aligned}
+\Delta T_f&=K_fm=1.86(0.667)\\
+&\approx1.24\ \mathrm K.
+\end{aligned}
 $
 
 The freezing point of pure water is $273.15\ \mathrm K$:
 
 $
-T_f=273.15-1.24=271.91\ \mathrm K
-\approx-1.24^\circ\mathrm C.
+\begin{aligned}
+T_f&=273.15-1.24=271.91\ \mathrm K\\
+&\approx-1.24^\circ\mathrm C.
+\end{aligned}
 $
 
 ### Q30 — A 3.42 g sucrose sample is dissolved and the final solution volume is made up to 250 mL at 27°C. Calculate its osmotic pressure. Take $M(\text{sucrose})=342\ \mathrm{g\,mol^{-1}}$ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
@@ -463,8 +485,10 @@ $
 **Answer:**
 
 $
-C=\frac{3.42/342}{0.250}
-=0.0400\ \mathrm{mol\,L^{-1}}.
+\begin{aligned}
+C&=\frac{3.42/342}{0.250}\\
+&=0.0400\ \mathrm{mol\,L^{-1}}.
+\end{aligned}
 $
 
 $
@@ -474,7 +498,8 @@ $
 Sucrose is a non-electrolyte, so $i\approx1$:
 
 $
-\Pi=CRT
-=0.0400(0.0821)(300.15)
-\approx0.985\ \mathrm{atm}.
+\begin{aligned}
+\Pi&=CRT=0.0400(0.0821)(300.15)\\
+&\approx0.985\ \mathrm{atm}.
+\end{aligned}
 $
