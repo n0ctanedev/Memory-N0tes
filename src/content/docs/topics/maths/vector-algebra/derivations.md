@@ -15,8 +15,10 @@ $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$.
 Since the Cartesian unit vectors are mutually perpendicular and have unit magnitude,
 
 $
-\hat i\cdot\hat i=\hat j\cdot\hat j=\hat k\cdot\hat k=1,\qquad
+\begin{gathered}
+\hat i\cdot\hat i=\hat j\cdot\hat j=\hat k\cdot\hat k=1,\qquad\\
 \hat i\cdot\hat j=\hat j\cdot\hat k=\hat k\cdot\hat i=0.
+\end{gathered}
 $
 
 Therefore,
@@ -124,8 +126,10 @@ Do not replace $m-n$ by $m+n$ in the external formula.
 Let
 
 $
-\vec a=a_1\hat i+a_2\hat j+a_3\hat k,\qquad
+\begin{gathered}
+\vec a=a_1\hat i+a_2\hat j+a_3\hat k,\qquad\\
 \vec b=b_1\hat i+b_2\hat j+b_3\hat k.
+\end{gathered}
 $
 
 Expand by distributivity:
@@ -133,7 +137,7 @@ Expand by distributivity:
 $
 \begin{aligned}
 \vec a\cdot\vec b
-={}&a_1b_1(\hat i\cdot\hat i)
+&={}&a_1b_1(\hat i\cdot\hat i)
 +a_1b_2(\hat i\cdot\hat j)
 +a_1b_3(\hat i\cdot\hat k)\\
 &+a_2b_1(\hat j\cdot\hat i)
@@ -162,11 +166,13 @@ $
 Insert the component expression for the dot product and the component formula for each magnitude:
 
 $
-\boxed{
-\cos\theta=
-\frac{a_1b_1+a_2b_2+a_3b_3}
-{\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}}
+\begin{gathered}
+\boxed{\\
+\cos\theta=\\
+\frac{a_1b_1+a_2b_2+a_3b_3}\\
+{\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}}\\
 }
+\end{gathered}
 $
 
 Both vectors must be non-zero. The angle is chosen in $[0,\pi]$.
@@ -190,8 +196,10 @@ $
 The unit vector in the direction of $\vec b$ is $\vec b/|\vec b|$. Multiplying that unit vector by the signed scalar component gives the vector projection:
 
 $
-\boxed{\operatorname{proj}_{\vec b}\vec a
-=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
+\begin{aligned}
+\boxed{\operatorname{proj}_{\vec b}\vec a\\
+&=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
+\end{aligned}
 $
 
 If the angle is obtuse, the dot product is negative and the projection points opposite to $\vec b$.
@@ -265,10 +273,12 @@ $
 First expand the cross product:
 
 $
-\vec b\times\vec c
-=(b_2c_3-b_3c_2)\hat i
-+(b_3c_1-b_1c_3)\hat j
-+(b_1c_2-b_2c_1)\hat k.
+\begin{aligned}
+\vec b\times\vec c\\
+&=(b_2c_3-b_3c_2)\hat i\\
+&+(b_3c_1-b_1c_3)\hat j\\
+&+(b_1c_2-b_2c_1)\hat k.
+\end{aligned}
 $
 
 Dotting with $\vec a$ gives
@@ -276,7 +286,7 @@ Dotting with $\vec a$ gives
 $
 \begin{aligned}
 [\vec a,\vec b,\vec c]
-={}&a_1(b_2c_3-b_3c_2)\\
+&={}&a_1(b_2c_3-b_3c_2)\\
 &+a_2(b_3c_1-b_1c_3)\\
 &+a_3(b_1c_2-b_2c_1).
 \end{aligned}
@@ -342,9 +352,9 @@ The vector triple product can be expanded component-wise. Let the three vectors 
 $
 \begin{aligned}
 \{\vec a\times(\vec b\times\vec c)\}_1
-={}&a_2(b_1c_2-b_2c_1)\\
+&={}&a_2(b_1c_2-b_2c_1)\\
 &-a_3(b_3c_1-b_1c_3)\\
-={}&b_1(a_2c_2+a_3c_3)
+&={}&b_1(a_2c_2+a_3c_3)
 -c_1(a_2b_2+a_3b_3).
 \end{aligned}
 $
@@ -358,8 +368,10 @@ $
 The other two components follow by cyclic replacement of indices. Thus
 
 $
-\boxed{\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
+\begin{aligned}
+\boxed{\vec a\times(\vec b\times\vec c)\\
+&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
+\end{aligned}
 $
 
 This is the BAC–CAB identity. Do not change the order: the cross product is not associative.
