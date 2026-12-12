@@ -1,6 +1,6 @@
 ---
 title: "Solutions — CHSE Boards Questions"
-description: "Thirty worked CHSE Solutions questions aligned to the Rationalised 2024 syllabus"
+description: "Thirty-six worked CHSE Solutions questions aligned to the regular +2 Science syllabus and official question-bank scope"
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -13,6 +13,9 @@ sidebar:
 - [Types of solutions and concentration](#types-of-solutions-and-concentration)
 - [Raoult’s law and relative lowering](#raoults-law-and-relative-lowering)
 - [Colligative properties](#colligative-properties)
+- [Gas solubility and solid solutions](#gas-solubility-and-solid-solutions)
+- [Abnormal molar masses and van’t Hoff factor](#abnormal-molar-masses-and-vant-hoff-factor)
+- [Official question-bank enrichment](#official-question-bank-enrichment)
 
 ## Types of solutions and concentration
 
@@ -499,3 +502,118 @@ $
 $
 p=0.90p^0=0.90(50)=45\ \mathrm{kPa}.
 $
+
+## Gas solubility and solid solutions
+
+### Q31 — State Henry’s law. Explain how pressure and temperature affect the solubility of a gas in a liquid.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q12 (expanded answer)**
+
+**Answer:** At a fixed temperature, the partial pressure $p$ of a gas above a solution is proportional to the mole fraction $x$ of that gas dissolved in the liquid:
+
+$
+\boxed{p=K_Hx}.
+$
+
+Here $K_H$ is Henry’s law constant. At fixed temperature, increasing the gas partial pressure increases its dissolved mole fraction. For the gases discussed in NCERT, $K_H$ generally increases with temperature; at a fixed pressure this means $x=p/K_H$ decreases, so gas solubility falls on heating. Solubility also depends on the nature of the gas and solvent.
+
+### Q32 — What is a solid solution? Give one example each of gas-in-solid, liquid-in-solid and solid-in-solid solutions.
+
+**Probable · NCERT Class XII Chemistry, Solutions, types-of-solutions table; CHSE Unit I includes solid solutions**
+
+**Answer:** A solid solution is a homogeneous solid phase containing two or more components. Examples are:
+
+| Type | Example |
+|---|---|
+| Gas in solid | Hydrogen dissolved in palladium |
+| Liquid in solid | Mercury in sodium (sodium amalgam) |
+| Solid in solid | Copper in gold |
+
+The solvent is the component forming the solid phase; the other component is distributed through it.
+
+## Abnormal molar masses and van’t Hoff factor
+
+### Q33 — What is abnormal molar mass? Explain how association and dissociation affect the apparent molar mass. Define the van’t Hoff factor.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q5 and 2/3-mark Q24**
+
+**Answer:** A molar mass calculated from a colligative property may differ from the true molar mass when solute particles associate or dissociate. This is called **abnormal molar mass**.
+
+- **Association:** solute particles combine, so the number of particles decreases. The colligative effect is smaller than expected and the apparent molar mass is higher.
+- **Dissociation:** solute particles split into ions or smaller particles, so the number of particles increases. The colligative effect is larger and the apparent molar mass is lower.
+
+The van’t Hoff factor compares the observed colligative effect with the value calculated for the same amount of non-associating, non-dissociating solute:
+
+$
+\boxed{i=\frac{\text{observed colligative property}}{\text{calculated colligative property}}}.
+$
+
+Thus, association usually gives $i<1$, no association/dissociation gives $i=1$, and dissociation gives $i>1$.
+
+### Q34 — A 5% (w/v) aqueous $\ce{CaCl2}$ solution at 273 K has an osmotic pressure of 15 atm. Assuming ideal dilute behaviour, calculate the degree of dissociation. Take $M(\ce{CaCl2})=111\ \mathrm{g\,mol^{-1}}$ and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$.
+
+**Probable · Adapted numerical practice from CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q6 and 2/3-mark Q25; concentration basis stated explicitly**
+
+**Answer:** A 5% (w/v) solution contains 5 g solute per 100 mL solution. Therefore, in 1 L:
+
+$
+C=\frac{50/111}{1}=0.4505\ \mathrm{mol\,L^{-1}}.
+$
+
+Using $\Pi=iCRT$,
+
+$
+\begin{aligned}
+i&=\frac{\Pi}{CRT}\\
+&=\frac{15}{(0.4505)(0.0821)(273)}\\
+&\approx1.486.
+\end{aligned}
+$
+
+Calcium chloride dissociates into three ions:
+
+$
+\ce{CaCl2 -> Ca^{2+} + 2Cl^-}.
+$
+
+For dissociation into $\nu=3$ particles,
+
+$
+\begin{aligned}
+i&=1+(\nu-1)\alpha\\
+\alpha&=\frac{i-1}{2}\\
+&=\frac{1.486-1}{2}\\
+&\approx0.243.
+\end{aligned}
+$
+
+The degree of dissociation is approximately **24.3%**.
+
+## Official question-bank enrichment
+
+The regular theory syllabus does not spell out every detail of non-ideal deviations and azeotropes, but the official CHSE Chemistry Question Bank 2023 includes these as longer-answer prompts. Treat the next questions as useful question-bank enrichment, not a guarantee that every detail is prescribed in the theory syllabus.
+
+### Q35 — Distinguish positive and negative deviations from Raoult’s law in terms of vapour pressure and intermolecular attractions.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q16; NCERT Solutions, non-ideal solutions**
+
+**Answer:**
+
+| Feature | Positive deviation | Negative deviation |
+|---|---|---|
+| Total vapour pressure | Greater than the ideal Raoult value | Lower than the ideal Raoult value |
+| A–B attraction | Weaker than A–A and B–B | Stronger than A–A and B–B |
+| Escaping tendency | Greater | Smaller |
+| Enthalpy of mixing | Usually positive | Usually negative |
+
+### Q36 — What are minimum-boiling and maximum-boiling azeotropes? Why can an azeotrope not be separated completely by fractional distillation?
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q4; NCERT Solutions, azeotropes**
+
+**Answer:** An azeotrope is a liquid mixture that boils at a constant temperature with the same composition in the liquid and vapour phases.
+
+- A **minimum-boiling azeotrope** shows a sufficiently large positive deviation from Raoult’s law and boils below the boiling points of either pure component. Ethanol–water is a standard example.
+- A **maximum-boiling azeotrope** shows a sufficiently large negative deviation and boils above the boiling points of either pure component. Nitric acid–water is a standard example.
+
+At the azeotropic composition, vapour and liquid have identical composition. Repeated vaporisation and condensation therefore do not change the composition, so ordinary fractional distillation cannot separate the mixture completely.
+
