@@ -196,7 +196,7 @@ async function checkPage(file, subject, chapter, name) {
   if (["index.md", "index.mdx", "formula-sheet.md", "rule-sheet.md"].includes(name)) {
     checkInternalSearchTags(data, label);
   }
-  if (subject === "maths" && ["integrals", "applications-of-derivatives"].includes(chapter) && name === "index.mdx") {
+  if (subject === "maths" && ["integrals", "applications-of-derivatives", "vector-algebra"].includes(chapter) && name === "index.mdx") {
     checkReferenceFormulaNotes(data, label);
   }
 
