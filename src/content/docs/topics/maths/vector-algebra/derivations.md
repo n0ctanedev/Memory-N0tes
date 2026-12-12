@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — Derivations"
-description: "NCERT-supported proofs and standard results for Class XII Vector Algebra"
+description: "Derivations of vector magnitude, direction, section formula, dot and cross products, projections, areas and triple-product results."
 sidebar:
   label: "Derivations"
   order: 3
@@ -8,104 +8,132 @@ sidebar:
 
 # Vector Algebra — Derivations and standard results
 
-## How is the magnitude of a vector obtained from its components?
+## 1. Magnitude from components
 
-Let $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$. Since $\hat i,\hat j,\hat k$ are mutually perpendicular unit vectors:
+Let
+$\vec a=a_1\hat i+a_2\hat j+a_3\hat k$.
+Since the Cartesian unit vectors are mutually perpendicular and have unit magnitude,
 
 $
-\begin{aligned}
-|\vec a|^2
-&=\vec a\cdot\vec a\\
-&=(a_1\hat i+a_2\hat j+a_3\hat k)
-\cdot(a_1\hat i+a_2\hat j+a_3\hat k)\\
-&=a_1^2+a_2^2+a_3^2
-\end{aligned}
+\hat i\cdot\hat i=\hat j\cdot\hat j=\hat k\cdot\hat k=1,\qquad
+\hat i\cdot\hat j=\hat j\cdot\hat k=\hat k\cdot\hat i=0.
 $
 
 Therefore,
 
 $
-\boxed{|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}}
-$
-
-## How is the relation between direction cosines obtained?
-
-For a non-zero vector $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$ with magnitude $a$, define:
-
-$
-l=\frac{a_1}{a},\quad m=\frac{a_2}{a},\quad n=\frac{a_3}{a}
-$
-
-Then:
-
-$
 \begin{aligned}
-l^2+m^2+n^2\\
-&=\frac{a_1^2+a_2^2+a_3^2}{a^2}\\
-&=\frac{a^2}{a^2}=1
+|\vec a|^2
+&=\vec a\cdot\vec a\\
+&=(a_1\hat i+a_2\hat j+a_3\hat k)\cdot
+(a_1\hat i+a_2\hat j+a_3\hat k)\\
+&=a_1^2+a_2^2+a_3^2.
 \end{aligned}
 $
 
 Hence,
 
 $
+\boxed{|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}}
+$
+
+## 2. Direction-cosine identity
+
+For a non-zero vector of magnitude $a$, let its direction cosines be
+
+$
+l=\frac{a_1}{a},\qquad m=\frac{a_2}{a},\qquad n=\frac{a_3}{a}.
+$
+
+Using the magnitude result,
+
+$
+\begin{aligned}
+l^2+m^2+n^2
+&=\frac{a_1^2+a_2^2+a_3^2}{a^2}\\
+&=\frac{a^2}{a^2}=1.
+\end{aligned}
+$
+
+Thus,
+
+$
 \boxed{l^2+m^2+n^2=1}
 $
 
-The result applies to a non-zero vector.
+The non-zero condition matters: direction cosines are not defined for the zero vector.
 
-## How is the internal section formula obtained?
+## 3. Internal section formula
 
-Let $\vec a,\vec b$ be the position vectors of $A,B$. Suppose $P$ divides $AB$ internally in the ratio $AP:PB=m:n$.
-
-By the section ratio:
+Let $\vec a,\vec b$ be the position vectors of $A,B$. If $P$ divides $AB$ internally in the ratio $AP:PB=m:n$, then
 
 $
-\overrightarrow{AP}=\frac{m}{m+n}\overrightarrow{AB}
+\overrightarrow{AP}=\frac{m}{m+n}\overrightarrow{AB}.
 $
 
-Using position vectors, $\vec p-\vec a=\dfrac{m}{m+n}(\vec b-\vec a)$.
+Since $\overrightarrow{AP}=\vec p-\vec a$ and $\overrightarrow{AB}=\vec b-\vec a$,
 
 $
 \begin{aligned}
+\vec p-\vec a
+&=\frac{m}{m+n}(\vec b-\vec a),\\
 \vec p
 &=\vec a+\frac{m}{m+n}(\vec b-\vec a)\\
-&=\frac{(m+n)\vec a-m\vec a+m\vec b}{m+n}\\
-&=\boxed{\frac{n\vec a+m\vec b}{m+n}}
+&=\frac{(m+n)\vec a-m\vec a+m\vec b}{m+n}.
 \end{aligned}
 $
 
-## How is the external section formula obtained?
-
-For external division in directed ratio $AP:PB=m:n$:
+Therefore,
 
 $
-\overrightarrow{AP}=\frac{m}{m-n}\overrightarrow{AB},\qquad m\ne n
+\boxed{\vec p=\frac{n\vec a+m\vec b}{m+n}}
 $
 
-With $\vec p-\vec a=\dfrac{m}{m-n}(\vec b-\vec a)$:
+The coefficients are opposite-segment lengths: $n$ multiplies $\vec a$ and $m$ multiplies $\vec b$.
+
+## 4. External section formula
+
+For external division in directed ratio $AP:PB=m:n$,
+
+$
+\overrightarrow{AP}=\frac{m}{m-n}\overrightarrow{AB},\qquad m\ne n.
+$
+
+Substituting position vectors,
 
 $
 \begin{aligned}
+\vec p-\vec a
+&=\frac{m}{m-n}(\vec b-\vec a),\\
 \vec p
 &=\vec a+\frac{m}{m-n}(\vec b-\vec a)\\
-&=\frac{(m-n)\vec a-m\vec a+m\vec b}{m-n}\\
-&=\boxed{\frac{m\vec b-n\vec a}{m-n}}
+&=\frac{(m-n)\vec a-m\vec a+m\vec b}{m-n}.
 \end{aligned}
 $
 
-The denominator is $m-n$, not $m+n$.
+Thus,
 
-## How is the component form of the scalar product obtained?
+$
+\boxed{\vec p=\frac{m\vec b-n\vec a}{m-n}}
+$
 
-Let $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$ and $\vec b=b_1\hat i+b_2\hat j+b_3\hat k$.
+Do not replace $m-n$ by $m+n$ in the external formula.
 
-Expand using distributivity:
+## 5. Component form of the scalar product
+
+Let
+
+$
+\vec a=a_1\hat i+a_2\hat j+a_3\hat k,\qquad
+\vec b=b_1\hat i+b_2\hat j+b_3\hat k.
+$
+
+Expand by distributivity:
 
 $
 \begin{aligned}
 \vec a\cdot\vec b
-&={}&a_1b_1(\hat i\cdot\hat i)
+={}&a_1b_1(\hat i\cdot\hat i)
 +a_1b_2(\hat i\cdot\hat j)
 +a_1b_3(\hat i\cdot\hat k)\\
 &+a_2b_1(\hat j\cdot\hat i)
@@ -113,123 +141,148 @@ $
 +a_2b_3(\hat j\cdot\hat k)\\
 &+a_3b_1(\hat k\cdot\hat i)
 +a_3b_2(\hat k\cdot\hat j)
-+a_3b_3(\hat k\cdot\hat k)
++a_3b_3(\hat k\cdot\hat k).
 \end{aligned}
 $
 
-Use $\hat i\cdot\hat i=\hat j\cdot\hat j=\hat k\cdot\hat k=1$ and all mixed dot products $=0$:
+All mixed products are zero and each unit-vector square is one. Therefore,
 
 $
 \boxed{\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3}
 $
 
-## How is the angle formula from components obtained?
+## 6. Angle between vectors from components
 
-From the definition of the dot product:
-
-$
-\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta
-$
-
-Substitute the component form:
+From the geometrical definition,
 
 $
-\boxed{ \cos\theta= \frac{a_1b_1+a_2b_2+a_3b_3} {\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}} }
+\vec a\cdot\vec b=|\vec a|\,|\vec b|\cos\theta.
 $
 
-This requires both vectors to be non-zero.
-
-## How is the component form of the vector product obtained?
-
-Expand:
+Insert the component expression for the dot product and the component formula for each magnitude:
 
 $
-\begin{aligned}
-\vec a\times\vec b
-&={}&a_1b_1(\hat i\times\hat i)
-+a_1b_2(\hat i\times\hat j)
-+a_1b_3(\hat i\times\hat k)\\
-&+a_2b_1(\hat j\times\hat i)
-+a_2b_2(\hat j\times\hat j)
-+a_2b_3(\hat j\times\hat k)\\
-&+a_3b_1(\hat k\times\hat i)
-+a_3b_2(\hat k\times\hat j)
-+a_3b_3(\hat k\times\hat k)
-\end{aligned}
+\boxed{
+\cos\theta=
+\frac{a_1b_1+a_2b_2+a_3b_3}
+{\sqrt{a_1^2+a_2^2+a_3^2}\sqrt{b_1^2+b_2^2+b_3^2}}
+}
 $
 
-Use:
+Both vectors must be non-zero. The angle is chosen in $[0,\pi]$.
+
+## 7. Scalar and vector projections
+
+Let $\theta$ be the angle from non-zero $\vec b$ to $\vec a$. The scalar component of $\vec a$ along $\vec b$ is the signed length $|\vec a|\cos\theta$.
+
+Using the dot product,
 
 $
-\begin{gathered}
-\hat i\times\hat j=\hat k,\quad
-\hat j\times\hat k=\hat i,\quad
-\hat k\times\hat i=\hat j,\\
-\hat j\times\hat i=-\hat k,\quad
-\hat k\times\hat j=-\hat i,\quad
-\hat i\times\hat k=-\hat j,\\
-\hat i\times\hat i=\hat j\times\hat j=\hat k\times\hat k=\vec0.
-\end{gathered}
+|\vec a|\cos\theta=\frac{\vec a\cdot\vec b}{|\vec b|}.
 $
 
-Collect components:
+Hence,
 
 $
-\boxed{ \vec a\times\vec b= (a_2b_3-a_3b_2)\hat i -(a_1b_3-a_3b_1)\hat j +(a_1b_2-a_2b_1)\hat k }
+\boxed{\operatorname{comp}_{\vec b}\vec a=\frac{\vec a\cdot\vec b}{|\vec b|}}
 $
 
-## How is the area of a parallelogram obtained from the cross product?
+The unit vector in the direction of $\vec b$ is $\vec b/|\vec b|$. Multiplying that unit vector by the signed scalar component gives the vector projection:
 
-Let $\vec a,\vec b$ be adjacent side vectors with angle $\theta$ between them.
+$
+\boxed{\operatorname{proj}_{\vec b}\vec a
+=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
+$
 
-Area of parallelogram = base $\times$ height:
+If the angle is obtuse, the dot product is negative and the projection points opposite to $\vec b$.
+
+## 8. Component form of the vector product
+
+Use the cyclic products
 
 $
 \begin{aligned}
-\text{Area}
-&=|\vec a|\,(|\vec b|\sin\theta)\\
-&=|\vec a||\vec b|\sin\theta\\
-&=\boxed{|\vec a\times\vec b|}
+\hat i\times\hat j&=\hat k,&
+\hat j\times\hat k&=\hat i,&
+\hat k\times\hat i&=\hat j,\\
+\hat j\times\hat i&=-\hat k,&
+\hat k\times\hat j&=-\hat i,&
+\hat i\times\hat k&=-\hat j,
 \end{aligned}
 $
 
-The area of the triangle formed by the same two adjacent vectors is half:
+and $\hat i\times\hat i=\hat j\times\hat j=\hat k\times\hat k=\vec0$.
+
+For
+$\vec a=a_1\hat i+a_2\hat j+a_3\hat k$ and
+$\vec b=b_1\hat i+b_2\hat j+b_3\hat k$, expand all nine products and collect the coefficients of $\hat i,\hat j,\hat k$:
 
 $
-\boxed{\text{Area of triangle}=\frac12|\vec a\times\vec b|}
+\boxed{
+\begin{aligned}
+\vec a\times\vec b={}&(a_2b_3-a_3b_2)\hat i\\
+&-(a_1b_3-a_3b_1)\hat j\\
+&+(a_1b_2-a_2b_1)\hat k.
+\end{aligned}}
 $
 
-The cross-product magnitude is non-negative and equals zero for parallel side vectors.
+The middle component carries a minus sign. This is the most common determinant-expansion sign error.
 
+## 9. Area from the vector product
 
-## How is the scalar triple product expressed as a determinant?
+Let $\vec a,\vec b$ be adjacent side vectors with included angle $\theta$.
 
-Let $\vec a=(a_1,a_2,a_3)$, $\vec b=(b_1,b_2,b_3)$ and $\vec c=(c_1,c_2,c_3)$.
-
-First:
+The base is $|\vec a|$ and the perpendicular height is $|\vec b|\sin\theta$. Therefore,
 
 $
 \begin{aligned}
-\vec b\times\vec c&=\\
-(b_2c_3-b_3c_2)\hat i\\
-+(b_3c_1-b_1c_3)\hat j\\
-+(b_1c_2-b_2c_1)\hat k
+A_{\text{parallelogram}}
+&=|\vec a|\,|\vec b|\sin\theta\\
+&=|\vec a\times\vec b|.
 \end{aligned}
 $
 
-Dot with $\vec a$:
+So,
+
+$
+\boxed{A_{\text{parallelogram}}=|\vec a\times\vec b|}
+$
+
+A diagonal divides the parallelogram into two equal triangles:
+
+$
+\boxed{A_{\text{triangle}}=\frac12|\vec a\times\vec b|}
+$
+
+## 10. Scalar triple product as a determinant — extension
+
+Define
+
+$
+[\vec a,\vec b,\vec c]=\vec a\cdot(\vec b\times\vec c).
+$
+
+First expand the cross product:
+
+$
+\vec b\times\vec c
+=(b_2c_3-b_3c_2)\hat i
++(b_3c_1-b_1c_3)\hat j
++(b_1c_2-b_2c_1)\hat k.
+$
+
+Dotting with $\vec a$ gives
 
 $
 \begin{aligned}
 [\vec a,\vec b,\vec c]
-&=\vec a\cdot(\vec b\times\vec c)\\
-&=a_1(b_2c_3-b_3c_2)
-+a_2(b_3c_1-b_1c_3)\\
-&\quad+a_3(b_1c_2-b_2c_1)
+={}&a_1(b_2c_3-b_3c_2)\\
+&+a_2(b_3c_1-b_1c_3)\\
+&+a_3(b_1c_2-b_2c_1).
 \end{aligned}
 $
 
-This is the expansion of the determinant along its first row:
+This is the first-row expansion of the determinant:
 
 $
 \boxed{
@@ -238,136 +291,75 @@ $
 a_1&a_2&a_3\\
 b_1&b_2&b_3\\
 c_1&c_2&c_3
-\end{vmatrix}
-}
+\end{vmatrix}}
 $
 
-## Why is the scalar triple product cyclically invariant?
+A cyclic permutation is two row interchanges, so the value is unchanged. Interchanging any two vectors is one row interchange, so the sign changes.
 
-Using the determinant form:
+## 11. Coplanarity and volume — extension
 
-$
-[\vec a,\vec b,\vec c]=
-\begin{vmatrix}
-a_1&a_2&a_3\\
-b_1&b_2&b_3\\
-c_1&c_2&c_3
-\end{vmatrix}
-$
+The vector $\vec b\times\vec c$ is normal to the plane of $\vec b,\vec c$. Its dot product with $\vec a$ is zero exactly when $\vec a$ lies in that plane (with the degenerate parallel case also giving zero).
 
-A cyclic permutation of three rows is two row interchanges, so its sign is unchanged:
+Thus three vectors from a common origin are coplanar iff
 
 $
-\boxed{ [\vec a,\vec b,\vec c] =[\vec b,\vec c,\vec a] =[\vec c,\vec a,\vec b] }
+\boxed{[\vec a,\vec b,\vec c]=0}
 $
 
-Interchanging only two vectors is one row interchange, so the sign reverses:
+For four points $A,B,C,D$, form three vectors from one common point and test
 
 $
-[\vec a,\vec b,\vec c]=-[\vec b,\vec a,\vec c]
+[\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD}]=0.
 $
 
-## Why is a zero scalar triple product the coplanarity condition?
-
-The magnitude of $\vec b\times\vec c$ is the area of the parallelogram formed by $\vec b,\vec c$, and its direction is perpendicular to their plane.
-
-The scalar triple product is:
-
-$
-\begin{aligned}
-[\vec a,\vec b,\vec c]\\
-&=\vec a\cdot(\vec b\times\vec c)
-\end{aligned}
-$
-
-This dot product is zero exactly when $\vec a$ is perpendicular to the normal $\vec b\times\vec c$, i.e. when $\vec a$ lies parallel to the plane of $\vec b,\vec c$.
-
-Therefore:
-
-$
-\boxed{ \vec a,\vec b,\vec c\text{ are coplanar} \iff [\vec a,\vec b,\vec c]=0 }
-$
-
-If $\vec b,\vec c$ are parallel, their cross product is zero and the triple product is zero as well.
-
-## How are the volumes obtained from the scalar triple product?
-
-Take $\vec b,\vec c$ as the base vectors of a parallelogram. Its area is:
-
-$
-|\vec b\times\vec c|
-$
-
-The height in the direction normal to the base is the absolute value of the projection of $\vec a$ on the unit normal:
-
-$
-h=\frac{|\vec a\cdot(\vec b\times\vec c)|}{|\vec b\times\vec c|}
-$
-
-Thus parallelepiped volume:
+The base area of the parallelepiped is $|\vec b\times\vec c|$. Its perpendicular height is the absolute projection of $\vec a$ onto the unit normal $\frac{\vec b\times\vec c}{|\vec b\times\vec c|}$. Hence
 
 $
 \begin{aligned}
 V
-&=|\vec b\times\vec c|\,h\\
-&=|\vec a\cdot(\vec b\times\vec c)|\\
-&=\boxed{|[\vec a,\vec b,\vec c]|}
+&=|\vec b\times\vec c|\,
+\frac{|\vec a\cdot(\vec b\times\vec c)|}{|\vec b\times\vec c|}\\
+&=|[\vec a,\vec b,\vec c]|.
 \end{aligned}
 $
 
-A tetrahedron occupies one-sixth of the corresponding parallelepiped:
+Therefore,
+
+$
+\boxed{V_{\text{parallelepiped}}=|[\vec a,\vec b,\vec c]|}
+$
+
+A tetrahedron with the same three edge vectors occupies one-sixth of this volume:
 
 $
 \boxed{V_{\text{tetrahedron}}=\frac16|[\vec a,\vec b,\vec c]|}
 $
 
-## How is the vector triple product identity verified?
+## 12. BAC–CAB identity — extension
 
-Let $\vec a=(a_1,a_2,a_3)$, $\vec b=(b_1,b_2,b_3)$ and $\vec c=(c_1,c_2,c_3)$.
-
-The first component of $\vec a\times(\vec b\times\vec c)$ is:
+The vector triple product can be expanded component-wise. Let the three vectors be represented by their Cartesian components. The first component of the left side is
 
 $
 \begin{aligned}
-& a_2(b_1c_2-b_2c_1)-a_3(b_3c_1-b_1c_3)\\
-&=b_1(a_2c_2+a_3c_3)-c_1(a_2b_2+a_3b_3)
+\{\vec a\times(\vec b\times\vec c)\}_1
+={}&a_2(b_1c_2-b_2c_1)\\
+&-a_3(b_3c_1-b_1c_3)\\
+={}&b_1(a_2c_2+a_3c_3)
+-c_1(a_2b_2+a_3b_3).
 \end{aligned}
 $
 
-This is the first component of $\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$ after the $a_1b_1c_1$ terms cancel. The other two components follow cyclically.
-
-Hence:
+Adding and subtracting the cancelling $a_1b_1c_1$ terms rewrites this as
 
 $
-\boxed{ \vec a\times(\vec b\times\vec c) =\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b) }
+b_1(\vec a\cdot\vec c)-c_1(\vec a\cdot\vec b).
 $
 
-Remember the order: this is not the same as $(\vec a\times\vec b)\times\vec c$.
-
-## How can the midpoint condition prove a quadrilateral is a parallelogram?
-
-Let position vectors of $A,B,C,D$ be $\vec a,\vec b,\vec c,\vec d$.
-
-If diagonals $AC$ and $BD$ bisect each other, their midpoints are equal:
+The other two components follow by cyclic replacement of indices. Thus
 
 $
-\begin{aligned}
-\frac{\vec a+\vec c}{2}\\
-&=\\
-\frac{\vec b+\vec d}{2}
-\end{aligned}
+\boxed{\vec a\times(\vec b\times\vec c)
+=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
 $
 
-Therefore:
-
-$
-\vec b-\vec a=\vec c-\vec d
-$
-
-That is $\overrightarrow{AB}=\overrightarrow{DC}$: one pair of opposite sides is equal and parallel. Hence $ABCD$ is a parallelogram.
-
-Conversely, in a parallelogram, opposite sides are equal and parallel; the diagonals have the same midpoint. Thus:
-
-$
-\boxed{ AC\text{ and }BD\text{ bisect each other} \iff ABCD\text{ is a parallelogram} }
-$
+This is the BAC–CAB identity. Do not change the order: the cross product is not associative.
