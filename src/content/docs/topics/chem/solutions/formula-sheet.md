@@ -22,6 +22,8 @@ tags:
 
 # Solutions · Formula Sheet
 
+The first sections cover the current CHSE Rationalised 2024 core. Henry’s law and abnormal-molar-mass corrections are retained in a separate NCERT / entrance extension section.
+
 ## Concentration
 
 For component $i$, $w_i$ is its mass, $n_i$ its amount and $M_i$ its molar mass.
@@ -79,7 +81,9 @@ $
 \boxed{m=\frac{1000w_2}{M_2w_1}}
 $
 
-## Solubility and vapour pressure
+## Raoult’s law and relative vapour pressure lowering — CHSE core
+
+## Henry’s law — NCERT / entrance extension
 
 **Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
 
@@ -169,7 +173,7 @@ $
 
 Use consistent units for $R$, pressure and volume; use temperature in kelvin.
 
-## Abnormal molar mass
+## Abnormal molar mass — NCERT / entrance extension
 
 **van’t Hoff factor**
 
