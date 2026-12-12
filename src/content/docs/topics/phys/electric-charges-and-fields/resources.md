@@ -41,3 +41,11 @@ The included item is paraphrased rather than reproduced verbatim. The 2025(A) sc
 ## Revision-video verification
 
 The approved rapid recap embedded above is [Electric Charges and Fields Class 12 in 25 Mins](https://www.youtube.com/watch?v=nDUpKE0pWJE), Next Toppers - 12th Science, Ravi Sir, Hindi/Hinglish, runtime 25:37. Its CBSE framing overlaps with the core topic but is not a substitute for the CHSE syllabus note. The approved full-chapter [Next Toppers one-shot](https://www.youtube.com/watch?v=PKE3NhcOays) is 4:09:31, outside the required 60–90-minute band and optional 120–150-minute range. The rapid slot is filled. **Not yet sourced:** a distinct complete-chapter one-shot of 60–90 minutes (mandatory), a focused micro-revision of 15–20 minutes (optional), and an extended complete-chapter session of 120–150 minutes (optional).
+
+
+## Maintainer-supplied video additions · 12 December 2026
+
+- [Electric Charges and Field — SWAHA Series](https://www.youtube.com/watch?v=BbI4MhU-BYc) — Next Toppers - 12th Science, Ravi Sir. The title/description presents a complete Class 12 chapter lesson. Exact runtime was not independently verified in this pass; it is shown as an additional complete-chapter resource but is not counted for the 60–90-minute mandatory slot.
+- [Electric Charges and Fields ONE SHOT](https://www.youtube.com/watch?v=oROKtbRr8R0) — Rakshak Sir Science, Hindi/Hinglish, 2:21:35 (142 min). Complete NCERT chapter lesson; it fills the optional 120–150-minute extended slot. The video's description and chapter timestamps identify its full-chapter coverage.
+
+The existing Next Toppers rapid recap remains the only verified under-30-minute slot. The 60–90-minute full one-shot and 15–20-minute focused micro-revision remain unsourced.
