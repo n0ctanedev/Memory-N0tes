@@ -22,7 +22,7 @@ tags:
 
 # Solutions · Formula Sheet
 
-The first sections cover the current CHSE Rationalised 2024 core. Henry’s law and abnormal-molar-mass corrections are retained in a separate NCERT / entrance extension section.
+This sheet follows the regular CHSE Odisha +2 Science Class XII (2023–24) Solutions scope. The separate BFC-PCMB Rationalised 2024 syllabus is narrower. Detailed deviations and azeotropes are supplementary question-bank enrichment.
 
 ## Concentration — CHSE core
 
@@ -118,7 +118,7 @@ $
 \boxed{\frac{p_1^0-p_1}{p_1^0}\approx\frac{w_2M_1}{M_2w_1}}
 $
 
-## Henry’s law — NCERT / entrance extension
+## Henry’s law — CHSE core
 
 **Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
 
@@ -173,7 +173,7 @@ $
 
 Use consistent units for $R$, pressure and volume; use temperature in kelvin.
 
-## Abnormal molar mass — NCERT / entrance extension
+## Abnormal molar mass and van’t Hoff factor — CHSE core
 
 **van’t Hoff factor**
 
