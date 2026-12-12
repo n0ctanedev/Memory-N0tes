@@ -18,7 +18,7 @@ Keep the existing overview's content structure and presentation. The extension c
 - Give each important reference formula its own display-math block. Do not compress a long list of unrelated identities into one aligned block; separate them with blank lines so each formula is easy to scan.
 - Do **not** box a worked example's last line merely because it is the final answer. Keep example calculations and context-specific numerical/algebraic answers unboxed; show the reasoning normally.
 - Keep assumptions, domains, case conditions and explanatory setup outside the box unless they are inseparable from the statement. A reusable identity belongs in a reference box; a one-off calculation does not.
-- In the two migrated Maths overview pages (Integrals and Applications of Derivatives), precede every boxed reference-formula display block with `<!-- reference-formula -->`. The content check verifies the marker, box and worked-example separation.
+- In the two migrated Maths overview pages (Integrals and Applications of Derivatives), precede every boxed reference-formula display block with `{/* reference-formula */}`. The content check verifies the marker, box and worked-example separation.
 
 ## KaTeX — strict correctness
 
