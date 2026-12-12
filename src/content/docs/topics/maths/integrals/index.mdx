@@ -88,8 +88,6 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 [Chapter formula sheet](/topics/maths/integrals/formula-sheet/) · [General MCQ](/topics/maths/integrals/general-mcq/)
 
-[Chapter formula sheet](/topics/maths/integrals/formula-sheet/) · [General MCQ](/topics/maths/integrals/general-mcq/)
-
 ## CHSE syllabus scope
 
 The published CHSE Mathematics syllabus allocates 15 periods to Integrals. It includes integration as the inverse of differentiation; substitution, partial fractions and integration by parts; the ten standard integral families involving rational quadratics, square roots and linear numerators; the Fundamental Theorem of Calculus without proof; and basic definite-integral properties and evaluation. The general quadratic and radical results below organise those named forms into reusable methods. Reduction formulae are labelled separately as wider Elements practice, not a required CHSE core topic.
@@ -115,6 +113,7 @@ The published CHSE Mathematics syllabus allocates 15 periods to Integrals. It in
 
 An antiderivative of $f(x)$ is a function $F(x)$ satisfying $F'(x)=f(x)$.
 
+<!-- reference-formula -->
 $
 \boxed{\int f(x)\,dx=F(x)+C}
 $
@@ -123,11 +122,9 @@ $
 - Differentiation of the answer must reproduce the integrand.
 - Integration is linear:
 
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int(af(x)+bg(x))\,dx \\
-&=a\int f(x)\,dx+b\int g(x)\,dx
-\end{aligned}
+\boxed{\int(af(x)+bg(x))\,dx=a\int f(x)\,dx+b\int g(x)\,dx}
 $
 
 There is no general product rule or quotient rule for integration. Use a suitable method instead.
@@ -150,13 +147,60 @@ There is no general product rule or quotient rule for integration. Use a suitabl
 
 Use the reverse of a known derivative.
 
+For $n\ne-1$:
+
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int x^n\,dx&=\frac{x^{n+1}}{n+1}+C,\quad n\ne-1,\\
-\int\frac{dx}{x}&=\ln|x|+C,\\
-\int e^x\,dx&=e^x+C,\\
-\int a^x\,dx&=\frac{a^x}{\ln a}+C\quad(a>0,\ a\ne1).
-\end{aligned}
+\boxed{\int x^n\,dx=\frac{x^{n+1}}{n+1}+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{x}=\ln|x|+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int e^x\,dx=e^x+C}
+$
+
+For $a>0$ and $a\ne1$:
+
+<!-- reference-formula -->
+$
+\boxed{\int a^x\,dx=\frac{a^x}{\ln a}+C}
+$
+
+The basic trigonometric antiderivatives are also useful for direct recognition:
+
+<!-- reference-formula -->
+$
+\boxed{\int\sin x\,dx=-\cos x+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\cos x\,dx=\sin x+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\sec^2x\,dx=\tan x+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\csc^2x\,dx=-\cot x+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\sec x\tan x\,dx=\sec x+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\csc x\cot x\,dx=-\csc x+C}
 $
 
 **Worked type — polynomial by inspection**
@@ -165,21 +209,21 @@ $
 \begin{aligned}
 \int(6x^2-4x+3)\,dx
 &=6\frac{x^3}{3}-4\frac{x^2}{2}+3x+C\\
-&=\boxed{2x^3-2x^2+3x+C}.
+&=2x^3-2x^2+3x+C.
 \end{aligned}
 $
 
 Differentiate the result as a quick check.
 
-
 ## Substitution
 
 Use when the integrand contains a composite function together with (a constant multiple of) its derivative.
 
-If $t=g(x)$, then $dt=g'(x)\,dx$:
+If $t=g(x)$, then $dt=g'(x)\,dx$.
 
+<!-- reference-formula -->
 $
-\int f(g(x))g'(x)\,dx=\int f(t)\,dt
+\boxed{\int f(g(x))g'(x)\,dx=\int f(t)\,dt}
 $
 
 **Steps:** choose $t$ → compute $dt$ → replace every $x$-term → integrate → substitute back to $x$.
@@ -191,29 +235,54 @@ $
 \int 2x\cos(x^2)\,dx
 &\quad t=x^2,\quad dt=2x\,dx\\
 &=\int\cos t\,dt\\
-&=\boxed{\sin(x^2)+C}.
+&=\sin(x^2)+C.
 \end{aligned}
 $
 
 For a definite integral, either substitute back before applying the original limits, or transform both limits to the new variable. Do not mix the two approaches.
 
-
 ## Trigonometric integrals
 
 Choose an identity that reduces the powers or products before integrating.
 
+**Half-angle identities**
+
+<!-- reference-formula -->
 $
-\begin{aligned}
-\sin^2x&=\frac{1-\cos2x}{2},&
-\cos^2x&=\frac{1+\cos2x}{2},\\
-2\sin A\cos B&=\sin(A+B)+\sin(A-B),\\
-2\cos A\cos B&=\cos(A+B)+\cos(A-B),\\
-2\sin A\sin B&=\cos(A-B)-\cos(A+B).
-\end{aligned}
+\boxed{\sin^2x=\frac{1-\cos2x}{2}}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\cos^2x=\frac{1+\cos2x}{2}}
+$
+
+**Pythagorean identity**
+
+<!-- reference-formula -->
+$
+\boxed{\sin^2x+\cos^2x=1}
+$
+
+**Product-to-sum identities**
+
+<!-- reference-formula -->
+$
+\boxed{2\sin A\cos B=\sin(A+B)+\sin(A-B)}
+$
+
+<!-- reference-formula -->
+$
+\boxed{2\cos A\cos B=\cos(A+B)+\cos(A-B)}
+$
+
+<!-- reference-formula -->
+$
+\boxed{2\sin A\sin B=\cos(A-B)-\cos(A+B)}
 $
 
 - Even power of sine/cosine: use half-angle identities.
-- Odd power: reserve one factor and convert the remaining even power using $\sin^2x+\cos^2x=1$.
+- Odd power: reserve one factor and convert the remaining even power using the Pythagorean identity.
 - Product with different angles: use product-to-sum.
 
 **Worked type — even power**
@@ -222,10 +291,9 @@ $
 \begin{aligned}
 \int\sin^2x\,dx
 &=\frac12\int(1-\cos2x)\,dx\\
-&=\boxed{\frac{x}{2}-\frac{\sin2x}{4}+C}.
+&=\frac{x}{2}-\frac{\sin2x}{4}+C.
 \end{aligned}
 $
-
 
 ## Standard quadratic forms
 
@@ -235,110 +303,134 @@ Complete the square before choosing a formula. The CHSE syllabus published by th
 
 Assume $a>0$. Work on intervals where each denominator is non-zero and each square root is real.
 
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int\frac{dx}{x^2+a^2}
-&=\frac1a\tan^{-1}\frac xa+C,\\
-\int\frac{dx}{x^2-a^2}
-&=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C,\\
-\int\frac{dx}{a^2-x^2}
-&=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C,\\
-\int\frac{dx}{\sqrt{x^2+a^2}}
-&=\ln\left|x+\sqrt{x^2+a^2}\right|+C,\\
-\int\frac{dx}{\sqrt{x^2-a^2}}
-&=\ln\left|x+\sqrt{x^2-a^2}\right|+C,\\
-\int\frac{dx}{\sqrt{a^2-x^2}}
-&=\sin^{-1}\frac xa+C.
-\end{aligned}
+\boxed{\int\frac{dx}{x^2+a^2}=\frac1a\tan^{-1}\frac xa+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{x^2-a^2}=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{a^2-x^2}=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{\sqrt{x^2+a^2}}=\ln\left|x+\sqrt{x^2+a^2}\right|+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{\sqrt{x^2-a^2}}=\ln\left|x+\sqrt{x^2-a^2}\right|+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{\sqrt{a^2-x^2}}=\sin^{-1}\frac xa+C}
 $
 
 ### General rational quadratic forms
 
 Let $Q=ax^2+bx+c$, $a\ne0$, and $D=b^2-4ac$. Complete the square:
 
+<!-- reference-formula -->
 $
-Q=\frac{(2ax+b)^2-D}{4a}.
+\boxed{Q=\frac{(2ax+b)^2-D}{4a}}
 $
 
+For $D<0$:
+
+<!-- reference-formula -->
 $
-\int\frac{dx}{Q}=
-\begin{cases}
-\frac{2}{\sqrt{-D}}\tan^{-1}\left(\frac{2ax+b}{\sqrt{-D}}\right)+C,&D<0,\\[4pt]
-\frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C,&D>0,\\[4pt]
--\frac2{2ax+b}+C,&D=0.
-\end{cases}
+\boxed{\int\frac{dx}{Q}=\frac{2}{\sqrt{-D}}\tan^{-1}\left(\frac{2ax+b}{\sqrt{-D}}\right)+C}
+$
+
+For $D>0$:
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{Q}=\frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C}
+$
+
+For $D=0$:
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{Q}=-\frac2{2ax+b}+C}
 $
 
 For a linear numerator, split it into a multiple of $Q'$ and a constant. This identity holds for any $a\ne0$:
 
+<!-- reference-formula -->
 $
-\begin{gathered}
-\boxed{\int\frac{px+q}{Q}\,dx = \frac{p}{2a}\ln|Q| +\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}.
-\end{gathered}
+\boxed{\int\frac{px+q}{Q}\,dx=\frac{p}{2a}\ln|Q|+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}
 $
 
 ### General radical quadratic forms
 
-Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$, the standard results are
+Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$, the standard results are:
 
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int\frac{dx}{\sqrt Q}
-&=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C,\\
-\int\sqrt Q\,dx
-&=\frac{(2ax+b)\sqrt Q}{4a}
-+\frac{4ac-b^2}{8a^{3/2}}
-\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C.
-\end{aligned}
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
 $
 
-For $a>0$ with $D=0$, put $h=-b/(2a)$, so $Q=a(x-h)^2$. On either side of $h$:
-
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int\frac{dx}{\sqrt Q}
-&=
-\begin{cases}
-\frac1{\sqrt a}\ln|x-h|+C,&x>h,\\
--\frac1{\sqrt a}\ln|x-h|+C,&x<h,
-\end{cases}\\
-\int\sqrt Q\,dx
-&=\frac{\sqrt a}{2}(x-h)|x-h|+C.
-\end{aligned}
+\boxed{\int\sqrt Q\,dx=\frac{(2ax+b)\sqrt Q}{4a}+\frac{4ac-b^2}{8a^{3/2}}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
+$
+
+For $a>0$ with $D=0$, put $h=-b/(2a)$, so $Q=a(x-h)^2$.
+
+On $x>h$:
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln|x-h|+C}
+$
+
+On $x<h$:
+
+<!-- reference-formula -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=-\frac1{\sqrt a}\ln|x-h|+C}
+$
+
+For either side of $h$:
+
+<!-- reference-formula -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{\sqrt a}{2}(x-h)|x-h|+C}
 $
 
 For $a<0$, write $A=-a>0$, $h=-b/(2a)$ and $B=c+b^2/(4A)$. When $B>0$,
 
 $
-\begin{gathered}
-Q=B-A(x-h)^2, \\
-\qquad |x-h|<\sqrt{\frac BA}.
-\end{gathered}
+Q=B-A(x-h)^2,\qquad |x-h|<\sqrt{\frac BA}.
 $
 
-The corresponding real radical integrals are
+The corresponding real radical integrals are:
 
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int\frac{dx}{\sqrt Q}
-&=\frac1{\sqrt A}
-\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C,\\
-\int\sqrt Q\,dx
-&=\frac{x-h}{2}\sqrt Q
-+\frac{B}{2\sqrt A}
-\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C.
-\end{aligned}
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
+$
+
+<!-- reference-formula -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{x-h}{2}\sqrt Q+\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
 $
 
 For any $a\ne0$, the linear-numerator form follows from $Q'=2ax+b$:
 
+<!-- reference-formula -->
 $
-\begin{gathered}
-\boxed{\int\frac{px+q}{\sqrt Q}\,dx = \frac pa\sqrt Q+ \left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}.
-\end{gathered}
+\boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
 $
-
-These formulas cover the syllabus forms involving $1/Q$, $1/\sqrt Q$, $(px+q)/Q$, $(px+q)/\sqrt Q$ and $\sqrt Q$, including both signs of the leading coefficient wherever the radical is real.
 
 ## Partial fractions
 
@@ -349,18 +441,25 @@ For a rational function $P(x)/Q(x)$:
 3. Write a partial-fraction term for every distinct and repeated factor.
 4. Find the constants, then integrate term-by-term.
 
-Common decompositions:
+For a proper fraction with distinct linear factors:
 
+<!-- reference-formula -->
 $
-\begin{aligned}
-\frac{P(x)}{(x-a)(x-b)}
-&=\frac{A}{x-a}+\frac{B}{x-b},\\
-\frac{P(x)}{(x-a)^2}
-&=\frac{A}{x-a}+\frac{B}{(x-a)^2},\\
-\frac{P(x)}{x^2+px+q}
-&=\frac{Ax+B}{x^2+px+q}
-\quad\text{(irreducible quadratic)}.
-\end{aligned}
+\boxed{\frac{P(x)}{(x-a)(x-b)}=\frac{A}{x-a}+\frac{B}{x-b}}
+$
+
+For a repeated linear factor:
+
+<!-- reference-formula -->
+$
+\boxed{\frac{P(x)}{(x-a)^2}=\frac{A}{x-a}+\frac{B}{(x-a)^2}}
+$
+
+For an irreducible quadratic factor, use a linear numerator:
+
+<!-- reference-formula -->
+$
+\boxed{\frac{Ax+B}{x^2+px+q}}
 $
 
 **Worked type — distinct linear factors**
@@ -369,20 +468,27 @@ $
 \begin{aligned}
 \int\frac{dx}{(x+1)(x+2)}
 &=\int\left(\frac1{x+1}-\frac1{x+2}\right)dx\\
-&=\boxed{\ln\left|\frac{x+1}{x+2}\right|+C}.
+&=\ln\left|\frac{x+1}{x+2}\right|+C.
 \end{aligned}
 $
-
 
 ## Integration by parts
 
 Reverse the product rule:
 
+<!-- reference-formula -->
 $
 \boxed{\int u\,dv=uv-\int v\,du}
 $
 
 Choose $u$ so that its derivative becomes simpler. The ILATE order (inverse trigonometric, logarithmic, algebraic, trigonometric, exponential) is a useful guide, not a substitute for checking the resulting integral.
+
+Useful recognised form:
+
+<!-- reference-formula -->
+$
+\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
+$
 
 **Worked type — algebraic × exponential**
 
@@ -391,28 +497,28 @@ $
 \int xe^x\,dx
 &\quad u=x,\quad dv=e^x\,dx\\
 &=xe^x-\int e^x\,dx\\
-&=\boxed{e^x(x-1)+C}.
+&=e^x(x-1)+C.
 \end{aligned}
 $
-
-Useful recognised form:
-
-$
-\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C
-$
-
 
 ## Definite integrals and the Fundamental Theorem
 
 For an antiderivative $F'(x)=f(x)$:
 
+<!-- reference-formula -->
 $
 \boxed{\int_a^b f(x)\,dx=F(b)-F(a)}
 $
 
+The accumulation function is also a standard form. If $f$ is continuous:
+
+<!-- reference-formula -->
+$
+\boxed{A(x)=\int_a^x f(t)\,dt\quad\Longrightarrow\quad A'(x)=f(x)}
+$
+
 - A definite integral is a number; no arbitrary constant is added.
 - The order is upper-limit value minus lower-limit value.
-- If an integrand is continuous, the accumulation function $A(x)=\int_a^x f(t)\,dt$ satisfies $A'(x)=f(x)$.
 - When changing variable in a definite integral, transform both limits.
 
 **Worked type — evaluation by the theorem**
@@ -422,25 +528,48 @@ $
 \int_0^2(3x^2+2x)\,dx
 &=[x^3+x^2]_0^2\\
 &=(8+4)-0\\
-&=\boxed{12}.
+&=12.
 \end{aligned}
 $
-
 
 ## Properties of definite integrals
 
+**Reversing the limits**
+
+<!-- reference-formula -->
 $
-\begin{aligned}
-\int_a^b f(x)\,dx&=-\int_b^a f(x)\,dx,\\
-\int_a^b f(x)\,dx&=\int_a^c f(x)\,dx+\int_c^b f(x)\,dx,\\
-\int_a^b f(x)\,dx&=\int_a^b f(a+b-x)\,dx.
-\end{aligned}
+\boxed{\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx}
+$
+
+**Splitting an interval**
+
+<!-- reference-formula -->
+$
+\boxed{\int_a^b f(x)\,dx=\int_a^c f(x)\,dx+\int_c^b f(x)\,dx}
+$
+
+**Reflection about the midpoint**
+
+<!-- reference-formula -->
+$
+\boxed{\int_a^b f(x)\,dx=\int_a^b f(a+b-x)\,dx}
 $
 
 On a symmetric interval:
 
-- If $f$ is odd, $\int_{-a}^{a}f(x)\,dx=0$.
-- If $f$ is even, $\int_{-a}^{a}f(x)\,dx=2\int_0^a f(x)\,dx$.
+If $f$ is odd:
+
+<!-- reference-formula -->
+$
+\boxed{\int_{-a}^{a}f(x)\,dx=0}
+$
+
+If $f$ is even:
+
+<!-- reference-formula -->
+$
+\boxed{\int_{-a}^{a}f(x)\,dx=2\int_0^a f(x)\,dx}
+$
 
 **Worked type — odd function**
 
@@ -453,7 +582,6 @@ because $x^3$ is odd, $\cos x$ is even and their product is odd.
 **Worked type — reflection property**
 
 For $I=\int_0^a f(x)\,dx$, substituting $x\mapsto a-x$ gives $I=\int_0^a f(a-x)\,dx$. Add the two expressions if their integrands simplify.
-
 
 ## Reduction formulae (Elements extension)
 
