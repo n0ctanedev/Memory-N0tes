@@ -8,7 +8,9 @@ sidebar:
 
 # Electric Charges and Fields — Boards Questions
 
-**Sections:** [Charge and its properties](#charge-and-its-properties) · [Coulomb's law](#coulombs-law) · [Electric field](#electric-field) · [Electric-field lines](#electric-field-lines)
+## Sections
+
+[Charge and its properties](#charge-and-its-properties) · [Coulomb's law](#coulombs-law) · [Electric field](#electric-field) · [Electric-field lines](#electric-field-lines)
 
 The questions below are **source-grounded CHSE-pattern practice**, not claimed annual-examination PYQs. Their topic coverage is grounded in the CHSE Odisha Physics Question Bank (2023 upload) and the Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), filtered to the rationalised CHSE 2024 theory syllabus. Marks shown are practice guidance, not a claim about a particular year's paper distribution.
 
