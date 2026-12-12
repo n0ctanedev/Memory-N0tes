@@ -19,7 +19,6 @@ tags:
   - "Local minimum"
   - "Absolute extrema"
   - "Maximum product"
-  - "Optimisation"
 ---
 
 # Applications of Derivatives — Formula Sheet
