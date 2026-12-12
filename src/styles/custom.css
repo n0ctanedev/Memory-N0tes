@@ -82,3 +82,13 @@
 .revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
   content: '57 min';
 }
+
+.revision-video-tabs--electric-charges [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '142 min';
+}
+.revision-video-tabs--electrostatic-potential [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '86 min';
+}
+.revision-video-tabs--electrostatic-potential [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '158 min';
+}
