@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — Formula Sheet"
-description: "Formula identities and boxed results for rates of change, monotonicity, extrema and optimisation."
+description: "Final results for rates of change, monotonicity, extrema and optimisation, with unboxed conditions and working cues."
 sidebar:
   label: "Formula Sheet"
   order: 2
@@ -8,122 +8,141 @@ sidebar:
 
 # Applications of Derivatives — Formula Sheet
 
-Each identity is paired with its corresponding result. Every mathematical expression is boxed separately; explanatory notes remain outside the boxes.
+The setup and conditions are shown first. Only the final result to remember is boxed.
 
 ## Rate of change
 
-**Chain-rule rate**
+**Chain rule**
 
+Let $y=y(x)$ and $x=x(t)$. The rate with respect to time is
+
+<!-- formula-result -->
 $
 \boxed{\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}}
 $
 
-**Related-variable constraint**
+**Related variables**
 
-$
-\boxed{F(x,y)=0}
-$
+If $F(x,y)=0$ and both $x$ and $y$ vary with time, differentiate the relation with respect to $t$:
 
-**Differentiated related-variable constraint**
-
+<!-- formula-result -->
 $
 \boxed{F_x\frac{dx}{dt}+F_y\frac{dy}{dt}=0}
 $
 
-**Circle area**
+**Circle**
 
-$
-\boxed{A=\pi r^2}
-$
+Area setup: $A=\pi r^2$.
 
+<!-- formula-result -->
 $
 \boxed{\frac{dA}{dt}=2\pi r\frac{dr}{dt}}
 $
 
-**Sphere volume**
+**Sphere**
 
-$
-\boxed{V=\frac{4}{3}\pi r^3}
-$
+Volume setup: $V=\frac{4}{3}\pi r^3$.
 
+<!-- formula-result -->
 $
 \boxed{\frac{dV}{dt}=4\pi r^2\frac{dr}{dt}}
 $
 
 ## Increasing and decreasing functions
 
-**Increasing on an interval**
+For a function differentiable on an interval:
 
+<!-- formula-result -->
 $
-\boxed{f'(x)>0}
-$
-
-**Decreasing on an interval**
-
-$
-\boxed{f'(x)<0}
+\boxed{f'(x)>0\;\Longrightarrow\;f\text{ is strictly increasing}}
 $
 
-**Stationary-point condition**
-
+<!-- formula-result -->
 $
-\boxed{f'(c)=0}
+\boxed{f'(x)<0\;\Longrightarrow\;f\text{ is strictly decreasing}}
 $
 
-A critical point may also occur where the derivative does not exist, provided the function itself is defined there.
+Stationary-point condition: $f'(c)=0$.
+
+A critical point may also occur where $f'$ does not exist, provided $f$ itself is defined there. Check the domain before making an interval claim.
 
 ## Maxima and minima
 
-**First derivative test — local maximum**
+**First derivative test**
+
+The sign pattern is the condition; the conclusion is the result.
 
 $
-\boxed{f':+\to-}
+f':+\;\longrightarrow\;-
 $
 
-**First derivative test — local minimum**
-
+<!-- formula-result -->
 $
-\boxed{f':-\to+}
-$
-
-**Second derivative test — local maximum**
-
-$
-\boxed{f'(c)=0,\quad f''(c)<0}
+\boxed{\text{Local maximum at }x=c}
 $
 
-**Second derivative test — local minimum**
-
 $
-\boxed{f'(c)=0,\quad f''(c)>0}
+f':-\;\longrightarrow\;+
 $
 
-**Inconclusive second derivative test**
+<!-- formula-result -->
+$
+\boxed{\text{Local minimum at }x=c}
+$
+
+No sign change means this test gives neither a local maximum nor a local minimum.
+
+**Second derivative test**
+
+At a stationary point $c$, first require $f'(c)=0$.
 
 $
-\boxed{f''(c)=0}
+f''(c)<0
 $
 
-For absolute extrema on a closed interval, compare the function at both endpoints and every interior critical point.
+<!-- formula-result -->
+$
+\boxed{\text{Local maximum at }x=c}
+$
+
+$
+f''(c)>0
+$
+
+<!-- formula-result -->
+$
+\boxed{\text{Local minimum at }x=c}
+$
+
+When $f''(c)=0$, the test is inconclusive.
+
+**Absolute extrema on a closed interval**
+
+For continuous $f$ on $[a,b]$, compare $f(a)$, $f(b)$ and the values at every interior critical point. The greatest and least values are the absolute maximum and absolute minimum.
 
 ## Optimisation
 
-**Product when the sum is fixed**
+**Two positive numbers with fixed sum**
+
+Let the fixed sum be $S$ and the first number be $x$. The second is $S-x$.
+
+Product setup:
 
 $
-\boxed{P(x)=x(S-x)}
+P(x)=x(S-x)
 $
 
-**Stationary point**
+Stationary point:
 
 $
-\boxed{x=\frac{S}{2}}
+x=\frac{S}{2}
 $
 
-**Maximum product**
+Maximum product:
 
+<!-- formula-result -->
 $
 \boxed{P_{\max}=\frac{S^2}{4}}
 $
 
-The result applies to two positive real numbers with a fixed sum.
+The maximum occurs when the two numbers are equal.

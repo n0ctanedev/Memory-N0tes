@@ -51,11 +51,19 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 
 ## Formula sheets — optional
 
-Create formula-sheet.md only when a chapter or subject benefits from a dedicated formula reference.
+Create `formula-sheet.md` when a chapter or subject benefits from a dedicated formula reference.
 
-Present **formula identity → formula(s)** pairs. Box each distinct formula individually with KaTeX. Related formulae can sit together, but must have separate boxes and enough visual spacing to scan comfortably; do not force a line break for every formula.
+Use a consistent **setup / conditions → final result** layout:
 
-Keep symbol meanings, SI units, validity conditions and caveats adjacent to the relevant formula, outside the box. Do not add unrelated equations just to fill the sheet. Subject-level formula sheets may remain at topics/<subject>/formula-sheet.md.
+- Box only the final formula or final result that the student should recall or apply. Precede each boxed display-result block with the hidden source marker `<!-- formula-result -->`; this lets the content validator check final results without mistakenly requiring setup/case expressions to be boxed.
+- Do not box definitions, substitutions, variable declarations, assumptions, domain restrictions, sign conventions, validity conditions, labels, case conditions or intermediate steps.
+- When a result has several cases, show the case condition as ordinary unboxed mathematics, then put only that case's final formula in a box. Keep every case visually separate.
+- A derivation or chain of transformations is not a formula card: leave its working unboxed and box only the last line/result.
+- A standard identity may be left unboxed when it is only a supporting substitution or convention; box it only when the identity itself is a final reference result.
+- Separate distinct variants with a real blank line / separate display-math block. Do not compress a long list of cases into one tightly packed aligned block.
+- Related formulas may be grouped under a shared heading, but keep enough vertical spacing to distinguish each formula and each condition.
+
+Keep symbol meanings, SI units, validity conditions and caveats adjacent to the relevant formula, outside the box. Do not add unrelated equations just to fill the sheet. Subject-level formula sheets may remain at `topics/<subject>/formula-sheet.md`.
 
 ## Rule sheets — optional
 

@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "Twenty verified and practice questions covering the current JEE Main applications-of-derivatives syllabus, with worked solutions."
+description: "Twenty-one verified and original-practice questions covering the current JEE Main applications-of-derivatives syllabus, including a graph-reading item."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -8,10 +8,11 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
+import aodDerivativeGraph from './assets/fprime-parabola.svg?url';
 
 # Applications of Derivatives — JEE Main
 
-Seventeen paper-identified PYQs (with shift details where recorded) are followed by three syllabus-aligned practice questions. Every PYQ label identifies its paper; practice items are not presented as past questions.
+Seventeen paper-identified PYQs (with shift details where recorded) are followed by four syllabus-aligned practice questions. One original graph-reading item tests monotonicity and local extrema; it is labelled Practice, not a PYQ. Every PYQ label identifies its paper.
 
 ## A · Recent previous-year questions
 
@@ -454,6 +455,28 @@ $
 </Quiz>
 
 ## B · Syllabus-aligned practice
+
+<Quiz id="math-aod-jee-main-practice-q21-derivative-graph" title="Practice · Read the graph of the derivative">
+**Original graphical practice — not a PYQ.**
+
+The plotted curve is the graph of $y=f'(x)$. Which statement correctly describes $f$?
+
+<figure>
+  <img src={aodDerivativeGraph} alt="Graph of f prime: an upward-opening parabola crossing the x-axis at x equals minus one and x equals two." width="640" height="360" />
+  <figcaption>Illustrative derivative graph. The plotted values, not an equation for the curve, are the given data.</figcaption>
+</figure>
+
+- [ ] $f$ is decreasing on $(-\infty,-1)$ and increasing on $(-1,2)$.
+- [x] $f$ increases on $(-\infty,-1)$, decreases on $(-1,2)$, and increases on $(2,\infty)$.
+- [ ] $f$ increases on all of $\mathbb R$.
+- [ ] $f$ has a local minimum at $x=-1$ and a local maximum at $x=2$.
+
+---
+
+Where the graph of $f'$ lies above the $x$-axis, $f$ is increasing; where it lies below, $f$ is decreasing. The sign changes from positive to negative at $x=-1$, giving a local maximum there. It changes from negative to positive at $x=2$, giving a local minimum there.
+</Quiz>
+
+
 
 <Quiz id="math-aod-jee-main-practice-q18" title="Practice · Parameter condition for monotonicity">
 **Probable · Monotonicity with a parameter**

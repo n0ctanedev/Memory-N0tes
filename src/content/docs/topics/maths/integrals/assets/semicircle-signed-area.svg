@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Upper semicircle and shaded region</title>
+  <desc id="desc">The upper semicircle of radius two is drawn above the x-axis from x minus two to x two. The enclosed area beneath it is shaded.</desc>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <path d="M100 250 A200 200 0 0 1 500 250 L100 250 Z" fill="#bfdbfe" opacity="0.9"/>
+  <path d="M100 250 A200 200 0 0 1 500 250" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+  <g stroke="#111827" stroke-width="2.5" fill="none"><path d="M65 250 H575 M300 325 V25"/><path d="M570 245 l10 5 -10 5 M295 31 l5 -10 5 10"/></g>
+  <g fill="#111827" font-family="Arial,sans-serif" font-size="16">
+    <text x="588" y="255">x</text><text x="312" y="28">y</text><text x="300" y="272">0</text><text x="92" y="272">−2</text><text x="494" y="272">2</text>
+    <text x="387" y="150" fill="#1d4ed8">x² + y² = 4</text><text x="250" y="205" fill="#1e40af">shaded area</text>
+  </g>
+</svg>
