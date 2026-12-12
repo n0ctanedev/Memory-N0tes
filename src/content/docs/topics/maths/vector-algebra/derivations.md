@@ -25,11 +25,9 @@ Therefore,
 
 $
 \begin{aligned}
-|\vec a|^2
-&=\vec a\cdot\vec a\\
+|\vec a|^2&=\vec a\cdot\vec a\\
 &=(a_1\hat i+a_2\hat j+a_3\hat k)\cdot
-(a_1\hat i+a_2\hat j+a_3\hat k)\\
-&=a_1^2+a_2^2+a_3^2.
+(a_1\hat i+a_2\hat j+a_3\hat k)&=a_1^2+a_2^2+a_3^2.
 \end{aligned}
 $
 
@@ -51,8 +49,7 @@ Using the magnitude result,
 
 $
 \begin{aligned}
-l^2+m^2+n^2
-&=\frac{a_1^2+a_2^2+a_3^2}{a^2}\\
+l^2+m^2+n^2&=\frac{a_1^2+a_2^2+a_3^2}{a^2}\\
 &=\frac{a^2}{a^2}=1.
 \end{aligned}
 $
@@ -77,10 +74,8 @@ Since $\overrightarrow{AP}=\vec p-\vec a$ and $\overrightarrow{AB}=\vec b-\vec a
 
 $
 \begin{aligned}
-\vec p-\vec a
-&=\frac{m}{m+n}(\vec b-\vec a),\\
-\vec p
-&=\vec a+\frac{m}{m+n}(\vec b-\vec a)\\
+\vec p-\vec a&=\frac{m}{m+n}(\vec b-\vec a),\\
+\vec p&=\vec a+\frac{m}{m+n}(\vec b-\vec a)\\
 &=\frac{(m+n)\vec a-m\vec a+m\vec b}{m+n}.
 \end{aligned}
 $
@@ -105,10 +100,8 @@ Substituting position vectors,
 
 $
 \begin{aligned}
-\vec p-\vec a
-&=\frac{m}{m-n}(\vec b-\vec a),\\
-\vec p
-&=\vec a+\frac{m}{m-n}(\vec b-\vec a)\\
+\vec p-\vec a&=\frac{m}{m-n}(\vec b-\vec a),\\
+\vec p&=\vec a+\frac{m}{m-n}(\vec b-\vec a)\\
 &=\frac{(m-n)\vec a-m\vec a+m\vec b}{m-n}.
 \end{aligned}
 $
@@ -136,8 +129,7 @@ Expand by distributivity:
 
 $
 \begin{aligned}
-\vec a\cdot\vec b
-&={}&a_1b_1(\hat i\cdot\hat i)
+\vec a\cdot\vec b&={}&a_1b_1(\hat i\cdot\hat i)
 +a_1b_2(\hat i\cdot\hat j)
 +a_1b_3(\hat i\cdot\hat k)\\
 &+a_2b_1(\hat j\cdot\hat i)
@@ -197,8 +189,7 @@ The unit vector in the direction of $\vec b$ is $\vec b/|\vec b|$. Multiplying t
 
 $
 \begin{aligned}
-\boxed{\operatorname{proj}_{\vec b}\vec a\\
-&=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
+\boxed{\operatorname{proj}_{\vec b}\vec a&=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
 \end{aligned}
 $
 
@@ -244,8 +235,7 @@ The base is $|\vec a|$ and the perpendicular height is $|\vec b|\sin\theta$. The
 
 $
 \begin{aligned}
-A_{\text{parallelogram}}
-&=|\vec a|\,|\vec b|\sin\theta\\
+A_{\text{parallelogram}}&=|\vec a|\,|\vec b|\sin\theta\\
 &=|\vec a\times\vec b|.
 \end{aligned}
 $
@@ -274,8 +264,7 @@ First expand the cross product:
 
 $
 \begin{aligned}
-\vec b\times\vec c\\
-&=(b_2c_3-b_3c_2)\hat i\\
+\vec b\times\vec c&=(b_2c_3-b_3c_2)\hat i\\
 &+(b_3c_1-b_1c_3)\hat j\\
 &+(b_1c_2-b_2c_1)\hat k.
 \end{aligned}
@@ -285,8 +274,7 @@ Dotting with $\vec a$ gives
 
 $
 \begin{aligned}
-[\vec a,\vec b,\vec c]
-&={}&a_1(b_2c_3-b_3c_2)\\
+[\vec a,\vec b,\vec c]&={}&a_1(b_2c_3-b_3c_2)\\
 &+a_2(b_3c_1-b_1c_3)\\
 &+a_3(b_1c_2-b_2c_1).
 \end{aligned}
@@ -326,10 +314,8 @@ The base area of the parallelepiped is $|\vec b\times\vec c|$. Its perpendicular
 
 $
 \begin{aligned}
-V
-&=|\vec b\times\vec c|\,
-\frac{|\vec a\cdot(\vec b\times\vec c)|}{|\vec b\times\vec c|}\\
-&=|[\vec a,\vec b,\vec c]|.
+V&=|\vec b\times\vec c|\,
+\frac{|\vec a\cdot(\vec b\times\vec c)|}{|\vec b\times\vec c|}&=|[\vec a,\vec b,\vec c]|.
 \end{aligned}
 $
 
@@ -351,8 +337,7 @@ The vector triple product can be expanded component-wise. Let the three vectors 
 
 $
 \begin{aligned}
-\{\vec a\times(\vec b\times\vec c)\}_1
-&={}&a_2(b_1c_2-b_2c_1)\\
+\{\vec a\times(\vec b\times\vec c)\}_1&={}&a_2(b_1c_2-b_2c_1)\\
 &-a_3(b_3c_1-b_1c_3)\\
 &={}&b_1(a_2c_2+a_3c_3)
 -c_1(a_2b_2+a_3b_3).
@@ -369,8 +354,7 @@ The other two components follow by cyclic replacement of indices. Thus
 
 $
 \begin{aligned}
-\boxed{\vec a\times(\vec b\times\vec c)\\
-&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
+\boxed{\vec a\times(\vec b\times\vec c)&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
 \end{aligned}
 $
 
