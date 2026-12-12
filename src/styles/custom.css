@@ -54,3 +54,7 @@
 .revision-video-tabs--integrals [role='tablist'] > li.tab:nth-child(4) > [role='tab']::after {
   content: '372 min';
 }
+
+.revision-video-tabs--vector-algebra [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '282 min';
+}
