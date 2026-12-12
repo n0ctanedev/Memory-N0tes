@@ -28,10 +28,14 @@ For $aA+bB\rightarrow cC+dD$:
 
 <!-- formula-result -->
 $
-\boxed{r=-\frac{1}{a}\frac{d[A]}{dt}
-=-\frac{1}{b}\frac{d[B]}{dt}
-=\frac{1}{c}\frac{d[C]}{dt}
-=\frac{1}{d}\frac{d[D]}{dt}}
+\boxed{
+\begin{aligned}
+r&=-\frac{1}{a}\frac{d[A]}{dt}\\
+&=-\frac{1}{b}\frac{d[B]}{dt}\\
+&=\frac{1}{c}\frac{d[C]}{dt}\\
+&=\frac{1}{d}\frac{d[D]}{dt}
+\end{aligned}
+}
 $
 
 Average disappearance rate of A:
