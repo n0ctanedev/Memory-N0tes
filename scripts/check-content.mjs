@@ -141,29 +141,29 @@ async function checkFormulaSheet(file, label) {
 }
 
 function checkReferenceFormulaNotes(data, label) {
-  const markers = [...data.matchAll(/<!--\\s*reference-formula\\s*-->/g)];
-  const markedBlocks = [...data.matchAll(/<!--\\s*reference-formula\\s*-->\\s*\\r?\\n\\s*\\$[ \\t]*\\r?\\n([\\s\\S]*?)\\r?\\n\\s*\\$(?!\\$)/g)];
+  const markers = [...data.matchAll(/<!--\s*reference-formula\s*-->/g)];
+  const markedBlocks = [...data.matchAll(/<!--\s*reference-formula\s*-->\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
 
   if (markers.length !== markedBlocks.length) {
     errors.push(label + ": every reference-formula marker must immediately precede one display-math block");
   }
   for (const [index, match] of markedBlocks.entries()) {
-    if (!/\\\\boxed\\s*\\{/.test(match[1])) {
+    if (!/\\boxed\s*\{/.test(match[1])) {
       errors.push(label + ": reference formula " + (index + 1) + " is not boxed");
     }
   }
 
-  const boxed = [...data.matchAll(/\\\\boxed\\s*\\{/g)];
+  const boxed = [...data.matchAll(/\\boxed\s*\{/g)];
   if (boxed.length !== markedBlocks.length) {
     errors.push(label + ": every boxed overview formula must have a reference-formula marker");
   }
 
-  const workedExamples = [...data.matchAll(/^\\*\\*Worked (?:type|example)\\b[^\\n]*$/gm)];
+  const workedExamples = [...data.matchAll(/^\*\*Worked (?:type|example)\b[^\n]*$/gm)];
   for (const example of workedExamples) {
     const rest = data.slice(example.index);
-    const nextHeading = rest.slice(1).search(/^##\\s+/m);
+    const nextHeading = rest.slice(1).search(/^##\s+/m);
     const section = nextHeading < 0 ? rest : rest.slice(0, nextHeading + 1);
-    if (/\\\\boxed\\s*\\{/.test(section)) {
+    if (/\\boxed\s*\{/.test(section)) {
       errors.push(label + ": worked-example results must remain unboxed (" + example[0] + ")");
     }
   }
