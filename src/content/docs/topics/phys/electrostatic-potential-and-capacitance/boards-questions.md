@@ -91,8 +91,10 @@ Calculate the potential at a point $0.30\ \mathrm m$ from a point charge $+2\ \m
 **Answer:**
 
 $
-V=9\times10^9\frac{2\times10^{-6}}{0.30}
-=6.0\times10^4\ \mathrm V
+\begin{aligned}
+V&=9\times10^9\frac{2\times10^{-6}}{0.30}\\
+&=6.0\times10^4\ \mathrm V
+\end{aligned}
 $
 
 The potential is $+6.0\times10^4\ \mathrm V$.
@@ -106,8 +108,10 @@ Find the potential at a point $0.20\ \mathrm m$ from a charge $-4\ \mathrm{nC}$ 
 **Answer:**
 
 $
-V=9\times10^9\frac{-4\times10^{-9}}{0.20}
-=-180\ \mathrm V
+\begin{aligned}
+V&=9\times10^9\frac{-4\times10^{-9}}{0.20}\\
+&=-180\ \mathrm V
+\end{aligned}
 $
 
 ### Q08 — Dependence on distance
@@ -127,13 +131,14 @@ Two point charges $+2\ \mu\mathrm C$ and $-1\ \mu\mathrm C$ are each $0.30\ \mat
 **Answer:** Potential contributions add algebraically:
 
 $
-V=k\left(\frac{2\times10^{-6}}{0.30}
--\frac{1\times10^{-6}}{0.30}\right)
+V=k\left(\frac{2\times10^{-6}}{0.30}-\frac{1\times10^{-6}}{0.30}\right)
 $
 
 $
-V=9\times10^9\frac{1\times10^{-6}}{0.30}
-=3.0\times10^4\ \mathrm V
+\begin{aligned}
+V&=9\times10^9\frac{1\times10^{-6}}{0.30}\\
+&=3.0\times10^4\ \mathrm V
+\end{aligned}
 $
 
 ### Q10 — Scalar nature of potential
@@ -169,9 +174,10 @@ Two charges $+2\ \mu\mathrm C$ and $+3\ \mu\mathrm C$ are separated by $0.30\ \m
 **Answer:**
 
 $
-U=9\times10^9
-\frac{(2\times10^{-6})(3\times10^{-6})}{0.30}
-=0.18\ \mathrm J
+\begin{aligned}
+U&=9\times10^9\frac{(2\times10^{-6})(3\times10^{-6})}{0.30}\\
+&=0.18\ \mathrm J
+\end{aligned}
 $
 
 The energy is positive because the charges are like charges.
@@ -185,9 +191,10 @@ Two charges $+2\ \mu\mathrm C$ and $-3\ \mu\mathrm C$ are separated by $0.30\ \m
 **Answer:**
 
 $
-U=9\times10^9
-\frac{(2\times10^{-6})(-3\times10^{-6})}{0.30}
-=-0.18\ \mathrm J
+\begin{aligned}
+U&=9\times10^9\frac{(2\times10^{-6})(-3\times10^{-6})}{0.30}\\
+&=-0.18\ \mathrm J
+\end{aligned}
 $
 
 The negative sign indicates an attractive interaction relative to zero energy at infinite separation.
@@ -295,8 +302,10 @@ A capacitor stores $24\ \mu\mathrm C$ when the potential difference is $12\ \mat
 **Answer:**
 
 $
-C=\frac QV=\frac{24\ \mu\mathrm C}{12\ \mathrm V}
-=2\ \mu\mathrm F
+\begin{aligned}
+C&=\frac QV=\frac{24\ \mu\mathrm C}{12\ \mathrm V}\\
+&=2\ \mu\mathrm F
+\end{aligned}
 $
 
 ### Q24 — Capacitors in series
@@ -364,9 +373,11 @@ A $4\ \mu\mathrm F$ capacitor is charged to $100\ \mathrm V$. Calculate the ener
 **Answer:**
 
 $
-U=\frac12CV^2
-=\frac12(4\times10^{-6})(100)^2
-=0.02\ \mathrm J
+\begin{aligned}
+U&=\frac12CV^2\\
+&=\frac12(4\times10^{-6})(100)^2\\
+&=0.02\ \mathrm J
+\end{aligned}
 $
 
 The stored energy is $2.0\times10^{-2}\ \mathrm J$.
