@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc">
+  <title id="title">Perpendicular vectors with lengths three and four</title>
+  <desc id="desc">Two perpendicular vectors begin at O. Vector a has length 3 along the positive horizontal axis and vector b has length 4 along the positive vertical axis. Dashed translated sides complete a rectangle.</desc>
+  <defs>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2ACFFF"/></marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#FF76C8"/></marker>
+  </defs>
+  <rect width="620" height="360" rx="22" fill="#0B1020"/>
+  <g stroke="#26334C" stroke-width="1">
+    <path d="M50 70H570 M50 130H570 M50 190H570 M50 250H570 M50 310H570"/>
+    <path d="M80 40V320 M140 40V320 M200 40V320 M260 40V320 M320 40V320 M380 40V320 M440 40V320 M500 40V320"/>
+  </g>
+  <path d="M100 270H500 M100 310V55" stroke="#7886A7" stroke-width="2"/>
+  <path d="M100 270H370V90H100Z" fill="#2ACFFF" opacity=".08"/>
+  <path d="M370 270V90 M100 90H370" stroke="#AAB8D5" stroke-width="3" stroke-dasharray="8 7"/>
+  <path d="M100 270H370" stroke="#2ACFFF" stroke-width="5" marker-end="url(#arr-a)"/>
+  <path d="M100 270V90" stroke="#FF76C8" stroke-width="5" marker-end="url(#arr-b)"/>
+  <path d="M100 250H120V270" fill="none" stroke="#FFD27A" stroke-width="2"/>
+  <circle cx="100" cy="270" r="6" fill="#FFFFFF"/>
+  <g font-family="Inter,Arial,sans-serif" font-weight="600">
+    <text x="225" y="302" fill="#2ACFFF" font-size="24">a = 3i</text>
+    <text x="122" y="170" fill="#FF76C8" font-size="24">b = 4j</text>
+    <text x="76" y="298" fill="#E8ECFF" font-size="18">O</text>
+    <text x="386" y="92" fill="#AAB8D5" font-size="16">a + b</text>
+    <text x="132" y="250" fill="#FFD27A" font-size="16">90°</text>
+  </g>
+  <text x="50" y="342" fill="#AAB8D5" font-family="Inter,Arial,sans-serif" font-size="14">Schematic: the side lengths and right angle are given.</text>
+</svg>
