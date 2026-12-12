@@ -188,9 +188,7 @@ $
 The unit vector in the direction of $\vec b$ is $\vec b/|\vec b|$. Multiplying that unit vector by the signed scalar component gives the vector projection:
 
 $
-\begin{aligned}
-\boxed{\operatorname{proj}_{\vec b}\vec a&=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
-\end{aligned}
+\boxed{\operatorname{proj}_{\vec b}\vec a=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b}
 $
 
 If the angle is obtuse, the dot product is negative and the projection points opposite to $\vec b$.
@@ -353,9 +351,7 @@ $
 The other two components follow by cyclic replacement of indices. Thus
 
 $
-\begin{aligned}
-\boxed{\vec a\times(\vec b\times\vec c)&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
-\end{aligned}
+\boxed{\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
 $
 
 This is the BAC–CAB identity. Do not change the order: the cross product is not associative.
