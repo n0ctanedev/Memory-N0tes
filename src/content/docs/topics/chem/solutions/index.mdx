@@ -28,15 +28,6 @@ tags:
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
 
-<style is:global>
-  .revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
-    content: '47 min';
-  }
-  .revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
-    content: '57 min';
-  }
-</style>
-
 <div class="revision-video-tabs revision-video-tabs--solutions">
   <Tabs syncKey="chem-solutions-revision-video">
     <TabItem label="Next Toppers">

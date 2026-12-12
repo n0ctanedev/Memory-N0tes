@@ -74,3 +74,11 @@
 .revision-video-tabs--electrostatic-potential [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
   content: '24 min';
 }
+
+
+.revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '47 min';
+}
+.revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '57 min';
+}
