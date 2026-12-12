@@ -3,7 +3,7 @@ title: "Chemical Kinetics — Resources"
 description: "Official CHSE, NCERT, NTA and JEE Advanced curriculum sources, question-bank references and video audit."
 sidebar:
   label: "Resources"
-  order: 9
+  order: 8
 ---
 
 # Chemical Kinetics — Resources
