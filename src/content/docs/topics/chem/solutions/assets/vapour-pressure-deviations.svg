@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Positive and negative deviations from Raoult's law</title>
+<desc id="desc">The ideal total-pressure line connects pure-component endpoints. A positive-deviation curve lies above it, and a negative-deviation curve lies below it.</desc>
+<rect width="900" height="560" fill="#fff"/>
+<text x="450" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#172033">Total vapour pressure vs liquid composition</text>
+<g stroke="#d8dee9" stroke-width="1"><path d="M110 110H810M110 190H810M110 270H810M110 350H810M110 430H810"/><path d="M110 110V430M285 110V430M460 110V430M635 110V430M810 110V430"/></g>
+<g stroke="#172033" stroke-width="3" fill="none"><path d="M110 110V430H810"/></g>
+<g fill="#172033" font-family="Arial,sans-serif" font-size="17"><text x="95" y="436" text-anchor="end">0</text><text x="95" y="356" text-anchor="end">25</text><text x="95" y="276" text-anchor="end">50</text><text x="95" y="196" text-anchor="end">75</text><text x="95" y="116" text-anchor="end">100</text><text x="110" y="457" text-anchor="middle">0</text><text x="285" y="457" text-anchor="middle">0.25</text><text x="460" y="457" text-anchor="middle">0.50</text><text x="635" y="457" text-anchor="middle">0.75</text><text x="810" y="457" text-anchor="middle">1</text><text x="460" y="500" text-anchor="middle" font-size="20">Liquid mole fraction of B, xB</text><text x="32" y="270" transform="rotate(-90 32 270)" text-anchor="middle" font-size="20">Total vapour pressure</text></g>
+<path d="M110 135L810 365" stroke="#58677d" stroke-width="4" stroke-dasharray="12 9" fill="none"/>
+<path d="M110 135 C270 105 410 120 520 190 S720 330 810 365" stroke="#13856b" stroke-width="5" fill="none"/>
+<path d="M110 135 C270 180 410 310 520 340 S720 365 810 365" stroke="#bd5a2a" stroke-width="5" fill="none"/>
+<g font-family="Arial,sans-serif" font-size="18" font-weight="700"><text x="540" y="130" fill="#13856b">Positive deviation</text><text x="525" y="395" fill="#bd5a2a">Negative deviation</text><text x="600" y="248" fill="#58677d">Ideal (Raoult)</text></g>
+<text x="450" y="540" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5b6577">Conceptual curves; no numerical scale is implied for the deviations</text>
+</svg>
