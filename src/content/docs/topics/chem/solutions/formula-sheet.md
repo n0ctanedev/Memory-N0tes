@@ -120,8 +120,6 @@ $
 
 ## Henry’s law — NCERT / entrance extension
 
-## Henry’s law — NCERT / entrance extension
-
 **Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
 
 <!-- formula-result -->
