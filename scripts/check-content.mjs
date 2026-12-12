@@ -141,8 +141,8 @@ async function checkFormulaSheet(file, label) {
 }
 
 function checkReferenceFormulaNotes(data, label) {
-  const markers = [...data.matchAll(/<!--\s*reference-formula\s*-->/g)];
-  const markedBlocks = [...data.matchAll(/<!--\s*reference-formula\s*-->\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
+  const markers = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}/g)];
+  const markedBlocks = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
 
   if (markers.length !== markedBlocks.length) {
     errors.push(label + ": every reference-formula marker must immediately precede one display-math block");
