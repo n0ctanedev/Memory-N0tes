@@ -29,7 +29,7 @@ The Boards Questions page contains independently worded practice problems ground
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past papers and solutions. The 2027 syllabus page has not yet published a syllabus; the Advanced page therefore covers the established electrostatics concepts but should be re-audited against the official 2027 syllabus when it appears.
 - [NEET UG 2026 syllabus (NTA/NMC)](https://neet.nta.nic.in/) — latest official published syllabus checked for the page. Recheck the 2027 syllabus when released; do not assume a later syllabus is unchanged.
 
-The entrance banks are labelled Practice unless a question has a verifiable paper/year/shift and official answer-key record. No question on this page is represented as a verified PYQ.
+**Verified entrance PYQ:** JEE Main 2026, 2 April, Shift 1, Physics Q36 (perpendicular short-dipole fields). The question is paraphrased and its answer is checked against the [NTA final answer key](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf); use the [official JEE Main portal](https://jeemain.nta.nic.in/) to locate the corresponding question paper. All remaining JEE Main questions, all JEE Advanced questions and all NEET questions on this chapter are labelled original Practice, not PYQs.
 
 ## Revision-video status
 
