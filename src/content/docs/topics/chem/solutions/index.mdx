@@ -28,44 +28,53 @@ tags:
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
 
+<style is:global>
+  .revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+    content: '47 min';
+  }
+  .revision-video-tabs--solutions [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+    content: '57 min';
+  }
+</style>
+
 <div class="revision-video-tabs revision-video-tabs--solutions">
   <Tabs syncKey="chem-solutions-revision-video">
-    <TabItem label="Next Toppers · 10 min">
+    <TabItem label="Next Toppers">
       <div class="not-content">
         <iframe
           width="100%"
           height="315"
           src="https://www.youtube-nocookie.com/embed/o-lIa1pW8eo"
-          title="Solutions Chemistry Class 12 Rapid Revision by Tapur Ma'am — Next Toppers"
+          title="Solutions Chemistry Class 12 Rapid Revision — Tapur Ma'am, Next Toppers"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen
         ></iframe>
       </div>
-      <small>Required rapid chapter recap · Tapur Ma’am · verified Next Toppers - 12th Science channel · Hindi/Hinglish · approximately 10 min 34 sec. The video covers important Class 12 Solutions concepts and formulas; compare its CBSE framing with the CHSE scope notes below.</small>
+      <small><strong>Next Toppers - 12th Science</strong> · Tapur Ma’am · Rapid revision · Published 9 October 2026 · 47 min 29 sec. The description identifies this as a quick revision of Class 12 Chemistry Chapter 1, covering key concepts, formulas and important topics for CBSE 2026–27. Use the CHSE scope notes below to check curriculum alignment.</small>
       [Watch on YouTube](https://www.youtube.com/watch?v=o-lIa1pW8eo)
     </TabItem>
-    <TabItem label="Provided video · pending verification">
+    <TabItem label="JEE Wallah">
       <div class="not-content">
         <iframe
           width="100%"
           height="315"
           src="https://www.youtube-nocookie.com/embed/hOpMvRFDSmI"
-          title="Solutions Chemistry Class 12 — video supplied by the maintainer"
+          title="Solutions in 57 Minutes — Full Chapter Revision, Class 12th JEE — JEE Wallah"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen
         ></iframe>
       </div>
-      <small>Video link supplied by the maintainer. Its title, channel identity, language, exact runtime and full-chapter coverage could not be independently verified from the available indexed metadata. It is included here for access, but is not yet counted as the required 60–90-minute full chapter one-shot.</small>
+      <small><strong>JEE Wallah</strong> · Full chapter revision · Published 2 November 2023 · approximately 57 min. The chapter timestamps cover solubility, vapour pressure, ideal and non-ideal solutions, colligative properties and the van’t Hoff factor. This is a JEE-oriented revision, so use the CHSE scope notes below to distinguish board-core material from entrance extensions.</small>
       [Watch on YouTube](https://www.youtube.com/watch?v=hOpMvRFDSmI)
     </TabItem>
   </Tabs>
 </div>
 
-<small><strong>Outstanding mandatory resource:</strong> the rapid chapter-revision slot is filled. The required 60–90-minute full chapter one-shot remains unverified until the second supplied video’s channel, language, runtime and complete-chapter coverage can be confirmed. The optional 15–20-minute focused micro-revision and 120–150-minute extended one-shot slots remain unfilled.</small>
+<small><strong>Revision-slot status:</strong> both supplied videos are now identified with their actual channel, title and duration. The Next Toppers video is 47 min 29 sec, so it does not meet the under-30-minute rapid-recap target. The JEE Wallah full-chapter revision is approximately 57 min, just below the required 60–90-minute one-shot band. Neither is mislabelled as meeting those duration requirements.</small>
 
 ## Syllabus and exam-scope checkpoint
 
