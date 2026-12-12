@@ -41,9 +41,11 @@ Calculate the number of elementary electronic charges whose total magnitude is $
 Given $Q=1\ \mathrm C$ and $e=1.6\times10^{-19}\ \mathrm C$,
 
 $
-N=\frac{Q}{e}
-=\frac{1}{1.6\times10^{-19}}
-=6.25\times10^{18}
+\begin{aligned}
+N&=\frac{Q}{e}\\
+&=\frac{1}{1.6\times10^{-19}}\\
+&=6.25\times10^{18}
+\end{aligned}
 $
 
 Therefore, $1\ \mathrm C$ corresponds to a charge magnitude equal to approximately $6.25\times10^{18}$ electron charges.
@@ -77,8 +79,10 @@ $
 The magnitude of transferred charge is $3.2\times10^{-8}\ \mathrm C$, so
 
 $
-N=\frac{3.2\times10^{-8}}{1.6\times10^{-19}}
-=2.0\times10^{11}
+\begin{aligned}
+N&=\frac{3.2\times10^{-8}}{1.6\times10^{-19}}\\
+&=2.0\times10^{11}
+\end{aligned}
 $
 
 Thus $2.0\times10^{11}$ electrons moved from A to B; B gained electrons and became negative.
@@ -126,8 +130,10 @@ State Coulomb's law for two stationary point charges in vacuum and write its mag
 **Answer:** The electrostatic force magnitude is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of their separation. It acts along the line joining the charges.
 
 $
-F=k\frac{|q_1q_2|}{r^2}
-=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2}
+\begin{aligned}
+F&=k\frac{|q_1q_2|}{r^2}\\
+&=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2}
+\end{aligned}
 $
 
 The force is repulsive for like charges and attractive for unlike charges.
@@ -141,8 +147,7 @@ Two point charges $+2\ \mu\mathrm C$ and $+3\ \mu\mathrm C$ are separated by $0.
 **Answer:**
 
 $
-F=9\times10^9
-\frac{(2\times10^{-6})(3\times10^{-6})}{(0.30)^2}
+F=9\times10^9\frac{(2\times10^{-6})(3\times10^{-6})}{(0.30)^2}
 $
 
 $
@@ -160,9 +165,10 @@ Charges $+4\ \mu\mathrm C$ and $-2\ \mu\mathrm C$ are separated by $0.20\ \mathr
 **Answer:**
 
 $
-F=9\times10^9
-\frac{(4\times10^{-6})(2\times10^{-6})}{(0.20)^2}
-=1.8\ \mathrm N
+\begin{aligned}
+F&=9\times10^9\frac{(4\times10^{-6})(2\times10^{-6})}{(0.20)^2}\\
+&=1.8\ \mathrm N
+\end{aligned}
 $
 
 The charges have opposite signs, so the force is attractive.
@@ -212,9 +218,10 @@ The same pair of point charges is first placed at separation $r$ and then at sep
 **Answer:**
 
 $
-\frac{F_2}{F_1}
-=\frac{r^2}{(3r/2)^2}
-=\frac{4}{9}
+\begin{aligned}
+\frac{F_2}{F_1}&=\frac{r^2}{(3r/2)^2}\\
+&=\frac{4}{9}
+\end{aligned}
 $
 
 The second force is $4/9$ of the first.
@@ -244,14 +251,14 @@ Two point charges of magnitudes $2\ \mu\mathrm C$ and $8\ \mu\mathrm C$ repel on
 **Answer:**
 
 $
-F=k\frac{|q_1q_2|}{r^2}
-\quad\Rightarrow\quad
-r^2=k\frac{|q_1q_2|}{F}
+F=k\frac{|q_1q_2|}{r^2}\quad\Rightarrow\quad r^2=k\frac{|q_1q_2|}{F}
 $
 
 $
-r^2=\frac{9\times10^9(2\times10^{-6})(8\times10^{-6})}{1.8}
-=0.08\ \mathrm{m^2}
+\begin{aligned}
+r^2&=\frac{9\times10^9(2\times10^{-6})(8\times10^{-6})}{1.8}\\
+&=0.08\ \mathrm{m^2}
+\end{aligned}
 $
 
 $
@@ -299,8 +306,10 @@ Find the electric-field magnitude at a point $0.30\ \mathrm m$ from a point char
 **Answer:**
 
 $
-E=k\frac{|q|}{r^2}
-=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}
+\begin{aligned}
+E&=k\frac{|q|}{r^2}\\
+&=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}
+\end{aligned}
 $
 
 $
@@ -326,8 +335,7 @@ A charge $-2\ \mu\mathrm C$ is placed in a uniform field of magnitude $3\times10
 **Answer:**
 
 $
-F=|q|E=2\times10^{-6}\times3\times10^4
-=6\times10^{-2}\ \mathrm N
+F=|q|E=2\times10^{-6}\times3\times10^4=6\times10^{-2}\ \mathrm N
 $
 
 The magnitude is $0.06\ \mathrm N$. Since the charge is negative, the force is opposite to the electric-field direction.
@@ -341,8 +349,10 @@ At distance $r$ from a fixed point charge, the electric field is $E$. Find the f
 **Answer:**
 
 $
-E'=\frac{k|q|}{(4r)^2}
-=\frac{1}{16}\frac{k|q|}{r^2}
+\begin{aligned}
+E'&=\frac{k|q|}{(4r)^2}\\
+&=\frac{1}{16}\frac{k|q|}{r^2}
+\end{aligned}
 $
 
 Thus $E'=E/16$.
@@ -356,8 +366,7 @@ Two positive point charges $q$ and $3q$ are observed at the same distance $r$ in
 **Answer:**
 
 $
-E_1=k\frac{q}{r^2},\qquad
-E_2=k\frac{3q}{r^2}
+E_1=k\frac{q}{r^2},\qquad E_2=k\frac{3q}{r^2}
 $
 
 Therefore $E_1:E_2=1:3$.
@@ -379,9 +388,11 @@ A force of $0.12\ \mathrm N$ acts on a small positive test charge of $3\ \mu\mat
 **Answer:**
 
 $
-E=\frac{F}{q_0}
-=\frac{0.12}{3\times10^{-6}}
-=4.0\times10^4\ \mathrm{N\,C^{-1}}
+\begin{aligned}
+E&=\frac{F}{q_0}\\
+&=\frac{0.12}{3\times10^{-6}}\\
+&=4.0\times10^4\ \mathrm{N\,C^{-1}}
+\end{aligned}
 $
 
 ### Q26 — Coulomb force versus electric field
