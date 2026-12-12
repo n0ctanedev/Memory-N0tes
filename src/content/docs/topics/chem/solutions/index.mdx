@@ -1,6 +1,6 @@
 ---
 title: "Solutions"
-description: "Complete compressed NCERT Class XII Chemistry notes on solutions, concentration, solubility and colligative properties"
+description: "CHSE Odisha and NCERT Class XII Chemistry notes on concentration, solubility, Raoult’s law and colligative properties"
 sidebar:
   label: "Overview"
   order: 1
@@ -26,6 +26,55 @@ tags:
 
 ---
 
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+<div class="revision-video-tabs revision-video-tabs--solutions">
+  <Tabs syncKey="chem-solutions-revision-video">
+    <TabItem label="Next Toppers · 10 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/o-lIa1pW8eo"
+          title="Solutions Chemistry Class 12 Rapid Revision by Tapur Ma'am — Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Required rapid chapter recap · Tapur Ma’am · verified Next Toppers - 12th Science channel · Hindi/Hinglish · approximately 10 min 34 sec. The video covers important Class 12 Solutions concepts and formulas; compare its CBSE framing with the CHSE scope notes below.</small>
+      [Watch on YouTube](https://www.youtube.com/watch?v=o-lIa1pW8eo)
+    </TabItem>
+    <TabItem label="Provided video · pending verification">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/hOpMvRFDSmI"
+          title="Solutions Chemistry Class 12 — video supplied by the maintainer"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Video link supplied by the maintainer. Its title, channel identity, language, exact runtime and full-chapter coverage could not be independently verified from the available indexed metadata. It is included here for access, but is not yet counted as the required 60–90-minute full chapter one-shot.</small>
+      [Watch on YouTube](https://www.youtube.com/watch?v=hOpMvRFDSmI)
+    </TabItem>
+  </Tabs>
+</div>
+
+<small><strong>Outstanding mandatory resource:</strong> the rapid chapter-revision slot is filled. The required 60–90-minute full chapter one-shot remains unverified until the second supplied video’s channel, language, runtime and complete-chapter coverage can be confirmed. The optional 15–20-minute focused micro-revision and 120–150-minute extended one-shot slots remain unfilled.</small>
+
+## Syllabus and exam-scope checkpoint
+
+- **Regular CHSE Odisha +2 Science Chemistry (Rationalised 2023; detailed theory PDF titled 2023–24):** Solutions is Unit I, 10 periods and 7 marks. Its official scope includes types of solutions; concentration of solids in liquids; gas solubility in liquids; solid solutions; Raoult’s law; relative lowering of vapour pressure; elevation of boiling point; depression of freezing point; osmotic pressure; molar-mass determination using colligative properties; abnormal molar mass; and the van’t Hoff factor. The notes and Boards Questions use this standard Science syllabus as their governing CHSE scope.
+- **Important syllabus distinction:** BFC-PCMB Rationalised 2024 is a separate, narrower syllabus entry. It omits gas solubility, solid solutions, abnormal molar mass and van’t Hoff factor from its Solutions unit; it is not substituted for the regular +2 Science Chemistry syllabus here.
+- **Question-bank enrichment:** The official 2023 CHSE Chemistry Question Bank also includes ideal/non-ideal solutions and azeotropes. Since those details are not expressly named in the regular theory syllabus list, they are labelled as CHSE question-bank enrichment rather than guaranteed core syllabus.
+- **JEE Main 2027 and NEET 2026:** Henry’s law is placed under *Equilibrium*, not the Solutions unit. It is therefore excluded from their Solutions banks.
+- **JEE Advanced:** the latest complete official syllabus available is the 2026 syllabus, which includes Henry’s law within Solutions. The 2027 syllabus has not yet been published; the Advanced bank is provisional against the 2026 syllabus.
+
 # 1 · Solutions
 
 <small>NCERT Chemistry Part I · Class XII · Unit 1</small>
@@ -34,12 +83,12 @@ tags:
 
 - [1.1 Types of solutions](#types-of-solutions)
 - [1.2 Expressing concentration](#expressing-concentration-of-solutions)
-- [1.3 Solubility](#solubility)
+- [1.3 Gas solubility and solid solutions](#solubility)
 - [1.4 Vapour pressure and Raoult's law](#vapour-pressure-of-liquid-solutions)
-- [1.5 Ideal and non-ideal solutions](#ideal-and-non-ideal-solutions)
+- [1.5 Ideal and non-ideal solutions — extension](#ideal-and-non-ideal-solutions)
 - [1.6 Colligative properties](#colligative-properties)
 - [1.7 Osmotic pressure and osmosis](#osmotic-pressure-and-osmosis)
-- [1.8 Abnormal molar masses](#abnormal-molar-masses)
+- [1.8 Abnormal molar masses and van’t Hoff factor](#abnormal-molar-masses)
 - [Final revision map](#final-revision-map)
 
 ## Types of solutions
@@ -62,6 +111,17 @@ tags:
 | Solid | Gas | Solid | Hydrogen in palladium |
 | Solid | Liquid | Solid | Mercury in sodium (amalgam) |
 | Solid | Solid | Solid | Copper in gold |
+
+### Solid solutions — CHSE core
+
+A **solid solution** is a homogeneous solid phase in which one or more components are uniformly distributed in a solid solvent. The NCERT examples above cover gas-in-solid, liquid-in-solid and solid-in-solid cases.
+
+In metallic alloys, two common arrangements are:
+
+- **Substitutional solid solution:** solute atoms occupy the normal lattice positions of solvent atoms, replacing some of them.
+- **Interstitial solid solution:** sufficiently small solute atoms occupy spaces (interstices) between solvent atoms.
+
+The exact structure depends on atomic size, crystal structure and chemical compatibility. Do not confuse a solid solution with a mechanical mixture of separate solid phases.
 
 ~~~mermaid
 mindmap
@@ -123,6 +183,8 @@ Molarity → mol solute / L solution  |  Molality → mol solute / kg solvent
 
 ## Solubility
 
+**CHSE core:** gas solubility in liquids (including Henry’s law) and solid solutions. The saturation / solid-in-liquid explanations below provide supporting NCERT context.
+
 **Solubility** = maximum amount of solute that dissolves in a specified amount of solvent at a specified temperature (and pressure), forming a saturated solution.
 
 ### Solid in liquid
@@ -141,7 +203,7 @@ Temperature effect depends on enthalpy of solution:
 | $\Delta_{\mathrm{sol}}H>0$ (endothermic) | Solubility generally increases |
 | $\Delta_{\mathrm{sol}}H<0$ (exothermic) | Solubility generally decreases |
 
-### Gas in liquid
+### Gas in liquid — CHSE core
 
 Gas solubility increases with pressure. At constant temperature, **Henry's law**:
 
@@ -201,6 +263,8 @@ $
 
 For an ideal binary solution, total vapour pressure varies linearly with liquid-phase mole fraction.
 
+![Partial and total vapour pressures against liquid mole fraction in an ideal binary solution.](./assets/ideal-vapour-pressure-composition.svg)
+
 **Vapour composition**
 
 $
@@ -214,7 +278,10 @@ $
 - $y_i$: mole fraction of component $i$ in vapour.
 - Vapour phase is richer in the **more volatile** component (higher pure-component vapour pressure).
 
-### Raoult's law and Henry's law
+### Henry's law in relation to Raoult's law
+
+Henry’s law is part of the regular CHSE Solutions scope for gas solubility in liquids. It also helps compare gas dissolution with the vapour-pressure relation for volatile liquid components.
+
 
 Both have the proportional form $p=Kx$.
 
@@ -257,6 +324,8 @@ RLVP depends on the number of solute particles, not their chemical identity.
 
 ## Ideal and non-ideal solutions
 
+**Question-bank enrichment.** The regular CHSE 2023–24 theory list names Raoult’s law but does not expressly enumerate positive/negative deviations. The official CHSE Chemistry Question Bank 2023 includes ideal/non-ideal solution questions; treat this detailed deviation material as supplementary rather than a guaranteed syllabus item.
+
 ### Ideal solution
 
 - Obeys Raoult's law over the **entire composition range**.
@@ -285,6 +354,9 @@ Does not obey Raoult's law over the entire composition range.
 ~~~text
 Positive: weaker A–B → higher vapour pressure  |  Negative: stronger A–B → lower vapour pressure
 ~~~
+
+![Conceptual comparison of positive and negative deviations from the Raoult's-law line.](./assets/vapour-pressure-deviations.svg)
+
 ~~~mermaid
 mindmap
   root((Non-ideal solution))
@@ -300,7 +372,7 @@ mindmap
       Maximum-boiling azeotrope
 ~~~
 
-### Azeotropes
+### Azeotropes — official question-bank enrichment
 
 Binary liquid mixtures in which liquid and vapour have the **same composition**; they boil at a constant temperature.
 
@@ -465,6 +537,8 @@ flowchart TB
 
 ## Abnormal molar masses
 
+**CHSE core.** The regular CHSE Class XII Chemistry syllabus explicitly includes abnormal molar mass and the van’t Hoff factor. Learn the particle-count explanation, association/dissociation cases and corrected colligative relations.
+
 Observed colligative properties differ from values calculated using the normal formula when solute particles **associate** or **dissociate**.
 
 | Process | Number of particles | Colligative effect | Apparent molar mass |
@@ -546,22 +620,20 @@ For these electrolytes, $i$ approaches the complete-dissociation value as the so
 
 ## Final revision map
 
-| Topic | Must-recall result |
-|---|---|
-| Binary mole fractions | $x_1+x_2=1$ |
-| Molarity / molality | mol solute per L solution / kg solvent |
-| Temperature | M changes; molality and mole fraction do not |
-| Solid solubility | Like dissolves like; pressure effect negligible |
-| Gas solubility | $p=K_Hx$; higher $p$ increases solubility |
-| Volatile binary | $P=x_1p_1^0+x_2p_2^0$ |
-| Non-volatile solute | RLVP $=x_2$ |
-| Ideal solution | Raoult's law throughout; $\Delta H_{\mathrm{mix}}=\Delta V_{\mathrm{mix}}=0$ |
-| Deviations | Positive: weaker A–B; negative: stronger A–B |
-| Azeotrope | Liquid composition = vapour composition; not separated by fractional distillation |
-| Colligative properties | RLVP, $\Delta T_b$, $\Delta T_f$, $\Pi$ |
-| Boiling / freezing | $\Delta T_b=K_bm$; $\Delta T_f=K_fm$ |
-| Osmotic pressure | $\Pi=CRT$; reverse osmosis needs applied pressure $>\Pi$ |
-| van't Hoff factor | Association: $i<1$; dissociation: $i>1$ |
-| Modified relations | Multiply each colligative expression by $i$ |
+| Scope | Topic | Must-recall result |
+|---|---|---|
+| CHSE core | Binary mole fractions | $x_1+x_2=1$ |
+| CHSE core | Concentration terms | Mass %, volume %, ppm, mole fraction, molarity and molality |
+| CHSE core | Temperature | Molarity changes with solution volume; molality and mole fraction are temperature-independent |
+| CHSE core | Raoult's law | $p_i=x_ip_i^0$; $P=\sum_i p_i$ |
+| CHSE core | Non-volatile solute | RLVP $=x_2$ |
+| CHSE core | Colligative properties | RLVP, $\Delta T_b$, $\Delta T_f$, $\Pi$ |
+| CHSE core | Boiling / freezing | $\Delta T_b=K_bm$; $\Delta T_f=K_fm$ |
+| CHSE core | Osmotic pressure | $\Pi=CRT$ |
+| CHSE core | Henry's law | $p=K_Hx$ |
+| Extension | Ideal / non-ideal solutions | Positive: weaker A–B; negative: stronger A–B |
+| Extension | Azeotrope | Liquid composition = vapour composition |
+| CHSE core | van't Hoff factor | Association: $i<1$; dissociation: $i>1$ |
+| Extension | Modified colligative relations | Multiply the ideal dilute expression by $i$ |
 
 **Numerical discipline:** use kg solvent for molality, L solution for molarity/osmotic pressure, K for temperature and mutually consistent $R$, pressure and volume units.

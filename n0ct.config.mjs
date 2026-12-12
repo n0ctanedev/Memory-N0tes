@@ -126,6 +126,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'chapter-chem-solutions-2026-12-12',
+          content: 'Chemistry - Solutions has been refactored with CHSE notes, worked board practice and complete entrance question banks. Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/chem/solutions/',
+          },
+          endDate: '2027-02-12',
+        },
+        {
           id: 'chapter-maths-aod-2026-12-12',
           content: 'Maths - A.O.D. have been added... Check it out..',
           variant: 'tip',
