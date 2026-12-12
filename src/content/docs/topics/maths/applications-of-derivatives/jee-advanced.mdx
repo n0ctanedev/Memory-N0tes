@@ -1,16 +1,17 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Twenty JEE Advanced PYQ and practice problems spanning monotonicity, extrema, Rolle's theorem, MVT, tangents, normals and optimisation."
+description: "Twenty-one JEE Advanced PYQ and practice problems spanning monotonicity, extrema, Rolle's theorem, MVT, tangents, normals, optimisation and derivative graphs."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?url';
 
 # Applications of Derivatives — JEE Advanced
 
-Ten paper-identified previous-year problems are followed by ten harder syllabus-aligned practice problems. Multiple-correct questions retain multiple keyed options. Read every worked solution after attempting the item.
+Ten paper-identified previous-year problems are followed by eleven harder syllabus-aligned practice problems. A graph-reading multiple-correct item tests a repeated zero of the derivative without a sign change. Multiple-correct questions retain multiple keyed options. Read every worked solution after attempting the item.
 
 ## A · Previous-year questions
 
@@ -337,6 +338,28 @@ Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/
 </Quiz>
 
 ## B · Advanced practice
+
+<Quiz id="math-aod-jee-advanced-practice-q21-repeated-root-graph" title="Practice · A repeated zero on the derivative graph">
+**Original graphical practice — not a PYQ.**
+
+The curve shown is $y=f'(x)$. Select all correct statements about $f$.
+
+<figure>
+  <img src={aodRepeatedRootGraph} alt="Graph of f prime: it touches the x-axis at zero without crossing, remains below the axis until x equals two, then crosses into positive values." width="640" height="360" />
+  <figcaption>Illustrative graph of the derivative; note the touch at $x=0$ and the crossing at $x=2$.</figcaption>
+</figure>
+
+- [ ] $f$ has a local maximum at $x=0$.
+- [x] $f$ is decreasing on both $(-\infty,0)$ and $(0,2)$.
+- [x] $f$ has a local minimum at $x=2$.
+- [ ] $f$ is increasing on $(-\infty,2)$.
+
+---
+
+The derivative stays negative on both sides of $x=0$, so touching zero there does not change the monotonicity and gives no local extremum. At $x=2$, $f'$ changes from negative to positive, so $f$ has a local minimum. The point $x=0$ is stationary but is not a local maximum or minimum.
+</Quiz>
+
+
 
 <Quiz id="math-aod-jee-advanced-practice-q11" title="Practice · Tangent and normal to an implicit curve">
 **Probable · Tangent and normal**

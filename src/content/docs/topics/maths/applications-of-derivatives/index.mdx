@@ -19,7 +19,6 @@ tags:
   - "Local minima"
   - "Absolute extrema"
   - "Optimisation"
-
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -28,44 +27,63 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 <small>Class XII Mathematics · Odisha CHSE · Elements of Mathematics</small>
 
-<Tabs syncKey="revision-video-provider">
-  <TabItem label="NextToppers">
-    <div class="not-content">
-      <iframe
-        width="100%"
-        height="315"
-        src="https://www.youtube-nocookie.com/embed/3czseEZaHss"
-        title="Applications of Derivatives rapid revision in Hindi by Kuldeep Sir, NextToppers"
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerPolicy="strict-origin-when-cross-origin"
-        allowFullScreen
-      ></iframe>
-    </div>
-    <small>Hindi rapid revision · Kuldeep Sir · NextToppers · Published 28 January 2026.</small>
+<div class="revision-video-tabs revision-video-tabs--aod">
+  <Tabs syncKey="applications-of-derivatives-revision">
+    <TabItem label="Science & Fun Education">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/zeqTnCIG5QQ"
+          title="Application of Derivatives — Maxima and Minima by Ushank Sir, Science and Fun Education"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Focused quick recap · Ushank Sir · Science and Fun Education · Hindi/Hinglish · approximately 15 min (14:32). Covers maxima and minima only; it is not a complete AOD chapter revision.</small>
 
-    [Watch on YouTube](https://www.youtube.com/watch?v=3czseEZaHss)
+      [Watch on YouTube](https://www.youtube.com/watch?v=zeqTnCIG5QQ)
+    </TabItem>
+    <TabItem label="Next Toppers">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/3czseEZaHss"
+          title="Applications of Derivatives Class 12 Rapid Revision by Kuldeep Sir, Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Mid-length chapter revision · Kuldeep Sir · Next Toppers · Hindi/Hinglish · approximately 22 min. CBSE-oriented; use the CHSE scope on this page as the authority for board preparation.</small>
 
-    <small>This revision is marketed for CBSE. Use it for the overlapping concepts; the CHSE scope below controls what is examinable here.</small>
-  </TabItem>
-  <TabItem label="All About Mathematics">
-    <div class="not-content">
-      <iframe
-        width="100%"
-        height="315"
-        src="https://www.youtube-nocookie.com/embed/Ru_MxfyVyzQ"
-        title="Applications of Derivatives rapid revision in Hindi by Nitin Goyal"
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerPolicy="strict-origin-when-cross-origin"
-        allowFullScreen
-      ></iframe>
-    </div>
-    <small>Hindi rapid revision · Nitin Goyal · All About Mathematics · 11 min 32 sec.</small>
+      [Watch on YouTube](https://www.youtube.com/watch?v=3czseEZaHss)
+    </TabItem>
+    <TabItem label="JEE Wallah">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/jOVcucQLv38"
+          title="Application of Derivatives in One Shot — All Concepts and PYQs by Tarun Khandelwal Sir, JEE Wallah"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Full JEE one-shot · Tarun Khandelwal Sir · JEE Wallah (official PW channel) · approximately 333 min. Includes broader JEE extensions such as tangents/normals and curve analysis beyond the CHSE core; use selectively.</small>
 
-    [Watch on YouTube](https://www.youtube.com/watch?v=Ru_MxfyVyzQ)
-  </TabItem>
-</Tabs>
+      [Watch on YouTube](https://www.youtube.com/watch?v=jOVcucQLv38)
+    </TabItem>
+  </Tabs>
+</div>
+<small>All three videos are from the approved Science & Fun, Next Toppers and official PW channel list. No approved full-chapter recap in the ~10-minute range was verified; the Science & Fun video is therefore marked as a focused maxima/minima recap, not a complete chapter video.</small>
+
 
 ## Chapter map
 
@@ -83,6 +101,7 @@ The current CHSE Mathematics syllabus lists applications of derivatives through 
 
 If a quantity $y$ depends on $x$, and $x$ changes with time $t$, the chain rule gives the rate of change of $y$ with respect to time.
 
+{/* reference-formula */}
 $
 \boxed{\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}}
 $
@@ -91,6 +110,7 @@ $
 
 When two changing quantities satisfy $F(x,y)=0$, differentiate the complete relation with respect to time. Treat both variables as functions of time.
 
+{/* reference-formula */}
 $
 \boxed{\frac{d}{dt}F(x(t),y(t))=0}
 $
@@ -108,7 +128,7 @@ A&=\pi r^2,\\
 $
 
 $
-\boxed{\frac{dA}{dt}=2\pi\ \mathrm{cm^2\,s^{-1}}}
+\frac{dA}{dt}=2\pi\ \mathrm{cm^2\,s^{-1}}
 $
 
 Differentiate first, then substitute the instant's values. Substituting too early can remove the dependence on the changing variable.
@@ -117,8 +137,15 @@ Differentiate first, then substitute the instant's values. Substituting too earl
 
 For a function differentiable on an interval:
 
-- If $f'(x)>0$ throughout the interval, $f$ is strictly increasing.
-- If $f'(x)<0$ throughout the interval, $f$ is strictly decreasing.
+{/* reference-formula */}
+$
+\boxed{f'(x)>0\text{ throughout an interval}\ \Longrightarrow\ f\text{ is strictly increasing there}}
+$
+
+{/* reference-formula */}
+$
+\boxed{f'(x)<0\text{ throughout an interval}\ \Longrightarrow\ f\text{ is strictly decreasing there}}
+$
 
 **Sign-chart method**
 
@@ -157,19 +184,37 @@ An interior critical point is a point $c$ in the domain where $f'(c)=0$ or $f'(c
 
 ### First derivative test
 
-Check the sign of $f'$ immediately to the left and right of a critical point.
+At a critical point $c$, inspect the sign of $f'$ immediately to its left and right.
 
-- $+→-$: local maximum.
-- $-→+$: local minimum.
-- No sign change: neither conclusion follows from this test.
+{/* reference-formula */}
+$
+\boxed{f':+\longrightarrow-\text{ at }c\ \Longrightarrow\ \text{local maximum at }x=c}
+$
+
+{/* reference-formula */}
+$
+\boxed{f':-\longrightarrow+\text{ at }c\ \Longrightarrow\ \text{local minimum at }x=c}
+$
+
+If the sign does not change, this test gives neither conclusion.
 
 ### Second derivative test
 
-At a stationary point $c$ where $f'(c)=0$:
+At a stationary point $c$, where $f'(c)=0$:
 
-- If $f''(c)<0$, $f$ has a local maximum.
-- If $f''(c)>0$, $f$ has a local minimum.
-- If $f''(c)=0$, the test is inconclusive.
+{/* reference-formula */}
+$
+\boxed{f''(c)<0\ \Longrightarrow\ \text{local maximum at }x=c}
+$
+
+{/* reference-formula */}
+$
+\boxed{f''(c)>0\ \Longrightarrow\ \text{local minimum at }x=c}
+$
+
+If $f''(c)=0$, the test is inconclusive.
+
+### Absolute extrema on a closed interval
 
 ### Absolute extrema on a closed interval
 
@@ -197,8 +242,8 @@ Check the endpoints and critical points:
 
 $
 \begin{aligned}
-\text{Absolute maximum}&=\boxed{2}\\
-\text{Absolute minimum}&=\boxed{-2}
+\text{Absolute maximum}&=2\\
+\text{Absolute minimum}&=-2
 \end{aligned}
 $
 
@@ -233,8 +278,8 @@ At a stationary point, $P'(x)=0$, so $x=15$. Also, $P''(x)=-2<0$, hence the prod
 
 $
 \begin{aligned}
-\text{Numbers}&=\boxed{15,15}\\
-P_{\max}&=\boxed{225}
+\text{Numbers}&=15,15\\
+P_{\max}&=225
 \end{aligned}
 $
 

@@ -24,10 +24,12 @@ The two labelled CHSE PYQs were matched to identifiable scanned paper headers an
 - [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022 PDF)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — consulted for CHSE exercise/problem patterns, including monotonicity and optimisation. Its foreword describes a 2021–22 alternate semester/quarter examination context; use it as a source of practice patterns only, not as the current mark distribution or syllabus authority.
 - The Board probable set spans sign charts, proof of monotonicity, related rates, local and absolute extrema, and geometric/economic optimisation. Problems are written as practice rather than copied answer-key passages.
 
-## Hindi revision videos
+## Approved Hindi revision videos
 
-- [NextToppers — Applications of Derivatives rapid revision by Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — Hindi; published 28 January 2026. The video is promoted for CBSE, so use it for concepts that overlap with the CHSE core.
-- [All About Mathematics — Applications of Derivatives in 10 minutes by Nitin Goyal](https://www.youtube.com/watch?v=Ru_MxfyVyzQ) — Hindi; 11 minutes 32 seconds. Covers the main Class XII AOD ideas.
+- [Science & Fun Education — Application of Derivatives: Maxima and Minima, Ushank Sir](https://www.youtube.com/watch?v=zeqTnCIG5QQ) — approximately 14 min 32 sec. Focused maxima/minima recap, not a complete chapter revision.
+- [Next Toppers — Applications of Derivatives rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — approximately 22 min. CBSE-oriented chapter recap; check the CHSE scope on the overview page.
+- [JEE Wallah (official PW) — Application of Derivatives one-shot, Tarun Khandelwal Sir](https://www.youtube.com/watch?v=jOVcucQLv38) — approximately 5 h 33 min. Includes broader JEE extensions beyond the CHSE core.
+
 
 ## JEE Main
 

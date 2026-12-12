@@ -42,6 +42,11 @@ All 20 JEE Main quiz items in this refactor are labelled **Original practice —
 
 Three items are retained as **verified PYQs** with their true paper identifiers: 2007 Paper 1 Q57, 2007 Paper 2 Q52 and 2012 Paper 1 Q45. The other 17 items are clearly marked **Original practice — not a PYQ**. Their worked solutions are original and independently checked; they are not copied from a coaching solution set.
 
-## Revision video
+## Approved Hindi / English revision videos
 
-- [Integration One Shot — All About Mathematics, Nitin Goyal](https://www.youtube.com/watch?v=4fCEsmjqCcE) — Hindi lesson published 23 January 2026. Its listing is marketed for CBSE; use the overlapping concepts only and let the CHSE scope on this chapter page determine board coverage.
+- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min. A compact recap for students who have already studied the chapter.
+- [Science & Fun Education — Integration One Shot, Ushank Sir](https://www.youtube.com/watch?v=yY2oUKVAkdY) — approximately 6 h 6 min. NCERT-oriented full-chapter session.
+- [PW JEE English — Indefinite Integration one-shot, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) — approximately 2 h 17 min, English medium. Covers indefinite integration only.
+- [JEE Wallah (official PW) — Indefinite Integration one-shot, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) — approximately 6 h 12 min. Covers indefinite integration and JEE PYQs, not the full definite-integral portion.
+
+Only approved PW, Next Toppers and Science & Fun channels are included. Use the CHSE scope on the chapter overview as the authority for board coverage.

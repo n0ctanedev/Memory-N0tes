@@ -86,6 +86,21 @@ Use existing exam-page filenames and native Starlight Quiz.
 - Never add a fake year or label non-PYQs as PYQs.
 - If fewer than 20 suitable PYQs exist in the chosen source set, use verified PYQs plus reputable source-grounded probable/practice items. Do not fabricate provenance or repeat the same problem to hit 20.
 
+## Graph and diagram audit
+
+A deliberate visual-source audit is required for every chapter whose concepts naturally use graphs, plots, geometric figures or other diagrams—especially all JEE Main and JEE Advanced banks.
+
+- Inspect the original paper page/figure, not only OCR or text extraction. Preserve a source diagram's labels, axes, points, units, scale, shading and orientation when adapting a PYQ; do not redraw it in a way that changes the problem.
+- Search for graph-dependent questions in official papers and reputable chapter-wise PYQ collections. Record the year/paper/shift and source where the source can be verified.
+- When a suitable verified PYQ is diagrammatic, retain the actual diagram or create a faithful, clearly attributed/redrawn version where reuse terms permit.
+- When the selected PYQs contain no suitable visual problem, write original **Practice** questions that genuinely require reading a graph/diagram. Do not fabricate a PYQ or imply that an original illustration appeared in an official paper.
+- Prefer graphs that carry essential information: an AOD graph of $f$ or $f'$ for monotonicity/extrema/concavity, or an Integrals graph of an integrand for signed area, symmetry or definite-integral properties. Include geometry/curve diagrams where the question depends on intersections or a bounded region.
+- Do not add decorative figures merely to meet a quota. A diagram must change, constrain or clarify the reasoning required to solve the question.
+- Include a concise alt description and ensure the image remains legible on mobile. Use original SVGs for mathematical plots when appropriate.
+- Do not force area-between-curves questions into the Integrals chapter when the syllabus/source treats them as a separate Applications of Integrals topic. Maintain chapter boundaries.
+
+A zero-visual bank is acceptable only after the source audit finds no suitable graphical/diagrammatic material and the chapter genuinely does not benefit from an original visual practice item. Record that conclusion in the chapter review.
+
 ## Copyright and source integrity
 
 A public repository must not wholesale reproduce a publisher's or coaching provider's copyrighted question bank merely because the material is educational or a provider is credited elsewhere.

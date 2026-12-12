@@ -54,7 +54,6 @@ function checkInternalSearchTags(data, label) {
     errors.push(label + ": internal search tags contain duplicate entries");
   }
 }
-
 function checkQuizPage(data, label, examPage = false, minimum = 0) {
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
   const ids = new Set();
@@ -134,13 +133,59 @@ async function checkFormulaSheet(file, label) {
     return "";
   });
   if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
-  for (const [index, tex] of spans.entries()) {
-    if (!/\\boxed\s*\{/.test(tex)) {
-      errors.push(label + ": formula " + (index + 1) + " is not individually boxed");
+
+  // Newly migrated sheets mark their final display-result blocks. Legacy sheets
+  // retain the previous all-boxed convention until refactored individually.
+  const markers = [...codeFree.matchAll(/<!--\s*formula-result\s*-->/g)];
+  if (markers.length) {
+    const markedResults = [...codeFree.matchAll(/<!--\s*formula-result\s*-->\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
+    if (markers.length !== markedResults.length) {
+      errors.push(label + ": every formula-result marker must immediately precede one display-math block");
+    }
+    for (const [index, match] of markedResults.entries()) {
+      if (!/\\boxed\s*\{/.test(match[1])) {
+        errors.push(label + ": final formula-result " + (index + 1) + " is not boxed");
+      }
+    }
+  } else {
+    for (const [index, tex] of spans.entries()) {
+      if (!/\\boxed\s*\{/.test(tex)) {
+        errors.push(label + ": legacy formula " + (index + 1) + " is not individually boxed");
+      }
     }
   }
+
   if (/\\\(|\\\[|\$\$/.test(codeFree)) {
     errors.push(label + ": legacy or doubled KaTeX delimiters are not allowed");
+  }
+}
+
+function checkReferenceFormulaNotes(data, label) {
+  const markers = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}/g)];
+  const markedBlocks = [...data.matchAll(/\{\s*\/\*\s*reference-formula\s*\*\/\s*\}\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
+
+  if (markers.length !== markedBlocks.length) {
+    errors.push(label + ": every reference-formula marker must immediately precede one display-math block");
+  }
+  for (const [index, match] of markedBlocks.entries()) {
+    if (!/\\boxed\s*\{/.test(match[1])) {
+      errors.push(label + ": reference formula " + (index + 1) + " is not boxed");
+    }
+  }
+
+  const boxed = [...data.matchAll(/\\boxed\s*\{/g)];
+  if (boxed.length !== markedBlocks.length) {
+    errors.push(label + ": every boxed overview formula must have a reference-formula marker");
+  }
+
+  const workedExamples = [...data.matchAll(/^\*\*Worked (?:type|example)\b[^\n]*$/gm)];
+  for (const example of workedExamples) {
+    const rest = data.slice(example.index);
+    const nextHeading = rest.slice(1).search(/^##\s+/m);
+    const section = nextHeading < 0 ? rest : rest.slice(0, nextHeading + 1);
+    if (/\\boxed\s*\{/.test(section)) {
+      errors.push(label + ": worked-example results must remain unboxed (" + example[0] + ")");
+    }
   }
 }
 
@@ -149,9 +194,11 @@ async function checkPage(file, subject, chapter, name) {
   const data = await readFile(file, "utf8");
   pageCount++;
   checkFrontmatter(data, label);
-
   if (["index.md", "index.mdx", "formula-sheet.md", "rule-sheet.md"].includes(name)) {
     checkInternalSearchTags(data, label);
+  }
+  if (subject === "maths" && ["integrals", "applications-of-derivatives"].includes(chapter) && name === "index.mdx") {
+    checkReferenceFormulaNotes(data, label);
   }
 
   const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
