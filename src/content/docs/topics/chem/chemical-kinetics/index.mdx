@@ -1,0 +1,374 @@
+---
+title: "Chemical Kinetics"
+description: "Class XII Chemistry revision notes on reaction rates, rate laws, zero- and first-order kinetics, half-life, Arrhenius equation and catalysis."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Chemical kinetics"
+  - "Rate of reaction"
+  - "Average rate"
+  - "Instantaneous rate"
+  - "Factors affecting rate"
+  - "Rate law"
+  - "Order of reaction"
+  - "Molecularity"
+  - "Rate constant"
+  - "Zero-order reaction"
+  - "First-order reaction"
+  - "Half-life"
+  - "Pseudo-first-order reaction"
+  - "Arrhenius equation"
+  - "Activation energy"
+  - "Collision theory"
+  - "Catalysis"
+  - "Enzyme catalysis"
+---
+
+# Chemical Kinetics
+
+<small>Class XII Chemistry · NCERT Chemical Kinetics · CHSE Odisha Unit III</small>
+
+## Revision videos
+
+**Rapid chapter revision (under 30 min): not yet sourced.**  
+**Full chapter one-shot (60–90 min): not yet sourced.**  
+**Focused micro-revision (15–20 min): not yet sourced.**  
+**Extended one-shot (120–150 min): not yet sourced.**
+
+A verified JEE Wallah video titled *Chemical Kinetics in 60 Minutes* is listed in the resources as a possible complete-chapter recap. Its exact YouTube runtime could not be independently confirmed in this pass, so it is not embedded or counted toward a required slot. A separate NCERT Wallah board one-shot is substantially longer than the project's approved duration bands and is linked only as an optional full lesson reference.
+
+## Syllabus and exam-scope checkpoint
+
+- **CHSE Odisha +2 Science Chemistry (2023–24), Unit III:** 10 periods and 7 marks. The listed scope is average and instantaneous reaction rates; effects of concentration, temperature and catalyst; order and molecularity; rate law and specific rate constant; integrated rate equations and half-life for zero- and first-order reactions only; elementary collision theory without mathematical treatment; activation energy; and the Arrhenius equation.
+- **JEE Main 2027:** includes pressure as a rate factor, elementary and complex reactions, zero- and first-order differential/integrated forms, half-lives, Arrhenius theory and collision theory for bimolecular gas reactions without derivation.
+- **NEET UG 2026:** the latest published syllabus checked in this pass. It includes pressure, elementary and complex reactions, zero- and first-order kinetics, Arrhenius theory, activation energy and qualitative collision theory. Recheck the official 2027 syllabus when released.
+- **JEE Advanced:** the latest complete official syllabus available is the 2026 syllabus; the 2027 syllabus page still says it is forthcoming. This chapter is therefore provisional against the 2026 syllabus. Advanced coverage includes homogeneous/heterogeneous catalysis, solid-catalyst activity and selectivity, and enzyme catalysis.
+
+The notes clearly distinguish the regular CHSE Science syllabus from broader entrance-exam extensions. A topic appearing in an NCERT explanation or question bank is not automatically a CHSE theory requirement.
+
+## Chapter map
+
+- [Rate of a reaction](#rate-of-a-reaction)
+- [Factors affecting reaction rate](#factors-affecting-reaction-rate)
+- [Rate law, order and molecularity](#rate-law-order-and-molecularity)
+- [Zero-order reactions](#zero-order-reactions)
+- [First-order reactions](#first-order-reactions)
+- [Pseudo-first-order reactions](#pseudo-first-order-reactions)
+- [Temperature dependence and Arrhenius equation](#temperature-dependence-of-rate-constant)
+- [Collision theory](#collision-theory)
+- [Catalysis](#catalysis)
+- [CHSE scope summary](#chse-odisha-board-scope)
+- [Rapid revision](#rapid-revision)
+
+## Rate of a reaction
+
+Chemical kinetics studies how fast reactions occur and how reaction conditions affect their rates. The **rate of a reaction** describes the change in concentration of a reactant or product per unit time.
+
+For a general reaction
+
+$
+aA+bB\longrightarrow cC+dD,
+$
+
+the reaction rate is defined with stoichiometric coefficients so that the same positive rate is obtained from every species:
+
+{/* reference-formula */}
+$
+\boxed{
+\begin{aligned}
+r&=-\frac{1}{a}\frac{d[A]}{dt}\\
+&=-\frac{1}{b}\frac{d[B]}{dt}\\
+&=\frac{1}{c}\frac{d[C]}{dt}\\
+&=\frac{1}{d}\frac{d[D]}{dt}
+\end{aligned}
+}
+$
+
+The minus sign is used for reactants because their concentrations decrease. Product concentrations increase, so their terms are positive. Square brackets denote molar concentration.
+
+### Average rate
+
+Over a finite interval from $t_1$ to $t_2$, the average rate is calculated from the concentration change:
+
+{/* reference-formula */}
+$
+\boxed{
+\begin{aligned}
+r_{\mathrm{avg}}&=-\frac{1}{a}\frac{[A]_{t_2}-[A]_{t_1}}{t_2-t_1}\\
+&=\frac{1}{c}\frac{[C]_{t_2}-[C]_{t_1}}{t_2-t_1}
+\end{aligned}
+}
+$
+
+Use the appropriate stoichiometric coefficient. A reactant's average disappearance rate is positive when written with the leading minus sign.
+
+### Instantaneous rate
+
+The instantaneous rate is the limiting rate over a very small time interval. On a concentration–time graph it is the magnitude of the tangent slope for a reactant, divided by its stoichiometric coefficient.
+
+{/* reference-formula */}
+$
+\boxed{
+\begin{aligned}
+r&=-\frac{1}{a}\frac{d[A]}{dt}\\
+&=\frac{1}{c}\frac{d[C]}{dt}
+\end{aligned}
+}
+$
+
+The common SI-style concentration unit used in school problems is $\mathrm{mol\,L^{-1}\,s^{-1}}$; the time unit may also be minutes or hours, provided it is used consistently.
+
+## Factors affecting reaction rate
+
+1. **Concentration:** for many reactions, increasing reactant concentration increases collision frequency and rate. The exact dependence is expressed by an experimentally determined rate law; it is not always directly proportional.
+2. **Pressure for gases (entrance extension):** at fixed temperature, increasing the partial pressures of gaseous reactants generally raises their concentrations and can increase the rate. Pressure is explicitly named in the current JEE Main and NEET syllabi, but not in the cited CHSE Unit III list.
+3. **Temperature:** increasing temperature usually increases the rate constant because a larger fraction of molecules can cross the activation-energy barrier.
+4. **Catalyst:** a catalyst provides an alternative pathway with lower activation energy. It changes the rate, not the equilibrium constant or equilibrium composition.
+5. **Surface area:** finely divided solids expose more reacting surface and may react faster than large pieces of the same mass.
+6. **Nature of reactants and medium:** bond strengths, physical state, solvent and reaction mechanism affect how easily a reaction proceeds.
+7. **Light:** photochemical reactions may be accelerated by light of an appropriate wavelength; this is a general kinetics factor rather than a named CHSE Unit III requirement.
+
+## Rate law, order and molecularity
+
+### Rate law
+
+For a reaction with reactants A and B, an experimentally determined rate law may be written as
+
+$
+r=k[A]^m[B]^n.
+$
+
+Here $k$ is the rate constant; $m$ and $n$ are the experimentally determined partial orders with respect to A and B. The overall order is their sum:
+
+{/* reference-formula */}
+$
+\boxed{\text{Overall order}=m+n}
+$
+
+The exponents in a rate law cannot generally be read from the balanced chemical equation. They agree with stoichiometric coefficients only for an elementary step, not automatically for an overall complex reaction.
+
+### Rate constant
+
+For a specified reaction at a fixed temperature, $k$ is the proportionality constant in the rate law. Its numerical value depends on temperature and may depend on the reaction medium or catalyst. The units depend on the overall order.
+
+For a rate law of overall order $n$ with rate units of concentration per time:
+
+{/* reference-formula */}
+$
+\boxed{[k]=(\mathrm{mol\,L^{-1}})^{1-n}\,\mathrm{time^{-1}}}
+$
+
+| Overall order | Common unit of $k$ |
+|---:|---|
+| Zero | $\mathrm{mol\,L^{-1}\,s^{-1}}$ |
+| First | $\mathrm{s^{-1}}$ |
+| Second | $\mathrm{L\,mol^{-1}\,s^{-1}}$ |
+| Third | $\mathrm{L^2\,mol^{-2}\,s^{-1}}$ |
+
+If time is measured in minutes, use $\mathrm{min^{-1}}$ for a first-order rate constant, and so on.
+
+### Order versus molecularity
+
+| Order of reaction | Molecularity |
+|---|---|
+| Sum of powers of concentration terms in the experimentally found rate law | Number of reacting species participating in one elementary step |
+| Determined experimentally | Obtained from the elementary-step mechanism |
+| May be zero, fractional or an integer | A positive integer for an elementary step |
+| Applies to an experimentally described reaction rate | Defined only for an elementary step, not an overall complex reaction |
+
+A zero-order reaction has a rate independent of the reactant concentration over the stated range. A fractional order can arise from a multistep mechanism; molecularity cannot be fractional.
+
+## Zero-order reactions
+
+For a zero-order reaction in A:
+
+$
+-\frac{d[A]}{dt}=k.
+$
+
+The rate is constant while the reaction remains in its zero-order regime. Integrating from $[A]_0$ at $t=0$ to $[A]_t$ at time $t$ gives:
+
+{/* reference-formula */}
+$
+\boxed{[A]_t=[A]_0-kt}
+$
+
+The rate constant is the magnitude of the slope of a plot of $[A]$ against time. A zero-order plot is a straight line with slope $-k$ and intercept $[A]_0$.
+
+The half-life is the time required for the concentration to fall to half its initial value. Put $[A]_t=[A]_0/2$:
+
+{/* reference-formula */}
+$
+\boxed{t_{1/2}=\frac{[A]_0}{2k}}
+$
+
+For a zero-order reaction, half-life is directly proportional to the initial concentration. The reaction cannot continue to negative concentration; the linear equation is used only over the zero-order interval before the reactant is exhausted or the mechanism changes.
+
+## First-order reactions
+
+For a first-order reaction in A:
+
+$
+-\frac{d[A]}{dt}=k[A].
+$
+
+Separating variables and integrating gives the integrated first-order expression:
+
+{/* reference-formula */}
+$
+\boxed{\ln\frac{[A]_0}{[A]_t}=kt}
+$
+
+Equivalent common-log form:
+
+{/* reference-formula */}
+$
+\boxed{k=\frac{2.303}{t}\log_{10}\frac{[A]_0}{[A]_t}}
+$
+
+The concentration–time curve is exponential. A plot of $\ln[A]$ against time is a straight line with slope $-k$; a plot of $\log_{10}[A]$ against time has slope $-k/2.303$.
+
+For half-life, put $[A]_t=[A]_0/2$:
+
+{/* reference-formula */}
+$
+\boxed{t_{1/2}=\frac{0.693}{k}}
+$
+
+First-order half-life is independent of the initial concentration. Equal time intervals remove equal **fractions** of the remaining reactant, not equal absolute amounts.
+
+### Comparing zero and first order
+
+![Schematic concentration-versus-time plots for zero-order and first-order reactions. The zero-order line falls linearly; the first-order curve decays exponentially.](./assets/concentration-time-orders.svg)
+
+| Feature | Zero order | First order |
+|---|---|---|
+| Rate law | $r=k$ | $r=k[A]$ |
+| Integrated form | $[A]_t=[A]_0-kt$ | $\ln([A]_0/[A]_t)=kt$ |
+| Half-life | $[A]_0/(2k)$ | $0.693/k$ |
+| Unit of $k$ | Concentration/time | Time$^{-1}$ |
+| Linear plot | $[A]$ vs $t$ | $\ln[A]$ vs $t$ |
+
+## Pseudo-first-order reactions
+
+A reaction may actually depend on the concentrations of two or more reactants, yet appear first-order when one reactant is present in a very large excess. Its concentration then changes negligibly during the experiment and can be absorbed into an observed constant.
+
+For hydrolysis of an ester in excess water, a simplified rate law is
+
+$
+r=k[\text{ester}][\ce{H2O}].
+$
+
+Since water is the solvent and its concentration is effectively constant:
+
+$
+k_{\mathrm{obs}}=k[\ce{H2O}],
+$
+
+and the observed law becomes
+
+$
+r=k_{\mathrm{obs}}[\text{ester}].
+$
+
+The measured reaction is pseudo-first-order even though the underlying rate law includes water. Do not confuse an observed first-order law with proof that the elementary mechanism is a single unimolecular step.
+
+## Temperature dependence of rate constant
+
+The rate of many reactions increases substantially with temperature. The temperature dependence of the rate constant is described by the Arrhenius equation:
+
+{/* reference-formula */}
+$
+\boxed{k=Ae^{-E_a/(RT)}}
+$
+
+Here $A$ is the frequency (pre-exponential) factor, $E_a$ is activation energy in $\mathrm{J\,mol^{-1}}$, $R$ is the gas constant and $T$ is absolute temperature in kelvin.
+
+Taking natural logarithms:
+
+{/* reference-formula */}
+$
+\boxed{\ln k=\ln A-\frac{E_a}{RT}}
+$
+
+A plot of $\ln k$ against $1/T$ is a straight line with slope $-E_a/R$ and intercept $\ln A$. In common logarithms:
+
+{/* reference-formula */}
+$
+\boxed{\log_{10}k=\log_{10}A-\frac{E_a}{2.303RT}}
+$
+
+For two temperatures:
+
+{/* reference-formula */}
+$
+\boxed{\ln\frac{k_2}{k_1}=\frac{E_a}{R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right)}
+$
+
+Use kelvin for both temperatures and consistent energy units for $E_a$ and $R$. The familiar approximation that a rate roughly doubles for a $10\,^\circ\mathrm C$ rise is only a rough rule, not a universal law.
+
+## Activation energy
+
+Activation energy is the minimum additional energy that reactant molecules must acquire to reach the activated state along a reaction pathway. The energy profile shows the energy barrier between reactants and the transition state.
+
+![Energy profile comparing an uncatalysed pathway with a catalysed pathway. The catalysed pathway has a lower activation-energy peak; the initial and final energy levels are unchanged.](./assets/activation-energy-catalysis.svg)
+
+A catalyst provides a different pathway with a lower activation-energy barrier. It does not change the initial/final energy difference for the reaction or the equilibrium constant. It accelerates forward and reverse reactions through the alternative mechanism.
+
+## Collision theory
+
+Collision theory gives a qualitative picture of reactions between particles. A collision leads to reaction only when it is an **effective collision**:
+
+- colliding molecules have sufficient energy, at least the activation energy;
+- the molecules approach with a suitable relative orientation so the required bonds can rearrange.
+
+Not every collision produces products. Raising temperature increases the fraction of collisions with sufficient energy. Increasing concentration or gas pressure can increase the frequency of collisions.
+
+For CHSE, the prescribed treatment is an elementary qualitative idea with no mathematical treatment. JEE Main and NEET also specify collision theory for bimolecular gaseous reactions without derivation.
+
+## Catalysis
+
+A catalyst changes the rate of a reaction by providing an alternative pathway and is regenerated in the overall catalytic cycle.
+
+### Homogeneous and heterogeneous catalysis
+
+- **Homogeneous catalysis:** catalyst and reactants are in the same phase. Example: acid-catalysed ester hydrolysis in an aqueous solution.
+- **Heterogeneous catalysis:** catalyst and reactants are in different phases. Reactants are commonly adsorbed on a solid surface, react there, and products desorb.
+- **Activity:** how effectively a catalyst increases the reaction rate.
+- **Selectivity:** how strongly a catalyst favours a desired product or pathway over alternatives.
+
+A catalyst does not alter the equilibrium constant. It helps the system reach equilibrium faster.
+
+### Enzyme catalysis
+
+Enzymes are biological catalysts, usually proteins, that bind substrates at a specific active site. A simplified scheme is:
+
+$
+\ce{E + S <=> ES -> E + P}
+$
+
+The enzyme–substrate complex provides a lower-energy pathway and releases product while regenerating the enzyme. Enzymes are highly specific and their activity can depend strongly on temperature, pH and substrate concentration. Very high temperature or unsuitable pH can denature an enzyme and reduce its activity.
+
+## CHSE Odisha board scope
+
+The regular CHSE Odisha Class XII Science Chemistry syllabus (2023–24), Unit III, lists average and instantaneous rates, concentration/temperature/catalyst factors, order and molecularity, rate law and specific rate constant, integrated equations and half-life for zero- and first-order reactions, elementary collision theory without mathematical treatment, activation energy and Arrhenius equation.
+
+Pressure as an explicit factor is included in current JEE Main and NEET syllabi, not in the cited CHSE unit list. More detailed collision-theory equations and advanced catalytic mechanisms are entrance extensions; the Board notes retain only the prescribed qualitative level.
+
+## Rapid revision
+
+| Concept | Remember |
+|---|---|
+| General reaction rate | Divide each species' concentration rate by its stoichiometric coefficient; reactants carry a minus sign |
+| Rate law | $r=k[A]^m[B]^n$ |
+| Overall order | $m+n$ |
+| Zero order | $[A]_t=[A]_0-kt$ |
+| Zero-order half-life | $t_{1/2}=[A]_0/(2k)$ |
+| First order | $\ln([A]_0/[A]_t)=kt$ |
+| First-order half-life | $t_{1/2}=0.693/k$ |
+| Arrhenius | $k=Ae^{-E_a/(RT)}$ |
+| Arrhenius plot | Slope of $\ln k$ vs $1/T$ is $-E_a/R$ |
+| Effective collision | Sufficient energy and suitable orientation |
+| Catalyst | Lowers the pathway barrier; does not change equilibrium composition |
+| CHSE boundary | No higher-order integrated equations; collision theory is qualitative only |

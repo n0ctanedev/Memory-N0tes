@@ -47,3 +47,11 @@ All other questions in the JEE Main, JEE Advanced and NEET banks are original Pr
 ## Revision-video verification
 
 The approved rapid recap embedded above is [Electrostatic Potential and Capacitance Class 12 Rapid Revision](https://www.youtube.com/watch?v=mXmj3SvINFk), Next Toppers - 12th Science, Ravi Sir, Hindi/Hinglish, runtime 24:03. Its CBSE framing overlaps with the concepts; the CHSE syllabus note controls Board scope. The approved full-chapter [Next Toppers one-shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) is 4:51:25, outside the required 60–90-minute band and optional 120–150-minute range. A separate [SWAHA series lesson](https://www.youtube.com/watch?v=UaDP8yQ_nDU) is 1:25:57 but its published description and coverage stop at the opening topics (potential, potential difference, point-charge potential, equipotential surfaces, potential energy and an introduction to capacitance); it does not cover the rest of this chapter, so it is not accepted as a full chapter one-shot. The rapid slot is filled. **Not yet sourced:** a distinct complete-chapter one-shot of 60–90 minutes (mandatory), a focused micro-revision of 15–20 minutes (optional), and an extended complete-chapter session of 120–150 minutes (optional).
+
+
+## Maintainer-supplied video additions · 12 December 2026
+
+- [Electrostatic Potential and Capacitance — SWAHA Series](https://www.youtube.com/watch?v=UaDP8yQ_nDU) — Next Toppers - 12th Science, Ravi Sir, 1:25:57 (86 min). This is an opening-part lesson covering potential, potential difference, point-charge potential, equipotential surfaces, potential energy and an introduction to capacitance. It is not a complete chapter one-shot.
+- [Electrostatic Potential and Capacitance — NCERT Covered](https://www.youtube.com/watch?v=IhJSYCxnfRY) — Rakshak Sir Science, Hindi/Hinglish, 2:38:13 (158 min). The lesson covers the complete NCERT chapter, but it is longer than the project's 150-minute maximum for the optional extended slot and is included only as supplemental teaching.
+
+The existing Next Toppers rapid recap remains the verified under-30-minute slot. A complete 60–90-minute one-shot, 15–20-minute focused recap and 120–150-minute extended recap remain unsourced.

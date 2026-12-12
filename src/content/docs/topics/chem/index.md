@@ -27,3 +27,4 @@ tags:
 Class XII · NCERT baseline / CHSE Odisha board scope
 
 1. [Solutions](/topics/chem/solutions/)
+2. [Chemical Kinetics](/topics/chem/chemical-kinetics/)

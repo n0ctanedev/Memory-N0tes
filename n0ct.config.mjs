@@ -88,7 +88,7 @@ const maths = [["applications-of-derivatives","Applications of Derivatives"],["i
 /** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
-const chemistry = [["solutions","Solutions"]];
+const chemistry = [["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
@@ -133,6 +133,17 @@ const config = {
           link: {
             text: 'Open chapter',
             href: '/topics/chem/solutions/',
+          },
+          endDate: '2027-02-12',
+        },
+        {
+          id: 'chapter-chem-chemical-kinetics-2026-12-12',
+          content: 'Chemistry - Chemical Kinetics is now available with CHSE notes, worked practice and separate JEE/NEET banks. Check it out.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/chem/chemical-kinetics/',
           },
           endDate: '2027-02-12',
         },

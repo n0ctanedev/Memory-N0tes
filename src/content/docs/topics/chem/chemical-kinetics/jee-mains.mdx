@@ -1,0 +1,323 @@
+---
+title: "Chemical Kinetics — JEE Main"
+description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+sidebar:
+  label: "JEE Main"
+  order: 5
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Chemical Kinetics — JEE Main
+
+20 original syllabus-matched practice questions · not PYQs. Scope follows the NTA JEE Main 2027 Chemistry syllabus.
+
+## A · Rate laws and kinetics data
+
+<Quiz id="chem-kinetics-main-01" title="Stoichiometric rate" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $3A\rightarrow2B$, the rate of formation of B is $0.18\ \mathrm{mol\,L^{-1}\,s^{-1}}$. What is the reaction rate?
+
+- [ ] 0.03
+- [ ] 0.06
+- [x] 0.09
+- [ ] 0.18
+
+---
+
+$r=(1/2)d[B]/dt=0.18/2=0.09\ \mathrm{mol\,L^{-1}\,s^{-1}}$. The answer is 0.09.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-02" title="Order from rate data" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+When [A] is doubled, the initial rate increases fourfold. When [B] is doubled with [A] fixed, the rate doubles. For $r=k[A]^m[B]^n$, find m and n.
+
+- [ ] m=1, n=2
+- [x] m=2, n=1
+- [ ] m=2, n=2
+- [ ] m=1, n=1
+
+---
+
+Doubling [A] multiplies rate by $2^m=4$, giving $m=2$. Doubling [B] multiplies rate by $2^n=2$, giving $n=1$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-03" title="Second-order rate constant" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a second-order reaction, concentration is measured in mol L$^{-1}$ and time in minutes. The unit of k is:
+
+- [ ] min$^{-1}$
+- [ ] mol L$^{-1}$ min$^{-1}$
+- [x] L mol$^{-1}$ min$^{-1}$
+- [ ] L$^2$ mol$^{-2}$ min$^{-1}$
+
+---
+
+For an overall second-order law, $[k]=C^{-1}t^{-1}$, hence L mol$^{-1}$ min$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-04" title="Rate constant calculation" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A reaction follows $r=k[A][B]$. At [A]=0.20 M and [B]=0.50 M, its rate is $2.0\times10^{-3}$ M s$^{-1}$. Find k.
+
+- [ ] $0.002\ \mathrm{L\,mol^{-1}\,s^{-1}}$
+- [x] $0.020\ \mathrm{L\,mol^{-1}\,s^{-1}}$
+- [ ] $0.20\ \mathrm{L\,mol^{-1}\,s^{-1}}$
+- [ ] $2.0\ \mathrm{L\,mol^{-1}\,s^{-1}}$
+
+---
+
+$k=r/([A][B])=0.002/(0.20\times0.50)=0.020\ \mathrm{L\,mol^{-1}\,s^{-1}}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-05" title="Overall order and units" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A rate law is $r=k[A]^{1/2}[B]^{3/2}$. The overall order and unit of k are:
+
+- [x] 2; L mol$^{-1}$ s$^{-1}$
+- [ ] 1; s$^{-1}$
+- [ ] 3; L$^2$ mol$^{-2}$ s$^{-1}$
+- [ ] 2; s$^{-1}$
+
+---
+
+The order is $1/2+3/2=2$. Therefore k has concentration$^{-1}$ time$^{-1}$ units, or L mol$^{-1}$ s$^{-1}$.
+</Quiz>
+
+## B · Integrated rate equations
+
+<Quiz id="chem-kinetics-main-06" title="Zero-order concentration" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order reaction starts with 0.80 M reactant. If k=$0.015$ M min$^{-1}$, its concentration after 20 min is:
+
+- [ ] 0.20 M
+- [ ] 0.30 M
+- [x] 0.50 M
+- [ ] 0.65 M
+
+---
+
+$[A]_t=0.80-(0.015)(20)=0.50$ M.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-07" title="Zero-order completion time" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order reaction has [A]$_0=0.36$ M and k=$0.012$ M s$^{-1}$. Time for complete consumption within this zero-order regime is:
+
+- [ ] 12 s
+- [ ] 18 s
+- [x] 30 s
+- [ ] 36 s
+
+---
+
+Set [A]$_t=0$ in $[A]_t=[A]_0-kt$. Then $t=0.36/0.012=30$ s.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-08" title="First-order rate constant from fraction" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A first-order reactant falls to 20% of its initial concentration in 50 s. Find k.
+
+- [ ] $0.0161\ \mathrm{s^{-1}}$
+- [ ] $0.0230\ \mathrm{s^{-1}}$
+- [x] $0.0322\ \mathrm{s^{-1}}$
+- [ ] $0.0460\ \mathrm{s^{-1}}$
+
+---
+
+$k=(1/50)\ln(1/0.20)=\ln5/50=1.6094/50=0.0322\ \mathrm{s^{-1}}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-09" title="First-order completion time" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A first-order reaction is 90% complete after 30 min. Its half-life is closest to:
+
+- [ ] 4.5 min
+- [ ] 6.0 min
+- [x] 9.0 min
+- [ ] 13.0 min
+
+---
+
+At 90% completion, 10% remains. $k=\ln10/30=0.07675\ \mathrm{min^{-1}}$. Thus $t_{1/2}=0.693/k\approx9.03$ min.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-10" title="Successive half-lives" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A first-order reaction has a half-life of 12 min. How long is required for 87.5% completion?
+
+- [ ] 12 min
+- [ ] 24 min
+- [x] 36 min
+- [ ] 48 min
+
+---
+
+87.5% completion means 12.5% remains, equal to $(1/2)^3$. Three half-lives are required: 36 min.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-11" title="First-order logarithmic plot" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A straight-line plot of $\log_{10}[A]$ versus time has slope $-0.030\ \mathrm{min^{-1}}$. The first-order rate constant is:
+
+- [ ] $0.0130\ \mathrm{min^{-1}}$
+- [ ] $0.030\ \mathrm{min^{-1}}$
+- [x] $0.0691\ \mathrm{min^{-1}}$
+- [ ] $0.0691\ \mathrm{s^{-1}}$
+
+---
+
+The slope is $-k/2.303$. Therefore $k=2.303(0.030)=0.0691\ \mathrm{min^{-1}}$.
+</Quiz>
+
+## C · Temperature and activation energy
+
+<Quiz id="chem-kinetics-main-12" title="Arrhenius two-temperature relation" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a reaction with $E_a=50.0\ \mathrm{kJ\,mol^{-1}}$, calculate $\ln(k_{310}/k_{300})$. Take R=8.314 J mol$^{-1}$ K$^{-1}$.
+
+- [x] 0.65
+- [ ] 1.20
+- [ ] 1.95
+- [ ] 2.50
+
+---
+
+$\ln(k_2/k_1)=E_a/R(1/300-1/310)$. This is $50000/8.314\times10/93000\approx0.646$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-13" title="Activation energy from rate ratio" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+At 300 K and 320 K, a reaction has rate constants in the ratio $k_{320}/k_{300}=4$. The activation energy is closest to:
+
+- [ ] 13.8 kJ mol$^{-1}$
+- [ ] 27.7 kJ mol$^{-1}$
+- [x] 55.3 kJ mol$^{-1}$
+- [ ] 110.6 kJ mol$^{-1}$
+
+---
+
+$E_a=R\ln4/(1/300-1/320)=8.314(1.3863)/0.00020833\approx55.3$ kJ mol$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-14" title="Arrhenius intercept" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+In a plot of $\ln k$ against $1/T$, the vertical intercept represents:
+
+- [ ] $-E_a/R$
+- [ ] $E_a$
+- [x] $\ln A$
+- [ ] $1/A$
+
+---
+
+The linearised Arrhenius expression is $\ln k=\ln A-(E_a/R)(1/T)$. Its intercept is $\ln A$.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-15" title="Activation-energy comparison" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Two reactions have the same A factor and temperature. Reaction X has lower activation energy than reaction Y. Under the Arrhenius model:
+
+- [ ] $k_X<k_Y$
+- [ ] $k_X=k_Y$
+- [x] $k_X>k_Y$
+- [ ] Their ratio cannot depend on activation energy
+
+---
+
+The exponential factor is $e^{-E_a/RT}$. A smaller activation energy gives a larger rate constant at the same temperature and A.
+</Quiz>
+
+## D · Mechanism, pressure and catalyst
+
+<Quiz id="chem-kinetics-main-16" title="Gaseous reactant pressure" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+At constant temperature, the partial pressure of a gaseous reactant is doubled. Which statement is most defensible?
+
+- [x] Its concentration in the gas phase doubles, so the rate may change according to the rate law
+- [ ] The reaction order must become two
+- [ ] The activation energy doubles
+- [ ] The equilibrium constant must double
+
+---
+
+For an ideal gas at fixed T, concentration is proportional to partial pressure. The rate response depends on the experimentally established rate law.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-17" title="Collision theory application" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A reaction is slow despite frequent collisions. Which change most directly increases the fraction of effective collisions?
+
+- [ ] Lowering temperature
+- [ ] Increasing activation energy
+- [x] Increasing temperature
+- [ ] Reducing reactant concentration
+
+---
+
+Increasing temperature raises the fraction of molecules whose collision energy meets or exceeds the activation energy. Suitable orientation is still required.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-18" title="Catalyst and rate" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A catalyst increases the rate of a reversible reaction. Which statement is correct?
+
+- [ ] It changes only the forward rate
+- [x] It lowers the barrier for both directions and equilibrium is reached faster
+- [ ] It changes the equilibrium constant
+- [ ] It changes the overall enthalpy change
+
+---
+
+Catalysis supplies an alternative route and accelerates both forward and reverse processes without changing equilibrium thermodynamics.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-19" title="Rate-limiting step" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a multistep mechanism, the observed rate is commonly controlled most strongly by:
+
+- [ ] The fastest elementary step
+- [x] The slowest step and its preceding mechanism
+- [ ] The overall stoichiometric coefficients only
+- [ ] The product with the highest molar mass
+
+---
+
+The slow step can limit the overall rate. A valid rate law still needs to be derived from the full mechanism and confirmed experimentally.
+</Quiz>
+
+<Quiz id="chem-kinetics-main-20" title="Pseudo-first-order diagnostic" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which experimental condition most plausibly makes a bimolecular hydrolysis reaction appear first-order?
+
+- [ ] Both reactants have equal, small concentrations
+- [x] Water is present as solvent in very large excess
+- [ ] The catalyst is removed
+- [ ] The temperature is reduced to zero kelvin
+
+---
+
+The excess water concentration is nearly constant during the reaction and can be absorbed into an observed rate constant.
+</Quiz>
+
+<QuizResults />

@@ -1,0 +1,325 @@
+---
+title: "Chemical Kinetics — JEE Advanced"
+description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Chemical Kinetics — JEE Advanced
+
+20 original higher-level practice questions · not PYQs. Catalysis coverage is provisionally aligned with the latest complete official 2026 syllabus; recheck when the 2027 syllabus is published.
+
+## A · Mechanistic and rate-law reasoning
+
+<Quiz id="chem-kinetics-advanced-01" title="Stoichiometric rate consistency" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $2A+3B\rightarrow4C$, at an instant $-d[A]/dt=0.12$ M s$^{-1}$. What are $-d[B]/dt$ and $d[C]/dt$?
+
+- [x] 0.18 and 0.24 M s$^{-1}$
+- [ ] 0.24 and 0.18 M s$^{-1}$
+- [ ] 0.12 and 0.24 M s$^{-1}$
+- [ ] 0.18 and 0.12 M s$^{-1}$
+
+---
+
+$r=(1/2)(0.12)=0.06$. Therefore $-d[B]/dt=3r=0.18$ and $d[C]/dt=4r=0.24$ M s$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-02" title="Partial orders" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $r=k[A]^x[B]^y$, doubling A increases rate by 8, while tripling B increases rate by 9. Find x+y.
+
+- [ ] 2
+- [ ] 3
+- [ ] 4
+- [x] 5
+
+---
+
+$2^x=8$ gives $x=3$. $3^y=9$ gives $y=2$. Overall order is 5.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-03" title="Third-order constant units" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+The rate law is $r=k[A][B]^2$. With rate units mol L$^{-1}$ s$^{-1}$, the unit of k is:
+
+- [ ] L mol$^{-1}$ s$^{-1}$
+- [x] L$^2$ mol$^{-2}$ s$^{-1}$
+- [ ] L$^3$ mol$^{-3}$ s$^{-1}$
+- [ ] s$^{-1}$
+
+---
+
+This rate law has order three, so $[k]=C^{-2}t^{-1}=\mathrm{L^2\,mol^{-2}\,s^{-1}}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-04" title="Molecularity versus order" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which statement about a termolecular elementary step is correct?
+
+- [x] Its molecularity is three; its elementary-step rate law contains three reactant concentration factors
+- [ ] Its molecularity can be zero
+- [ ] Its molecularity equals the overall order of any mechanism containing it
+- [ ] It cannot be rate-limiting
+
+---
+
+A termolecular elementary step involves three reacting species. For an elementary step, the rate law follows that step's molecular event; this does not make the overall reaction order equal to three.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-05" title="Rate-law inference" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Experimental data show that doubling [A] at fixed [B] doubles the rate, but doubling [B] at fixed [A] leaves the rate unchanged. Which rate law is consistent?
+
+- [ ] $r=k[A][B]$
+- [ ] $r=k[A]^2$
+- [x] $r=k[A]$
+- [ ] $r=k[B]$
+
+---
+
+The rate is first-order in A and zero-order in B, giving $r=k[A]$.
+</Quiz>
+
+## B · Zero-order analysis
+
+<Quiz id="chem-kinetics-advanced-06" title="Zero-order half-life calculation" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order process has [A]$_0=0.72$ M and half-life 18 min. Find k.
+
+- [ ] 0.010 M min$^{-1}$
+- [x] 0.020 M min$^{-1}$
+- [ ] 0.030 M min$^{-1}$
+- [ ] 0.040 M min$^{-1}$
+
+---
+
+$t_{1/2}=[A]_0/(2k)$, so $k=0.72/(2\times18)=0.020$ M min$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-07" title="Zero-order extrapolation" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A zero-order reaction has [A]$_0=0.48$ M and k=0.008 M s$^{-1}$. At what time does its concentration reach 0.16 M?
+
+- [ ] 20 s
+- [ ] 30 s
+- [x] 40 s
+- [ ] 60 s
+
+---
+
+$t=([A]_0-[A]_t)/k=(0.48-0.16)/0.008=40$ s.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-08" title="Zero-order graphical signature" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For a valid zero-order interval, the slope and intercept of [A] versus t are:
+
+- [ ] Slope $+k$, intercept 0
+- [x] Slope $-k$, intercept [A]$_0$
+- [ ] Slope $-k$, intercept ln[A]$_0$
+- [ ] Slope $+k$, intercept [A]$_0$
+
+---
+
+The integrated equation is $[A]_t=[A]_0-kt$, matching a straight line with slope $-k$ and intercept [A]$_0$.
+</Quiz>
+
+## C · First-order analysis
+
+<Quiz id="chem-kinetics-advanced-09" title="First-order rate constant" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A first-order sample falls from 0.80 M to 0.10 M in 30 min. Calculate k.
+
+- [ ] 0.0231 min$^{-1}$
+- [ ] 0.0462 min$^{-1}$
+- [x] 0.0693 min$^{-1}$
+- [ ] 0.0924 min$^{-1}$
+
+---
+
+$k=\ln(0.80/0.10)/30=\ln8/30=2.0794/30=0.0693$ min$^{-1}$. The correct value is 0.0693 min$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-10" title="First-order fraction after time" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A first-order reaction has half-life 8 min. What percentage remains after 24 min?
+
+- [ ] 6.25%
+- [x] 12.5%
+- [ ] 25%
+- [ ] 37.5%
+
+---
+
+24 min is three half-lives, so the fraction is $(1/2)^3=1/8=12.5\%$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-11" title="Half-life diagnostic" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A sample's first-order half-life is 15 min at a fixed temperature. If its initial concentration is tripled, its new half-life is:
+
+- [ ] 5 min
+- [x] 15 min
+- [ ] 30 min
+- [ ] 45 min
+
+---
+
+For first order, $t_{1/2}=0.693/k$, independent of initial concentration.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-12" title="Common-log slope" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A plot of $\log_{10}[A]$ against time has slope $-0.020$ s$^{-1}$. Find k.
+
+- [ ] 0.00869 s$^{-1}$
+- [ ] 0.0200 s$^{-1}$
+- [x] 0.0461 s$^{-1}$
+- [ ] 0.0921 s$^{-1}$
+
+---
+
+$k=2.303(0.020)=0.0461$ s$^{-1}$.
+</Quiz>
+
+## D · Arrhenius and reaction pathways
+
+<Quiz id="chem-kinetics-advanced-13" title="Activation energy from Arrhenius slope" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+An Arrhenius plot of ln k against 1/T has slope $-6000$ K. Using R=8.314 J mol$^{-1}$ K$^{-1}$, find Ea.
+
+- [ ] 4.99 kJ mol$^{-1}$
+- [ ] 24.9 kJ mol$^{-1}$
+- [x] 49.9 kJ mol$^{-1}$
+- [ ] 83.1 kJ mol$^{-1}$
+
+---
+
+Slope $=-E_a/R$, so $E_a=6000(8.314)=49884$ J mol$^{-1}$, or 49.9 kJ mol$^{-1}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-14" title="Temperature at rate ratio" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+For $E_a=40.0$ kJ mol$^{-1}$, the ratio $k_{320}/k_{300}$ is closest to which value? Use R=8.314 J mol$^{-1}$ K$^{-1}$.
+
+- [ ] 1.5
+- [x] 2.7
+- [ ] 3.1
+- [ ] 5.4
+
+---
+
+$\ln(k_{320}/k_{300})=40000/8.314(1/300-1/320)\approx1.003$, so the ratio is $e^{1.003}\approx2.73$.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-15" title="Catalysed pathway energy" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A catalyst lowers the activation energy by 20 kJ mol$^{-1}$ while T and A remain unchanged. The rate-constant ratio is described by:
+
+- [ ] $k_{cat}/k_{uncat}=e^{-20000/(RT)}$
+- [x] $k_{cat}/k_{uncat}=e^{20000/(RT)}$
+- [ ] $k_{cat}/k_{uncat}=20000/RT$
+- [ ] The rate constants must be equal
+
+---
+
+From Arrhenius, reducing Ea by $\Delta E_a$ increases k by $\exp(\Delta E_a/RT)$ if A is unchanged.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-16" title="Catalyst properties" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which pair of terms describes how fast and how selectively a solid catalyst works?
+
+- [ ] Activation and molecularity
+- [x] Activity and selectivity
+- [ ] Order and half-life
+- [ ] Frequency and stoichiometry
+
+---
+
+Activity describes rate enhancement. Selectivity describes preference for a desired product or reaction pathway.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-17" title="Enzyme mechanism" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which sequence represents the simplified enzyme-catalysed pathway?
+
+- [ ] $E+P\rightarrow ES\rightarrow S$
+- [x] $E+S\rightleftharpoons ES\rightarrow E+P$
+- [ ] $S\rightarrow E+P$
+- [ ] $E\rightarrow E+S+P$
+
+---
+
+The enzyme binds substrate reversibly to form ES, then product is released and enzyme is regenerated.
+</Quiz>
+
+## E · Collision theory and mechanisms
+
+<Quiz id="chem-kinetics-advanced-18" title="Effective collision requirement" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+Which statement is necessary for a collision to be effective in the elementary collision model?
+
+- [ ] Only high frequency is sufficient
+- [x] Energy at least Ea and suitable orientation
+- [ ] Only a catalyst must be present
+- [ ] Reactants must have identical molecular masses
+
+---
+
+Both sufficient collision energy and an appropriate orientation are required to produce products.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-19" title="Slow-step inference" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A proposed multistep mechanism has a slow first step followed by a very fast second step. Which qualitative inference is reasonable?
+
+- [x] The first step may control the observed rate
+- [ ] The second step must set the rate
+- [ ] The overall order is always two
+- [ ] Molecularity of the overall reaction is two
+
+---
+
+A slow elementary step can act as the rate-limiting step, though a correct quantitative rate law must consider the full mechanism.
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-20" title="Catalyst and equilibrium" autoNumber={true} autoSubmit={true}>
+**Original practice · not a PYQ.**
+
+A reversible reaction reaches equilibrium faster after catalyst addition. Which quantities stay unchanged at fixed temperature?
+
+- [ ] Forward and reverse rates at every instant
+- [x] Equilibrium constant and equilibrium composition
+- [ ] Activation energy of both pathways
+- [ ] Time needed to reach equilibrium
+
+---
+
+A catalyst changes kinetics, not the thermodynamic equilibrium constant or equilibrium composition. Both directions are accelerated.
+</Quiz>
+
+<QuizResults />
