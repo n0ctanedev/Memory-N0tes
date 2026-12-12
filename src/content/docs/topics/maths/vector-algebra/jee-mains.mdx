@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — JEE Main"
-description: "JEE Main verified PYQs and original probable practice in native interactive quizzes"
+description: "JEE Main Vector Algebra PYQs and original practice in native interactive quizzes."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -11,94 +11,410 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Vector Algebra — JEE Main
 
-Verified JEE Main vector PYQs and original probable practice. Native quizzes reveal worked explanations only after submission. **Marking: +4 / −1 / 0.**
+**Scope:** vectors and scalars, components in two and three dimensions, addition, scalar multiplication, dot product and cross product. The current JEE Main syllabus treats these as the vector unit; scalar and vector triple products are not included here.
+
+Each question is a single-correct or numerical-response item. The three historical items are labelled with their reported paper session; the remaining questions are original practice, not PYQs.
 
 ## Verified previous-year questions
 
-<Quiz id="math-vector-algebra-main-pyq-1" title="2026 · 08 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
+<Quiz id="math-vector-algebra-main-pyq-1" title="2026 · 08 April · Shift 2">
+**Verified PYQ · JEE Main 2026 · 08 April · Shift 2**
 
-Let a=4i−j+3k, b=10i+2j−k and c satisfy 2(a×b)+3(b×c)=0 and a·c=15. Find c·(i+j−3k).
+Let $\vec a=4\hat i-\hat j+3\hat k$, $\vec b=10\hat i+2\hat j-\hat k$ and $\vec c$ satisfy
 
-- [ ] −6
-- [x] −5
-- [ ] −4
-- [ ] −3
+$
+2(\vec a\times\vec b)+3(\vec b\times\vec c)=\vec0,\qquad \vec a\cdot\vec c=15.
+$
 
----
+Find $\vec c\cdot(\hat i+\hat j-3\hat k)$.
 
-The cross-product equation gives (2a−3c)×b=0, so 3c=2a−λb. Dotting with a and using a·c=15 gives λ=1/5. For v=i+j−3k, a·v=−6 and b·v=15, so 3c·v=−12−3=−15. Thus c·v=−5.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-pyq-2" title="2026 · 06 Apr · Shift 2">
-**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 2](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
-
-For a=2i+3j+3k and b=6i+3j+3k, find the square of the area of the triangle whose adjacent side vectors are 2a+3b and a−b.
-
-- [ ] 450
-- [ ] 900
-- [x] 1800
-- [ ] 2400
+- [ ] $-6$
+- [x] $-5$
+- [ ] $-4$
+- [ ] $-3$
 
 ---
 
-(2a+3b)×(a−b)=−5(a×b). Here a×b=12j−12k, so |a×b|²=288. The triangle area is (5/2)|a×b| and its square is (25/4)×288=1800.
+Since $\vec b\times\vec c=-\vec c\times\vec b$,
+
+$
+(2\vec a-3\vec c)\times\vec b=\vec0.
+$
+
+Therefore $3\vec c=2\vec a-\lambda\vec b$ for some scalar $\lambda$. Dot with $\vec a$:
+
+$
+45=2|\vec a|^2-\lambda(\vec a\cdot\vec b)
+=52-35\lambda,
+$
+
+so $\lambda=1/5$. With $\vec v=\hat i+\hat j-3\hat k$, $\vec a\cdot\vec v=-6$ and $\vec b\cdot\vec v=15$. Hence
+
+$
+3\vec c\cdot\vec v=2(-6)-\frac15(15)=-15
+$
+
+and the answer is $\boxed{-5}$.
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-pyq-3" title="2026 · 06 Apr · Shift 1">
-**[Verified PYQ · JEE Main 2026 · 06 Apr · Shift 1](https://www.molsynapse.com/maths/jee-main/vector-algebra/)**
+<Quiz id="math-vector-algebra-main-pyq-2" title="2026 · 06 April · Shift 2">
+**Verified PYQ · JEE Main 2026 · 06 April · Shift 2**
 
-If a=i+j+k, b=j−k and c satisfy a×c=b and a·c=3, find c·(a−2b).
+For $\vec a=2\hat i+3\hat j+3\hat k$ and $\vec b=6\hat i+3\hat j+3\hat k$, find the square of the area of the triangle whose two adjacent side vectors are $2\vec a+3\vec b$ and $\vec a-\vec b$.
+
+- [ ] $450$
+- [ ] $900$
+- [x] $1800$
+- [ ] $2400$
+
+---
+
+$
+(2\vec a+3\vec b)\times(\vec a-\vec b)=-5(\vec a\times\vec b).
+$
+
+Also $\vec a\times\vec b=12\hat j-12\hat k$, so $|\vec a\times\vec b|^2=288$. The triangle area is $\frac52|\vec a\times\vec b|$. Its square is
+
+$
+\frac{25}{4}\times288=\boxed{1800}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-pyq-3" title="2026 · 06 April · Shift 1">
+**Verified PYQ · JEE Main 2026 · 06 April · Shift 1**
+
+If $\vec a=\hat i+\hat j+\hat k$, $\vec b=\hat j-\hat k$, and $\vec c$ satisfies $\vec a\times\vec c=\vec b$ and $\vec a\cdot\vec c=3$, find $\vec c\cdot(\vec a-2\vec b)$.
 
 [[3]]
 
 ---
 
-Since b=a×c, b is perpendicular to c, hence b·c=0. Therefore c·(a−2b)=a·c−2b·c=3.
+Since $\vec b=\vec a\times\vec c$, $\vec b$ is perpendicular to $\vec c$, so $\vec b\cdot\vec c=0$. Thus
+
+$
+\vec c\cdot(\vec a-2\vec b)=\vec a\cdot\vec c-2\vec b\cdot\vec c
+=\boxed{3}.
+$
 </Quiz>
 
 ## Original probable practice — not PYQs
 
-<Quiz id="math-vector-algebra-main-prob-1" title="Dot product">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-vector-algebra-main-practice-04" title="Dot product in three dimensions">
+**Original practice — not a PYQ.**
 
-Find the dot product of a=(1,2,2) and b=(2,1,0).
+For $\vec a=2\hat i-\hat j+2\hat k$ and $\vec b=\hat i+2\hat j-2\hat k$, find $\vec a\cdot\vec b$.
 
-- [ ] 2
-- [ ] 3
-- [x] 4
-- [ ] 5
-
----
-
-a·b=1·2+2·1+2·0=4.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-prob-2" title="Cross product">
-**Original probable practice — not a PYQ.**
-
-Find |(1,0,0)×(0,2,0)|.
-
-- [ ] 0
-- [ ] 1
-- [x] 2
-- [ ] 4
+- [ ] $-2$
+- [x] $-4$
+- [ ] $2$
+- [ ] $4$
 
 ---
 
-The vectors are perpendicular. The cross-product magnitude is |a||b|sin90°=1·2=2.
+$
+\vec a\cdot\vec b=2(1)+(-1)(2)+2(-2)=2-2-4=\boxed{-4}.
+$
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-prob-3" title="Scalar triple product">
-**Original probable practice — not a PYQ.**
+<Quiz id="math-vector-algebra-main-practice-05" title="Angle using the dot product">
+**Original practice — not a PYQ.**
 
-For a=(1,0,0), b=(0,1,0), c=(0,0,3), find |a·(b×c)|.
+Find the angle between $\vec a=\hat i+\hat j$ and $\vec b=\hat i+\hat k$.
+
+- [ ] $30^\circ$
+- [ ] $45^\circ$
+- [x] $60^\circ$
+- [ ] $90^\circ$
+
+---
+
+$\vec a\cdot\vec b=1$ and $|\vec a|=|\vec b|=\sqrt2$. Hence
+
+$
+\cos\theta=\frac{1}{2}
+\quad\Longrightarrow\quad
+\boxed{\theta=60^\circ}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-06" title="Vector projection">
+**Original practice — not a PYQ.**
+
+Find the vector projection of $\vec a=2\hat i+\hat k$ on $\vec b=\hat i+2\hat j+2\hat k$.
+
+- [ ] $\frac29(\hat i+2\hat j+2\hat k)$
+- [x] $\frac49(\hat i+2\hat j+2\hat k)$
+- [ ] $\frac43(\hat i+2\hat j+2\hat k)$
+- [ ] $4(\hat i+2\hat j+2\hat k)$
+
+---
+
+$\vec a\cdot\vec b=2+2=4$ and $|\vec b|^2=1+4+4=9$. Therefore
+
+$
+\operatorname{proj}_{\vec b}\vec a
+=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b
+=\boxed{\frac49(\hat i+2\hat j+2\hat k)}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-07" title="Cross product by components">
+**Original practice — not a PYQ.**
+
+If $\vec a=2\hat i+\hat j-\hat k$ and $\vec b=\hat i+2\hat k$, find $\vec a\times\vec b$.
+
+- [ ] $2\hat i-5\hat j+3\hat k$
+- [x] $2\hat i-5\hat j+3\hat k$
+- [ ] $-2\hat i+5\hat j-3\hat k$
+- [ ] $2\hat i+5\hat j+3\hat k$
+
+---
+
+The determinant expansion gives
+
+$
+\begin{aligned}
+\vec a\times\vec b
+&=\begin{vmatrix}
+\hat i&\hat j&\hat k\\
+2&1&-1\\
+1&0&2
+\end{vmatrix}\\
+&=2\hat i-5\hat j-\hat k.
+\end{aligned}
+$
+
+Correct result: $\boxed{2\hat i-5\hat j-\hat k}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-08" title="Magnitude of a cross product">
+**Original practice — not a PYQ.**
+
+For $\vec a=\hat i+2\hat j+2\hat k$ and $\vec b=2\hat i+\hat j+2\hat k$, find $|\vec a\times\vec b|$.
+
+- [ ] $3$
+- [ ] $4$
+- [x] $\sqrt{17}$
+- [ ] $17$
+
+---
+
+$|\vec a|^2=|\vec b|^2=9$ and $\vec a\cdot\vec b=8$. Using
+
+$
+|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2,
+$
+
+we get $81-64=17$. Thus the magnitude is $\boxed{\sqrt{17}}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-09" title="Area of a triangle">
+**Original practice — not a PYQ.**
+
+Two sides of a triangle from one vertex are $\vec a=3\hat i+\hat j$ and $\vec b=\hat i+2\hat j$. Find its area.
+
+- [ ] $2$
+- [ ] $3$
+- [x] $\frac52$
+- [ ] $5$
+
+---
+
+$
+\vec a\times\vec b=(3\cdot2-1\cdot1)\hat k=5\hat k.
+$
+
+The triangle area is half the parallelogram area:
+
+$
+\boxed{A=\frac12|\vec a\times\vec b|=\frac52}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-10" title="Magnitude of vector addition">
+**Original practice — not a PYQ.**
+
+For $\vec a=2\hat i+\hat j$ and $\vec b=-\hat i+3\hat j+2\hat k$, find $|\vec a+\vec b|$.
+
+- [ ] $\sqrt{13}$
+- [ ] $\sqrt{17}$
+- [x] $\sqrt{21}$
+- [ ] $7$
+
+---
+
+$\vec a+\vec b=\hat i+4\hat j+2\hat k$. Hence
+
+$
+|\vec a+\vec b|=\sqrt{1+16+4}=\boxed{\sqrt{21}}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-11" title="Orthogonality parameter">
+**Original practice — not a PYQ.**
+
+Find $t$ such that $\vec a=\hat i+t\hat j+2\hat k$ is perpendicular to $\vec b=2\hat i-\hat j+\hat k$.
+
+[[4]]
+
+---
+
+$
+\vec a\cdot\vec b=2-t+2=4-t.
+$
+
+Set the dot product to zero. Therefore $\boxed{t=4}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-12" title="Parallel-vector parameter">
+**Original practice — not a PYQ.**
+
+For which value of $\lambda$ are $\vec a=\lambda\hat i+2\hat j-\hat k$ and $\vec b=2\hat i+4\hat j-2\hat k$ parallel?
+
+[[1]]
+
+---
+
+The second vector is twice $(\hat i+2\hat j-\hat k)$. Therefore the first vector must be $(\hat i+2\hat j-\hat k)$, giving $\boxed{\lambda=1}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-13" title="Dot product from sum and difference">
+**Original practice — not a PYQ.**
+
+If $|\vec a+\vec b|=5$ and $|\vec a-\vec b|=3$, find $\vec a\cdot\vec b$.
+
+[[4]]
+
+---
+
+$
+|\vec a+\vec b|^2-|\vec a-\vec b|^2=4\vec a\cdot\vec b.
+$
+
+Thus $25-9=4\vec a\cdot\vec b$, so $\boxed{\vec a\cdot\vec b=4}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-14" title="Dot product at an obtuse angle">
+**Original practice — not a PYQ.**
+
+If $|\vec a|=2$, $|\vec b|=3$ and their included angle is $120^\circ$, find $\vec a\cdot\vec b$.
+
+- [ ] $3$
+- [ ] $-6$
+- [x] $-3$
+- [ ] $3\sqrt3$
+
+---
+
+$
+\vec a\cdot\vec b=|\vec a||\vec b|\cos120^\circ
+=6\left(-\frac12\right)=\boxed{-3}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-15" title="Angle from cross-product magnitude">
+**Original practice — not a PYQ.**
+
+For two non-zero vectors, $|\vec a\times\vec b|=|\vec a||\vec b|$. What is the angle between them?
+
+- [ ] $0^\circ$
+- [x] $90^\circ$
+- [ ] $180^\circ$
+- [ ] $45^\circ$
+
+---
+
+$\sin\theta=1$. For the angle between two vectors, $0\le\theta\le\pi$, so $\boxed{\theta=90^\circ}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-16" title="Distributive property of cross product">
+**Original practice — not a PYQ.**
+
+Which identity is correct?
+
+- [ ] $\vec a\times(\vec b+\vec c)=\vec a\times\vec b-\vec a\times\vec c$
+- [x] $\vec a\times(\vec b+\vec c)=\vec a\times\vec b+\vec a\times\vec c$
+- [ ] $\vec a\times(\vec b+\vec c)=\vec b\times\vec c$
+- [ ] $\vec a\times(\vec b+\vec c)=\vec0$
+
+---
+
+The cross product is distributive over vector addition. The order of the factors remains unchanged.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-17" title="Cross product of a pair of vectors">
+**Original practice — not a PYQ.**
+
+For $\vec a=\hat i+\hat j$ and $\vec b=\hat i+\hat k$, find $|\vec a\times\vec b|$.
+
+- [ ] $1$
+- [ ] $\sqrt2$
+- [x] $\sqrt3$
+- [ ] $2$
+
+---
+
+$
+\vec a\times\vec b
+=\hat i-\hat j-\hat k.
+$
+
+Its magnitude is $\sqrt{1+1+1}=\boxed{\sqrt3}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-18" title="Diagram-based area">
+**Original practice — not a PYQ.**
+
+![Two perpendicular vectors a = 3i and b = 4j from the origin, forming adjacent sides of a rectangle.](./assets/orthogonal-vectors.svg)
+
+The diagram shows two perpendicular vectors $\vec a=3\hat i$ and $\vec b=4\hat j$. Find the area of their parallelogram.
+
+[[12]]
+
+---
+
+The angle is $90^\circ$. Thus
+
+$
+A=|\vec a\times\vec b|
+=|\vec a||\vec b|\sin90^\circ
+=3\cdot4=\boxed{12}.
+$
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-19" title="Unknown component from dot product">
+**Original practice — not a PYQ.**
+
+If $(2\hat i+\lambda\hat j+\hat k)\cdot(\hat i+2\hat j-3\hat k)=7$, find $\lambda$.
 
 [[3]]
 
 ---
 
-b×c=(3,0,0), so a·(b×c)=3 and its absolute value is 3.
+$
+2+2\lambda-3=7
+\quad\Longrightarrow\quad
+2\lambda=8.
+$
+
+Therefore $\boxed{\lambda=4}$.
+</Quiz>
+
+<Quiz id="math-vector-algebra-main-practice-20" title="Cross-product magnitude from orthogonal directions">
+**Original practice — not a PYQ.**
+
+If $\vec a=2\hat i+2\hat j$ and $\vec b=3\hat i-3\hat j$, find $|\vec a\times\vec b|$.
+
+[[12]]
+
+---
+
+$
+\vec a\times\vec b
+=(2)(-3)-(2)(3)=-12
+$
+
+in the $\hat k$ direction. Its magnitude is $\boxed{12}$.
 </Quiz>
 
 ## Results and marking
@@ -106,6 +422,6 @@ b×c=(3,0,0), so a·(b×c)=3 and its absolute value is 3.
 <QuizResults />
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-Raw marks are calculated from native Starlight Quiz results. They are not a percentile, rank or normalisation estimate.
+The raw score is calculated from native quiz results. It is not a percentile, rank or normalisation estimate.
 
-**PYQ source:** [Chapter-wise JEE Main archive and worked solutions](https://www.molsynapse.com/maths/jee-main/vector-algebra/) · [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+**PYQ locator:** [Chapter-wise JEE Main Vector Algebra questions](https://www.molsynapse.com/maths/jee-main/vector-algebra/) · [Official NTA JEE Main syllabus and documents](https://jeemain.nta.nic.in/documents/).
