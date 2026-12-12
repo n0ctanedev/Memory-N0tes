@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Right-hand rule for the vector product</title>
+  <desc id="desc">Vectors a and b lie in the xy plane with angle theta between them. Their cross product is perpendicular to the plane and points along positive z for the shown order.</desc>
+  <defs>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2ACFFF"/></marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#FF76C8"/></marker>
+    <marker id="arr-z" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#A78BFA"/></marker>
+  </defs>
+  <rect width="720" height="420" rx="22" fill="#0B1020"/>
+  <g stroke="#26334C" stroke-width="1">
+    <path d="M55 85H665 M55 145H665 M55 205H665 M55 265H665 M55 325H665 M55 385H665"/>
+    <path d="M100 55V380 M160 55V380 M220 55V380 M280 55V380 M340 55V380 M400 55V380 M460 55V380 M520 55V380 M580 55V380 M640 55V380"/>
+  </g>
+  <g stroke="#71809E" stroke-width="2"><path d="M85 290H520"/><path d="M120 350V70"/></g>
+  <g fill="#AAB8D5" font-family="Inter,Arial,sans-serif" font-size="16"><text x="530" y="295">x</text><text x="105" y="62">y</text></g>
+  <path d="M120 290 L415 290" stroke="#2ACFFF" stroke-width="6" stroke-linecap="round" marker-end="url(#arr-a)"/>
+  <path d="M120 290 L340 120" stroke="#FF76C8" stroke-width="6" stroke-linecap="round" marker-end="url(#arr-b)"/>
+  <path d="M120 290 L120 86" stroke="#A78BFA" stroke-width="5" stroke-linecap="round" marker-end="url(#arr-z)"/>
+  <path d="M177 290 A57 57 0 0 0 165 255" fill="none" stroke="#FFD27A" stroke-width="3"/>
+  <circle cx="120" cy="290" r="6" fill="#FFFFFF"/>
+  <g font-family="Inter,Arial,sans-serif" font-weight="600" font-size="23">
+    <text x="428" y="300" fill="#2ACFFF">a</text>
+    <text x="350" y="112" fill="#FF76C8">b</text>
+    <text x="137" y="91" fill="#A78BFA">a × b</text>
+    <text x="183" y="260" fill="#FFD27A">θ</text>
+    <text x="92" y="320" fill="#E8ECFF" font-size="18">O</text>
+  </g>
+  <g transform="translate(490 95)">
+    <circle cx="70" cy="68" r="38" fill="#151D32" stroke="#A78BFA" stroke-width="3"/>
+    <circle cx="70" cy="68" r="9" fill="#A78BFA"/>
+    <text x="70" y="125" text-anchor="middle" fill="#C9BBFF" font-family="Inter,Arial,sans-serif" font-size="16">+z (out of plane)</text>
+  </g>
+  <text x="55" y="390" fill="#AAB8D5" font-family="Inter,Arial,sans-serif" font-size="14">Reverse the order and the perpendicular direction changes sign.</text>
+</svg>

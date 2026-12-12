@@ -1,0 +1,467 @@
+---
+title: "Vector Algebra"
+description: "Odisha CHSE Class XII Mathematics notes on vectors, components, scalar and vector products, and their geometric applications."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Vector algebra"
+  - "Vectors and scalars"
+  - "Magnitude and unit vectors"
+  - "Direction cosines"
+  - "Direction ratios"
+  - "Position vectors"
+  - "Vector components"
+  - "Vector addition"
+  - "Scalar multiplication"
+  - "Section formula"
+  - "Dot product"
+  - "Angle between vectors"
+  - "Vector projections"
+  - "Cross product"
+  - "Right-hand rule"
+  - "Area by cross product"
+  - "Scalar triple product"
+  - "Coplanarity"
+  - "Vector triple product"
+  - "Parallelepiped volume"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Vector Algebra
+
+<small>Elements of Mathematics · Class XII · Part II · Chapter 12 · Odisha CHSE</small>
+
+<div class="revision-video-tabs revision-video-tabs--vector-algebra">
+  <Tabs syncKey="vector-algebra-revision-video">
+    <TabItem label="PW JEE English">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/9b1CiCUpW5U"
+          title="Vector Algebra Class 12 — Complete JEE Maths One Shot in Pure English by Deependra Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Full JEE-focused chapter session · Deependra Sir · official PW JEE English · approximately 282 min, based on the final chapter timestamp. Includes triple products and other entrance extensions; use the CHSE scope labels below to select board-relevant portions.</small>
+
+      [Watch on YouTube](https://www.youtube.com/watch?v=9b1CiCUpW5U)
+    </TabItem>
+  </Tabs>
+</div>
+<small>No approved quick or mid-length Vector Algebra revision video with a verifiable runtime was found in the permitted teacher/channel list. This page keeps the verified full session rather than filling the missing slots with an unapproved channel.</small>
+
+[Formula sheet](/topics/maths/vector-algebra/formula-sheet/) · [Boards Questions](/topics/maths/vector-algebra/boards-questions/) · [General MCQ](/topics/maths/vector-algebra/general-mcq/)
+
+## Chapter map
+
+- [Scalars, vectors and notation](#scalars-vectors-and-notation)
+- [Magnitude, unit vectors and direction](#magnitude-unit-vectors-and-direction)
+- [Position vectors and components](#position-vectors-and-components)
+- [Vector types and operations](#vector-types-and-operations)
+- [Section formula](#section-formula)
+- [Scalar product and projections](#scalar-product-and-projections)
+- [Vector product and area](#vector-product-and-area)
+- [Elements / JEE Advanced extension](#elements-and-jee-advanced-extension)
+- [Final revision map](#final-revision-map)
+
+## CHSE syllabus scope
+
+The CHSE Class XII Mathematics syllabus covers vectors and scalars; magnitude and direction; direction cosines and direction ratios; equal, unit, zero, parallel and collinear vectors; position vectors; negative vectors; components; addition; multiplication by a scalar; internal/external section formula; and the definitions, geometrical interpretations, properties and applications of the scalar (dot) and vector (cross) products.
+
+**Keep the chapter boundary clear:** equations of lines and planes, shortest distance, and other 3D-geometry results belong to the separate Three-Dimensional Geometry unit. Scalar and vector triple products, coplanarity tests based on the scalar triple product and volume formulae are retained in a clearly marked Elements / JEE Advanced extension section, not presented as CHSE or JEE Main core.
+
+## Scalars, vectors and notation
+
+A **scalar** has magnitude only (for example, mass, time or temperature). A **vector** has both magnitude and direction (for example, displacement, velocity or force).
+
+- Write a vector as $\vec a$ and its magnitude as $|\vec a|$.
+- A vector is unchanged by a parallel translation: its magnitude and direction matter, not the point where its arrow is drawn.
+- The zero vector $\vec 0$ has magnitude zero; its direction is not defined.
+- The negative vector $-\vec a$ has the same magnitude as $\vec a$ and the opposite direction.
+
+A vector in three-dimensional Cartesian form is written using mutually perpendicular unit vectors $\hat i,\hat j,\hat k$.
+
+## Magnitude, unit vectors and direction
+
+Let
+$\vec a=a_1\hat i+a_2\hat j+a_3\hat k$
+and let $a=|\vec a|$.
+
+{/* reference-formula */}
+$
+\boxed{|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}}
+$
+
+For $\vec a\ne\vec0$, the unit vector in its direction is
+
+{/* reference-formula */}
+$
+\boxed{\hat a=\frac{\vec a}{|\vec a|}}
+$
+
+A unit vector has magnitude $1$. Multiplying a non-zero vector by a positive scalar preserves its direction; multiplying by a negative scalar reverses it.
+
+### Direction cosines
+
+If $\alpha,\beta,\gamma$ are the angles a non-zero vector makes with the positive $x,y,z$ axes, its direction cosines are
+
+$
+l=\cos\alpha,\qquad m=\cos\beta,\qquad n=\cos\gamma.
+$
+
+For $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$,
+
+{/* reference-formula */}
+$
+\boxed{l=\frac{a_1}{|\vec a|},\qquad m=\frac{a_2}{|\vec a|},\qquad n=\frac{a_3}{|\vec a|}}
+$
+
+Because the direction cosines are the components of a unit vector,
+
+{/* reference-formula */}
+$
+\boxed{l^2+m^2+n^2=1}
+$
+
+### Direction ratios
+
+Any three numbers proportional to the components of a non-zero vector are its direction ratios. If $p,q,r$ are direction ratios, their corresponding direction cosines are
+
+$
+\begin{aligned}
+l&=\frac{p}{\sqrt{p^2+q^2+r^2}},\\
+m&=\frac{q}{\sqrt{p^2+q^2+r^2}},\\
+n&=\frac{r}{\sqrt{p^2+q^2+r^2}}.
+\end{aligned}
+$
+
+Direction ratios are not unique: any non-zero common multiple gives the same direction.
+
+## Position vectors and components
+
+The position vector of a point $P(x,y,z)$ measured from the origin $O$ is
+
+{/* reference-formula */}
+$
+\boxed{\overrightarrow{OP}=x\hat i+y\hat j+z\hat k}
+$
+
+For points $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$, subtract the position vector of the initial point from that of the terminal point:
+
+{/* reference-formula */}
+$
+\boxed{\overrightarrow{AB}=(x_2-x_1)\hat i+(y_2-y_1)\hat j+(z_2-z_1)\hat k}
+$
+
+Its magnitude gives the distance between the points:
+
+{/* reference-formula */}
+$
+\boxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}}
+$
+
+If $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$, then $a_1,a_2,a_3$ are its scalar components and $a_1\hat i,a_2\hat j,a_3\hat k$ are its component vectors.
+
+## Vector types and operations
+
+| Type | Meaning |
+|---|---|
+| Zero | Magnitude $0$; direction undefined |
+| Unit | Magnitude $1$ |
+| Equal | Same magnitude and same direction |
+| Negative | Same magnitude, opposite direction |
+| Parallel | Directions are parallel; one vector is a scalar multiple of the other |
+| Collinear | Represented along the same or parallel lines |
+| Coinitial | Same initial point |
+| Coplanar | They can be represented in one plane |
+
+### Addition and subtraction
+
+Add corresponding components. For
+$\vec a=a_1\hat i+a_2\hat j+a_3\hat k$ and
+$\vec b=b_1\hat i+b_2\hat j+b_3\hat k$,
+
+{/* reference-formula */}
+$
+\boxed{\vec a+\vec b=(a_1+b_1)\hat i+(a_2+b_2)\hat j+(a_3+b_3)\hat k}
+$
+
+{/* reference-formula */}
+$
+\boxed{\vec a-\vec b=(a_1-b_1)\hat i+(a_2-b_2)\hat j+(a_3-b_3)\hat k}
+$
+
+Geometrically, use the triangle (head-to-tail) rule or the parallelogram rule. The diagonal from the common initial point represents $\vec a+\vec b$.
+
+![Parallelogram rule of vector addition: two vectors from a common origin, their translated copies and the diagonal resultant.](./assets/vector-parallelogram.svg)
+
+Vector addition is commutative and associative:
+
+{/* reference-formula */}
+$
+\boxed{\vec a+\vec b=\vec b+\vec a,\qquad (\vec a+\vec b)+\vec c=\vec a+(\vec b+\vec c)}
+$
+
+### Multiplication by a scalar
+
+For a real scalar $\lambda$,
+
+{/* reference-formula */}
+$
+\boxed{|\lambda\vec a|=|\lambda|\,|\vec a|}
+$
+
+and
+
+{/* reference-formula */}
+$
+\boxed{\lambda(\vec a+\vec b)=\lambda\vec a+\lambda\vec b}
+$
+
+For $\lambda>0$ direction is preserved; for $\lambda<0$ it is reversed; for $\lambda=0$ the result is $\vec0$.
+
+## Section formula
+
+Let $\vec a,\vec b$ be the position vectors of $A,B$. Suppose $P$ divides $AB$ in the ratio $AP:PB=m:n$, with $m,n>0$.
+
+### Internal division
+
+The coefficient of $\vec a$ is the opposite segment $PB=n$; the coefficient of $\vec b$ is $AP=m$.
+
+{/* reference-formula */}
+$
+\boxed{\vec p=\frac{n\vec a+m\vec b}{m+n}}
+$
+
+### External division
+
+For external division in the directed ratio $AP:PB=m:n$,
+
+{/* reference-formula */}
+$
+\boxed{\vec p=\frac{m\vec b-n\vec a}{m-n},\qquad m\ne n}
+$
+
+The external formula is undefined for $m=n$, corresponding to a point at infinity on the parallel external direction.
+
+## Scalar product and projections
+
+The **scalar product** (dot product) of vectors $\vec a,\vec b$ with angle $\theta$ between them is a scalar:
+
+{/* reference-formula */}
+$
+\boxed{\vec a\cdot\vec b=|\vec a|\,|\vec b|\cos\theta}
+$
+
+For components,
+
+{/* reference-formula */}
+$
+\boxed{\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3}
+$
+
+Basis-vector rules:
+
+$
+\begin{gathered}
+\hat i\cdot\hat i=\hat j\cdot\hat j=\hat k\cdot\hat k=1,\qquad\\
+\hat i\cdot\hat j=\hat j\cdot\hat k=\hat k\cdot\hat i=0.
+\end{gathered}
+$
+
+Important properties:
+
+- $\vec a\cdot\vec b=\vec b\cdot\vec a$ (commutative).
+- $\vec a\cdot(\vec b+\vec c)=\vec a\cdot\vec b+\vec a\cdot\vec c$ (distributive).
+- $\vec a\cdot\vec a=|\vec a|^2$.
+- For non-zero vectors, $\vec a\cdot\vec b=0$ exactly when they are perpendicular.
+
+### Angle between two non-zero vectors
+
+Rearrange the dot-product definition:
+
+{/* reference-formula */}
+$
+\boxed{\cos\theta=\frac{\vec a\cdot\vec b}{|\vec a|\,|\vec b|}}
+$
+
+Here $0\le\theta\le\pi$. Check that both vectors are non-zero before using this formula.
+
+### Projections
+
+The scalar projection (signed component) of $\vec a$ on the direction of non-zero $\vec b$ is
+
+{/* reference-formula */}
+$
+\boxed{\operatorname{comp}_{\vec b}\vec a=\frac{\vec a\cdot\vec b}{|\vec b|}}
+$
+
+The vector projection of $\vec a$ on $\vec b$ is
+
+{/* reference-formula */}
+$
+\boxed{\operatorname{proj}_{\vec b}\vec a=\frac{\vec a\cdot\vec b}{|\vec b|^2}\,\vec b}
+$
+
+The scalar projection is negative when the angle is obtuse. The vector projection points along or opposite to $\vec b$ according to that sign. Both expressions require $\vec b\ne\vec0$.
+
+## Vector product and area
+
+The **vector product** (cross product) is a vector perpendicular to both non-parallel factors. Its magnitude is
+
+{/* reference-formula */}
+$
+\boxed{|\vec a\times\vec b|=|\vec a|\,|\vec b|\sin\theta}
+$
+
+Its direction is given by the right-hand rule: curl the fingers from $\vec a$ toward $\vec b$ through the smaller angle; the thumb gives the direction of $\vec a\times\vec b$.
+
+![Right-hand rule for the vector product: a and b lie in the xy-plane and a cross b points along the positive z direction.](./assets/vector-cross-product.svg)
+
+### Component and determinant forms
+
+For $\vec a=a_1\hat i+a_2\hat j+a_3\hat k$ and $\vec b=b_1\hat i+b_2\hat j+b_3\hat k$,
+
+$
+\vec a\times\vec b=
+\begin{vmatrix}
+\hat i&\hat j&\hat k\\
+a_1&a_2&a_3\\
+b_1&b_2&b_3
+\end{vmatrix}.
+$
+
+Expanding along the first row gives
+
+{/* reference-formula */}
+$
+\boxed{\begin{aligned}
+\vec a\times\vec b={}&(a_2b_3-a_3b_2)\hat i\\
+&-(a_1b_3-a_3b_1)\hat j\\
+&+(a_1b_2-a_2b_1)\hat k
+\end{aligned}}
+$
+
+Basis products:
+
+$
+\begin{aligned}
+\hat i\times\hat j&=\hat k,& \hat j\times\hat k&=\hat i,& \hat k\times\hat i&=\hat j,\\
+\hat j\times\hat i&=-\hat k,& \hat k\times\hat j&=-\hat i,& \hat i\times\hat k&=-\hat j.
+\end{aligned}
+$
+
+Properties:
+
+- $\vec a\times\vec b=-(\vec b\times\vec a)$ (anti-commutative).
+- $\vec a\times(\vec b+\vec c)=\vec a\times\vec b+\vec a\times\vec c$.
+- $\vec a\times\vec a=\vec0$.
+- For non-zero vectors, $\vec a\times\vec b=\vec0$ exactly when they are parallel.
+
+### Area interpretation
+
+The parallelogram with adjacent side vectors $\vec a,\vec b$ has area
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{parallelogram}}=|\vec a\times\vec b|}
+$
+
+The triangle formed by the same two vectors has half that area:
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{triangle}}=\frac12|\vec a\times\vec b|}
+$
+
+The cross-product magnitude is never negative. If the vectors are parallel, the area is zero.
+
+## Elements and JEE Advanced extension
+
+The following topics are useful for the Elements text and JEE Advanced, but they are **not part of the CHSE Vector Algebra core list or the published JEE Main 2027 vector unit**. Keep them separate during board revision. The JEE Advanced 2027 syllabus page should be checked again when its new syllabus is published.
+
+### Scalar triple product
+
+Define the scalar triple product by
+
+{/* reference-formula */}
+$
+\boxed{[\vec a,\vec b,\vec c]=\vec a\cdot(\vec b\times\vec c)}
+$
+
+For component vectors,
+
+{/* reference-formula */}
+$
+\boxed{[\vec a,\vec b,\vec c]=
+\begin{vmatrix}
+a_1&a_2&a_3\\
+b_1&b_2&b_3\\
+c_1&c_2&c_3
+\end{vmatrix}}
+$
+
+Cyclic permutations preserve its value; interchanging any two vectors reverses its sign. Its absolute value is the volume of the parallelepiped formed by the three vectors.
+
+### Coplanarity and volume
+
+Three vectors from a common origin are coplanar exactly when their scalar triple product is zero:
+
+{/* reference-formula */}
+$
+\boxed{[\vec a,\vec b,\vec c]=0}
+$
+
+For four points $A,B,C,D$, use the three vectors from the same point:
+
+$
+[\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD}]=0.
+$
+
+Volumes:
+
+{/* reference-formula */}
+$
+\boxed{V_{\text{parallelepiped}}=|[\vec a,\vec b,\vec c]|}
+$
+
+{/* reference-formula */}
+$
+\boxed{V_{\text{tetrahedron}}=\frac16|[\vec a,\vec b,\vec c]|}
+$
+
+### Vector triple product
+
+The vector triple product is not associative. The BAC–CAB identity is
+
+{/* reference-formula */}
+$
+\boxed{\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}
+$
+
+Its result is in the plane of $\vec b$ and $\vec c$.
+
+## Final revision map
+
+| Task | Use | Check |
+|---|---|---|
+| Find magnitude | Square-root of sum of component squares | Non-negative result |
+| Find unit vector | Divide by magnitude | Original vector must be non-zero |
+| Find direction cosines | Divide components by magnitude | $l^2+m^2+n^2=1$ |
+| Join two points | Terminal position vector minus initial | Keep order $B-A$ |
+| Add vectors | Add corresponding components | Also use head-to-tail geometry |
+| Divide a segment internally | $(n\vec a+m\vec b)/(m+n)$ | Opposite-segment coefficients |
+| Divide externally | $(m\vec b-n\vec a)/(m-n)$ | Directed ratio; $m\ne n$ |
+| Find angle | Dot product | Both magnitudes non-zero |
+| Project onto a vector | Dot product divided by $|\vec b|$ or $|\vec b|^2$ | Projection direction is $\vec b$ |
+| Find cross product | Determinant / component expansion | Right-hand order matters |
+| Find area | Cross-product magnitude | Triangle has factor $1/2$ |
+| Test coplanarity (extension) | Scalar triple product $=0$ | Use vectors from a common point |
+
+[Formula sheet](/topics/maths/vector-algebra/formula-sheet/) · [Derivations](/topics/maths/vector-algebra/derivations/) · [Boards Questions](/topics/maths/vector-algebra/boards-questions/) · [General MCQ](/topics/maths/vector-algebra/general-mcq/) · [JEE Main](/topics/maths/vector-algebra/jee-mains/) · [JEE Advanced](/topics/maths/vector-algebra/jee-advanced/) · [Resources](/topics/maths/vector-algebra/resources/)

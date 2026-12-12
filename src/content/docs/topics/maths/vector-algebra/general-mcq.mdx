@@ -1,299 +1,300 @@
 ---
 title: "Vector Algebra — General MCQ"
-description: "Board-level interactive practice for Vector Algebra"
+description: "Progressive Class XII practice on vector components, direction, section formula, dot and cross products, and Elements extensions."
 sidebar:
   label: "General MCQ"
   order: 2
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 # Vector Algebra — General MCQ
 
-<small>Questions 14–18 cover Elements extensions, not the CHSE core list.</small>
+<small>25 questions · Q01–Q20: CHSE core · Q21–Q25: Elements extension</small>
 
-## Basics and components
+## Vectors, magnitude and direction
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q01" autoNumber={true} autoSubmit={true}>
-    Find the magnitude of $\vec a=2\hat i-3\hat j+6\hat k$.
+<Quiz id="maths-vector-algebra-q01" title="Magnitude from components">
+Find the magnitude of $\vec a=3\hat i-4\hat j+12\hat k$.
 
-    - [ ] $5$
-    - [x] $7$
-    - [ ] $9$
-    - [ ] $\sqrt{41}$
+- [ ] $5$
+- [ ] $12$
+- [x] $13$
+- [ ] $19$
 
-    $|\vec a|=\sqrt{2^2+(-3)^2+6^2}=\sqrt{49}=7$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+Use $|\vec a|=\sqrt{3^2+(-4)^2+12^2}=\sqrt{169}=13$.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q02" autoNumber={true} autoSubmit={true}>
-    If $l,m,n$ are the direction cosines of a non-zero vector, which relation holds?
+<Quiz id="maths-vector-algebra-q02" title="Unit vector">
+Which is the unit vector in the direction of $2\hat i-\hat j+2\hat k$?
 
-    - [ ] $l+m+n=1$
-    - [x] $l^2+m^2+n^2=1$
-    - [ ] $lm+mn+nl=1$
-    - [ ] $lmn=1$
+- [ ] $2\hat i-\hat j+2\hat k$
+- [x] $\frac13(2\hat i-\hat j+2\hat k)$
+- [ ] $\frac12(2\hat i-\hat j+2\hat k)$
+- [ ] $\frac19(2\hat i-\hat j+2\hat k)$
 
-    Each direction cosine is the corresponding component divided by the magnitude.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The vector has magnitude $\sqrt{4+1+4}=3$. Divide by its magnitude.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q03" autoNumber={true} autoSubmit={true}>
-    Which statement about the zero vector is correct?
+<Quiz id="maths-vector-algebra-q03" title="Direction cosines">
+The direction cosines of $2\hat i-3\hat j+6\hat k$ are:
 
-    - [ ] Its magnitude is $1$.
-    - [ ] It has a uniquely defined direction.
-    - [x] Its magnitude is $0$ and its direction is not defined.
-    - [ ] It is parallel only to $\hat i$.
+- [ ] $\left(\frac27,\frac37,\frac67\right)$
+- [ ] $\left(\frac27,-\frac37,-\frac67\right)$
+- [ ] $\left(\frac29,-\frac39,\frac69\right)$
+- [x] $\left(\frac27,-\frac37,\frac67\right)$
 
-    The zero vector has zero magnitude; no direction can be assigned to it.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The vector magnitude is $7$, so divide each component by $7$. The negative $j$-component gives a negative middle direction cosine.
+</Quiz>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q04" autoNumber={true} autoSubmit={true}>
-    If $\vec a=2\hat i+\hat j$ and $\vec b=-\hat i+3\hat j$, find $\vec a+\vec b$.
+<Quiz id="maths-vector-algebra-q04" title="Zero vector">
+Which statement about the zero vector is correct?
 
-    - [ ] $3\hat i+4\hat j$
-    - [x] $\hat i+4\hat j$
-    - [ ] $-\hat i+2\hat j$
-    - [ ] $2\hat i+3\hat j$
+- [ ] Its magnitude is $1$.
+- [ ] Its direction is the positive $x$-axis.
+- [x] Its magnitude is $0$ and its direction is undefined.
+- [ ] It is perpendicular to every vector in a way that defines a unique angle.
 
-    Add corresponding components: $(2-1)\hat i+(1+3)\hat j$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+The zero vector has no direction. The angle formula is not defined when one vector has zero magnitude.
+</Quiz>
 
-## Scalar multiplication and section formula
+<Quiz id="maths-vector-algebra-q05" title="Vector joining two points">
+If $A(1,-2,3)$ and $B(4,1,-1)$, then $\overrightarrow{AB}$ is:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q05" autoNumber={true} autoSubmit={true}>
-    For a non-zero vector $\vec a$, what does $-2\vec a$ represent?
+- [ ] $-3\hat i-3\hat j+4\hat k$
+- [x] $3\hat i+3\hat j-4\hat k$
+- [ ] $5\hat i-\hat j+2\hat k$
+- [ ] $3\hat i-\hat j+4\hat k$
 
-    - [ ] Same direction and half the magnitude
-    - [x] Opposite direction and twice the magnitude
-    - [ ] Same direction and twice the magnitude
-    - [ ] Opposite direction and half the magnitude
+Subtract the coordinates of the initial point $A$ from those of the terminal point $B$: $(4-1,1+2,-1-3)=(3,3,-4)$.
+</Quiz>
 
-    $|\lambda\vec a|=|\lambda||\vec a|$; a negative scalar reverses direction.
-    </Quiz>
-  </TabItem>
-</Tabs>
+## Operations and section formula
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q06" autoNumber={true} autoSubmit={true}>
-    $P$ divides $AB$ internally in the ratio $AP:PB=2:1$. If the position vectors of $A,B$ are $\vec a,\vec b$, what is the position vector of $P$?
+<Quiz id="maths-vector-algebra-q06" title="Addition by components">
+For $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=-\hat i+4\hat j+2\hat k$, find $\vec a+\vec b$.
 
-    - [ ] $(2\vec a+\vec b)/3$
-    - [x] $(\vec a+2\vec b)/3$
-    - [ ] $(\vec a+\vec b)/3$
-    - [ ] $2\vec a-\vec b$
+- [ ] $3\hat i+3\hat j+5\hat k$
+- [ ] $-\hat i+3\hat j+\hat k$
+- [x] $\hat i+3\hat j+5\hat k$
+- [ ] $\hat i-5\hat j+\hat k$
 
-    For internal division, $\vec p=(n\vec a+m\vec b)/(m+n)$; here $m=2,n=1$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The coefficient of $\vec a$ is the opposite segment ratio $PB$, while the coefficient of $\vec b$ is $AP$.
-  </TabItem>
-</Tabs>
+Add corresponding components: $(2-1,-1+4,3+2)=(1,3,5)$.
+</Quiz>
 
-## Scalar product
+<Quiz id="maths-vector-algebra-q07" title="Scalar multiplication">
+For a non-zero vector $\vec a$, the vector $-3\vec a$ has:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q07" autoNumber={true} autoSubmit={true}>
-    The dot product of two vectors $\vec a,\vec b$ with angle $\theta$ between them is:
+- [ ] One-third the magnitude and the same direction.
+- [ ] Three times the magnitude and the same direction.
+- [x] Three times the magnitude and the opposite direction.
+- [ ] One-third the magnitude and the opposite direction.
 
-    - [x] $|\vec a||\vec b|\cos\theta$
-    - [ ] $|\vec a||\vec b|\sin\theta$
-    - [ ] $|\vec a|+|\vec b|$
-    - [ ] $|\vec a||\vec b|\tan\theta$
+$|{-3}\vec a|=3|\vec a|$ and the negative scalar reverses the direction.
+</Quiz>
 
-    The scalar product uses cosine of the angle.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q08" title="Parallel vectors">
+Which pair of non-zero vectors is parallel?
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q08" autoNumber={true} autoSubmit={true}>
-    Two non-zero vectors are perpendicular. Their dot product is:
+- [ ] $2\hat i+\hat j$ and $\hat i-2\hat j$
+- [x] $2\hat i+4\hat j+6\hat k$ and $\hat i+2\hat j+3\hat k$
+- [ ] $\hat i+\hat j$ and $\hat i-\hat j$
+- [ ] $\hat i$ and $\hat j$
 
-    - [ ] $|\vec a||\vec b|$
-    - [ ] $-|\vec a||\vec b|$
-    - [x] $0$
-    - [ ] $1$
+The first vector in the correct pair is twice the second. One vector is a scalar multiple of the other.
+</Quiz>
 
-    For $\theta=90^\circ$, $\cos\theta=0$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q09" title="Internal section formula">
+$P$ divides the segment joining $A(1,0,2)$ and $B(4,3,-1)$ internally in the ratio $AP:PB=2:3$. Find its position vector.
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q09" autoNumber={true} autoSubmit={true}>
-    If $\vec a\cdot\vec b=8$, $|\vec a|=4$ and $|\vec b|=4$, find the angle between them.
+- [ ] $\frac15(2\vec a+3\vec b)$
+- [x] $\frac15(3\vec a+2\vec b)$
+- [ ] $\frac15(\vec a+\vec b)$
+- [ ] $\frac15(3\vec b-2\vec a)$
 
-    - [ ] $0^\circ$
-    - [ ] $30^\circ$
-    - [x] $60^\circ$
-    - [ ] $90^\circ$
+For $m:n=2:3$, $\vec p=(n\vec a+m\vec b)/(m+n)=(3\vec a+2\vec b)/5$. The coefficients are the opposite segment lengths.
+</Quiz>
 
-    $\cos\theta=8/(4\cdot4)=1/2$, hence $\theta=60^\circ$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q10" title="External section formula">
+$P$ divides $AB$ externally in the directed ratio $AP:PB=3:1$. If $\vec a=\hat i+2\hat j$ and $\vec b=5\hat i+4\hat k$, then $\vec p$ is:
 
-## Vector product
+- [ ] $7\hat i+\hat j+6\hat k$
+- [x] $7\hat i-\hat j+6\hat k$
+- [ ] $4\hat i+2\hat j+4\hat k$
+- [ ] $-\hat i+7\hat j+6\hat k$
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q10" autoNumber={true} autoSubmit={true}>
-    Which relation is correct?
+Use $\vec p=(m\vec b-n\vec a)/(m-n)=(3\vec b-\vec a)/2$. This gives $(7,-1,6)$.
+</Quiz>
 
-    - [ ] $\vec a\times\vec b=\vec b\times\vec a$
-    - [x] $\vec a\times\vec b=-(\vec b\times\vec a)$
-    - [ ] $\vec a\times\vec b=\vec a\cdot\vec b$
-    - [ ] $\vec a\times\vec b=\vec0$ for all vectors
+## Scalar product and projections
 
-    Cross product is anti-commutative.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q11" title="Dot product in components">
+If $\vec a=\hat i+2\hat j-\hat k$ and $\vec b=3\hat i-\hat j+4\hat k$, then $\vec a\cdot\vec b$ equals:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q11" autoNumber={true} autoSubmit={true}>
-    What is $\hat i\times\hat j$?
+- [ ] $5$
+- [ ] $-1$
+- [x] $-3$
+- [ ] $3$
 
-    - [ ] $\hat i$
-    - [ ] $-\hat k$
-    - [x] $\hat k$
-    - [ ] $\vec0$
+Multiply corresponding components and add: $1(3)+2(-1)+(-1)(4)=3-2-4=-3$.
+</Quiz>
 
-    The positive cyclic products are $\hat i\times\hat j=\hat k$, $\hat j\times\hat k=\hat i$, $\hat k\times\hat i=\hat j$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q12" title="Angle between vectors">
+The angle between $\vec a=\hat i$ and $\vec b=\hat i+\hat j$ is:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q12" autoNumber={true} autoSubmit={true}>
-    The magnitude $|\vec a\times\vec b|$ represents:
+- [ ] $30^\circ$
+- [x] $45^\circ$
+- [ ] $60^\circ$
+- [ ] $90^\circ$
 
-    - [ ] Area of the triangle formed by $\vec a,\vec b$
-    - [x] Area of the parallelogram formed by $\vec a,\vec b$
-    - [ ] Perimeter of the parallelogram
-    - [ ] Volume of a parallelepiped
+$\cos\theta=(\vec a\cdot\vec b)/(|\vec a||\vec b|)=1/\sqrt2$, so $\theta=45^\circ$.
+</Quiz>
 
-    $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ is base times perpendicular height.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q13" title="Perpendicular vectors">
+For two non-zero vectors $\vec a,\vec b$, which condition is equivalent to perpendicularity?
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q13" autoNumber={true} autoSubmit={true}>
-    If $\vec a$ and $\vec b$ are parallel, then:
+- [ ] $\vec a\times\vec b=\vec0$
+- [x] $\vec a\cdot\vec b=0$
+- [ ] $|\vec a|=|\vec b|$
+- [ ] $\vec a+\vec b=\vec0$
 
-    - [ ] $\vec a\cdot\vec b=0$
-    - [x] $\vec a\times\vec b=\vec0$
-    - [ ] $\vec a+\vec b=\vec0$ necessarily
-    - [ ] $|\vec a|=|\vec b|$ necessarily
+From $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$, the dot product vanishes when $\theta=90^\circ$.
+</Quiz>
 
-    For parallel vectors the angle is $0$ or $\pi$, so $\sin\theta=0$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q14" title="Scalar projection">
+The scalar projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$ is:
 
-## Elements extension — Scalar triple product and coplanarity
+- [ ] $8$
+- [ ] $8/9$
+- [x] $8/3$
+- [ ] $3/8$
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q14" autoNumber={true} autoSubmit={true}>
-    Three vectors $\vec a,\vec b,\vec c$ are coplanar if and only if:
+$\vec a\cdot\vec b=2+2+4=8$ and $|\vec b|=3$. Therefore the scalar projection is $8/3$.
+</Quiz>
 
-    - [ ] $\vec a\cdot\vec b=0$
-    - [ ] $\vec a\times\vec b=\vec c$
-    - [x] $\vec a\cdot(\vec b\times\vec c)=0$
-    - [ ] $|\vec a|=|\vec b|=|\vec c|$
+<Quiz id="maths-vector-algebra-q15" title="Vector projection">
+The vector projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$ is:
 
-    The scalar triple product is the signed volume of the parallelepiped; it is zero exactly when the three vectors are coplanar.
-    </Quiz>
-  </TabItem>
-</Tabs>
+- [ ] $\frac83\vec b$
+- [x] $\frac89(2\hat i+\hat j+2\hat k)$
+- [ ] $\frac38(2\hat i+\hat j+2\hat k)$
+- [ ] $\frac19(\hat i+2\hat j+2\hat k)$
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q15" autoNumber={true} autoSubmit={true}>
-    Find the volume of the parallelepiped formed by $\vec a=\hat i$, $\vec b=2\hat j$ and $\vec c=3\hat k$.
+Use $\operatorname{proj}_{\vec b}\vec a=(\vec a\cdot\vec b)/|\vec b|^2\,\vec b$. Here the dot product is $8$ and $|\vec b|^2=9$.
+</Quiz>
 
-    - [ ] $3$
-    - [ ] $5$
-    - [x] $6$
-    - [ ] $6\sqrt3$
+## Vector product and area
 
-    $V=|[\vec a,\vec b,\vec c]|=|\vec a\cdot(\vec b\times\vec c)|=6$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q16" title="Unit-vector cross product">
+What is $\hat i\times\hat k$?
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q16" autoNumber={true} autoSubmit={true}>
-    Which is the correct vector triple product identity?
+- [ ] $\hat j$
+- [x] $-\hat j$
+- [ ] $\hat k$
+- [ ] $\vec0$
 
-    - [ ] $\vec a\times(\vec b\times\vec c)=(\vec a\times\vec b)\times\vec c$
-    - [x] $\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$
-    - [ ] $\vec a\times(\vec b\times\vec c)=\vec a(\vec b\cdot\vec c)$
-    - [ ] $\vec a\times(\vec b\times\vec c)=\vec0$
+The positive cyclic order is $\hat i\times\hat j=\hat k$, $\hat j\times\hat k=\hat i$, $\hat k\times\hat i=\hat j$. Reversing an order changes the sign.
+</Quiz>
 
-    This is the BAC–CAB identity. The cross product is not associative.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q17" title="Cross product components">
+If $\vec a=\hat i+2\hat j+3\hat k$ and $\vec b=2\hat i+\hat j$, then $\vec a\times\vec b$ is:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q17" autoNumber={true} autoSubmit={true}>
-    Which equality for the scalar triple product is always true?
+- [ ] $3\hat i+6\hat j-3\hat k$
+- [ ] $-3\hat i-6\hat j+3\hat k$
+- [x] $-3\hat i+6\hat j-3\hat k$
+- [ ] $3\hat i-6\hat j+3\hat k$
 
-    - [ ] $[\vec a,\vec b,\vec c]=-[\vec b,\vec c,\vec a]$
-    - [x] $[\vec a,\vec b,\vec c]=[\vec b,\vec c,\vec a]$
-    - [ ] $[\vec a,\vec b,\vec c]=[\vec a,\vec c,\vec b]$
-    - [ ] $[\vec a,\vec b,\vec c]=|\vec a||\vec b||\vec c|$
+The determinant expansion gives $(2\cdot0-3\cdot1)\hat i-(1\cdot0-3\cdot2)\hat j+(1\cdot1-2\cdot2)\hat k=-3\hat i+6\hat j-3\hat k$.
+</Quiz>
 
-    A cyclic permutation is two interchanges, so the determinant sign remains unchanged.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q18" title="Area of parallelogram">
+Two adjacent sides of a parallelogram are $\vec a=2\hat i$ and $\vec b=3\hat j$. Its area is:
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="maths-vector-algebra-q18" autoNumber={true} autoSubmit={true}>
-    The vectors $\vec a=\hat i+2\hat j-\hat k$, $\vec b=2\hat i-\hat j+3\hat k$ and $\vec c=\lambda\hat i+\hat j+2\hat k$ are coplanar. Find $\lambda$.
+- [ ] $3$
+- [ ] $5$
+- [x] $6$
+- [ ] $12$
 
-    - [ ] $-3$
-    - [ ] $1$
-    - [x] $3$
-    - [ ] $5$
+The vectors are perpendicular, so $|\vec a\times\vec b|=|\vec a||\vec b|\sin90^\circ=2\cdot3=6$.
+</Quiz>
 
-    Their scalar triple product is $5\lambda-15$. Set it equal to zero to get $\lambda=3$.
-    </Quiz>
-  </TabItem>
-</Tabs>
+<Quiz id="maths-vector-algebra-q19" title="Cross-product magnitude">
+If $\vec a,\vec b$ are unit vectors with angle $30^\circ$ between them, then $|\vec a\times\vec b|$ is:
+
+- [ ] $1$
+- [x] $1/2$
+- [ ] $\sqrt3/2$
+- [ ] $0$
+
+$|\vec a\times\vec b|=|\vec a||\vec b|\sin30^\circ=1/2$.
+</Quiz>
+
+<Quiz id="maths-vector-algebra-q20" title="Parallelism and cross product">
+For two non-zero vectors, which statement is true?
+
+- [ ] $\vec a\times\vec b$ is always a unit vector.
+- [ ] $\vec a\times\vec b=\vec a\cdot\vec b$.
+- [x] $\vec a\times\vec b=\vec0$ if and only if they are parallel.
+- [ ] $\vec a\times\vec b$ is commutative.
+
+The cross-product magnitude is $|\vec a||\vec b|\sin\theta$. It is zero for parallel or anti-parallel non-zero vectors.
+</Quiz>
+
+## Elements extension — triple products
+
+<Quiz id="maths-vector-algebra-q21" title="Scalar triple product">
+The scalar triple product of $\vec a,\vec b,\vec c$ is:
+
+- [ ] $\vec a\times(\vec b\times\vec c)$
+- [x] $\vec a\cdot(\vec b\times\vec c)$
+- [ ] $(\vec a\cdot\vec b)\times\vec c$
+- [ ] $\vec a+\vec b+\vec c$
+
+The cross product is formed first; taking its dot product with the remaining vector gives a scalar.
+</Quiz>
+
+<Quiz id="maths-vector-algebra-q22" title="Coplanarity condition">
+Three vectors from a common origin are coplanar when:
+
+- [ ] Their pairwise dot products are all $1$.
+- [ ] Their magnitudes are equal.
+- [x] Their scalar triple product is zero.
+- [ ] Their cross products are all unit vectors.
+
+The scalar triple product is the signed volume of the parallelepiped. It is zero exactly when the three vectors are coplanar.
+</Quiz>
+
+<Quiz id="maths-vector-algebra-q23" title="Tetrahedron volume">
+If the absolute scalar triple product of three edge vectors from a common vertex is $18$, the tetrahedron volume is:
+
+- [ ] $18$
+- [ ] $9$
+- [x] $3$
+- [ ] $6$
+
+A tetrahedron occupies one-sixth of the parallelepiped generated by the same three vectors: $V=18/6=3$.
+</Quiz>
+
+<Quiz id="maths-vector-algebra-q24" title="Cyclic property">
+Which equality is always true for a scalar triple product?
+
+- [ ] $[\vec a,\vec b,\vec c]=-[\vec b,\vec c,\vec a]$
+- [x] $[\vec a,\vec b,\vec c]=[\vec b,\vec c,\vec a]$
+- [ ] $[\vec a,\vec b,\vec c]=[\vec a,\vec c,\vec b]$
+- [ ] $[\vec a,\vec b,\vec c]=|\vec a||\vec b||\vec c|$
+
+A cyclic permutation is two row interchanges in the determinant, so its sign remains unchanged. Interchanging only two vectors reverses the sign.
+</Quiz>
+
+<Quiz id="maths-vector-algebra-q25" title="BAC–CAB identity">
+Choose the correct vector triple product identity.
+
+- [ ] $\vec a\times(\vec b\times\vec c)=\vec a(\vec b\cdot\vec c)$
+- [x] $\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$
+- [ ] $\vec a\times(\vec b\times\vec c)=(\vec a\times\vec b)\times\vec c$
+- [ ] $\vec a\times(\vec b\times\vec c)=\vec0$
+
+This is the BAC–CAB identity. The cross product is not associative.
+</Quiz>
 
 <QuizResults />

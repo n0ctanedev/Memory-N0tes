@@ -148,6 +148,17 @@ const config = {
           endDate: '2027-02-01',
         },
         {
+          id: 'chapter-maths-vector-algebra-2026-12-12',
+          content: 'Maths - Vector Algebra has been added... Check it out..',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/vector-algebra/',
+          },
+          endDate: '2027-02-01',
+        },
+        {
           id: 'subject-scoped-search-2026-12-12',
           content: 'Search is now advanced and subject-scoped. Change the selected subject to search within its notes.',
           variant: 'tip',
