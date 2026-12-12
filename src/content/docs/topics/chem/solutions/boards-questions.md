@@ -51,19 +51,14 @@ $
 \end{aligned}
 $
 
-### Q04 — 25 mL ethanol is present in 100 mL of a final ethanol–water solution. Calculate the volume percentage of ethanol.
+### Q04 — A solution is prepared by dissolving 5.0 g glucose and making the final solution volume 100 mL. Express its concentration as mass-by-volume percentage.
 
 **Probable · NCERT Class XII Chemistry, Solutions, concentration terms (independent practice)**
 
-**Answer:**
+**Answer:** Mass-by-volume percentage is the mass of solute in grams present per 100 mL of solution.
 
 $
-\begin{aligned}
-&\text{Volume percentage}\\
-&=\frac{V_{\text{ethanol}}}{V_{\text{solution}}}\times100\\
-&=\frac{25}{100}\times100\\
-&=25\%.
-\end{aligned}
+\boxed{\text{Mass by volume \%}=\frac{5.0\ \mathrm g}{100\ \mathrm{mL}}\times100=5.0\%\ (w/V)}
 $
 
 ### Q05 — A solution contains 3.5 mg solute in 1.0 kg solution. Express its concentration in parts per million by mass.
