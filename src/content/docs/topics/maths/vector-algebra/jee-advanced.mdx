@@ -20,9 +20,11 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 Let $\vec a,\vec b$ be vectors, and let $P,Q,R$ have position vectors $\vec a,\vec b,\vec a+\vec b$ with respect to the origin $O$. If
 
 $
-|\vec a+\vec b|=\sqrt{21},\qquad
-|\vec a-\vec b|=3,\qquad
+\begin{gathered}
+|\vec a+\vec b|=\sqrt{21},\qquad\\
+|\vec a-\vec b|=3,\qquad\\
 \vec a\perp(\vec a-\vec b),
+\end{gathered}
 $
 
 find the area of triangle $OPR$.
@@ -45,34 +47,42 @@ $
 so $|\vec a|^2+|\vec b|^2=15$. Subtract them:
 
 $
-4\vec a\cdot\vec b=21-9=12
-\quad\Longrightarrow\quad
+\begin{gathered}
+4\vec a\cdot\vec b=21-9=12\\
+\quad\Longrightarrow\quad\\
 \vec a\cdot\vec b=3.
+\end{gathered}
 $
 
 The perpendicularity condition gives
 
 $
-\vec a\cdot(\vec a-\vec b)=0
-\quad\Longrightarrow\quad
+\begin{gathered}
+\vec a\cdot(\vec a-\vec b)=0\\
+\quad\Longrightarrow\quad\\
 |\vec a|^2=3.
+\end{gathered}
 $
 
 Hence $|\vec b|^2=12$. Then
 
 $
-|\vec a\times\vec b|^2
-=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2
-=36-9=27.
+\begin{aligned}
+|\vec a\times\vec b|^2\\
+&=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\\
+&=36-9=27.
+\end{aligned}
 $
 
 Since $\overrightarrow{OP}=\vec a$ and $\overrightarrow{OR}=\vec a+\vec b$,
 
 $
-A_{\triangle OPR}
-=\frac12|\vec a\times(\vec a+\vec b)|
-=\frac12|\vec a\times\vec b|
-=\boxed{\frac{3\sqrt3}{2}}.
+\begin{aligned}
+A_{\triangle OPR}\\
+&=\frac12|\vec a\times(\vec a+\vec b)|\\
+&=\frac12|\vec a\times\vec b|\\
+&=\boxed{\frac{3\sqrt3}{2}}.
+\end{aligned}
 $
 </Quiz>
 
@@ -82,15 +92,19 @@ $
 Let
 
 $
-\vec p=2\hat i+\hat j+3\hat k,\qquad
+\begin{gathered}
+\vec p=2\hat i+\hat j+3\hat k,\qquad\\
 \vec q=\hat i-\hat j+\hat k.
+\end{gathered}
 $
 
 If
 
 $
-15\hat i+10\hat j+6\hat k
-=\alpha(2\vec p+\vec q)+\beta(\vec p-2\vec q)+\gamma(\vec p\times\vec q),
+\begin{aligned}
+15\hat i+10\hat j+6\hat k\\
+&=\alpha(2\vec p+\vec q)+\beta(\vec p-2\vec q)+\gamma(\vec p\times\vec q),
+\end{aligned}
 $
 
 find $\gamma$.
@@ -106,9 +120,11 @@ $
 $
 
 $
-\vec p-2\vec q=3\hat j+\hat k,
-\qquad
+\begin{gathered}
+\vec p-2\vec q=3\hat j+\hat k,\\
+\qquad\\
 \vec p\times\vec q=4\hat i+\hat j-3\hat k.
+\end{gathered}
 $
 
 Comparing components:
@@ -124,9 +140,11 @@ $
 From the first equation $\alpha=3-\frac45\gamma$. Substitution into the second gives $\beta=\frac73-\frac1{15}\gamma$. Use both in the third:
 
 $
-\frac{70}{3}-\frac{26}{3}\gamma=6
-\quad\Longrightarrow\quad
+\begin{gathered}
+\frac{70}{3}-\frac{26}{3}\gamma=6\\
+\quad\Longrightarrow\quad\\
 \boxed{\gamma=2}.
+\end{gathered}
 $
 </Quiz>
 
@@ -143,20 +161,22 @@ For $\vec a=\hat i+2\hat j$, $\vec b=\hat j+\hat k$ and $\vec c=2\hat i+\hat k$,
 
 $
 \vec b\times\vec c
-=\begin{vmatrix}
+&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 0&1&1\\
 2&0&1
 \end{vmatrix}
-=\hat i+2\hat j-2\hat k.
+&=\hat i+2\hat j-2\hat k.
 $
 
 Therefore
 
 $
-[\vec a,\vec b,\vec c]
-=(\hat i+2\hat j)\cdot(\hat i+2\hat j-2\hat k)
-=1+4=\boxed{5}.
+\begin{aligned}
+[\vec a,\vec b,\vec c]\\
+&=(\hat i+2\hat j)\cdot(\hat i+2\hat j-2\hat k)\\
+&=1+4=\boxed{5}.
+\end{aligned}
 $
 </Quiz>
 
@@ -166,9 +186,11 @@ $
 The vectors
 
 $
-\vec a=\hat i+2\hat j+\hat k,\quad
-\vec b=2\hat i-\hat j,\quad
+\begin{gathered}
+\vec a=\hat i+2\hat j+\hat k,\quad\\
+\vec b=2\hat i-\hat j,\quad\\
 \vec c=\lambda\hat i+\hat j+3\hat k
+\end{gathered}
 $
 
 are coplanar. Find $\lambda$.
@@ -181,19 +203,21 @@ Coplanarity requires $[\vec a,\vec b,\vec c]=0$. Calculate
 
 $
 \vec b\times\vec c
-=\begin{vmatrix}
+&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 2&-1&0\\
 \lambda&1&3
 \end{vmatrix}
-=-3\hat i-6\hat j+(\lambda+2)\hat k.
+&=-3\hat i-6\hat j+(\lambda+2)\hat k.
 $
 
 Then
 
 $
-\vec a\cdot(\vec b\times\vec c)
-=-3-12+\lambda+2=\lambda-13.
+\begin{aligned}
+\vec a\cdot(\vec b\times\vec c)\\
+&=-3-12+\lambda+2=\lambda-13.
+\end{aligned}
 $
 
 Set it to zero: $\boxed{\lambda=13}$.
@@ -214,8 +238,10 @@ If $\vec a=\hat i+2\hat j$, $\vec b=\hat j+\hat k$ and $\vec c=2\hat i-\hat j$, 
 Using BAC–CAB,
 
 $
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b).
+\begin{aligned}
+\vec a\times(\vec b\times\vec c)\\
+&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b).
+\end{aligned}
 $
 
 Here $\vec a\cdot\vec c=0$ and $\vec a\cdot\vec b=2$. Thus the result is
@@ -251,9 +277,11 @@ If $|\vec a|=3$, $|\vec b|=4$ and $\vec a\cdot\vec b=6$, find $|\vec a\times\vec
 ---
 
 $
-|\vec a\times\vec b|^2
-=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2
-=9\cdot16-36=108.
+\begin{aligned}
+|\vec a\times\vec b|^2\\
+&=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\\
+&=9\cdot16-36=108.
+\end{aligned}
 $
 
 Thus $|\vec a\times\vec b|=\boxed{6\sqrt3}$.
@@ -265,9 +293,11 @@ Thus $|\vec a\times\vec b|=\boxed{6\sqrt3}$.
 Find the volume of the parallelepiped formed by
 
 $
-\vec a=\hat i,\qquad
-\vec b=\hat i+2\hat j,\qquad
+\begin{gathered}
+\vec a=\hat i,\qquad\\
+\vec b=\hat i+2\hat j,\qquad\\
 \vec c=\hat j+3\hat k.
+\end{gathered}
 $
 
 [[6]]
@@ -276,12 +306,12 @@ $
 
 $
 \vec b\times\vec c
-=\begin{vmatrix}
+&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 1&2&0\\
 0&1&3
 \end{vmatrix}
-=6\hat i-3\hat j+\hat k.
+&=6\hat i-3\hat j+\hat k.
 $
 
 Therefore the volume is
@@ -304,14 +334,18 @@ Determine whether $A(1,0,0)$, $B(0,1,0)$, $C(0,0,1)$ and $D(1,1,1)$ are coplanar
 ---
 
 $
-\overrightarrow{AB}=(-1,1,0),\quad
-\overrightarrow{AC}=(-1,0,1),\quad
+\begin{gathered}
+\overrightarrow{AB}=(-1,1,0),\quad\\
+\overrightarrow{AC}=(-1,0,1),\quad\\
 \overrightarrow{AD}=(0,1,1).
+\end{gathered}
 $
 
 $
-\overrightarrow{AB}\times\overrightarrow{AC}
-=(1,1,1).
+\begin{aligned}
+\overrightarrow{AB}\times\overrightarrow{AC}\\
+&=(1,1,1).
+\end{aligned}
 $
 
 Dot with $\overrightarrow{AD}$:
@@ -352,8 +386,10 @@ For $\vec a=2\hat i+\hat j+2\hat k$ and $\vec b=\hat i-2\hat j+\hat k$, find $|\
 ---
 
 $
-|\vec a|^2=9,\quad|\vec b|^2=6,\quad
+\begin{gathered}
+|\vec a|^2=9,\quad|\vec b|^2=6,\quad\\
 \vec a\cdot\vec b=2-2+2=2.
+\end{gathered}
 $
 
 $
@@ -378,8 +414,10 @@ For $\vec a=\hat i+\hat k$, $\vec b=\hat j$ and $\vec c=\hat i$, find $\vec a\ti
 $\vec a\cdot\vec c=1$ and $\vec a\cdot\vec b=0$. Hence
 
 $
-\vec a\times(\vec b\times\vec c)
-=\vec b(1)-\vec c(0)=\boxed{\hat j}.
+\begin{aligned}
+\vec a\times(\vec b\times\vec c)\\
+&=\vec b(1)-\vec c(0)=\boxed{\hat j}.
+\end{aligned}
 $
 </Quiz>
 
@@ -389,10 +427,12 @@ $
 Find $t$ such that $\vec a+t\vec b$, $\vec c$ and $\vec d$ are coplanar, where
 
 $
-\vec a=\hat i+\hat k,\quad
-\vec b=\hat j+\hat k,\quad
-\vec c=\hat i+\hat j,\quad
+\begin{gathered}
+\vec a=\hat i+\hat k,\quad\\
+\vec b=\hat j+\hat k,\quad\\
+\vec c=\hat i+\hat j,\quad\\
 \vec d=\hat j+2\hat k.
+\end{gathered}
 $
 
 [[3]]
@@ -407,19 +447,21 @@ $
 
 $
 \vec c\times\vec d
-=\begin{vmatrix}
+&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 1&1&0\\
 0&1&2
 \end{vmatrix}
-=2\hat i-2\hat j+\hat k.
+&=2\hat i-2\hat j+\hat k.
 $
 
 Now
 
 $
-\vec a\cdot(\vec c\times\vec d)=3,\qquad
+\begin{gathered}
+\vec a\cdot(\vec c\times\vec d)=3,\qquad\\
 \vec b\cdot(\vec c\times\vec d)=-1.
+\end{gathered}
 $
 
 Thus $3-t=0$ and $\boxed{t=3}$.
@@ -436,12 +478,12 @@ Find $[\vec a,\vec b,\vec c]$ for $\vec a=\hat i+\hat k$, $\vec b=\hat i+2\hat j
 
 $
 \vec b\times\vec c
-=\begin{vmatrix}
+&=\begin{vmatrix}
 \hat i&\hat j&\hat k\\
 1&2&0\\
 0&1&2
 \end{vmatrix}
-=4\hat i-2\hat j+\hat k.
+&=4\hat i-2\hat j+\hat k.
 $
 
 Dot with $\vec a=\hat i+\hat k$:
@@ -466,9 +508,11 @@ If $\vec a\cdot\vec b=1$ and $\vec a\cdot\vec c=2$, then simplify $\vec a\times(
 By BAC–CAB,
 
 $
-\vec a\times(\vec b\times\vec c)
-=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)
-=2\vec b-\vec c.
+\begin{aligned}
+\vec a\times(\vec b\times\vec c)\\
+&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)\\
+&=2\vec b-\vec c.
+\end{aligned}
 $
 </Quiz>
 
@@ -518,7 +562,7 @@ Use linearity in the first and third positions:
 $
 \begin{aligned}
 [2\vec a-\vec b,\vec c,\vec a+\vec c]
-={}&2[\vec a,\vec c,\vec a]+2[\vec a,\vec c,\vec c]\\
+&={}&2[\vec a,\vec c,\vec a]+2[\vec a,\vec c,\vec c]\\
 &-[\vec b,\vec c,\vec a]-[\vec b,\vec c,\vec c].
 \end{aligned}
 $
