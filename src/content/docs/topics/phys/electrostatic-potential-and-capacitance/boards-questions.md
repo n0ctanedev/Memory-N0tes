@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "30 CHSE-scope questions with worked answers on potential, potential energy, conductors, capacitors and capacitor energy."
+description: "31 CHSE-scope questions: one verified 2024(A) PYQ and 30 practice questions with fully worked answers."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -12,13 +12,13 @@ sidebar:
 
 [Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and dielectrics](#conductors-and-dielectrics) · [Capacitance and combinations](#capacitance-and-combinations) · [Stored energy and colour code](#stored-energy-and-colour-code)
 
-The questions are **source-grounded CHSE-pattern practice**, not claimed annual-paper PYQs. Their topic coverage is grounded in the CHSE Odisha Physics Question Bank (2023 upload) and the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), filtered against the rationalised CHSE 2024 theory outline. Marks are practice guidance, not a claim about a specific examination year's distribution.
+Q28 is a paraphrased **CHSE PYQ · 2024(A) · Set B · Group A Q1(d)**. The other 30 questions are independently worded practice items. Their topic coverage was cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), then filtered against the rationalised CHSE 2024 theory outline. Marks on practice items are guidance, not a claim about a specific examination year's distribution.
 
 ## Potential and potential difference
 
 ### Q01 — Definition of electric potential
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Define electric potential at a point in an electrostatic field.
 
@@ -32,7 +32,7 @@ Its SI unit is the volt.
 
 ### Q02 — SI unit of potential
 
-**Probable · 1 mark**
+**Practice · 1 mark**
 
 State the SI unit of electric potential and express it in fundamental energy/charge units.
 
@@ -44,7 +44,7 @@ $
 
 ### Q03 — Potential difference and work
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 A charge of $2\ \mathrm C$ is moved between two points with a potential difference of $6\ \mathrm V$. Find the magnitude of work associated with the transfer.
 
@@ -58,7 +58,7 @@ The magnitude of work is $12\ \mathrm J$. The sign depends on whether the work i
 
 ### Q04 — Potential difference in a uniform field
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 A positive test charge is displaced by $0.20\ \mathrm m$ parallel to a uniform electric field of magnitude $400\ \mathrm{N\,C^{-1}}$. Find the potential difference between its initial and final positions.
 
@@ -70,7 +70,7 @@ $
 
 ### Q05 — Potential due to a point charge
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Write the expression for potential at distance $r$ from a point charge $q$, taking potential at infinity as zero. State how the sign of potential is determined.
 
@@ -84,7 +84,7 @@ The potential is positive for a positive source charge and negative for a negati
 
 ### Q06 — Potential due to a positive charge
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Calculate the potential at a point $0.30\ \mathrm m$ from a point charge $+2\ \mu\mathrm C$ in vacuum.
 
@@ -101,7 +101,7 @@ The potential is $+6.0\times10^4\ \mathrm V$.
 
 ### Q07 — Potential due to a negative charge
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Find the potential at a point $0.20\ \mathrm m$ from a charge $-4\ \mathrm{nC}$ in vacuum.
 
@@ -116,7 +116,7 @@ $
 
 ### Q08 — Dependence on distance
 
-**Probable · 1 mark**
+**Practice · 1 mark**
 
 If the distance from a point charge is doubled, what happens to the magnitude of the electric potential?
 
@@ -124,7 +124,7 @@ If the distance from a point charge is doubled, what happens to the magnitude of
 
 ### Q09 — Potential due to multiple charges
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Two point charges $+2\ \mu\mathrm C$ and $-1\ \mu\mathrm C$ are each $0.30\ \mathrm m$ from point P. Find the resultant potential at P.
 
@@ -143,7 +143,7 @@ $
 
 ### Q10 — Scalar nature of potential
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Why is electric potential added algebraically, whereas electric-field intensity is added vectorially?
 
@@ -153,7 +153,7 @@ Why is electric potential added algebraically, whereas electric-field intensity 
 
 ### Q11 — Potential energy of two point charges
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Write the expression for the electrostatic potential energy of two point charges $q_1$ and $q_2$ separated by distance $r$, taking zero energy at infinite separation.
 
@@ -167,7 +167,7 @@ The algebraic signs of the charges must be retained. Like-charge interaction ene
 
 ### Q12 — Potential energy of like charges
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Two charges $+2\ \mu\mathrm C$ and $+3\ \mu\mathrm C$ are separated by $0.30\ \mathrm m$. Calculate their electrostatic potential energy.
 
@@ -184,7 +184,7 @@ The energy is positive because the charges are like charges.
 
 ### Q13 — Potential energy of unlike charges
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Two charges $+2\ \mu\mathrm C$ and $-3\ \mu\mathrm C$ are separated by $0.30\ \mathrm m$. Find their electrostatic potential energy.
 
@@ -201,7 +201,7 @@ The negative sign indicates an attractive interaction relative to zero energy at
 
 ### Q14 — Potential energy of a dipole
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Write the expression for potential energy of a dipole of moment $p$ placed in a uniform electric field $E$ at angle $\theta$.
 
@@ -215,7 +215,7 @@ The zero of potential energy is chosen at $\theta=90^\circ$.
 
 ### Q15 — Dipole orientation and energy
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 A dipole is placed parallel to a uniform electric field. State its potential energy and whether this orientation is stable or unstable.
 
@@ -231,7 +231,7 @@ This is the minimum potential energy, so the parallel orientation is stable equi
 
 ### Q16 — Conductor and insulator
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Distinguish between a conductor and an insulator in terms of charge mobility.
 
@@ -239,7 +239,7 @@ Distinguish between a conductor and an insulator in terms of charge mobility.
 
 ### Q17 — Free and bound charges
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 What are free charges and bound charges in the context of a dielectric?
 
@@ -247,7 +247,7 @@ What are free charges and bound charges in the context of a dielectric?
 
 ### Q18 — Electric field inside a conductor
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 State the electric-field condition inside the material of a conductor in electrostatic equilibrium. Give the reason.
 
@@ -255,7 +255,7 @@ State the electric-field condition inside the material of a conductor in electro
 
 ### Q19 — Charge on a conductor
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Where does excess charge reside on an isolated conductor in electrostatic equilibrium?
 
@@ -263,7 +263,7 @@ Where does excess charge reside on an isolated conductor in electrostatic equili
 
 ### Q20 — Dielectric polarisation
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Explain briefly what happens when a dielectric is placed in an external electric field.
 
@@ -271,7 +271,7 @@ Explain briefly what happens when a dielectric is placed in an external electric
 
 ### Q21 — Conductors as equipotentials
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Why is a conductor in electrostatic equilibrium an equipotential body?
 
@@ -281,7 +281,7 @@ Why is a conductor in electrostatic equilibrium an equipotential body?
 
 ### Q22 — Definition and SI unit of capacitance
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Define capacitance and state its SI unit.
 
@@ -295,7 +295,7 @@ The SI unit is farad (F), equal to coulomb per volt.
 
 ### Q23 — Capacitance calculation
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 A capacitor stores $24\ \mu\mathrm C$ when the potential difference is $12\ \mathrm V$. Find its capacitance.
 
@@ -310,7 +310,7 @@ $
 
 ### Q24 — Capacitors in series
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Two capacitors of $3\ \mu\mathrm F$ and $6\ \mu\mathrm F$ are connected in series. Calculate the equivalent capacitance.
 
@@ -324,7 +324,7 @@ Hence $C_{\mathrm{eq}}=2\ \mu\mathrm F$.
 
 ### Q25 — Capacitors in parallel
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Two capacitors of $3\ \mu\mathrm F$ and $6\ \mu\mathrm F$ are connected in parallel. Find their equivalent capacitance.
 
@@ -336,7 +336,7 @@ $
 
 ### Q26 — Charge in a series combination
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 State the charge condition for capacitors connected in series and explain it briefly.
 
@@ -344,7 +344,7 @@ State the charge condition for capacitors connected in series and explain it bri
 
 ### Q27 — Potential difference in a parallel combination
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 What quantity is common to all capacitors connected in parallel? Explain.
 
@@ -352,9 +352,29 @@ What quantity is common to all capacitors connected in parallel? Explain.
 
 ## Stored energy and colour code
 
-### Q28 — Formulae for capacitor energy
+### Q28 — Equal-capacitor series/parallel ratio
 
-**Probable · 2 marks**
+**CHSE PYQ · 2024(A) · Set B · Group A Q1(d) · 1 mark**
+
+Two identical capacitors, each of capacitance $C$, are connected separately in series and in parallel. Find the ratio of the equivalent capacitance in series, $C_s$, to that in parallel, $C_p$.
+
+**Answer:**
+
+For two identical capacitors,
+
+$
+C_s=\frac{C}{2},\qquad C_p=2C
+$
+
+Therefore,
+
+$
+\frac{C_s}{C_p}=\frac{C/2}{2C}=\frac14
+$
+
+### Q29 — Formulae for capacitor energy
+
+**Practice · 2 marks**
 
 Write the three equivalent expressions for energy stored in a capacitor. No derivation is required for this CHSE syllabus item.
 
@@ -364,9 +384,9 @@ $
 U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}
 $
 
-### Q29 — Numerical capacitor energy
+### Q30 — Numerical capacitor energy
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 A $4\ \mu\mathrm F$ capacitor is charged to $100\ \mathrm V$. Calculate the energy stored.
 
@@ -382,9 +402,9 @@ $
 
 The stored energy is $2.0\times10^{-2}\ \mathrm J$.
 
-### Q30 — Capacitor colour code
+### Q31 — Capacitor colour code
 
-**Probable · 2 marks**
+**Practice · 2 marks**
 
 Why should the colour or alphanumeric marking on a capacitor be read using the correct capacitor code or manufacturer's information rather than automatically applying resistor colour bands?
 

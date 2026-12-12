@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Perpendicular electric dipoles A and B with observation point X</title>
+<desc id="desc">Dipole A lies horizontally with its positive charge on the left and negative charge on the right. Dipole B lies vertically through the same centre O, with positive charge above and negative charge below. Point X lies to the right of O on the horizontal axial line of A and equatorial line of B.</desc>
+<defs>
+  <marker id="axisArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#8da3bd"/></marker>
+  <style>
+    .axis{stroke:#8da3bd;stroke-width:2.5;fill:none;marker-end:url(#axisArrow)}
+    .dipole{stroke:#36c5ef;stroke-width:4;stroke-linecap:round}
+    .chargePlus{fill:#123e5a;stroke:#45d7fa;stroke-width:3}
+    .chargeMinus{fill:#562a48;stroke:#f28bb7;stroke-width:3}
+    .chargeText{font:700 30px system-ui,sans-serif;fill:#f4f7fb;text-anchor:middle;dominant-baseline:central}
+    .label{font:600 24px system-ui,sans-serif;fill:#e8eff8}
+    .small{font:500 19px system-ui,sans-serif;fill:#aabbd0}
+  </style>
+</defs>
+<rect width="900" height="500" rx="22" fill="#0b1020"/>
+<text x="450" y="48" class="label" text-anchor="middle">Perpendicular dipoles · geometry (not to scale)</text>
+<path class="axis" d="M95 260H815"/>
+<path d="M450 88V438" stroke="#8da3bd" stroke-width="2.5" fill="none"/>
+<path d="M490 260H790" stroke="#aabbd0" stroke-width="2" stroke-dasharray="9 9" fill="none"/>
+<path class="dipole" d="M225 260H675"/>
+<path class="dipole" d="M450 125V395"/>
+<circle class="chargePlus" cx="225" cy="260" r="27"/><text class="chargeText" x="225" y="260">+</text>
+<circle class="chargeMinus" cx="675" cy="260" r="27"/><text class="chargeText" x="675" y="260">−</text>
+<circle class="chargePlus" cx="450" cy="125" r="27"/><text class="chargeText" x="450" y="125">+</text>
+<circle class="chargeMinus" cx="450" cy="395" r="27"/><text class="chargeText" x="450" y="395">−</text>
+<circle cx="450" cy="260" r="6" fill="#ffffff"/>
+<circle cx="790" cy="260" r="8" fill="#f7d783" stroke="#fff2ca" stroke-width="2"/>
+<text class="label" x="450" y="295" text-anchor="middle">O</text>
+<text class="label" x="790" y="232" text-anchor="middle">X</text>
+<text class="label" x="160" y="218">Dipole A</text>
+<text class="label" x="495" y="103">Dipole B</text>
+<text class="small" x="790" y="300" text-anchor="middle">AXIAL LINE OF A</text>
+<text class="small" x="790" y="326" text-anchor="middle">EQUATORIAL LINE OF B</text>
+</svg>

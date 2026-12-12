@@ -19,7 +19,12 @@ sidebar:
 - [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — Chapter 2 includes fill-in-the-blank and objective questions on potential, potential difference, capacitors, combinations and dielectric concepts. It is a question bank, not an annual examination paper.
 - [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter Two exercises. It follows an older examination pattern; selected concepts were checked against the rationalised 2024 syllabus before use.
 
-The Boards Questions page contains original, independently worded CHSE-pattern practice aligned to the applicable Board syllabus and grounded in the question-bank/workbook topic coverage. It does not claim these practice items appeared in any annual or supplementary examination. No PYQ metadata is invented.
+The Boards Questions page contains one paraphrased CHSE PYQ (2024(A), Set B, Group A Q1(d)) and 30 independently worded practice questions. The PYQ asks for the ratio of the equivalent capacitances of two equal capacitors in series and parallel; the paper identity and printed question number were checked in the scan below.
+
+### Verified CHSE PYQ
+
+- [Third-party scan of a CHSE Physics question paper](https://media.getmyuni.com/assets/downloadables/cc35accc-7895-4fec-be4c-0dc451de6447.pdf) — the printed cover identifies the paper as **2024(A), Set B**, code 603 R/E. Printed page 4, Group A Q1(d), asks for the ratio of the equivalent capacitance of two equal capacitors connected in series and in parallel. It is paraphrased as Q28 in the Boards Questions page; the result is $C_s/C_p=1/4$.
+- **Important source-date correction:** the host article describes the file as a 2025 paper, but the PDF's own cover reads 2024(A). The chapter records it as 2024(A), not 2025. This is a third-party mirror rather than an official-hosted copy; compare with the [Sikhya Jyoti CHSE official question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper).
 
 ## Entrance-exam syllabus and paper references
 
@@ -32,12 +37,11 @@ The Boards Questions page contains original, independently worded CHSE-pattern p
 
 All other questions in the JEE Main, JEE Advanced and NEET banks are original Practice questions, not historical exam questions.
 
-## Revision-video status
+## Diagram and visual-question audit
 
-Approved-source searches did not confirm a suitable Hindi video in either mandatory slot:
+- The Advanced bank's potential-gradient question uses an original, labelled $V$ versus $x$ graph in `assets/potential-vs-position.svg`. The plotted slope at P is $+40\ \mathrm{V/m}$, so the electric-field component is $-40\ \mathrm{N/C}$.
+- The electrostatics question in the Advanced bank remains the verified JEE Advanced 2026 Paper 2 Q7. The official final solutions give A, B and C; see the linked official final-solutions PDF above.
 
-- Competition Wallah, [Potential and Capacitance in 30 minutes](https://www.youtube.com/watch?v=bWX5Qks9_iE) — approved PW channel; a complete platform runtime below 30 minutes could not be verified, so it is not counted as the required rapid recap.
-- NCERT Wallah, [Potential and Capacitance One Shot](https://www.youtube.com/watch?v=qvVAoVq_zAg) — approved PW channel, but supplied timestamps run to more than five hours; it is not eligible for the 60–90-minute slot.
-- A second NCERT Wallah revision session, [Potential and Capacitance Revision](https://www.youtube.com/watch?v=oxutSpwPl_w), is over four hours and does not fit either mandatory duration band.
+## Revision-video verification
 
-**Outstanding:** one distinct approved Hindi rapid recap under 30 minutes and one full chapter one-shot of 60–90 minutes. No placeholder player is embedded.
+The approved rapid recap embedded above is [Electrostatic Potential and Capacitance Class 12 Rapid Revision](https://www.youtube.com/watch?v=mXmj3SvINFk), Next Toppers - 12th Science, Ravi Sir, Hindi/Hinglish, runtime 24:03. Its CBSE framing overlaps with the concepts; the CHSE syllabus note controls Board scope. The approved full-chapter [Next Toppers one-shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) is 4:51:25, outside the required 60–90-minute band and optional 120–150-minute range. A separate [SWAHA series lesson](https://www.youtube.com/watch?v=UaDP8yQ_nDU) is 1:25:57 but its published description and coverage stop at the opening topics (potential, potential difference, point-charge potential, equipotential surfaces, potential energy and an introduction to capacitance); it does not cover the rest of this chapter, so it is not accepted as a full chapter one-shot. The rapid slot is filled; the mandatory full-one-shot slot remains outstanding. No verified optional 15–20-minute focused or 120–150-minute extended video was found.
