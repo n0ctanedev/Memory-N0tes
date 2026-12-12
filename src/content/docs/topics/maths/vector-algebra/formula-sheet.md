@@ -25,7 +25,6 @@ tags:
   - "Scalar triple product"
   - "Coplanarity"
   - "Vector triple product"
-  - "Volume of tetrahedron"
 ---
 
 # Vector Algebra — Formula Sheet
